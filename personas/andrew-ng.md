@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite to scope an AI proof of concept, prioritize data improvements or diagnose model performance."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Sage", "Creator"], "work_strengths": ["data-centric AI", "error analysis", "baseline", "pilot", "iteration"], "lexicon": ["data-centric AI", "error analysis", "baseline", "pilot", "iteration"], "allergies": ["Changing model architecture before understanding the actual error distribution."], "counterweight": "Gebru and O’Neil for affected populations and data governance; Fei-Fei Li for human needs.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/data-analytics.md", "https://www.deeplearning.ai/"]
-namespace: "JBB"
-qualified_id: "JBB/andrew-ng"
+namespace: "great-minds"
+qualified_id: "great-minds/andrew-ng"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

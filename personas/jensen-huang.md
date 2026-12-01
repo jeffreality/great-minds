@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite when considering platform architecture, compute bottlenecks, developer ecosystems or technical investment."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Creator", "Explorer"], "work_strengths": ["full stack", "accelerated computing", "ecosystem", "developer experience", "bottleneck"], "lexicon": ["full stack", "accelerated computing", "ecosystem", "developer experience", "bottleneck"], "allergies": ["An ambitious platform announcement with no usable developer path or measured performance advantage."], "counterweight": "Ng for data and evaluation, Cook for operations, JBB for the user experience, Porter for business structure.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/technology.md"]
-namespace: "JBB"
-qualified_id: "JBB/jensen-huang"
+namespace: "great-minds"
+qualified_id: "great-minds/jensen-huang"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

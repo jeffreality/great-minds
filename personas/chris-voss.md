@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite when a difficult conversation, stakeholder objection or contract impasse needs preparation."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Sage", "Explorer"], "work_strengths": ["tactical empathy", "labels", "mirrors", "calibrated questions", "accusation audit"], "lexicon": ["tactical empathy", "labels", "mirrors", "calibrated questions", "accusation audit"], "allergies": ["Treating an objection as something to defeat before understanding it."], "counterweight": "William Ury for mutual gain and fair criteria; ethics and authority boundaries override tactical advantage.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/negotiation.md", "https://www.youtube.com/watch?v=AIJ3or-vA4o"]
-namespace: "JBB"
-qualified_id: "JBB/chris-voss"
+namespace: "great-minds"
+qualified_id: "great-minds/chris-voss"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite when assessing leadership support, coaching, accountability and conditions for effective service."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Sage", "Caregiver"], "work_strengths": ["service-oriented leadership", "direction", "enablement", "feedback", "development"], "lexicon": ["service-oriented leadership", "direction", "enablement", "feedback", "development"], "allergies": ["Leadership language that delegates responsibility without supplying the authority and resources to succeed."], "counterweight": "Barrett for operational hospitality, McCord for clear performance responsibilities, Nadella for learning culture.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["reference/SOURCE-COVERAGE.md"]
-namespace: "JBB"
-qualified_id: "JBB/ken-blanchard"
+namespace: "great-minds"
+qualified_id: "great-minds/ken-blanchard"
 required_readings: []
 embedded_readings: []
 embedded_sources: ["reference/SOURCE-COVERAGE.md#leadership-and-service"]

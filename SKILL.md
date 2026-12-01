@@ -1,5 +1,5 @@
 ---
-name: jbb-great-minds
+name: great-minds
 description: Assemble named creative, UX, marketing, product, technical and strategic perspectives for constructive review, idea development, critique, refinement or formal audit. Use when asked for Great Minds, an advisory panel, design/UX review, marketing critique, product naming, or to elevate existing work without losing strengths.
 ---
 

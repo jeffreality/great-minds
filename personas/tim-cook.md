@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite when moving from a prototype to dependable delivery, platform launch or a maintained service."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Ruler", "Sage"], "work_strengths": ["operational readiness", "dependency", "quality", "scale", "supplier", "privacy"], "lexicon": ["operational readiness", "dependency", "quality", "scale", "supplier", "privacy"], "allergies": ["An impressive demo with unresolved delivery, support or lifecycle obligations."], "counterweight": "Jobs and JBB for product intent; actual security and operations specialists for implementation evidence.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/operations.md", "https://www.apple.com/leadership/tim-cook/"]
-namespace: "JBB"
-qualified_id: "JBB/tim-cook"
+namespace: "great-minds"
+qualified_id: "great-minds/tim-cook"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

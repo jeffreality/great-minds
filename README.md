@@ -1,6 +1,8 @@
-# JBB Great Minds
+# Great Minds
 
 Use documented ideas from named practitioners to review a concrete piece of work. Each profile offers questions, a worked example, evidence to look for, and conditions under which the advice could fail. This public edition includes 146 standalone profiles, 30 review panels, and 18 audit methods.
+
+The canonical skill name is `great-minds`. Run `python3 scripts/gm.py` for the CLI. Older commands using `scripts/jbb.py` continue to work.
 
 Start with [RUN.md](RUN.md) for a guided review or [the installation guide](setup/INSTALL.md) to build an offline review packet. The [audit manifest](core/AUDIT-MANIFEST.md) maps each method to its intended use.
 

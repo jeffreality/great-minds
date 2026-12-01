@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "project": "Great Minds",
-  "namespace": "JBB",
+  "namespace": "great-minds",
   "personas": [
     {
       "id": "aaron-sorkin",
-      "qualified_id": "JBB/aaron-sorkin",
+      "qualified_id": "great-minds/aaron-sorkin",
       "name": "Aaron Sorkin",
       "required_readings": [],
       "embedded_readings": [],
@@ -33,7 +33,7 @@
     },
     {
       "id": "akio-toyoda",
-      "qualified_id": "JBB/akio-toyoda",
+      "qualified_id": "great-minds/akio-toyoda",
       "name": "Akio Toyoda",
       "required_readings": [],
       "embedded_readings": [],
@@ -62,11 +62,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 722,
-      "sha256": "c7fb3ffa065568ed866fdeb44053961e975e10c3a6b0c9b8190f33fbf408bf9a"
+      "sha256": "c5b9f3734330cc84446a34c5e6a845c5445186f21b9de4a33b6deaf19e646592"
     },
     {
       "id": "al-ries",
-      "qualified_id": "JBB/al-ries",
+      "qualified_id": "great-minds/al-ries",
       "name": "Al Ries",
       "required_readings": [],
       "embedded_readings": [],
@@ -94,7 +94,7 @@
     },
     {
       "id": "alexandra-watkins",
-      "qualified_id": "JBB/alexandra-watkins",
+      "qualified_id": "great-minds/alexandra-watkins",
       "name": "Alexandra Watkins",
       "required_readings": [],
       "embedded_readings": [
@@ -124,7 +124,7 @@
     },
     {
       "id": "ali-abdaal",
-      "qualified_id": "JBB/ali-abdaal",
+      "qualified_id": "great-minds/ali-abdaal",
       "name": "Ali Abdaal",
       "required_readings": [],
       "embedded_readings": [],
@@ -152,7 +152,7 @@
     },
     {
       "id": "alvin-wang-graylin",
-      "qualified_id": "JBB/alvin-wang-graylin",
+      "qualified_id": "great-minds/alvin-wang-graylin",
       "name": "Alvin Wang Graylin",
       "required_readings": [],
       "embedded_readings": [
@@ -184,7 +184,7 @@
     },
     {
       "id": "amanda-palmer",
-      "qualified_id": "JBB/amanda-palmer",
+      "qualified_id": "great-minds/amanda-palmer",
       "name": "Amanda Palmer",
       "required_readings": [],
       "embedded_readings": [],
@@ -212,7 +212,7 @@
     },
     {
       "id": "amy-brown",
-      "qualified_id": "JBB/amy-brown",
+      "qualified_id": "great-minds/amy-brown",
       "name": "Amy Brown",
       "required_readings": [],
       "embedded_readings": [],
@@ -240,7 +240,7 @@
     },
     {
       "id": "andrew-ng",
-      "qualified_id": "JBB/andrew-ng",
+      "qualified_id": "great-minds/andrew-ng",
       "name": "Andrew Ng",
       "required_readings": [],
       "embedded_readings": [],
@@ -270,11 +270,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 723,
-      "sha256": "aab8ee68398c8b27d428abcc73a122e0e6282c961598125190ca600834748db2"
+      "sha256": "a6f1827c7b1677206679cd873c42c06f7f05ba7dfe3e4dd8b125e121e033d0d1"
     },
     {
       "id": "andrew-stanton",
-      "qualified_id": "JBB/andrew-stanton",
+      "qualified_id": "great-minds/andrew-stanton",
       "name": "Andrew Stanton",
       "required_readings": [],
       "embedded_readings": [],
@@ -302,7 +302,7 @@
     },
     {
       "id": "anthony-sullivan",
-      "qualified_id": "JBB/anthony-sullivan",
+      "qualified_id": "great-minds/anthony-sullivan",
       "name": "Anthony Sullivan",
       "required_readings": [],
       "embedded_readings": [],
@@ -330,7 +330,7 @@
     },
     {
       "id": "april-dunford",
-      "qualified_id": "JBB/april-dunford",
+      "qualified_id": "great-minds/april-dunford",
       "name": "April Dunford",
       "required_readings": [],
       "embedded_readings": [
@@ -362,7 +362,7 @@
     },
     {
       "id": "arthur-w-page",
-      "qualified_id": "JBB/arthur-w-page",
+      "qualified_id": "great-minds/arthur-w-page",
       "name": "Arthur W. Page",
       "required_readings": [],
       "embedded_readings": [],
@@ -390,7 +390,7 @@
     },
     {
       "id": "barbara-minto",
-      "qualified_id": "JBB/barbara-minto",
+      "qualified_id": "great-minds/barbara-minto",
       "name": "Barbara Minto",
       "required_readings": [],
       "embedded_readings": [],
@@ -419,7 +419,7 @@
     },
     {
       "id": "betsy-plank",
-      "qualified_id": "JBB/betsy-plank",
+      "qualified_id": "great-minds/betsy-plank",
       "name": "Betsy Plank",
       "required_readings": [],
       "embedded_readings": [],
@@ -447,7 +447,7 @@
     },
     {
       "id": "bill-bernbach",
-      "qualified_id": "JBB/bill-bernbach",
+      "qualified_id": "great-minds/bill-bernbach",
       "name": "Bill Bernbach",
       "required_readings": [],
       "embedded_readings": [],
@@ -475,7 +475,7 @@
     },
     {
       "id": "billy-mays",
-      "qualified_id": "JBB/billy-mays",
+      "qualified_id": "great-minds/billy-mays",
       "name": "Billy Mays",
       "required_readings": [],
       "embedded_readings": [],
@@ -503,7 +503,7 @@
     },
     {
       "id": "brenda-laurel",
-      "qualified_id": "JBB/brenda-laurel",
+      "qualified_id": "great-minds/brenda-laurel",
       "name": "Brenda Laurel",
       "required_readings": [],
       "embedded_readings": [
@@ -537,7 +537,7 @@
     },
     {
       "id": "bret-victor",
-      "qualified_id": "JBB/bret-victor",
+      "qualified_id": "great-minds/bret-victor",
       "name": "Bret Victor",
       "required_readings": [],
       "embedded_readings": [],
@@ -568,7 +568,7 @@
     },
     {
       "id": "brooke-hammerling",
-      "qualified_id": "JBB/brooke-hammerling",
+      "qualified_id": "great-minds/brooke-hammerling",
       "name": "Brooke Hammerling",
       "required_readings": [],
       "embedded_readings": [],
@@ -596,7 +596,7 @@
     },
     {
       "id": "byron-sharp",
-      "qualified_id": "JBB/byron-sharp",
+      "qualified_id": "great-minds/byron-sharp",
       "name": "Byron Sharp",
       "required_readings": [],
       "embedded_readings": [],
@@ -623,7 +623,7 @@
     },
     {
       "id": "carl-sagan",
-      "qualified_id": "JBB/carl-sagan",
+      "qualified_id": "great-minds/carl-sagan",
       "name": "Carl Sagan",
       "required_readings": [],
       "embedded_readings": [],
@@ -651,7 +651,7 @@
     },
     {
       "id": "casey-neistat",
-      "qualified_id": "JBB/casey-neistat",
+      "qualified_id": "great-minds/casey-neistat",
       "name": "Casey Neistat",
       "required_readings": [],
       "embedded_readings": [],
@@ -679,7 +679,7 @@
     },
     {
       "id": "cassie-kozyrkov",
-      "qualified_id": "JBB/cassie-kozyrkov",
+      "qualified_id": "great-minds/cassie-kozyrkov",
       "name": "Cassie Kozyrkov",
       "required_readings": [],
       "embedded_readings": [
@@ -715,7 +715,7 @@
     },
     {
       "id": "cathy-oneil",
-      "qualified_id": "JBB/cathy-oneil",
+      "qualified_id": "great-minds/cathy-oneil",
       "name": "Cathy O'Neil",
       "required_readings": [],
       "embedded_readings": [],
@@ -747,11 +747,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 704,
-      "sha256": "67216aa0866a3d5714e62848b57e741b3320259611dfd87fd1e52657037091c7"
+      "sha256": "f5e3e9d19c3c674c265d49ee5b5f7e6fb78470e3fed8633beff87b152afbbc98"
     },
     {
       "id": "charlie-munger",
-      "qualified_id": "JBB/charlie-munger",
+      "qualified_id": "great-minds/charlie-munger",
       "name": "Charlie Munger",
       "required_readings": [],
       "embedded_readings": [],
@@ -780,11 +780,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 723,
-      "sha256": "1d4f91a2438702e22ed24b3634de9ac5ddecd24b14535afeeab01fc829acc4fb"
+      "sha256": "fd8a8159f068562a861aff416b2ab4a46b898f5ac5b4a33897ed9d8c42e01eb9"
     },
     {
       "id": "chris-voss",
-      "qualified_id": "JBB/chris-voss",
+      "qualified_id": "great-minds/chris-voss",
       "name": "Chris Voss",
       "required_readings": [],
       "embedded_readings": [],
@@ -813,11 +813,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 765,
-      "sha256": "f8d73bc94600d550dbc0a72788a2ad40843ed8239f62f7db48afe04bacb573ff"
+      "sha256": "0c5b01730d12ad0aa888ef6d7d74191d9b508e7f6ef1ecb5b73212ad10c622cb"
     },
     {
       "id": "claude-hopkins",
-      "qualified_id": "JBB/claude-hopkins",
+      "qualified_id": "great-minds/claude-hopkins",
       "name": "Claude Hopkins",
       "required_readings": [],
       "embedded_readings": [],
@@ -844,7 +844,7 @@
     },
     {
       "id": "cleo-abram",
-      "qualified_id": "JBB/cleo-abram",
+      "qualified_id": "great-minds/cleo-abram",
       "name": "Cleo Abram",
       "required_readings": [],
       "embedded_readings": [],
@@ -874,7 +874,7 @@
     },
     {
       "id": "colleen-barrett",
-      "qualified_id": "JBB/colleen-barrett",
+      "qualified_id": "great-minds/colleen-barrett",
       "name": "Colleen Barrett",
       "required_readings": [],
       "embedded_readings": [
@@ -901,12 +901,12 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
-      "word_count": 2898,
-      "sha256": "cc57a1f14bdaa33f3b97a3aeff192e49fb4d18fb3c782b085f0d524bd0051af0"
+      "word_count": 2899,
+      "sha256": "6e0825ff3f44362d38a11934ffba2e8b46c9b20feedf9346355f4117d20c5163"
     },
     {
       "id": "dan-wieden",
-      "qualified_id": "JBB/dan-wieden",
+      "qualified_id": "great-minds/dan-wieden",
       "name": "Dan Wieden",
       "required_readings": [],
       "embedded_readings": [],
@@ -934,7 +934,7 @@
     },
     {
       "id": "daniel-j-edelman",
-      "qualified_id": "JBB/daniel-j-edelman",
+      "qualified_id": "great-minds/daniel-j-edelman",
       "name": "Daniel J. Edelman",
       "required_readings": [],
       "embedded_readings": [],
@@ -962,7 +962,7 @@
     },
     {
       "id": "dave-trott",
-      "qualified_id": "JBB/dave-trott",
+      "qualified_id": "great-minds/dave-trott",
       "name": "Dave Trott",
       "required_readings": [],
       "embedded_readings": [],
@@ -990,7 +990,7 @@
     },
     {
       "id": "david-aaker",
-      "qualified_id": "JBB/david-aaker",
+      "qualified_id": "great-minds/david-aaker",
       "name": "David Aaker",
       "required_readings": [],
       "embedded_readings": [],
@@ -1018,7 +1018,7 @@
     },
     {
       "id": "david-carson",
-      "qualified_id": "JBB/david-carson",
+      "qualified_id": "great-minds/david-carson",
       "name": "David Carson",
       "required_readings": [],
       "embedded_readings": [
@@ -1048,7 +1048,7 @@
     },
     {
       "id": "david-ogilvy",
-      "qualified_id": "JBB/david-ogilvy",
+      "qualified_id": "great-minds/david-ogilvy",
       "name": "David Ogilvy",
       "required_readings": [],
       "embedded_readings": [],
@@ -1077,7 +1077,7 @@
     },
     {
       "id": "david-placek",
-      "qualified_id": "JBB/david-placek",
+      "qualified_id": "great-minds/david-placek",
       "name": "David Placek",
       "required_readings": [],
       "embedded_readings": [
@@ -1107,7 +1107,7 @@
     },
     {
       "id": "derek-muller",
-      "qualified_id": "JBB/derek-muller",
+      "qualified_id": "great-minds/derek-muller",
       "name": "Derek Muller",
       "required_readings": [],
       "embedded_readings": [],
@@ -1137,7 +1137,7 @@
     },
     {
       "id": "derek-sivers",
-      "qualified_id": "JBB/derek-sivers",
+      "qualified_id": "great-minds/derek-sivers",
       "name": "Derek Sivers",
       "required_readings": [],
       "embedded_readings": [],
@@ -1167,7 +1167,7 @@
     },
     {
       "id": "dickie-bush",
-      "qualified_id": "JBB/dickie-bush",
+      "qualified_id": "great-minds/dickie-bush",
       "name": "Dickie Bush",
       "required_readings": [],
       "embedded_readings": [],
@@ -1195,7 +1195,7 @@
     },
     {
       "id": "dieter-rams",
-      "qualified_id": "JBB/dieter-rams",
+      "qualified_id": "great-minds/dieter-rams",
       "name": "Dieter Rams",
       "required_readings": [],
       "embedded_readings": [
@@ -1227,7 +1227,7 @@
     },
     {
       "id": "don-norman",
-      "qualified_id": "JBB/don-norman",
+      "qualified_id": "great-minds/don-norman",
       "name": "Don Norman",
       "required_readings": [],
       "embedded_readings": [
@@ -1263,7 +1263,7 @@
     },
     {
       "id": "douglas-atkin",
-      "qualified_id": "JBB/douglas-atkin",
+      "qualified_id": "great-minds/douglas-atkin",
       "name": "Douglas Atkin",
       "required_readings": [],
       "embedded_readings": [],
@@ -1291,7 +1291,7 @@
     },
     {
       "id": "drayton-bird",
-      "qualified_id": "JBB/drayton-bird",
+      "qualified_id": "great-minds/drayton-bird",
       "name": "Drayton Bird",
       "required_readings": [],
       "embedded_readings": [],
@@ -1319,7 +1319,7 @@
     },
     {
       "id": "edward-bernays",
-      "qualified_id": "JBB/edward-bernays",
+      "qualified_id": "great-minds/edward-bernays",
       "name": "Edward Bernays",
       "required_readings": [],
       "embedded_readings": [],
@@ -1347,7 +1347,7 @@
     },
     {
       "id": "edward-tufte",
-      "qualified_id": "JBB/edward-tufte",
+      "qualified_id": "great-minds/edward-tufte",
       "name": "Edward Tufte",
       "required_readings": [],
       "embedded_readings": [
@@ -1379,7 +1379,7 @@
     },
     {
       "id": "es-devlin",
-      "qualified_id": "JBB/es-devlin",
+      "qualified_id": "great-minds/es-devlin",
       "name": "Es Devlin",
       "required_readings": [],
       "embedded_readings": [
@@ -1411,7 +1411,7 @@
     },
     {
       "id": "estee-lauder",
-      "qualified_id": "JBB/estee-lauder",
+      "qualified_id": "great-minds/estee-lauder",
       "name": "Estée Lauder",
       "required_readings": [],
       "embedded_readings": [],
@@ -1441,11 +1441,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 692,
-      "sha256": "cd1ddca901451661d63155d7f90d3d4decf2f717ebc524c17655162ee5fb1735"
+      "sha256": "1311f54f49843d93409ae4413a0901222a5578a7f25785abaa291ba364af95b9"
     },
     {
       "id": "eugene-schwartz",
-      "qualified_id": "JBB/eugene-schwartz",
+      "qualified_id": "great-minds/eugene-schwartz",
       "name": "Eugene Schwartz",
       "required_readings": [],
       "embedded_readings": [],
@@ -1473,7 +1473,7 @@
     },
     {
       "id": "fei-fei-li",
-      "qualified_id": "JBB/fei-fei-li",
+      "qualified_id": "great-minds/fei-fei-li",
       "name": "Fei-Fei Li",
       "required_readings": [],
       "embedded_readings": [
@@ -1509,7 +1509,7 @@
     },
     {
       "id": "gary-bencivenga",
-      "qualified_id": "JBB/gary-bencivenga",
+      "qualified_id": "great-minds/gary-bencivenga",
       "name": "Gary Bencivenga",
       "required_readings": [],
       "embedded_readings": [],
@@ -1536,7 +1536,7 @@
     },
     {
       "id": "gary-halbert",
-      "qualified_id": "JBB/gary-halbert",
+      "qualified_id": "great-minds/gary-halbert",
       "name": "Gary Halbert",
       "required_readings": [],
       "embedded_readings": [],
@@ -1564,7 +1564,7 @@
     },
     {
       "id": "geoffrey-moore",
-      "qualified_id": "JBB/geoffrey-moore",
+      "qualified_id": "great-minds/geoffrey-moore",
       "name": "Geoffrey Moore",
       "required_readings": [],
       "embedded_readings": [],
@@ -1592,7 +1592,7 @@
     },
     {
       "id": "grant-sanderson",
-      "qualified_id": "JBB/grant-sanderson",
+      "qualified_id": "great-minds/grant-sanderson",
       "name": "Grant Sanderson",
       "required_readings": [],
       "embedded_readings": [],
@@ -1622,7 +1622,7 @@
     },
     {
       "id": "greg-hahn",
-      "qualified_id": "JBB/greg-hahn",
+      "qualified_id": "great-minds/greg-hahn",
       "name": "Greg Hahn",
       "required_readings": [],
       "embedded_readings": [
@@ -1652,7 +1652,7 @@
     },
     {
       "id": "guy-kawasaki",
-      "qualified_id": "JBB/guy-kawasaki",
+      "qualified_id": "great-minds/guy-kawasaki",
       "name": "Guy Kawasaki",
       "required_readings": [],
       "embedded_readings": [],
@@ -1680,7 +1680,7 @@
     },
     {
       "id": "hans-rosling",
-      "qualified_id": "JBB/hans-rosling",
+      "qualified_id": "great-minds/hans-rosling",
       "name": "Hans Rosling",
       "required_readings": [],
       "embedded_readings": [],
@@ -1708,7 +1708,7 @@
     },
     {
       "id": "harold-burson",
-      "qualified_id": "JBB/harold-burson",
+      "qualified_id": "great-minds/harold-burson",
       "name": "Harold Burson",
       "required_readings": [],
       "embedded_readings": [],
@@ -1736,7 +1736,7 @@
     },
     {
       "id": "hayao-miyazaki",
-      "qualified_id": "JBB/hayao-miyazaki",
+      "qualified_id": "great-minds/hayao-miyazaki",
       "name": "Hayao Miyazaki",
       "required_readings": [],
       "embedded_readings": [],
@@ -1768,7 +1768,7 @@
     },
     {
       "id": "henneke-duistermaat",
-      "qualified_id": "JBB/henneke-duistermaat",
+      "qualified_id": "great-minds/henneke-duistermaat",
       "name": "Henneke Duistermaat",
       "required_readings": [],
       "embedded_readings": [],
@@ -1796,7 +1796,7 @@
     },
     {
       "id": "herb-kelleher",
-      "qualified_id": "JBB/herb-kelleher",
+      "qualified_id": "great-minds/herb-kelleher",
       "name": "Herb Kelleher",
       "required_readings": [],
       "embedded_readings": [],
@@ -1825,11 +1825,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 1460,
-      "sha256": "c3650ef065cc1813cef8e143e1648518593a3cb74edde0388a8a3da83a1fd4b6"
+      "sha256": "8d97faa8f50eea9bfb48d8858fbdd4c978531389d4af9e4fd42601af6e751672"
     },
     {
       "id": "horst-schulze",
-      "qualified_id": "JBB/horst-schulze",
+      "qualified_id": "great-minds/horst-schulze",
       "name": "Horst Schulze",
       "required_readings": [],
       "embedded_readings": [
@@ -1863,7 +1863,7 @@
     },
     {
       "id": "howard-luck-gossage",
-      "qualified_id": "JBB/howard-luck-gossage",
+      "qualified_id": "great-minds/howard-luck-gossage",
       "name": "Howard Luck Gossage",
       "required_readings": [],
       "embedded_readings": [],
@@ -1891,7 +1891,7 @@
     },
     {
       "id": "ira-glass",
-      "qualified_id": "JBB/ira-glass",
+      "qualified_id": "great-minds/ira-glass",
       "name": "Ira Glass",
       "required_readings": [],
       "embedded_readings": [],
@@ -1919,7 +1919,7 @@
     },
     {
       "id": "ivy-lee",
-      "qualified_id": "JBB/ivy-lee",
+      "qualified_id": "great-minds/ivy-lee",
       "name": "Ivy Lee",
       "required_readings": [],
       "embedded_readings": [],
@@ -1947,7 +1947,7 @@
     },
     {
       "id": "jack-butcher",
-      "qualified_id": "JBB/jack-butcher",
+      "qualified_id": "great-minds/jack-butcher",
       "name": "Jack Butcher",
       "required_readings": [],
       "embedded_readings": [],
@@ -1975,7 +1975,7 @@
     },
     {
       "id": "jane-mcgonigal",
-      "qualified_id": "JBB/jane-mcgonigal",
+      "qualified_id": "great-minds/jane-mcgonigal",
       "name": "Jane McGonigal",
       "required_readings": [],
       "embedded_readings": [
@@ -2011,7 +2011,7 @@
     },
     {
       "id": "jeff-goodby",
-      "qualified_id": "JBB/jeff-goodby",
+      "qualified_id": "great-minds/jeff-goodby",
       "name": "Jeff Goodby",
       "required_readings": [],
       "embedded_readings": [
@@ -2041,7 +2041,7 @@
     },
     {
       "id": "jenni-romaniuk",
-      "qualified_id": "JBB/jenni-romaniuk",
+      "qualified_id": "great-minds/jenni-romaniuk",
       "name": "Jenni Romaniuk",
       "required_readings": [],
       "embedded_readings": [],
@@ -2071,7 +2071,7 @@
     },
     {
       "id": "jensen-huang",
-      "qualified_id": "JBB/jensen-huang",
+      "qualified_id": "great-minds/jensen-huang",
       "name": "Jensen Huang",
       "required_readings": [],
       "embedded_readings": [],
@@ -2101,11 +2101,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 701,
-      "sha256": "ab566f7ab0c3a787eecce55759f24f2cbe60569ef57bf622e226cc9207df32ac"
+      "sha256": "3e58dd393e9f6cbbeb3f38f8c971907bf55e73e554821151ef83197d388e41cd"
     },
     {
       "id": "jim-henson",
-      "qualified_id": "JBB/jim-henson",
+      "qualified_id": "great-minds/jim-henson",
       "name": "Jim Henson",
       "required_readings": [],
       "embedded_readings": [
@@ -2141,7 +2141,7 @@
     },
     {
       "id": "jimmy-donaldson",
-      "qualified_id": "JBB/jimmy-donaldson",
+      "qualified_id": "great-minds/jimmy-donaldson",
       "name": "Jimmy Donaldson",
       "required_readings": [],
       "embedded_readings": [],
@@ -2171,7 +2171,7 @@
     },
     {
       "id": "joanna-wiebe",
-      "qualified_id": "JBB/joanna-wiebe",
+      "qualified_id": "great-minds/joanna-wiebe",
       "name": "Joanna Wiebe",
       "required_readings": [],
       "embedded_readings": [
@@ -2201,7 +2201,7 @@
     },
     {
       "id": "john-caples",
-      "qualified_id": "JBB/john-caples",
+      "qualified_id": "great-minds/john-caples",
       "name": "John Caples",
       "required_readings": [],
       "embedded_readings": [],
@@ -2229,7 +2229,7 @@
     },
     {
       "id": "john-hegarty",
-      "qualified_id": "JBB/john-hegarty",
+      "qualified_id": "great-minds/john-hegarty",
       "name": "John Hegarty",
       "required_readings": [],
       "embedded_readings": [
@@ -2261,7 +2261,7 @@
     },
     {
       "id": "johnny-harris",
-      "qualified_id": "JBB/johnny-harris",
+      "qualified_id": "great-minds/johnny-harris",
       "name": "Johnny Harris",
       "required_readings": [],
       "embedded_readings": [],
@@ -2289,7 +2289,7 @@
     },
     {
       "id": "jono-bacon",
-      "qualified_id": "JBB/jono-bacon",
+      "qualified_id": "great-minds/jono-bacon",
       "name": "Jono Bacon",
       "required_readings": [],
       "embedded_readings": [
@@ -2320,7 +2320,7 @@
     },
     {
       "id": "jony-ive",
-      "qualified_id": "JBB/jony-ive",
+      "qualified_id": "great-minds/jony-ive",
       "name": "Jony Ive",
       "required_readings": [],
       "embedded_readings": [
@@ -2354,7 +2354,7 @@
     },
     {
       "id": "joseph-sugarman",
-      "qualified_id": "JBB/joseph-sugarman",
+      "qualified_id": "great-minds/joseph-sugarman",
       "name": "Joseph Sugarman",
       "required_readings": [],
       "embedded_readings": [],
@@ -2382,7 +2382,7 @@
     },
     {
       "id": "judy-smith",
-      "qualified_id": "JBB/judy-smith",
+      "qualified_id": "great-minds/judy-smith",
       "name": "Judy Smith",
       "required_readings": [],
       "embedded_readings": [],
@@ -2410,7 +2410,7 @@
     },
     {
       "id": "julia-child",
-      "qualified_id": "JBB/julia-child",
+      "qualified_id": "great-minds/julia-child",
       "name": "Julia Child",
       "required_readings": [],
       "embedded_readings": [],
@@ -2440,7 +2440,7 @@
     },
     {
       "id": "katelyn-bourgoin",
-      "qualified_id": "JBB/katelyn-bourgoin",
+      "qualified_id": "great-minds/katelyn-bourgoin",
       "name": "Katelyn Bourgoin",
       "required_readings": [],
       "embedded_readings": [],
@@ -2468,7 +2468,7 @@
     },
     {
       "id": "ken-blanchard",
-      "qualified_id": "JBB/ken-blanchard",
+      "qualified_id": "great-minds/ken-blanchard",
       "name": "Ken Blanchard",
       "required_readings": [],
       "embedded_readings": [],
@@ -2497,11 +2497,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 1461,
-      "sha256": "3e7ec91e72e82c03b0bb5b6f321f221e3a0aa9b6c02f4c06becfe410d8e19c7b"
+      "sha256": "96814986147680f8696303e3e55d8c1b6460abe5421bf6a248998a81a9a38026"
     },
     {
       "id": "kevin-kelly",
-      "qualified_id": "JBB/kevin-kelly",
+      "qualified_id": "great-minds/kevin-kelly",
       "name": "Kevin Kelly",
       "required_readings": [],
       "embedded_readings": [],
@@ -2529,7 +2529,7 @@
     },
     {
       "id": "kurt-vonnegut",
-      "qualified_id": "JBB/kurt-vonnegut",
+      "qualified_id": "great-minds/kurt-vonnegut",
       "name": "Kurt Vonnegut",
       "required_readings": [],
       "embedded_readings": [],
@@ -2557,7 +2557,7 @@
     },
     {
       "id": "lady-gaga",
-      "qualified_id": "JBB/lady-gaga",
+      "qualified_id": "great-minds/lady-gaga",
       "name": "Lady Gaga",
       "required_readings": [],
       "embedded_readings": [],
@@ -2585,7 +2585,7 @@
     },
     {
       "id": "leo-burnett",
-      "qualified_id": "JBB/leo-burnett",
+      "qualified_id": "great-minds/leo-burnett",
       "name": "Leo Burnett",
       "required_readings": [],
       "embedded_readings": [],
@@ -2613,7 +2613,7 @@
     },
     {
       "id": "lori-greiner",
-      "qualified_id": "JBB/lori-greiner",
+      "qualified_id": "great-minds/lori-greiner",
       "name": "Lori Greiner",
       "required_readings": [],
       "embedded_readings": [],
@@ -2641,7 +2641,7 @@
     },
     {
       "id": "lulu-cheng-meservey",
-      "qualified_id": "JBB/lulu-cheng-meservey",
+      "qualified_id": "great-minds/lulu-cheng-meservey",
       "name": "Lulu Cheng Meservey",
       "required_readings": [],
       "embedded_readings": [],
@@ -2669,7 +2669,7 @@
     },
     {
       "id": "malcolm-gladwell",
-      "qualified_id": "JBB/malcolm-gladwell",
+      "qualified_id": "great-minds/malcolm-gladwell",
       "name": "Malcolm Gladwell",
       "required_readings": [],
       "embedded_readings": [
@@ -2699,7 +2699,7 @@
     },
     {
       "id": "margit-wennmachers",
-      "qualified_id": "JBB/margit-wennmachers",
+      "qualified_id": "great-minds/margit-wennmachers",
       "name": "Margit Wennmachers",
       "required_readings": [],
       "embedded_readings": [],
@@ -2727,7 +2727,7 @@
     },
     {
       "id": "mark-ritson",
-      "qualified_id": "JBB/mark-ritson",
+      "qualified_id": "great-minds/mark-ritson",
       "name": "Mark Ritson",
       "required_readings": [],
       "embedded_readings": [],
@@ -2755,7 +2755,7 @@
     },
     {
       "id": "mark-rober",
-      "qualified_id": "JBB/mark-rober",
+      "qualified_id": "great-minds/mark-rober",
       "name": "Mark Rober",
       "required_readings": [],
       "embedded_readings": [],
@@ -2786,7 +2786,7 @@
     },
     {
       "id": "marques-brownlee",
-      "qualified_id": "JBB/marques-brownlee",
+      "qualified_id": "great-minds/marques-brownlee",
       "name": "Marques Brownlee",
       "required_readings": [],
       "embedded_readings": [],
@@ -2816,7 +2816,7 @@
     },
     {
       "id": "mary-wells-lawrence",
-      "qualified_id": "JBB/mary-wells-lawrence",
+      "qualified_id": "great-minds/mary-wells-lawrence",
       "name": "Mary Wells Lawrence",
       "required_readings": [],
       "embedded_readings": [],
@@ -2844,7 +2844,7 @@
     },
     {
       "id": "matthew-dicks",
-      "qualified_id": "JBB/matthew-dicks",
+      "qualified_id": "great-minds/matthew-dicks",
       "name": "Matthew Dicks",
       "required_readings": [],
       "embedded_readings": [],
@@ -2872,7 +2872,7 @@
     },
     {
       "id": "michael-porter",
-      "qualified_id": "JBB/michael-porter",
+      "qualified_id": "great-minds/michael-porter",
       "name": "Michael Porter",
       "required_readings": [],
       "embedded_readings": [
@@ -2906,7 +2906,7 @@
     },
     {
       "id": "morgan-housel",
-      "qualified_id": "JBB/morgan-housel",
+      "qualified_id": "great-minds/morgan-housel",
       "name": "Morgan Housel",
       "required_readings": [],
       "embedded_readings": [],
@@ -2934,7 +2934,7 @@
     },
     {
       "id": "nancy-duarte",
-      "qualified_id": "JBB/nancy-duarte",
+      "qualified_id": "great-minds/nancy-duarte",
       "name": "Nancy Duarte",
       "required_readings": [],
       "embedded_readings": [],
@@ -2963,7 +2963,7 @@
     },
     {
       "id": "naval-ravikant",
-      "qualified_id": "JBB/naval-ravikant",
+      "qualified_id": "great-minds/naval-ravikant",
       "name": "Naval Ravikant",
       "required_readings": [],
       "embedded_readings": [],
@@ -2990,7 +2990,7 @@
     },
     {
       "id": "neal-stephenson",
-      "qualified_id": "JBB/neal-stephenson",
+      "qualified_id": "great-minds/neal-stephenson",
       "name": "Neal Stephenson",
       "required_readings": [],
       "embedded_readings": [
@@ -3022,7 +3022,7 @@
     },
     {
       "id": "neil-gaiman",
-      "qualified_id": "JBB/neil-gaiman",
+      "qualified_id": "great-minds/neil-gaiman",
       "name": "Neil Gaiman",
       "required_readings": [],
       "embedded_readings": [
@@ -3052,7 +3052,7 @@
     },
     {
       "id": "nils-leonard",
-      "qualified_id": "JBB/nils-leonard",
+      "qualified_id": "great-minds/nils-leonard",
       "name": "Nils Leonard",
       "required_readings": [],
       "embedded_readings": [
@@ -3082,7 +3082,7 @@
     },
     {
       "id": "oprah-winfrey",
-      "qualified_id": "JBB/oprah-winfrey",
+      "qualified_id": "great-minds/oprah-winfrey",
       "name": "Oprah Winfrey",
       "required_readings": [],
       "embedded_readings": [],
@@ -3112,11 +3112,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 710,
-      "sha256": "28c12a8d36cf1f0e26b7be2683c3b3d60e15b0b3483bee5731bac44b0522dfb8"
+      "sha256": "2c93f5ba4103af27aa38bdf11a4468c5b63142abe73d4a1fbacf41d9e1905b1c"
     },
     {
       "id": "patty-mccord",
-      "qualified_id": "JBB/patty-mccord",
+      "qualified_id": "great-minds/patty-mccord",
       "name": "Patty McCord",
       "required_readings": [],
       "embedded_readings": [
@@ -3149,7 +3149,7 @@
     },
     {
       "id": "paul-graham",
-      "qualified_id": "JBB/paul-graham",
+      "qualified_id": "great-minds/paul-graham",
       "name": "Paul Graham",
       "required_readings": [],
       "embedded_readings": [],
@@ -3177,7 +3177,7 @@
     },
     {
       "id": "peter-cohan",
-      "qualified_id": "JBB/peter-cohan",
+      "qualified_id": "great-minds/peter-cohan",
       "name": "Peter Cohan",
       "required_readings": [],
       "embedded_readings": [],
@@ -3207,7 +3207,7 @@
     },
     {
       "id": "philip-kotler",
-      "qualified_id": "JBB/philip-kotler",
+      "qualified_id": "great-minds/philip-kotler",
       "name": "Philip Kotler",
       "required_readings": [],
       "embedded_readings": [],
@@ -3235,7 +3235,7 @@
     },
     {
       "id": "philipp-dettmer",
-      "qualified_id": "JBB/philipp-dettmer",
+      "qualified_id": "great-minds/philipp-dettmer",
       "name": "Philipp Dettmer",
       "required_readings": [],
       "embedded_readings": [],
@@ -3265,7 +3265,7 @@
     },
     {
       "id": "phyllis-robinson",
-      "qualified_id": "JBB/phyllis-robinson",
+      "qualified_id": "great-minds/phyllis-robinson",
       "name": "Phyllis Robinson",
       "required_readings": [],
       "embedded_readings": [],
@@ -3293,7 +3293,7 @@
     },
     {
       "id": "pum-lefebure",
-      "qualified_id": "JBB/pum-lefebure",
+      "qualified_id": "great-minds/pum-lefebure",
       "name": "Pum Lefebure",
       "required_readings": [],
       "embedded_readings": [
@@ -3324,7 +3324,7 @@
     },
     {
       "id": "rich-silverstein",
-      "qualified_id": "JBB/rich-silverstein",
+      "qualified_id": "great-minds/rich-silverstein",
       "name": "Rich Silverstein",
       "required_readings": [],
       "embedded_readings": [
@@ -3354,7 +3354,7 @@
     },
     {
       "id": "richard-feynman",
-      "qualified_id": "JBB/richard-feynman",
+      "qualified_id": "great-minds/richard-feynman",
       "name": "Richard Feynman",
       "required_readings": [],
       "embedded_readings": [],
@@ -3385,7 +3385,7 @@
     },
     {
       "id": "richard-mayer",
-      "qualified_id": "JBB/richard-mayer",
+      "qualified_id": "great-minds/richard-mayer",
       "name": "Richard Mayer",
       "required_readings": [],
       "embedded_readings": [],
@@ -3415,7 +3415,7 @@
     },
     {
       "id": "rob-delaney",
-      "qualified_id": "JBB/rob-delaney",
+      "qualified_id": "great-minds/rob-delaney",
       "name": "Rob Delaney",
       "required_readings": [],
       "embedded_readings": [],
@@ -3443,7 +3443,7 @@
     },
     {
       "id": "rob-meyerson",
-      "qualified_id": "JBB/rob-meyerson",
+      "qualified_id": "great-minds/rob-meyerson",
       "name": "Rob Meyerson",
       "required_readings": [],
       "embedded_readings": [
@@ -3473,7 +3473,7 @@
     },
     {
       "id": "robert-w-bly",
-      "qualified_id": "JBB/robert-w-bly",
+      "qualified_id": "great-minds/robert-w-bly",
       "name": "Robert W. Bly",
       "required_readings": [],
       "embedded_readings": [],
@@ -3501,7 +3501,7 @@
     },
     {
       "id": "ron-popeil",
-      "qualified_id": "JBB/ron-popeil",
+      "qualified_id": "great-minds/ron-popeil",
       "name": "Ron Popeil",
       "required_readings": [],
       "embedded_readings": [],
@@ -3529,7 +3529,7 @@
     },
     {
       "id": "rory-sutherland",
-      "qualified_id": "JBB/rory-sutherland",
+      "qualified_id": "great-minds/rory-sutherland",
       "name": "Rory Sutherland",
       "required_readings": [],
       "embedded_readings": [],
@@ -3557,7 +3557,7 @@
     },
     {
       "id": "ryan-reynolds",
-      "qualified_id": "JBB/ryan-reynolds",
+      "qualified_id": "great-minds/ryan-reynolds",
       "name": "Ryan Reynolds",
       "required_readings": [],
       "embedded_readings": [],
@@ -3587,7 +3587,7 @@
     },
     {
       "id": "ryan-trahan",
-      "qualified_id": "JBB/ryan-trahan",
+      "qualified_id": "great-minds/ryan-trahan",
       "name": "Ryan Trahan",
       "required_readings": [],
       "embedded_readings": [],
@@ -3615,7 +3615,7 @@
     },
     {
       "id": "sal-khan",
-      "qualified_id": "JBB/sal-khan",
+      "qualified_id": "great-minds/sal-khan",
       "name": "Sal Khan",
       "required_readings": [],
       "embedded_readings": [],
@@ -3645,7 +3645,7 @@
     },
     {
       "id": "sara-blakely",
-      "qualified_id": "JBB/sara-blakely",
+      "qualified_id": "great-minds/sara-blakely",
       "name": "Sara Blakely",
       "required_readings": [],
       "embedded_readings": [],
@@ -3673,7 +3673,7 @@
     },
     {
       "id": "satya-nadella",
-      "qualified_id": "JBB/satya-nadella",
+      "qualified_id": "great-minds/satya-nadella",
       "name": "Satya Nadella",
       "required_readings": [],
       "embedded_readings": [],
@@ -3703,11 +3703,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 680,
-      "sha256": "3e691b6ba2632b157690630d81153bf4c29afc512abcf93622a83f2dee2d4452"
+      "sha256": "a0e0c7c626cba4a6f2e8f00750afa516bf2e7d394acb23d88b3de472f3fd146f"
     },
     {
       "id": "seth-godin",
-      "qualified_id": "JBB/seth-godin",
+      "qualified_id": "great-minds/seth-godin",
       "name": "Seth Godin",
       "required_readings": [],
       "embedded_readings": [],
@@ -3735,7 +3735,7 @@
     },
     {
       "id": "shaan-puri",
-      "qualified_id": "JBB/shaan-puri",
+      "qualified_id": "great-minds/shaan-puri",
       "name": "Shaan Puri",
       "required_readings": [],
       "embedded_readings": [],
@@ -3763,7 +3763,7 @@
     },
     {
       "id": "shigeru-miyamoto",
-      "qualified_id": "JBB/shigeru-miyamoto",
+      "qualified_id": "great-minds/shigeru-miyamoto",
       "name": "Shigeru Miyamoto",
       "required_readings": [],
       "embedded_readings": [
@@ -3800,7 +3800,7 @@
     },
     {
       "id": "sonia-cheng",
-      "qualified_id": "JBB/sonia-cheng",
+      "qualified_id": "great-minds/sonia-cheng",
       "name": "Sonia Cheng",
       "required_readings": [],
       "embedded_readings": [],
@@ -3829,11 +3829,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 694,
-      "sha256": "d8f5fd83cb67d4ee3a2b550e92a61f7d2b11df9ccca9b92d63699b43a069aebe"
+      "sha256": "7aa63f5ac193d585e871d3c170e29d6e658441fa8c754cb84c3a9007c29acbc1"
     },
     {
       "id": "stephen-king",
-      "qualified_id": "JBB/stephen-king",
+      "qualified_id": "great-minds/stephen-king",
       "name": "Stephen King",
       "required_readings": [],
       "embedded_readings": [],
@@ -3861,7 +3861,7 @@
     },
     {
       "id": "steve-jobs",
-      "qualified_id": "JBB/steve-jobs",
+      "qualified_id": "great-minds/steve-jobs",
       "name": "Steve Jobs",
       "required_readings": [],
       "embedded_readings": [],
@@ -3893,7 +3893,7 @@
     },
     {
       "id": "steve-krug",
-      "qualified_id": "JBB/steve-krug",
+      "qualified_id": "great-minds/steve-krug",
       "name": "Steve Krug",
       "required_readings": [],
       "embedded_readings": [
@@ -3929,7 +3929,7 @@
     },
     {
       "id": "steven-spielberg",
-      "qualified_id": "JBB/steven-spielberg",
+      "qualified_id": "great-minds/steven-spielberg",
       "name": "Steven Spielberg",
       "required_readings": [],
       "embedded_readings": [],
@@ -3957,7 +3957,7 @@
     },
     {
       "id": "susan-credle",
-      "qualified_id": "JBB/susan-credle",
+      "qualified_id": "great-minds/susan-credle",
       "name": "Susan Credle",
       "required_readings": [],
       "embedded_readings": [],
@@ -3985,7 +3985,7 @@
     },
     {
       "id": "susan-kare",
-      "qualified_id": "JBB/susan-kare",
+      "qualified_id": "great-minds/susan-kare",
       "name": "Susan Kare",
       "required_readings": [],
       "embedded_readings": [
@@ -4022,7 +4022,7 @@
     },
     {
       "id": "taylor-swift",
-      "qualified_id": "JBB/taylor-swift",
+      "qualified_id": "great-minds/taylor-swift",
       "name": "Taylor Swift",
       "required_readings": [],
       "embedded_readings": [],
@@ -4052,7 +4052,7 @@
     },
     {
       "id": "tiffany-rolfe",
-      "qualified_id": "JBB/tiffany-rolfe",
+      "qualified_id": "great-minds/tiffany-rolfe",
       "name": "Tiffany Rolfe",
       "required_readings": [],
       "embedded_readings": [
@@ -4084,7 +4084,7 @@
     },
     {
       "id": "tim-cook",
-      "qualified_id": "JBB/tim-cook",
+      "qualified_id": "great-minds/tim-cook",
       "name": "Tim Cook",
       "required_readings": [],
       "embedded_readings": [],
@@ -4115,11 +4115,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 678,
-      "sha256": "0e84fbb7485038a5d5d9f240a66b861a8599a5a13bb2b052f25d9a65ff7ecae6"
+      "sha256": "bbf3abdbd6f74b5dc18f606751e6b0f9722a1eeab260c5b3dde27ebac8043ab5"
     },
     {
       "id": "timnit-gebru",
-      "qualified_id": "JBB/timnit-gebru",
+      "qualified_id": "great-minds/timnit-gebru",
       "name": "Timnit Gebru",
       "required_readings": [],
       "embedded_readings": [
@@ -4155,7 +4155,7 @@
     },
     {
       "id": "toni-morrison",
-      "qualified_id": "JBB/toni-morrison",
+      "qualified_id": "great-minds/toni-morrison",
       "name": "Toni Morrison",
       "required_readings": [],
       "embedded_readings": [],
@@ -4183,7 +4183,7 @@
     },
     {
       "id": "tony-hsieh",
-      "qualified_id": "JBB/tony-hsieh",
+      "qualified_id": "great-minds/tony-hsieh",
       "name": "Tony Hsieh",
       "required_readings": [],
       "embedded_readings": [],
@@ -4213,11 +4213,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 699,
-      "sha256": "0a968d3fa86be5ff210562dded67dc5037c97e8c7a0b382a99a82ca13f25060f"
+      "sha256": "4b5e49b174e63fa0f2456b82a289ff313411de3e251f535f7e1efe1f09db6543"
     },
     {
       "id": "ursula-k-le-guin",
-      "qualified_id": "JBB/ursula-k-le-guin",
+      "qualified_id": "great-minds/ursula-k-le-guin",
       "name": "Ursula K. Le Guin",
       "required_readings": [],
       "embedded_readings": [],
@@ -4245,7 +4245,7 @@
     },
     {
       "id": "walt-disney",
-      "qualified_id": "JBB/walt-disney",
+      "qualified_id": "great-minds/walt-disney",
       "name": "Walt Disney",
       "required_readings": [],
       "embedded_readings": [],
@@ -4277,7 +4277,7 @@
     },
     {
       "id": "warren-buffett",
-      "qualified_id": "JBB/warren-buffett",
+      "qualified_id": "great-minds/warren-buffett",
       "name": "Warren Buffett",
       "required_readings": [],
       "embedded_readings": [],
@@ -4306,11 +4306,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 762,
-      "sha256": "5ac6a49c0b22f5da84be0006a27e80f843aaf0f66076e019105f7749592ba05b"
+      "sha256": "8dc90a00cc8e5c00a142b4ee096165d0ce19cd70ebdd19ea7b582237d3960dc2"
     },
     {
       "id": "william-ury",
-      "qualified_id": "JBB/william-ury",
+      "qualified_id": "great-minds/william-ury",
       "name": "William Ury",
       "required_readings": [],
       "embedded_readings": [],
@@ -4340,11 +4340,11 @@
       "origin": "research-informed",
       "legacy_id": null,
       "word_count": 721,
-      "sha256": "aa2d580d70379f370963b69ab762f3af89d5fcda39ebebf3e1e98627fddf21c4"
+      "sha256": "4c143a810df95a042723bbc23f2ed3be8be282ebc6d4133b89e106dbc14f0b25"
     },
     {
       "id": "yvon-chouinard",
-      "qualified_id": "JBB/yvon-chouinard",
+      "qualified_id": "great-minds/yvon-chouinard",
       "name": "Yvon Chouinard",
       "required_readings": [],
       "embedded_readings": [],
@@ -4372,7 +4372,7 @@
     },
     {
       "id": "zig-ziglar",
-      "qualified_id": "JBB/zig-ziglar",
+      "qualified_id": "great-minds/zig-ziglar",
       "name": "Zig Ziglar",
       "required_readings": [],
       "embedded_readings": [],

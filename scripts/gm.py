@@ -33,7 +33,7 @@ def route(query):
 def resolve_persona(value, people):
     q=value.strip().casefold()
     for pid,p in people.items():
-        if q in [pid.casefold(),('JBB/'+pid).casefold(),p['name'].casefold(),*[a.casefold() for a in p['aliases']]]:
+        if q in [pid.casefold(),qualified_id(pid).casefold(),('JBB/'+pid).casefold(),p['name'].casefold(),*[a.casefold() for a in p['aliases']]]:
             return pid
     raise ValueError('unknown persona ID: '+value)
 def select(team,include='',exclude=''):
@@ -56,9 +56,12 @@ def reading_path(path):
     if ROOT not in f.parents or not f.is_file():raise ValueError('missing required reading: '+path)
     return path
 
+def qualified_id(persona_id):
+    return 'great-minds/' + persona_id
+
 def row_for(file, path):
     m=meta(file); sig=m['thinking_signature']
-    return dict(id=m['id'],qualified_id='JBB/'+m['id'],name=m['name'],required_readings=m['required_readings'],embedded_readings=m.get('embedded_readings',[]),path=path,domains=m['domains'],aliases=m.get('aliases',[]),activation=m['activation'],archetypal_roles=sig['archetypal_roles'],work_strengths=sig['work_strengths'],status=m['status'],visibility=m['visibility'],origin=m['origin'],legacy_id=m.get('legacy_id'),word_count=len(file.read_text(encoding='utf-8').split()),sha256=hashlib.sha256(file.read_bytes()).hexdigest())
+    return dict(id=m['id'],qualified_id=qualified_id(m['id']),name=m['name'],required_readings=m['required_readings'],embedded_readings=m.get('embedded_readings',[]),path=path,domains=m['domains'],aliases=m.get('aliases',[]),activation=m['activation'],archetypal_roles=sig['archetypal_roles'],work_strengths=sig['work_strengths'],status=m['status'],visibility=m['visibility'],origin=m['origin'],legacy_id=m.get('legacy_id'),word_count=len(file.read_text(encoding='utf-8').split()),sha256=hashlib.sha256(file.read_bytes()).hexdigest())
 
 def packet(team,include='',exclude=''):
     t,p=select(team,include,exclude)
@@ -75,7 +78,7 @@ def packet(team,include='',exclude=''):
         paths.extend(reading_path(path) for path in x['required_readings'] if path not in covered)
     if team=='naming':paths.append('workflows/NAMING-PLAYBOOK.md')
     if team=='launch':paths+=['RUN-PROJECT-AUDIT.md','core/AUDIT-MANIFEST.md']
-    return '# JBB Great Minds review packet\n\nTeam: '+t['purpose']+'\nPanel: '+', '.join(x['name'] for x in p)+'\n\n' + 'Use only authorized current artifacts and project context. This packet is not a completed review. Read selected full dossiers; embedded methods remain canonical and need not be loaded twice. Apply relevant criteria and report missing evidence NOT ASSESSED.\n\n'+'\n\n'.join('<!-- BEGIN '+path+' -->\n\n'+(contents[path] if path in contents else (ROOT/path).read_text(encoding='utf-8'))+'\n<!-- END '+path+' -->' for path in dict.fromkeys(paths))
+    return '# Great Minds review packet\n\nTeam: '+t['purpose']+'\nPanel: '+', '.join(x['name'] for x in p)+'\n\n' + 'Use only authorized current artifacts and project context. This packet is not a completed review. Read selected full dossiers; embedded methods remain canonical and need not be loaded twice. Apply relevant criteria and report missing evidence NOT ASSESSED.\n\n'+'\n\n'.join('<!-- BEGIN '+path+' -->\n\n'+(contents[path] if path in contents else (ROOT/path).read_text(encoding='utf-8'))+'\n<!-- END '+path+' -->' for path in dict.fromkeys(paths))
 
 def validate():
     errors=[]; p=catalog(); ids=[x['id'] for x in p]; names=[x['name'].casefold() for x in p]; schema=load('schemas/persona.schema.json'); actual={x.name for x in (ROOT/'personas').glob('*.md')}-{'README.md','ROSTER.md','RESEARCH-BACKLOG.md'}
@@ -97,7 +100,7 @@ def validate():
             for path in m.get('embedded_readings',[]):
                 reading_path(path)
                 if path not in f.read_text(encoding='utf-8'):raise ValueError('missing embedded material '+path)
-            if x['qualified_id']!='JBB/'+x['id']:raise ValueError('wrong qualified identity')
+            if x['qualified_id']!=qualified_id(x['id']):raise ValueError('wrong qualified identity')
             if hashlib.sha256(f.read_bytes()).hexdigest()!=x['sha256']:raise ValueError('hash mismatch')
         except (ValueError,OSError,KeyError) as e:errors.append(f'{f.name}: {e}')
     for t in teams():
@@ -130,7 +133,7 @@ def reindex():
         rows.append(row_for(file,'personas/'+file.name))
     if not all(set(t['personas'])<=ids for t in teams()):raise ValueError('a team references a removed persona')
     rows.sort(key=lambda x:x['name'].casefold())
-    (ROOT/'catalog/index.json').write_text(json.dumps(dict(schema_version=1,project='Great Minds',namespace='JBB',personas=rows),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (ROOT/'catalog/index.json').write_text(json.dumps(dict(schema_version=1,project='Great Minds',namespace='great-minds',personas=rows),ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     head='# Great Minds — permanent named roster\n\nOnly identified real people or canon-defined fictional characters. Unselected is not failed or removed. These are bounded analytical lenses, not endorsements.\n\n| Name | Domains | Thinking strengths | When to invite |\n|---|---|---|---|\n'
     body='\n'.join('| ['+x['name']+']('+Path(x['path']).name+') | '+', '.join(x['domains'])+' | '+', '.join(x['work_strengths'])+' | '+x['activation'].replace('|','/')+' |' for x in rows)
     (ROOT/'personas/ROSTER.md').write_text(head+body+'\n\nSee [research backlog](RESEARCH-BACKLOG.md).\n',encoding='utf-8')

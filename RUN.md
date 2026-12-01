@@ -8,4 +8,4 @@ Default response: **Scope and panel**, **Good.**, **And…**, **Needs attention*
 
 For project-specific standards use approved context or the [organization template](templates/ORGANIZATION-PACK-TEMPLATE.md).
 
-Read the [persona depth contract](core/PROFILE-DEPTH.md). Read the entire selected standalone dossier and its `embedded_readings` sections. Resolve any remaining `required_readings` even if omitted from the team; these should be empty for current dossiers. A missing method means NOT ASSESSED. Never use the metadata card as a substitute. Report coverage limits. The JBB namespace identifies this library.
+Read the [persona depth contract](core/PROFILE-DEPTH.md). Read the entire selected standalone dossier and its `embedded_readings` sections. Resolve any remaining `required_readings` even if omitted from the team; these should be empty for current dossiers. A missing method means NOT ASSESSED. Never use the metadata card as a substitute. Report coverage limits. Use stable slugs or the qualified catalog IDs under great-minds/.

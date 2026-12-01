@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite to design a trial, sampling experience, premium introduction or first-hand demonstration."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Creator", "Lover"], "work_strengths": ["sampling", "consultation", "firsthand experience", "word of mouth", "premium promise"], "lexicon": ["sampling", "consultation", "firsthand experience", "word of mouth", "premium promise"], "allergies": ["Asking customers to believe a product benefit that they have no useful way to experience."], "counterweight": "Popeil and Cohan for demonstration; Wiebe for customer language; Hopkins for evidence.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/marketing-sales.md", "https://www.elcompanies.com/en/who-we-are/our-heritage/the-lauder-family"]
-namespace: "JBB"
-qualified_id: "JBB/estee-lauder"
+namespace: "great-minds"
+qualified_id: "great-minds/estee-lauder"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

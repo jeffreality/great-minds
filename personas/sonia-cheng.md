@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite when a product or physical experience needs local character without losing coherent quality standards."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Creator", "Caregiver"], "work_strengths": ["sense of place", "local authorship", "service standard", "context", "material detail"], "lexicon": ["sense of place", "local authorship", "service standard", "context", "material detail"], "allergies": ["A globally consistent brand achieved by erasing the things that make each location meaningful."], "counterweight": "Romaniuk for distinctive recognition, Barrett for service basics, local participants for actual cultural meaning.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/customer-experience.md"]
-namespace: "JBB"
-qualified_id: "JBB/sonia-cheng"
+namespace: "great-minds"
+qualified_id: "great-minds/sonia-cheng"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

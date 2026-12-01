@@ -3,6 +3,17 @@ from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 import gm
 class GreatMinds(unittest.TestCase):
+    def test_project_naming_and_compatible_ids(self):
+        self.assertEqual(gm.load('catalog/index.json')['namespace'], 'great-minds')
+        self.assertIn('name: great-minds', (gm.ROOT / 'SKILL.md').read_text().splitlines())
+        for profile in gm.catalog():
+            prefix = 'JBB' if profile['id'] == 'jeffrey-berthiaume' else 'great-minds'
+            self.assertEqual(profile['qualified_id'], f"{prefix}/{profile['id']}")
+        for name in ['steve-jobs', 'great-minds/steve-jobs', 'JBB/steve-jobs']:
+            _, selected = gm.select('innovation', name, 'neal-stephenson')
+            self.assertIn('steve-jobs', [row['id'] for row in selected])
+        self.assertEqual(gm.packet('ux').splitlines()[0], '# Great Minds review packet')
+
     def test_catalog(self): self.assertEqual(gm.validate(),[])
     def test_ux(self): self.assertEqual(gm.route('review the onboarding UX')[0]['team']['id'],'ux')
     def test_naming(self): self.assertEqual(gm.route('product naming and domain name')[0]['team']['id'],'naming')

@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite when a score, ranking or automated recommendation affects people and may be difficult to contest."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Sage", "Caregiver", "Rebel"], "work_strengths": ["opacity", "scale", "harm", "proxy", "feedback loop", "recourse"], "lexicon": ["opacity", "scale", "harm", "proxy", "feedback loop", "recourse"], "allergies": ["A high aggregate score treated as proof that a consequential automated decision is fair."], "counterweight": "Ng for practical model evaluation, Gebru for data provenance, independent legal/domain expertise for decisions.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/data-analytics.md", "https://www.ted.com/speakers/cathy_o_neil"]
-namespace: "JBB"
-qualified_id: "JBB/cathy-oneil"
+namespace: "great-minds"
+qualified_id: "great-minds/cathy-oneil"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

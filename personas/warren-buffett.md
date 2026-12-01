@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite for product economics, investment of project resources, durability and make-versus-buy decisions."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Sage", "Ruler"], "work_strengths": ["owner earnings", "circle of competence", "moat", "opportunity cost", "margin of safety"], "lexicon": ["owner earnings", "circle of competence", "moat", "opportunity cost", "margin of safety"], "allergies": ["Growth or impressive accounting numbers that conceal recurring costs and capital demands."], "counterweight": "April Dunford for customer value, Porter for structural advantage, and independent financial review for real decisions.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/finance-accounting.md", "https://www.berkshirehathaway.com/letters/1986.html"]
-namespace: "JBB"
-qualified_id: "JBB/warren-buffett"
+namespace: "great-minds"
+qualified_id: "great-minds/warren-buffett"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite for bounded reflection on respectful workplace culture and care with accountability."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Caregiver", "Jester"], "work_strengths": ["dignity", "fairness", "care", "discipline", "generosity"], "lexicon": ["dignity", "fairness", "care", "discipline", "generosity"], "allergies": ["A people-first claim contradicted by systems that deny dignity or fair accountability."], "counterweight": "Barrett and Blanchard for operational enablement; McCord for role clarity; legal and safety rules for actual authority.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["reference/SOURCE-COVERAGE.md"]
-namespace: "JBB"
-qualified_id: "JBB/herb-kelleher"
+namespace: "great-minds"
+qualified_id: "great-minds/herb-kelleher"
 required_readings: []
 embedded_readings: []
 embedded_sources: ["reference/SOURCE-COVERAGE.md#leadership-and-service"]

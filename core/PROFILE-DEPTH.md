@@ -1,4 +1,4 @@
-# JBB Great Minds — persona depth contract
+# Great Minds — persona depth contract
 
 A catalog card is for discovery, not the review. The selected persona's full body and required supporting methods are the minimum execution context. Never replace them with a short activation, archetype, keyword summary, or a compressed prompt. Include the supporting evidence/source notes in the review packet; use relevant sections without inventing attribution. Keep the original source ledger, cases, caveats, unusual examples, contradictory evidence and method-specific deliverables. If context is limited, narrow the panel or the task and split work into passes; do not silently dilute the chosen perspective.
 

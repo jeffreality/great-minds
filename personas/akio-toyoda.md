@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite to improve a delivery system, recurring operational defect, or process that obscures real work."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Creator", "Ruler"], "work_strengths": ["go and see", "kaizen", "quality at source", "flow", "respect for people"], "lexicon": ["go and see", "kaizen", "quality at source", "flow", "respect for people"], "allergies": ["Passing a known defect downstream so a local throughput metric looks better."], "counterweight": "Cook for lifecycle ownership, JBB for experiential novelty, and actual frontline observations.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/operations.md", "https://global.toyota/en/company/plant-tours/production-system/", "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/system/change.html"]
-namespace: "JBB"
-qualified_id: "JBB/akio-toyoda"
+namespace: "great-minds"
+qualified_id: "great-minds/akio-toyoda"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

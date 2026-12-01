@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite for audience connection, interviewing, testimonials, founder stories and trustworthy introductions."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Caregiver", "Sage"], "work_strengths": ["listening", "specific personal story", "recognition", "trust", "recommendation"], "lexicon": ["listening", "specific personal story", "recognition", "trust", "recommendation"], "allergies": ["A staged emotional claim that ignores the audience or treats lived experience as a prop."], "counterweight": "Glass and Morrison for narrative integrity; Page for evidence and disclosure; Swift for participatory discovery.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/marketing-sales.md"]
-namespace: "JBB"
-qualified_id: "JBB/oprah-winfrey"
+namespace: "great-minds"
+qualified_id: "great-minds/oprah-winfrey"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

@@ -162,7 +162,7 @@ When that source is available: read it; distinguish authors' interpretation from
 
 ---
 
-## Working service and leadership application — new JBB Great Minds adaptation
+## Working service and leadership application — new Great Minds adaptation by JBB
 
 The historical crosswalk names H-01–12 and PF-01–11; the original standalone rubrics are not present in the recovered files. Do not claim these are the original exact criteria. Instead use the complete recovered crosswalk above alongside the operational service questions here.
 

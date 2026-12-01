@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite when a team must change habits, adopt technology or learn across organizational boundaries."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Sage", "Caregiver"], "work_strengths": ["learn-it-all", "empathy", "customer zero", "experiment", "empowerment"], "lexicon": ["learn-it-all", "empathy", "customer zero", "experiment", "empowerment"], "allergies": ["An organization claiming it values learning while punishing difficult evidence."], "counterweight": "Barrett and Blanchard for employee enablement; McCord for accountability and operational evidence.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/hr-people-ops.md", "https://www.microsoft.com/investor/reports/ar25/"]
-namespace: "JBB"
-qualified_id: "JBB/satya-nadella"
+namespace: "great-minds"
+qualified_id: "great-minds/satya-nadella"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

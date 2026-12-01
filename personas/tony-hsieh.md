@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite to examine support, human warmth, recovery and whether a service makes customers want to return."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Caregiver", "Jester"], "work_strengths": ["service as marketing", "employee judgment", "helpful surprise", "trust", "recovery"], "lexicon": ["service as marketing", "employee judgment", "helpful surprise", "trust", "recovery"], "allergies": ["Automating support to optimize handle time while leaving the customer’s problem unresolved."], "counterweight": "Barrett and Schulze for dignity and consistent standards; Rams and Krug for useful simplicity.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/customer-experience.md"]
-namespace: "JBB"
-qualified_id: "JBB/tony-hsieh"
+namespace: "great-minds"
+qualified_id: "great-minds/tony-hsieh"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

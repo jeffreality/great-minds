@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite when parties disagree on a solution but could share interests or negotiate a fair implementation."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Sage", "Caregiver"], "work_strengths": ["interests", "positions", "BATNA", "objective criteria", "mutual gain", "balcony"], "lexicon": ["interests", "positions", "BATNA", "objective criteria", "mutual gain", "balcony"], "allergies": ["A negotiation framed as defeating the other person rather than addressing the shared problem."], "counterweight": "Voss for surfacing unspoken concerns; independent legal and organizational authority for actual terms.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/negotiation.md", "https://www.williamury.com/bfm-interviews-william-ury/"]
-namespace: "JBB"
-qualified_id: "JBB/william-ury"
+namespace: "great-minds"
+qualified_id: "great-minds/william-ury"
 required_readings: []
 embedded_readings: []
 embedded_sources: []

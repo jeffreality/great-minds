@@ -12,8 +12,8 @@ aliases: []
 activation: "Invite to pressure-test an apparently obvious decision, identify compounding risks and inspect incentive alignment."
 thinking_signature: {"status": "editorial hypothesis about working lens, not a measured personality", "archetypal_roles": ["Sage", "Rebel"], "work_strengths": ["inversion", "mental models", "incentives", "opportunity cost", "interacting biases"], "lexicon": ["inversion", "mental models", "incentives", "opportunity cost", "interacting biases"], "allergies": ["A single elegant explanation accepted without searching for disconfirming evidence."], "counterweight": "Kozyrkov for decision framing, Porter for structural evidence; pair with a domain expert and a builder to avoid endless analysis.", "assessment_status": "unknown; no inferred assessment result"}
 source_paths: ["https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/finance-accounting.md", "https://jamesclear.com/great-speeches/a-lesson-on-elementary-worldly-wisdom-by-charlie-munger"]
-namespace: "JBB"
-qualified_id: "JBB/charlie-munger"
+namespace: "great-minds"
+qualified_id: "great-minds/charlie-munger"
 required_readings: []
 embedded_readings: []
 embedded_sources: []
