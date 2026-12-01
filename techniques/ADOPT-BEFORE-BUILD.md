@@ -1,0 +1,3 @@
+# Adopt before build
+
+Inspired by Agents of AI's published reusable-component philosophy and the comparative research behind Great Minds. Define the job and constraints, inventory existing local and upstream capabilities, compare using equivalent tasks and evidence, then choose reuse, adapt, contribute or build. Prefer pinned, rights-checked dependencies; separate new code from copied materials. Treat competitor claims as claims until tested. Do not contact maintainers, install external tools, push or publish without explicit authorization. Record gaps, licenses, version and maintenance costs. No blanket claims of superiority.

@@ -1,0 +1,14 @@
+# Add or revise a source and personality
+
+Apply [the contract](AUDIT-CONTRACT.md). This is a bounded maintenance workflow performed when requested or needed for the current authorized task. No background ingestion, publication, external contact or paid access is assumed.
+
+1. Preserve the original at an approved location or retain its citation; never rewrite the source to match a summary. Capture title, author, publication/version, URL or file, exact locator, access date and coverage actually read. Do not redistribute complete books or private notes inside the reusable kit.
+2. Classify support: direct teaching/interview, attributed secondary account, coverage-only outline, inherited attribution awaiting verification, or original adaptation. Publication, access and last-verification dates are different. Missing pages and inaccessible passages remain explicit gaps.
+3. Use [the principle record](../templates/PRINCIPLE-RECORD-TEMPLATE.md). Keep source-supported claim, interpretation, audit adaptation and project observation separate. Give a bounded context and a counterexample to overapplication. Do not infer a complete philosophy from a course title.
+4. Map each new audit question to its principle/source record or label it original. Preserve stable IDs, collaborators and historical context. Keep a research candidate as a candidate until enough source evidence supports the claimed foundation. Existing useful original questions can remain without false attribution.
+5. Compare with related methods and personalities. Record contradictions and their scopes; resolve with evidence or current owner intent. Do not automatically let a newer article erase a relevant older source, or let an inferred preference override an explicit one.
+6. Update affected profiles, [source register](../reference/PERSONALITY-SOURCES.md), [principle map](../reference/PERSONALITY-PRINCIPLE-MAP.md), roster, backlog and main README together. Update the manifest only when routing changes. Preserve names and IDs even when not selected for a project.
+7. Check local links, source IDs, orphan files, duplicated methods, unexplained contradictions, changed source coverage, and stale claims. A file being cataloged does not prove its content is supported. Review only the affected calibration cases when changes could alter audit decisions.
+8. Record the change and its effect in the kit changelog. If a foundation is withdrawn, retain history and mark affected claims unsupported pending review. Project-specific findings are reassessed in their own evidence registers, not rewritten into the generic personality.
+
+Inherited source records in this kit keep their original access limits. Editing a source map is not fresh verification of the linked source. Current rules, eligibility or product behavior require current evidence at audit time.

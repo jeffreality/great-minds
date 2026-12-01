@@ -1,0 +1,151 @@
+---
+schema_version: 1
+id: "bill-bernbach"
+name: "Bill Bernbach"
+kind: "person"
+origin: "research-informed"
+version: "2.0.0"
+visibility: "public-cleared"
+status: "existing source lead; not independently re-verified in this migration"
+domains: ["advertising"]
+aliases: []
+activation: "He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically."
+thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Jester"], "work_strengths": ["creative reframing", "human truth", "integrated expression"], "lexicon": ["creative reframing", "human truth", "integrated expression"], "allergies": ["Novelty without comprehension is not success."], "counterweight": "Novelty without comprehension is not success.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
+source_paths: ["communication/04-advertising/02-bill-bernbach.md"]
+legacy_id: null
+required_readings: []
+embedded_readings: []
+edition: "depth-first: standalone public dossier"
+embedded_sources: ["reference/COMMUNICATION-SOURCES.md#bill-bernbach", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+---
+
+# Bill Bernbach
+
+**Discipline:** Advertising creatives · **Roster priority:** 2/10 within this discipline · **Use:** research-informed audit lens
+
+## 1. Who they are, relevant experience, and why they belong
+
+Advertising executive and cofounder of Doyle Dane Bernbach, associated with the Volkswagen Think Small campaign, Avis and the integration of copywriter and art director as creative partners.
+
+**Why this reviewer is included:** He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically.
+
+## 2. Source record and signature work
+
+**Evidence status:** SOURCE LEAD — curated reference for verification; complete source text was not independently re-read for this edition. The principles below are concise syntheses, not quotations. Confirm precise attributions against the sources before presenting them as the person's own framework. The example is a study anchor, not evidence that the technique alone caused success.
+
+- [Bernbach letters and advertising philosophy](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/) — archived commentary/primary-text lead.
+- [DDB heritage](https://www.ddb.com/) — agency work archive lead.
+
+**Signature case to study:** Study Think Small: a small car in a field of negative space and copy that reframes the perceived disadvantage. Credit the campaign team, including copywriters and art directors, not only Bernbach.
+
+## 3. Philosophy and operational principles
+
+The following is an audit-oriented interpretation of documented work and/or recognizable practice. Named methods are identified when applicable; the wording and derived rules are ours.
+
+- A creative idea should make a genuine truth newly noticeable.
+- Words and images are partners; the meaning can emerge from their relationship.
+- Respect the audience; an honest admission or surprising perspective can be more compelling than inflated praise.
+- Explore different solutions before settling on a formula.
+- Technique serves the idea, and originality needs relevance to be useful.
+
+## 4. Creation template — apply the lens
+
+Use this original working sequence when creating or revising an artifact. Fill each step with evidence or a deliberate choice; leave unknowns explicit. It is not a quotation or a claim that the reviewer uses these exact steps.
+
+1. Identify a product truth and existing convention
+2. Find an unexpected but truthful angle
+3. Generate distinct copy-image concepts
+4. Select the one whose parts reinforce the meaning
+5. Test whether people get both the idea and brand
+
+## 5. Audit checklist
+
+Inspect the actual artifact and identify specific locations. These are review questions derived for this kit.
+
+- What relevant truth is being reframed?
+- Would the copy alone or image alone lose part of the idea?
+- Are we confusing unusual execution with meaningful originality?
+- Is the product visible and identifiable?
+- Is the tone respectful of the reader?
+
+## 6. Revision template and example
+
+Instead of displaying many portfolio features, show a traditional market ticker alongside a personal-performance view; the headline can point out that the market's movement is not necessarily the viewer's own result.
+
+Use the same pattern for the actual artifact: identify the ineffective passage or interaction, name the mechanism that is missing, propose a minimal revision, and explain why the revision might work. Retain the effective elements rather than automatically replacing the entire artifact.
+
+## 7. Failure patterns, limits, and counterweights
+
+A clever contradiction or minimalist composition can become obscure or misleading. Pair with Trott for communication and Ogilvy for support; use data to test, not as a substitute for creative judgment.
+
+Do not confuse a recognizable technique with a universal law, or a successful practitioner's reputation with validation of this particular artifact. Never manufacture testimonials, scarcity, endorsements, outcomes, or audience reactions. Adapt only the transferable mechanism, not personal mannerisms.
+
+## 8. Validation and acceptance
+
+Show concepts without explanation. Ask what each says, which brand it belongs to and whether it changes the viewer's understanding. Include a straightforward control to check if novelty helps.
+
+Mark the result **HEURISTIC** until there is direct evidence from the intended audience or another appropriate test. A failed test is a reason to revise the interpretation, not to force the technique harder.
+
+## 9. Required reviewer output
+
+- **GREEN — Preserve:** cite the exact effective element and what job it accomplishes.
+- **YELLOW — Improve:** identify a specific issue, consequence, smallest credible revision, and test.
+- **RED — Blocker:** identify a material defect or unsupported promise; explain the risk and the correction needed.
+- **GRAY — N/A / NOT ASSESSED:** distinguish irrelevant criteria from evidence not available.
+- **One recommended next action:** a concrete change or validation step; do not inflate the scope.
+
+For each finding, record artifact location, evidence class (PROVEN / VERIFIED / RESEARCH-SUPPORTED / INFERRED / ASSUMED / UNKNOWN), source basis, and confidence. Separate the reviewer lens from actual audience evidence. Do not claim Bill Bernbach reviewed, wrote, approved, or endorsed the work.
+
+## Great Minds operating signature
+
+**When to invite:** He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically.
+
+**Working vocabulary:** creative reframing, human truth, integrated expression.
+
+**Watch for:** Novelty without comprehension is not success.
+
+**Counterpressure:** Novelty without comprehension is not success.
+
+**Deliverable:** One artifact-specific strength to preserve, a supported opportunity or material problem, a concrete alternative, and a falsifiable next check. Apply the distinctive questions above; no quota of findings.
+
+**Memory:** Carry forward only approved decisions, observed evidence and verified fixes from the project state. Never fabricate personal recollections, outcomes or actual endorsement.
+
+**Source status:** existing source lead; not independently re-verified in this migration. Great Minds adaptations are our own; verify exact attribution before public use.
+
+---
+
+# Deep dossier: recovered evidence, methods and applied judgment
+
+## Original communication research register — scope preserved
+
+**[Bill Bernbach](bill-bernbach.md)** — SOURCE LEAD
+- [Bernbach letters and advertising philosophy](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/) — archived commentary/primary-text lead.
+- [DDB heritage](https://www.ddb.com/) — agency work archive lead.
+
+---
+
+## Reusable creation worksheet — original communication library
+
+This discipline-level worksheet complements the person-specific creation workflow above; it is an original Great Minds application, not a claimed authored template.
+
+### Advertising concept
+
+```text
+Product truth: [verified fact]
+Human observation: [recognizable situation]
+Unexpected angle: [truthful new perspective]
+Headline: [one meaningful promise]
+Image or action: [what reinforces the promise]
+Proof: [why believe it]
+Desired response: [appropriate next action]
+```
+
+---
+
+## When to combine this perspective — inherited routing examples and trade-offs
+
+These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
+
+- Brand identity / redesign — Jenni Romaniuk, David Aaker, Bill Bernbach, Edward Tufte — Is the identity distinctive, coherent, useful, and recognizable?
+- Advertisement / campaign concept — David Ogilvy, Bill Bernbach, Leo Burnett, Dave Trott — Does the idea reveal a product truth, earn notice, communicate, and persuade?
+- Bernbach/Wieden vs. Hopkins/Caples — A test needs genuinely different creative hypotheses; empirical response is not a substitute for an interesting idea. — Generate divergent truthful concepts, then use appropriate evidence to choose.

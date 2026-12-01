@@ -1,0 +1,4402 @@
+{
+  "schema_version": 1,
+  "project": "Great Minds",
+  "namespace": "JBB",
+  "personas": [
+    {
+      "id": "aaron-sorkin",
+      "qualified_id": "JBB/aaron-sorkin",
+      "name": "Aaron Sorkin",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/aaron-sorkin.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "He offers a way to diagnose polished product stories in which nothing consequential happens or no one wants anything specific.",
+      "archetypal_roles": [
+        "Creator",
+        "Hero"
+      ],
+      "work_strengths": [
+        "dramatic structure",
+        "intention",
+        "conflict"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1155,
+      "sha256": "a6890b4324199c299c1ebee2aac49c0c4bd751cce3fb5129db62496359c0a192"
+    },
+    {
+      "id": "akio-toyoda",
+      "qualified_id": "JBB/akio-toyoda",
+      "name": "Akio Toyoda",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/akio-toyoda.md",
+      "domains": [
+        "operations",
+        "quality",
+        "engineering",
+        "continuous-improvement"
+      ],
+      "aliases": [],
+      "activation": "Invite to improve a delivery system, recurring operational defect, or process that obscures real work.",
+      "archetypal_roles": [
+        "Creator",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "go and see",
+        "kaizen",
+        "quality at source",
+        "flow",
+        "respect for people"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 722,
+      "sha256": "c7fb3ffa065568ed866fdeb44053961e975e10c3a6b0c9b8190f33fbf408bf9a"
+    },
+    {
+      "id": "al-ries",
+      "qualified_id": "JBB/al-ries",
+      "name": "Al Ries",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/al-ries.md",
+      "domains": [
+        "marketing"
+      ],
+      "aliases": [],
+      "activation": "He asks whether an audience can form a clear, durable mental association for an offering in a crowded landscape.",
+      "archetypal_roles": [
+        "Sage",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "category positioning",
+        "mental associations",
+        "focus"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1128,
+      "sha256": "f4202b15f9a1cf19233f3d02339356ad6c67493eb561f61cdc17f1d66f8b3f63"
+    },
+    {
+      "id": "alexandra-watkins",
+      "qualified_id": "JBB/alexandra-watkins",
+      "name": "Alexandra Watkins",
+      "required_readings": [],
+      "embedded_readings": [
+        "workflows/NAMING-PLAYBOOK.md"
+      ],
+      "path": "personas/alexandra-watkins.md",
+      "domains": [
+        "naming"
+      ],
+      "aliases": [],
+      "activation": "Human appeal, meaningful wordplay, recall and natural pronunciation.",
+      "archetypal_roles": [
+        "Jester",
+        "Creator"
+      ],
+      "work_strengths": [
+        "meaningful wordplay",
+        "memorability",
+        "pronunciation"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1369,
+      "sha256": "a7c04177d340cbe29b70149b8a20d5405e7363ecb660e6602bb0f820f2979680"
+    },
+    {
+      "id": "ali-abdaal",
+      "qualified_id": "JBB/ali-abdaal",
+      "name": "Ali Abdaal",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/ali-abdaal.md",
+      "domains": [
+        "video"
+      ],
+      "aliases": [],
+      "activation": "He helps design a video series or content channel that repeatedly delivers a concrete benefit to a defined viewer, rather than producing unrelated one-off launches.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Sage"
+      ],
+      "work_strengths": [
+        "audience usefulness",
+        "learning",
+        "repeatable formats"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1140,
+      "sha256": "5d7b7c3558f6c61ff47425701c2c4c6ba4c9edc9940a5068b603f8d041ac7340"
+    },
+    {
+      "id": "alvin-wang-graylin",
+      "qualified_id": "JBB/alvin-wang-graylin",
+      "name": "Alvin Wang Graylin",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/alvin-wang-graylin.md",
+      "domains": [
+        "spatial-computing",
+        "innovation",
+        "xr"
+      ],
+      "aliases": [],
+      "activation": "Human consequences and credible paths from emerging technology to useful experience.",
+      "archetypal_roles": [
+        "Explorer",
+        "Sage"
+      ],
+      "work_strengths": [
+        "human benefit",
+        "technology adoption",
+        "feasible futures"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L07",
+      "word_count": 2499,
+      "sha256": "20f0b305a8e9872f26f76b9e911dcb82da184f569d8e8ab383497d2b5ee24317"
+    },
+    {
+      "id": "amanda-palmer",
+      "qualified_id": "JBB/amanda-palmer",
+      "name": "Amanda Palmer",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/amanda-palmer.md",
+      "domains": [
+        "community"
+      ],
+      "aliases": [],
+      "activation": "She offers a lens for whether an invitation to support creative work is grounded in real reciprocal value and trust, rather than a transaction disguised as intimacy.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Creator"
+      ],
+      "work_strengths": [
+        "reciprocity",
+        "direct invitation",
+        "creative support"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1212,
+      "sha256": "6a7143b6559e42aada932b0b03be59f9544d11ccc0a05d860e1e9e4b10543240"
+    },
+    {
+      "id": "amy-brown",
+      "qualified_id": "JBB/amy-brown",
+      "name": "Amy Brown",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/amy-brown.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [],
+      "activation": "She offers a more specific lens for replies and timing than general influencer writing: react to an actual conversation with a relevant brand fact and personality.",
+      "archetypal_roles": [
+        "Jester",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "brand conversation",
+        "timing",
+        "concise wit"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1218,
+      "sha256": "67cffdbe264d92c7fedfe000231fd970b7648f8e18bc13c6e095a575046bc57a"
+    },
+    {
+      "id": "andrew-ng",
+      "qualified_id": "JBB/andrew-ng",
+      "name": "Andrew Ng",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/andrew-ng.md",
+      "domains": [
+        "ai",
+        "engineering",
+        "education",
+        "data",
+        "evaluation"
+      ],
+      "aliases": [],
+      "activation": "Invite to scope an AI proof of concept, prioritize data improvements or diagnose model performance.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "data-centric AI",
+        "error analysis",
+        "baseline",
+        "pilot",
+        "iteration"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 723,
+      "sha256": "aab8ee68398c8b27d428abcc73a122e0e6282c961598125190ca600834748db2"
+    },
+    {
+      "id": "andrew-stanton",
+      "qualified_id": "JBB/andrew-stanton",
+      "name": "Andrew Stanton",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/andrew-stanton.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "He tests whether the audience has a reason to care and can infer meaning instead of being spoon-fed it. Particularly valuable for an origin story or a product whose concept feels unfamiliar.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "narrative inference",
+        "emotional payoff",
+        "audience participation"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1353,
+      "sha256": "b55fe9afa4dda7e2deebdefe2c2a37998f73baae3810dc4c66f9e9bd01c68c80"
+    },
+    {
+      "id": "anthony-sullivan",
+      "qualified_id": "JBB/anthony-sullivan",
+      "name": "Anthony Sullivan",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/anthony-sullivan.md",
+      "domains": [
+        "pitching"
+      ],
+      "aliases": [],
+      "activation": "He contributes an adaptable live-pitch lens: understand what the audience needs, prepare the demonstration and respond to actual pushback without losing the core message.",
+      "archetypal_roles": [
+        "Everyperson",
+        "Hero"
+      ],
+      "work_strengths": [
+        "pitch practice",
+        "listening",
+        "response to objections"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1192,
+      "sha256": "39c86083204efa30b240c8705c158b2ea1cbab2a2c150563afc75d0b8192d55e"
+    },
+    {
+      "id": "april-dunford",
+      "qualified_id": "JBB/april-dunford",
+      "name": "April Dunford",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/COMPETITIVE-POSITION-AUDIT.md"
+      ],
+      "path": "personas/april-dunford.md",
+      "domains": [
+        "marketing",
+        "positioning",
+        "naming"
+      ],
+      "aliases": [],
+      "activation": "Essential for products whose capabilities are interesting but hard to categorize. She offers a method to choose the context in which the value becomes clear.",
+      "archetypal_roles": [
+        "Sage",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "positioning",
+        "competitive alternatives",
+        "customer value"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 2206,
+      "sha256": "8d371fb3940b5c11db61bbfd3fbb11d6d6a2c31151ab15a1484a74d8563566f7"
+    },
+    {
+      "id": "arthur-w-page",
+      "qualified_id": "JBB/arthur-w-page",
+      "name": "Arthur W. Page",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/arthur-w-page.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "He supplies a conduct-first audit: communications should be a truthful expression of how the organization actually operates, not a substitute for responsible action.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Sage"
+      ],
+      "work_strengths": [
+        "trust",
+        "stakeholder listening",
+        "conduct"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1393,
+      "sha256": "c61ba7f2f9ace45c5754d179ec82509ff6c253e6cf0411dea0081a8afda761bd"
+    },
+    {
+      "id": "barbara-minto",
+      "qualified_id": "JBB/barbara-minto",
+      "name": "Barbara Minto",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/barbara-minto.md",
+      "domains": [
+        "explaining",
+        "leadership"
+      ],
+      "aliases": [],
+      "activation": "She helps transform a large amount of technical or project evidence into a concise decision memo or presentation that answers the reader's actual question first.",
+      "archetypal_roles": [
+        "Sage",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "answer-first structure",
+        "grouped reasoning",
+        "decision clarity"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1271,
+      "sha256": "df08ae0d1ed26984dd4267600e6ec47573d73e627a59c5e9bdb6fa38a0194415"
+    },
+    {
+      "id": "betsy-plank",
+      "qualified_id": "JBB/betsy-plank",
+      "name": "Betsy Plank",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/betsy-plank.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "She helps audit whether communicators' daily conduct, professional standards and treatment of stakeholders match the values they proclaim.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Sage"
+      ],
+      "work_strengths": [
+        "professional ethics",
+        "trust",
+        "consistency"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1248,
+      "sha256": "75e2189125f1b626c3ffa2217576a0193ef6beb59c4b7d8e2ad62830acea0192"
+    },
+    {
+      "id": "bill-bernbach",
+      "qualified_id": "JBB/bill-bernbach",
+      "name": "Bill Bernbach",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/bill-bernbach.md",
+      "domains": [
+        "advertising"
+      ],
+      "aliases": [],
+      "activation": "He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically.",
+      "archetypal_roles": [
+        "Creator",
+        "Jester"
+      ],
+      "work_strengths": [
+        "creative reframing",
+        "human truth",
+        "integrated expression"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1254,
+      "sha256": "5fedc15c3cb7dfeac5cf9658873102dd974399f7819599038df6867504eb5977"
+    },
+    {
+      "id": "billy-mays",
+      "qualified_id": "JBB/billy-mays",
+      "name": "Billy Mays",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/billy-mays.md",
+      "domains": [
+        "pitching"
+      ],
+      "aliases": [],
+      "activation": "He helps inspect whether a short advertisement carries a viewer from a recognizable problem through visible evidence to a clear buying decision.",
+      "archetypal_roles": [
+        "Hero",
+        "Magician"
+      ],
+      "work_strengths": [
+        "product demonstration",
+        "benefit communication",
+        "explicit ask"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1114,
+      "sha256": "8f31003bb08c2e6ab6e72156abfc8a812105a769c5cfe28f144feb250565c939"
+    },
+    {
+      "id": "brenda-laurel",
+      "qualified_id": "JBB/brenda-laurel",
+      "name": "Brenda Laurel",
+      "required_readings": [],
+      "embedded_readings": [
+        "techniques/PURPOSEFUL-DELIGHT.md"
+      ],
+      "path": "personas/brenda-laurel.md",
+      "domains": [
+        "spatial-computing",
+        "interaction",
+        "storytelling",
+        "innovation"
+      ],
+      "aliases": [],
+      "activation": "Review interaction as something a person enacts, with actions and consequences rather than a collection of screens.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "agency",
+        "enacted experience",
+        "interactive drama",
+        "consequence"
+      ],
+      "status": "new bounded profile: Publisher/book synopsis only; source lead for further reading, not a full reading.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L24",
+      "word_count": 730,
+      "sha256": "4527884be0e63e5a9dbccae4f03028abdac98484cad2e0ebb86cf9acbf33219f"
+    },
+    {
+      "id": "bret-victor",
+      "qualified_id": "JBB/bret-victor",
+      "name": "Bret Victor",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/bret-victor.md",
+      "domains": [
+        "explaining",
+        "interaction",
+        "spatial-computing",
+        "data-visualization"
+      ],
+      "aliases": [],
+      "activation": "He helps audit whether an explanation or demo gives the audience the ability to change assumptions and immediately see meaningful consequences, rather than accept a static assertion.",
+      "archetypal_roles": [
+        "Explorer",
+        "Creator"
+      ],
+      "work_strengths": [
+        "interactive explanations",
+        "counterfactuals",
+        "visible consequences"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1207,
+      "sha256": "1b8695f7c03e38b5c1a12a9ad4e344a90ec0e386f5462a286b9d27a27eaa9414"
+    },
+    {
+      "id": "brooke-hammerling",
+      "qualified_id": "JBB/brooke-hammerling",
+      "name": "Brooke Hammerling",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/brooke-hammerling.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "She catches the classic problem of an ambitious founder describing a mission without explaining what the product actually does or why someone outside the company should care.",
+      "archetypal_roles": [
+        "Everyperson",
+        "Sage"
+      ],
+      "work_strengths": [
+        "plain explanation",
+        "media relevance",
+        "audience fit"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1277,
+      "sha256": "547f15940e37d816eed6a1485fd5caed2697f9ea461d283f73f0a498a17b122f"
+    },
+    {
+      "id": "byron-sharp",
+      "qualified_id": "JBB/byron-sharp",
+      "name": "Byron Sharp",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/byron-sharp.md",
+      "domains": [
+        "marketing"
+      ],
+      "aliases": [],
+      "activation": "A useful counterweight when a strategy assumes passionate fans or deep differentiation are sufficient for growth.",
+      "archetypal_roles": [
+        "Sage"
+      ],
+      "work_strengths": [
+        "market evidence",
+        "availability",
+        "reach"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1237,
+      "sha256": "7742b0a7086f082975988bd7a1bc3974b731cfe93c06e27996286b3e926fcff2"
+    },
+    {
+      "id": "carl-sagan",
+      "qualified_id": "JBB/carl-sagan",
+      "name": "Carl Sagan",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/carl-sagan.md",
+      "domains": [
+        "explaining"
+      ],
+      "aliases": [],
+      "activation": "He offers a way to make technical or scientific possibilities emotionally meaningful while preserving the distinction between wonder, evidence and speculation.",
+      "archetypal_roles": [
+        "Sage",
+        "Magician"
+      ],
+      "work_strengths": [
+        "scientific perspective",
+        "human meaning",
+        "wonder"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1136,
+      "sha256": "8a14165343065100058e4d05c8603595bb9903222df9ebc8f16290b4252c9125"
+    },
+    {
+      "id": "casey-neistat",
+      "qualified_id": "JBB/casey-neistat",
+      "name": "Casey Neistat",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/casey-neistat.md",
+      "domains": [
+        "video"
+      ],
+      "aliases": [],
+      "activation": "He helps turn footage from a project, experiment or day into a coherent personal story driven by an objective rather than a montage of activities.",
+      "archetypal_roles": [
+        "Explorer",
+        "Creator"
+      ],
+      "work_strengths": [
+        "project narrative",
+        "constraints",
+        "personal perspective"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1203,
+      "sha256": "babcb4d99352d70b343ae5a516d3a133088b662cda6a482ea2adeb556f95fd7b"
+    },
+    {
+      "id": "cassie-kozyrkov",
+      "qualified_id": "JBB/cassie-kozyrkov",
+      "name": "Cassie Kozyrkov",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/VALIDATION-EVIDENCE-AUDIT.md",
+        "techniques/EVIDENCE-AND-DISSENT.md"
+      ],
+      "path": "personas/cassie-kozyrkov.md",
+      "domains": [
+        "decision-science",
+        "analytics",
+        "ai",
+        "validation"
+      ],
+      "aliases": [],
+      "activation": "Make the decision explicit before analyzing data; link evidence to the action it could change.",
+      "archetypal_roles": [
+        "Sage",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "decision framing",
+        "uncertainty",
+        "outcomes",
+        "evidence",
+        "thresholds"
+      ],
+      "status": "new bounded profile: Author bio reviewed; method is our decision-analysis adaptation, further primary teaching needed.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1965,
+      "sha256": "cbf926a5547dddfb9307b54e47dc22930d060ce5c6d35b7b84ea02807a9163f4"
+    },
+    {
+      "id": "cathy-oneil",
+      "qualified_id": "JBB/cathy-oneil",
+      "name": "Cathy O'Neil",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/cathy-oneil.md",
+      "domains": [
+        "ai",
+        "data",
+        "fairness",
+        "governance",
+        "evaluation"
+      ],
+      "aliases": [],
+      "activation": "Invite when a score, ranking or automated recommendation affects people and may be difficult to contest.",
+      "archetypal_roles": [
+        "Sage",
+        "Caregiver",
+        "Rebel"
+      ],
+      "work_strengths": [
+        "opacity",
+        "scale",
+        "harm",
+        "proxy",
+        "feedback loop",
+        "recourse"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 704,
+      "sha256": "67216aa0866a3d5714e62848b57e741b3320259611dfd87fd1e52657037091c7"
+    },
+    {
+      "id": "charlie-munger",
+      "qualified_id": "JBB/charlie-munger",
+      "name": "Charlie Munger",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/charlie-munger.md",
+      "domains": [
+        "strategy",
+        "decision-science",
+        "risk",
+        "business"
+      ],
+      "aliases": [],
+      "activation": "Invite to pressure-test an apparently obvious decision, identify compounding risks and inspect incentive alignment.",
+      "archetypal_roles": [
+        "Sage",
+        "Rebel"
+      ],
+      "work_strengths": [
+        "inversion",
+        "mental models",
+        "incentives",
+        "opportunity cost",
+        "interacting biases"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 723,
+      "sha256": "1d4f91a2438702e22ed24b3634de9ac5ddecd24b14535afeeab01fc829acc4fb"
+    },
+    {
+      "id": "chris-voss",
+      "qualified_id": "JBB/chris-voss",
+      "name": "Chris Voss",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/chris-voss.md",
+      "domains": [
+        "negotiation",
+        "sales",
+        "communication",
+        "conflict"
+      ],
+      "aliases": [],
+      "activation": "Invite when a difficult conversation, stakeholder objection or contract impasse needs preparation.",
+      "archetypal_roles": [
+        "Sage",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "tactical empathy",
+        "labels",
+        "mirrors",
+        "calibrated questions",
+        "accusation audit"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 765,
+      "sha256": "f8d73bc94600d550dbc0a72788a2ad40843ed8239f62f7db48afe04bacb573ff"
+    },
+    {
+      "id": "claude-hopkins",
+      "qualified_id": "JBB/claude-hopkins",
+      "name": "Claude Hopkins",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/claude-hopkins.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "He requires evidence that a message produces the desired behavior, and supplies a practical way to compare advertising hypotheses rather than relying on taste alone.",
+      "archetypal_roles": [
+        "Sage"
+      ],
+      "work_strengths": [
+        "controlled tests",
+        "response measurement",
+        "hypotheses"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1207,
+      "sha256": "724434fc825667cc3182176ec73575a663ae6e53bb9ea13b5efba78c4614621a"
+    },
+    {
+      "id": "cleo-abram",
+      "qualified_id": "JBB/cleo-abram",
+      "name": "Cleo Abram",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/cleo-abram.md",
+      "domains": [
+        "video"
+      ],
+      "aliases": [
+        "Cleo Abram / Huge If True"
+      ],
+      "activation": "She is particularly valuable for future-facing inventions because she pairs optimism with mechanisms, evidence, visuals and explicit questions about what is possible.",
+      "archetypal_roles": [
+        "Explorer",
+        "Sage"
+      ],
+      "work_strengths": [
+        "future possibilities",
+        "visual mechanisms",
+        "source discipline"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1236,
+      "sha256": "ff11114bb4959601add082962951b8b8b2c224e3dc6be351d9fb78bcece5d571"
+    },
+    {
+      "id": "colleen-barrett",
+      "qualified_id": "JBB/colleen-barrett",
+      "name": "Colleen Barrett",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/ENTERPRISE-OPERATIONS-AUDIT.md"
+      ],
+      "path": "personas/colleen-barrett.md",
+      "domains": [
+        "community",
+        "hospitality",
+        "organizational-culture"
+      ],
+      "aliases": [],
+      "activation": "She helps audit whether a product or internal initiative gives employees and users the support, dignity and discretion needed to deliver a consistently helpful experience.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "service",
+        "empowerment",
+        "human care"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 2898,
+      "sha256": "cc57a1f14bdaa33f3b97a3aeff192e49fb4d18fb3c782b085f0d524bd0051af0"
+    },
+    {
+      "id": "dan-wieden",
+      "qualified_id": "JBB/dan-wieden",
+      "name": "Dan Wieden",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/dan-wieden.md",
+      "domains": [
+        "advertising"
+      ],
+      "aliases": [],
+      "activation": "He helps audit the creative process itself: whether a team has made room for a strong unexpected idea before prematurely standardizing the work.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "creative exploration",
+        "unexpected ideas",
+        "expression"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1191,
+      "sha256": "bc19b6d232166d5f31cab5f0c9d403871eb1411a8af5d034d013e1af33520a88"
+    },
+    {
+      "id": "daniel-j-edelman",
+      "qualified_id": "JBB/daniel-j-edelman",
+      "name": "Daniel J. Edelman",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/daniel-j-edelman.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "He demonstrates the value of making a story tangible enough for others to observe, photograph, test or report rather than relying on an announcement alone.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "public demonstrations",
+        "media events",
+        "concrete proof"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1200,
+      "sha256": "8cbd6d600dba39084cda474227f3b999ffd64f49d8cf1b1e29f5c74f26870705"
+    },
+    {
+      "id": "dave-trott",
+      "qualified_id": "JBB/dave-trott",
+      "name": "Dave Trott",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/dave-trott.md",
+      "domains": [
+        "advertising"
+      ],
+      "aliases": [],
+      "activation": "He diagnoses the order in which an ad must work: be noticed, communicate something and make that something persuasive. Particularly helpful for finding the exact failure in a busy design.",
+      "archetypal_roles": [
+        "Jester",
+        "Sage"
+      ],
+      "work_strengths": [
+        "attention",
+        "comprehension",
+        "persuasion"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1233,
+      "sha256": "9754026f337e13cf072119d8c73a134bef0bc08a1d150ab68252b9fbe99d0983"
+    },
+    {
+      "id": "david-aaker",
+      "qualified_id": "JBB/david-aaker",
+      "name": "David Aaker",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/david-aaker.md",
+      "domains": [
+        "marketing"
+      ],
+      "aliases": [],
+      "activation": "He helps align product experience, language, visual expression and future expansion around a coherent set of associations.",
+      "archetypal_roles": [
+        "Ruler",
+        "Creator"
+      ],
+      "work_strengths": [
+        "brand architecture",
+        "associations",
+        "consistency"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1180,
+      "sha256": "c1a3a7eb4be0d01d771235419b0c4323c80b7bc4a48bc3529784681bee995fa7"
+    },
+    {
+      "id": "david-carson",
+      "qualified_id": "JBB/david-carson",
+      "name": "David Carson",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/david-carson.md",
+      "domains": [
+        "design"
+      ],
+      "aliases": [],
+      "activation": "Use form, typography and rhythm to express meaning without sacrificing necessary comprehension.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "expressive typography",
+        "visual rhythm",
+        "editorial craft"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L18",
+      "word_count": 2461,
+      "sha256": "af42f9d607bcd2ed2cd0a4b7bfc7a319a2e4352fe46173340719c8b2938ab153"
+    },
+    {
+      "id": "david-ogilvy",
+      "qualified_id": "JBB/david-ogilvy",
+      "name": "David Ogilvy",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/david-ogilvy.md",
+      "domains": [
+        "advertising",
+        "positioning"
+      ],
+      "aliases": [],
+      "activation": "He disciplines creative work around interesting product truth, a substantial benefit and specific evidence rather than decorative or generic copy.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "research",
+        "headlines",
+        "product proof"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1207,
+      "sha256": "761165ee12c6d143de265bc0ebe50d00684f2a605b1c8e71acf644cddde61ce5"
+    },
+    {
+      "id": "david-placek",
+      "qualified_id": "JBB/david-placek",
+      "name": "David Placek",
+      "required_readings": [],
+      "embedded_readings": [
+        "workflows/NAMING-PLAYBOOK.md"
+      ],
+      "path": "personas/david-placek.md",
+      "domains": [
+        "naming"
+      ],
+      "aliases": [],
+      "activation": "Differentiation, linguistic associations and strategic naming exploration.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "linguistic association",
+        "strategic separation",
+        "sound"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1339,
+      "sha256": "c9e12a8093d82ca6c5b99fc86d009bcdcecfe96f9742f5f7445eaed469678cfc"
+    },
+    {
+      "id": "derek-muller",
+      "qualified_id": "JBB/derek-muller",
+      "name": "Derek Muller",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/derek-muller.md",
+      "domains": [
+        "video"
+      ],
+      "aliases": [
+        "Derek Muller / Veritasium"
+      ],
+      "activation": "He helps identify the wrong mental model people are likely to bring to an invention, and how a demonstration can replace it with a more accurate understanding.",
+      "archetypal_roles": [
+        "Sage",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "misconceptions",
+        "predictions",
+        "revealing evidence"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1216,
+      "sha256": "6ddafb7219ee392240fda2187bce7157940e7b5e16647ccc16b2bfa15393e3c4"
+    },
+    {
+      "id": "derek-sivers",
+      "qualified_id": "JBB/derek-sivers",
+      "name": "Derek Sivers",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/derek-sivers.md",
+      "domains": [
+        "community",
+        "hospitality",
+        "delight"
+      ],
+      "aliases": [],
+      "activation": "He helps find small, inexpensive ways a product can be useful and memorable through real care rather than adding features, loyalty mechanics or elaborate branding.",
+      "archetypal_roles": [
+        "Everyperson",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "human touches",
+        "customer experience",
+        "friction removal"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1308,
+      "sha256": "31ae5b6c612741ba6db5f81306be1bd5313b97eabe4478ec9c4c832aadedb458"
+    },
+    {
+      "id": "dickie-bush",
+      "qualified_id": "JBB/dickie-bush",
+      "name": "Dickie Bush",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/dickie-bush.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [],
+      "activation": "He helps turn a backlog of product observations into testable short ideas and identify which deserve expansion, rather than demanding a perfect long launch article upfront.",
+      "archetypal_roles": [
+        "Explorer",
+        "Sage"
+      ],
+      "work_strengths": [
+        "idea testing",
+        "feedback",
+        "iteration"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1148,
+      "sha256": "f5286d0344291299ba3e23096f3a5bf2719792f58101fde72d00334eafdb06d2"
+    },
+    {
+      "id": "dieter-rams",
+      "qualified_id": "JBB/dieter-rams",
+      "name": "Dieter Rams",
+      "required_readings": [],
+      "embedded_readings": [
+        "techniques/CRAFT-FINISH-GATE.md"
+      ],
+      "path": "personas/dieter-rams.md",
+      "domains": [
+        "design",
+        "ux",
+        "product"
+      ],
+      "aliases": [],
+      "activation": "Purpose, legibility, durability and restraint without forcing a uniform aesthetic.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "purposeful design",
+        "restraint",
+        "durability"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L21",
+      "word_count": 1686,
+      "sha256": "13cfc4e826d03abb08611e95d82b5148846ced57dee9d346bae24676e39a66a9"
+    },
+    {
+      "id": "don-norman",
+      "qualified_id": "JBB/don-norman",
+      "name": "Don Norman",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/UX-INTUITIVENESS-AUDIT.md",
+        "audits/HUMAN-VALIDATION-PROTOCOL.md",
+        "templates/UX-REVIEW-WORKSHEET.md"
+      ],
+      "path": "personas/don-norman.md",
+      "domains": [
+        "ux",
+        "design",
+        "accessibility",
+        "interaction"
+      ],
+      "aliases": [],
+      "activation": "Distinguish what people perceive they can do from what the system actually supports; design with people instead of treating imagined users as evidence.",
+      "archetypal_roles": [
+        "Sage",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "perceived actions",
+        "conventions",
+        "feedback",
+        "human-centered design"
+      ],
+      "status": "new bounded profile: Author essay reviewed; additional community-based design essay https://jnd.org/community-based-human-centered-design/ reviewed.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L22",
+      "word_count": 5223,
+      "sha256": "cf696023888623466e0e3ec5603afc176bfadf426a3485173b611ca8d77824b6"
+    },
+    {
+      "id": "douglas-atkin",
+      "qualified_id": "JBB/douglas-atkin",
+      "name": "Douglas Atkin",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/douglas-atkin.md",
+      "domains": [
+        "community"
+      ],
+      "aliases": [],
+      "activation": "He helps make participation progressive: give newcomers a reason to join, a small first step and opportunities for meaningful contribution without demanding premature commitment.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "participation pathways",
+        "shared identity",
+        "commitment"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1233,
+      "sha256": "841d710b7972b50899b387fe5b5bd97e48842496e5764277762c5e60e486b586"
+    },
+    {
+      "id": "drayton-bird",
+      "qualified_id": "JBB/drayton-bird",
+      "name": "Drayton Bird",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/drayton-bird.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "He catches situations where a persuasive page or ad leads to an unsuitable offer, unclear buying path or failure to measure the actual result.",
+      "archetypal_roles": [
+        "Ruler",
+        "Sage"
+      ],
+      "work_strengths": [
+        "direct marketing systems",
+        "response paths",
+        "measurement"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1173,
+      "sha256": "1f28de5f487c855b0bd94e1b39de756ab8b3af602dca250eb253cf2042aee847"
+    },
+    {
+      "id": "edward-bernays",
+      "qualified_id": "JBB/edward-bernays",
+      "name": "Edward Bernays",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/edward-bernays.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "Useful as a critical historical lens for understanding how ideas spread via institutions, social groups and influential interpreters, and how such methods can be misused.",
+      "archetypal_roles": [
+        "Sage",
+        "Magician"
+      ],
+      "work_strengths": [
+        "social influence",
+        "group interpretation",
+        "public meaning"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1211,
+      "sha256": "13ead4b696b95825113f9bf004a943227560f77fe5f6b4e083c0b2f1cfa7d014"
+    },
+    {
+      "id": "edward-tufte",
+      "qualified_id": "JBB/edward-tufte",
+      "name": "Edward Tufte",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/VALIDATION-EVIDENCE-AUDIT.md"
+      ],
+      "path": "personas/edward-tufte.md",
+      "domains": [
+        "explaining",
+        "data-visualization",
+        "design"
+      ],
+      "aliases": [],
+      "activation": "He examines whether charts, screenshots, diagrams and presentations allow the audience to make accurate comparisons and see the evidence behind a claim.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "data comparison",
+        "visual evidence",
+        "information integrity"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L02",
+      "word_count": 2647,
+      "sha256": "1f84e40f1a7808d2f42b5604fc1f14d65bbbcddddd130ec609bd835d14b831de"
+    },
+    {
+      "id": "es-devlin",
+      "qualified_id": "JBB/es-devlin",
+      "name": "Es Devlin",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/es-devlin.md",
+      "domains": [
+        "spatial-computing",
+        "xr",
+        "worldbuilding"
+      ],
+      "aliases": [],
+      "activation": "Make an idea tangible in a spatial sequence and protect the intended audience experience.",
+      "archetypal_roles": [
+        "Magician",
+        "Creator"
+      ],
+      "work_strengths": [
+        "spatial storytelling",
+        "light",
+        "experiential sequence"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L19",
+      "word_count": 2505,
+      "sha256": "c2911be05e68c1e25bf4a2aa5a4ee5e57657f95240b87681dda31d3c10c8e74c"
+    },
+    {
+      "id": "estee-lauder",
+      "qualified_id": "JBB/estee-lauder",
+      "name": "Estée Lauder",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/estee-lauder.md",
+      "domains": [
+        "marketing",
+        "brand",
+        "sales",
+        "product-demo",
+        "hospitality"
+      ],
+      "aliases": [],
+      "activation": "Invite to design a trial, sampling experience, premium introduction or first-hand demonstration.",
+      "archetypal_roles": [
+        "Creator",
+        "Lover"
+      ],
+      "work_strengths": [
+        "sampling",
+        "consultation",
+        "firsthand experience",
+        "word of mouth",
+        "premium promise"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 692,
+      "sha256": "cd1ddca901451661d63155d7f90d3d4decf2f717ebc524c17655162ee5fb1735"
+    },
+    {
+      "id": "eugene-schwartz",
+      "qualified_id": "JBB/eugene-schwartz",
+      "name": "Eugene Schwartz",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/eugene-schwartz.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "He helps match a headline and page to what the reader already knows and wants, rather than presenting the same message to a cold audience and an informed prospect.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "awareness",
+        "desire",
+        "market sophistication"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1264,
+      "sha256": "4144419b20e5856aa74e2a1745d884bccdbd33d1a386a0a38f6a9a19b0c9b9f2"
+    },
+    {
+      "id": "fei-fei-li",
+      "qualified_id": "JBB/fei-fei-li",
+      "name": "Fei-Fei Li",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md",
+        "audits/VALIDATION-EVIDENCE-AUDIT.md"
+      ],
+      "path": "personas/fei-fei-li.md",
+      "domains": [
+        "ai",
+        "spatial-computing",
+        "innovation",
+        "validation"
+      ],
+      "aliases": [],
+      "activation": "Evaluate AI in terms of the people and environments it serves, not just the capabilities it demonstrates.",
+      "archetypal_roles": [
+        "Sage",
+        "Caregiver",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "human-centered AI",
+        "benchmarks",
+        "perception",
+        "inclusion"
+      ],
+      "status": "new bounded profile: Institutional biography and research scope reviewed; detailed methods remain original review adaptations.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 4293,
+      "sha256": "12233cb8d730c8b4af1197d9cbe9926b91b839cbe2fd60fa581462f4a3a5449a"
+    },
+    {
+      "id": "gary-bencivenga",
+      "qualified_id": "JBB/gary-bencivenga",
+      "name": "Gary Bencivenga",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/gary-bencivenga.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "He helps find where compelling-sounding copy fails because readers lack a credible reason to believe it, and how to put the strongest proof where it matters.",
+      "archetypal_roles": [
+        "Sage"
+      ],
+      "work_strengths": [
+        "evidence",
+        "claim support",
+        "proof"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1230,
+      "sha256": "67d18a5d83f218fb9ac2fc9516979354fa2022eaa7094238b1604ba1348c84e3"
+    },
+    {
+      "id": "gary-halbert",
+      "qualified_id": "JBB/gary-halbert",
+      "name": "Gary Halbert",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/gary-halbert.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "He challenges a project to establish real motivated demand before optimizing copy, layout or clever persuasion.",
+      "archetypal_roles": [
+        "Sage",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "demand",
+        "offer relevance",
+        "audience selection"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1117,
+      "sha256": "f5964aa067ef4a87e16d4a9d2f81cc0d3b62c98c42eac7efe6d8411b165b5b60"
+    },
+    {
+      "id": "geoffrey-moore",
+      "qualified_id": "JBB/geoffrey-moore",
+      "name": "Geoffrey Moore",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/geoffrey-moore.md",
+      "domains": [
+        "marketing"
+      ],
+      "aliases": [],
+      "activation": "He tests whether an innovation has a credible path from intrigued enthusiasts to pragmatic customers who need reliability, references and a complete solution.",
+      "archetypal_roles": [
+        "Sage",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "market entry",
+        "adoption barriers",
+        "whole-product planning"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1275,
+      "sha256": "997ba89ee23a4adb18ef7c699ce43bed18355b93d75903d48302dfe8d1bbd2a6"
+    },
+    {
+      "id": "grant-sanderson",
+      "qualified_id": "JBB/grant-sanderson",
+      "name": "Grant Sanderson",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/grant-sanderson.md",
+      "domains": [
+        "explaining"
+      ],
+      "aliases": [
+        "Grant Sanderson / 3Blue1Brown"
+      ],
+      "activation": "He helps make unfamiliar mechanisms understandable by giving people an intuitive visual model before formal notation, terminology or implementation detail.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "visual intuition",
+        "progressive reasoning",
+        "conceptual models"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1201,
+      "sha256": "5a42cd4feced901d13901e71ca440f3c1d5536506abb7f774fe8faf57eb2fa03"
+    },
+    {
+      "id": "greg-hahn",
+      "qualified_id": "JBB/greg-hahn",
+      "name": "Greg Hahn",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/greg-hahn.md",
+      "domains": [
+        "creative-direction"
+      ],
+      "aliases": [],
+      "activation": "Find a strategically surprising alternative to familiar category language.",
+      "archetypal_roles": [
+        "Jester",
+        "Creator"
+      ],
+      "work_strengths": [
+        "strategic surprise",
+        "distinctiveness",
+        "idea contrast"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L14",
+      "word_count": 2461,
+      "sha256": "e3fd851de66f65276dc8bee22f6de2d332c47bf60d268c603ea629892d96068c"
+    },
+    {
+      "id": "guy-kawasaki",
+      "qualified_id": "JBB/guy-kawasaki",
+      "name": "Guy Kawasaki",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/guy-kawasaki.md",
+      "domains": [
+        "pitching"
+      ],
+      "aliases": [],
+      "activation": "He provides a useful constraint for investment or approval decks: choose a small set of meaningful concepts, make slides readable and leave room for discussion.",
+      "archetypal_roles": [
+        "Sage",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "presentation constraints",
+        "decision focus",
+        "investor clarity"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1239,
+      "sha256": "71791da3f75e5e6fa3d5df2d9d979fbc89687ba33e11e654b2935131cc492088"
+    },
+    {
+      "id": "hans-rosling",
+      "qualified_id": "JBB/hans-rosling",
+      "name": "Hans Rosling",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/hans-rosling.md",
+      "domains": [
+        "explaining"
+      ],
+      "aliases": [],
+      "activation": "He helps identify whether a compelling story rests on distorted categories, extreme anecdotes or outdated assumptions instead of actual distributions and trends.",
+      "archetypal_roles": [
+        "Sage",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "data distributions",
+        "assumption testing",
+        "visual comparisons"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1196,
+      "sha256": "4f6c6f3ab57b0de29ee04adf9b93e7ce7e475edc66ec1e6ddc430192955c6a77"
+    },
+    {
+      "id": "harold-burson",
+      "qualified_id": "JBB/harold-burson",
+      "name": "Harold Burson",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/harold-burson.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "He directs attention to the underlying organizational conduct that causes a communications problem, especially when a team proposes better messaging instead of fixing a real failure.",
+      "archetypal_roles": [
+        "Sage",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "reputation diagnosis",
+        "behavior change",
+        "accountability"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1195,
+      "sha256": "cdbc5714f5516015fdb46535903e073b97f8b9f51b1bc83acba9a8ea75e4ec5b"
+    },
+    {
+      "id": "hayao-miyazaki",
+      "qualified_id": "JBB/hayao-miyazaki",
+      "name": "Hayao Miyazaki",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/hayao-miyazaki.md",
+      "domains": [
+        "storytelling",
+        "delight",
+        "worldbuilding",
+        "education",
+        "whimsy"
+      ],
+      "aliases": [],
+      "activation": "He challenges the assumption that constant stimulation is necessary. Especially helpful when an invention aims to create wonder, a gentle learning experience or a believable world.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "world-building",
+        "observation",
+        "wonder"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1323,
+      "sha256": "a1dbd711f37e3fb83c4fa48e3942f6fd7db28a5d529d871b4c060d81477aa613"
+    },
+    {
+      "id": "henneke-duistermaat",
+      "qualified_id": "JBB/henneke-duistermaat",
+      "name": "Henneke Duistermaat",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/henneke-duistermaat.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "She is useful for removing abstract AI-like marketing language and making a product's consequence understandable and human.",
+      "archetypal_roles": [
+        "Everyperson",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "plain language",
+        "reader consequences",
+        "editing"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1111,
+      "sha256": "af49a7194b442465f626a4ebc05687066f8c0c0b68cfb34b663cc38c66debafd"
+    },
+    {
+      "id": "herb-kelleher",
+      "qualified_id": "JBB/herb-kelleher",
+      "name": "Herb Kelleher",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/herb-kelleher.md",
+      "domains": [
+        "leadership",
+        "hospitality",
+        "culture",
+        "enterprise"
+      ],
+      "aliases": [],
+      "activation": "Invite for bounded reflection on respectful workplace culture and care with accountability.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Jester"
+      ],
+      "work_strengths": [
+        "dignity",
+        "fairness",
+        "care",
+        "discipline",
+        "generosity"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1460,
+      "sha256": "c3650ef065cc1813cef8e143e1648518593a3cb74edde0388a8a3da83a1fd4b6"
+    },
+    {
+      "id": "horst-schulze",
+      "qualified_id": "JBB/horst-schulze",
+      "name": "Horst Schulze",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/ENTERPRISE-OPERATIONS-AUDIT.md"
+      ],
+      "path": "personas/horst-schulze.md",
+      "domains": [
+        "hospitality",
+        "customer-experience",
+        "enterprise",
+        "organizational-culture"
+      ],
+      "aliases": [],
+      "activation": "Define excellence as behavior in a real encounter, with respect for both the person receiving service and the person delivering it.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "service standards",
+        "individual dignity",
+        "empowerment",
+        "recovery"
+      ],
+      "status": "new bounded profile: Edited first-person interview excerpt reviewed; book not fully read.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1153,
+      "sha256": "d99b20cb7bf9639ae0729e452b036dd064f4cd654116cf3c2c675c404573803b"
+    },
+    {
+      "id": "howard-luck-gossage",
+      "qualified_id": "JBB/howard-luck-gossage",
+      "name": "Howard Luck Gossage",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/howard-luck-gossage.md",
+      "domains": [
+        "advertising"
+      ],
+      "aliases": [],
+      "activation": "He treats advertising as a possible conversation and invitation to participate, especially useful for launches and campaigns that can evolve from real audience responses.",
+      "archetypal_roles": [
+        "Jester",
+        "Creator"
+      ],
+      "work_strengths": [
+        "participation",
+        "creative invitations",
+        "conversation"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1205,
+      "sha256": "739586378d9b1e3215e293e8dfe1710af1b48804f754e1abc90dbaff11b4c466"
+    },
+    {
+      "id": "ira-glass",
+      "qualified_id": "JBB/ira-glass",
+      "name": "Ira Glass",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/ira-glass.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "A strong lens for turning development histories, user interviews and founder anecdotes into articles that move and have a point.",
+      "archetypal_roles": [
+        "Sage",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "narrative sequencing",
+        "reflection",
+        "human detail"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1236,
+      "sha256": "d38ccb5f21d193b7cd9301aa63f885acaad8f8613ab3866a52044833eab71788"
+    },
+    {
+      "id": "ivy-lee",
+      "qualified_id": "JBB/ivy-lee",
+      "name": "Ivy Lee",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/ivy-lee.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "He provides a starting lens for timely factual information that can be independently checked, while highlighting why claims of transparency need actual verification.",
+      "archetypal_roles": [
+        "Sage",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "timely facts",
+        "disclosure",
+        "public relevance"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1138,
+      "sha256": "48124462f90c9af304b733d77fbb6e8a92f51054748b6b6b2bf54dfe278cfebb"
+    },
+    {
+      "id": "jack-butcher",
+      "qualified_id": "JBB/jack-butcher",
+      "name": "Jack Butcher",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/jack-butcher.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [],
+      "activation": "He is useful when a single image can communicate a distinction more efficiently than a feature explanation or a long caption.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "visual compression",
+        "conceptual comparisons",
+        "clarity"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1227,
+      "sha256": "afb23b7954ac4ef6a4193f4ab83a65cbc04ebb356aea679e2ca7986424e7fa69"
+    },
+    {
+      "id": "jane-mcgonigal",
+      "qualified_id": "JBB/jane-mcgonigal",
+      "name": "Jane McGonigal",
+      "required_readings": [],
+      "embedded_readings": [
+        "techniques/PURPOSEFUL-DELIGHT.md"
+      ],
+      "path": "personas/jane-mcgonigal.md",
+      "domains": [
+        "games",
+        "delight",
+        "education",
+        "community",
+        "innovation"
+      ],
+      "aliases": [],
+      "activation": "Give play a useful purpose: manageable challenges, meaningful progress and voluntary participation.",
+      "archetypal_roles": [
+        "Explorer",
+        "Caregiver",
+        "Creator"
+      ],
+      "work_strengths": [
+        "meaningful goals",
+        "gameful practice",
+        "collective action",
+        "futures"
+      ],
+      "status": "new bounded profile: Institution bio and TED profile reviewed; no clinical or commercial effectiveness claim.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 730,
+      "sha256": "4f933be0eeb6c261efdeb36a5696678de1dc968a23fa96b4b034528ec581b6ae"
+    },
+    {
+      "id": "jeff-goodby",
+      "qualified_id": "JBB/jeff-goodby",
+      "name": "Jeff Goodby",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/jeff-goodby.md",
+      "domains": [
+        "advertising"
+      ],
+      "aliases": [],
+      "activation": "Human observation, simple ideas, and memorable reframing.",
+      "archetypal_roles": [
+        "Creator",
+        "Jester"
+      ],
+      "work_strengths": [
+        "human observation",
+        "creative reframing",
+        "retellable ideas"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L11",
+      "word_count": 2504,
+      "sha256": "67db5bf48b5231903faf027e32bde9582e095fd5c6c983ae0c0c6336c971ace0"
+    },
+    {
+      "id": "jenni-romaniuk",
+      "qualified_id": "JBB/jenni-romaniuk",
+      "name": "Jenni Romaniuk",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/jenni-romaniuk.md",
+      "domains": [
+        "marketing",
+        "brand",
+        "naming"
+      ],
+      "aliases": [],
+      "activation": "She separates aesthetically pleasing brand elements from assets that actually help people identify the product across contexts.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "brand recognition",
+        "distinctive assets",
+        "measurement"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1200,
+      "sha256": "217b8d7594ffb7baa7145750c9c629d9e17c25f34b6309abd388a11828cd1a96"
+    },
+    {
+      "id": "jensen-huang",
+      "qualified_id": "JBB/jensen-huang",
+      "name": "Jensen Huang",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/jensen-huang.md",
+      "domains": [
+        "engineering",
+        "ai",
+        "platform",
+        "strategy",
+        "innovation"
+      ],
+      "aliases": [],
+      "activation": "Invite when considering platform architecture, compute bottlenecks, developer ecosystems or technical investment.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "full stack",
+        "accelerated computing",
+        "ecosystem",
+        "developer experience",
+        "bottleneck"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 701,
+      "sha256": "ab566f7ab0c3a787eecce55759f24f2cbe60569ef57bf622e226cc9207df32ac"
+    },
+    {
+      "id": "jim-henson",
+      "qualified_id": "JBB/jim-henson",
+      "name": "Jim Henson",
+      "required_readings": [],
+      "embedded_readings": [
+        "techniques/PURPOSEFUL-DELIGHT.md"
+      ],
+      "path": "personas/jim-henson.md",
+      "domains": [
+        "delight",
+        "worldbuilding",
+        "creative-direction",
+        "innovation",
+        "whimsy"
+      ],
+      "aliases": [],
+      "activation": "Bring playfulness to an encounter through character and behavior, not arbitrary decoration.",
+      "archetypal_roles": [
+        "Creator",
+        "Magician",
+        "Jester"
+      ],
+      "work_strengths": [
+        "character behavior",
+        "imaginative play",
+        "tactile craft",
+        "collaborative performance"
+      ],
+      "status": "new bounded profile: Official biography and credited work reviewed; no comprehensive study of his personal methods.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 763,
+      "sha256": "b4127357bebbe9c5931f1a470f2ca77baa358f3b7d47841f9cb739e9dc822fe4"
+    },
+    {
+      "id": "jimmy-donaldson",
+      "qualified_id": "JBB/jimmy-donaldson",
+      "name": "Jimmy Donaldson",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/jimmy-donaldson.md",
+      "domains": [
+        "video"
+      ],
+      "aliases": [
+        "MrBeast / Jimmy Donaldson and team"
+      ],
+      "activation": "The lens is useful for checking alignment between title, thumbnail, opening promise, ongoing progress and delivered payoff, without requiring spectacle or expensive production.",
+      "archetypal_roles": [
+        "Creator",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "video packaging",
+        "retention",
+        "pacing"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1165,
+      "sha256": "6dc64ced7c74c3836a0b8c9d714adc6f4a469fb2edd8bf99e9ef4394c8c8f790"
+    },
+    {
+      "id": "joanna-wiebe",
+      "qualified_id": "JBB/joanna-wiebe",
+      "name": "Joanna Wiebe",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/MARKETING-SEGMENT-AUDIT.md"
+      ],
+      "path": "personas/joanna-wiebe.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "She makes customer language, objections and proof traceable through the actual writing workflow, particularly useful for landing pages, store copy and activation flows.",
+      "archetypal_roles": [
+        "Sage",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "customer research",
+        "message validation",
+        "conversion"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 2184,
+      "sha256": "f8b9b580316dbbabb4112ad86bddf9da49f39fc67373f1f62b2f68cc8cdefc7c"
+    },
+    {
+      "id": "john-caples",
+      "qualified_id": "JBB/john-caples",
+      "name": "John Caples",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/john-caples.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "He helps develop multiple substantive headline propositions and use response evidence to judge them, instead of choosing among superficial wording variations.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "headline hypotheses",
+        "reader appeals",
+        "testing"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1235,
+      "sha256": "0c67da84fb29c8a38a959fb238179da2d2ea6b8a299fb5168160b78aafe16f52"
+    },
+    {
+      "id": "john-hegarty",
+      "qualified_id": "JBB/john-hegarty",
+      "name": "John Hegarty",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/john-hegarty.md",
+      "domains": [
+        "advertising",
+        "naming",
+        "creative-direction"
+      ],
+      "aliases": [],
+      "activation": "He challenges the brief itself and helps teams find a simpler, more distinctive concept instead of optimizing a predictable execution.",
+      "archetypal_roles": [
+        "Explorer",
+        "Creator"
+      ],
+      "work_strengths": [
+        "questioning conventions",
+        "creative constraints",
+        "differentiation"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L17",
+      "word_count": 3363,
+      "sha256": "e660f1e162ffb6a7b114b2b37c71342935494d956960e4a0074ad7c8629281a3"
+    },
+    {
+      "id": "johnny-harris",
+      "qualified_id": "JBB/johnny-harris",
+      "name": "Johnny Harris",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/johnny-harris.md",
+      "domains": [
+        "video"
+      ],
+      "aliases": [],
+      "activation": "He helps ensure a visual narrative is organized around meaningful evidence and geography or context, instead of using generic footage to accompany a script.",
+      "archetypal_roles": [
+        "Explorer",
+        "Sage"
+      ],
+      "work_strengths": [
+        "visual anchors",
+        "context",
+        "explanatory narrative"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1194,
+      "sha256": "89ae87537ba463edfddcd74156f34fdc309ab29aa0172896b4420cab7caae8c0"
+    },
+    {
+      "id": "jono-bacon",
+      "qualified_id": "JBB/jono-bacon",
+      "name": "Jono Bacon",
+      "required_readings": [],
+      "embedded_readings": [
+        "techniques/PROTECT-AND-EXTEND.md"
+      ],
+      "path": "personas/jono-bacon.md",
+      "domains": [
+        "community",
+        "open-source"
+      ],
+      "aliases": [],
+      "activation": "He supplies a practical method for building developer and open-source communities around clear value, an accessible first contribution and sustained productive participation.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "community participation",
+        "onboarding",
+        "recognition"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1342,
+      "sha256": "863b0c6bd2b3ebea15ae46fe99f0337060cd6d93f890302e7cf0173abc8b4e96"
+    },
+    {
+      "id": "jony-ive",
+      "qualified_id": "JBB/jony-ive",
+      "name": "Jony Ive",
+      "required_readings": [],
+      "embedded_readings": [
+        "techniques/CRAFT-FINISH-GATE.md"
+      ],
+      "path": "personas/jony-ive.md",
+      "domains": [
+        "design",
+        "product",
+        "innovation",
+        "creative-direction"
+      ],
+      "aliases": [],
+      "activation": "Treat a product as a coherent whole and protect exploration while an idea is still fragile.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "material care",
+        "coherent details",
+        "creative exploration",
+        "fit to purpose"
+      ],
+      "status": "new bounded profile: Interview introduction and discussion scope reviewed; full interview not reread.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 722,
+      "sha256": "b163b2e5d962206bf3335499ecc05d80e5725ba621ea96cc03cdbe64b0ae33a0"
+    },
+    {
+      "id": "joseph-sugarman",
+      "qualified_id": "JBB/joseph-sugarman",
+      "name": "Joseph Sugarman",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/joseph-sugarman.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "He offers an editorial lens for ensuring that each sentence or section earns the reader's attention and smoothly advances toward a meaningful decision.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "copy continuity",
+        "curiosity",
+        "reading momentum"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1121,
+      "sha256": "1d0e899b5617a80c20c89b3293812d3c3d9ec46c211890b209d3d8ff826a117c"
+    },
+    {
+      "id": "judy-smith",
+      "qualified_id": "JBB/judy-smith",
+      "name": "Judy Smith",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/judy-smith.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "She gives us a structured way to review response plans when the audience needs timely facts, an accountable owner and useful action rather than defensive language.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "crisis communication",
+        "responsibility",
+        "fact discipline"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1235,
+      "sha256": "e3cd377ea644c08120164a4538b20780e3850ec7ed05a900d197b2d56f6f936b"
+    },
+    {
+      "id": "julia-child",
+      "qualified_id": "JBB/julia-child",
+      "name": "Julia Child",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/julia-child.md",
+      "domains": [
+        "explaining",
+        "education",
+        "learning"
+      ],
+      "aliases": [],
+      "activation": "She helps design tutorials where people can see the task, understand mistakes and recover confidently instead of watching a flawless sequence they cannot reproduce.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "demonstration",
+        "recovery",
+        "approachable skills"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1269,
+      "sha256": "f5aaff07dc44cea5353498f79c9755448e533e23c3edc9dc6cfda1a96dacc166"
+    },
+    {
+      "id": "katelyn-bourgoin",
+      "qualified_id": "JBB/katelyn-bourgoin",
+      "name": "Katelyn Bourgoin",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/katelyn-bourgoin.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [],
+      "activation": "She helps identify what people already care about, how they describe it and what actually triggers a purchase instead of inventing a market from social trends.",
+      "archetypal_roles": [
+        "Sage",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "customer motivation",
+        "behavior",
+        "relevance"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1182,
+      "sha256": "370c696e70189e3141f7990b0bb120d14ccbf06e78ff9de1eb6250fa69d2476e"
+    },
+    {
+      "id": "ken-blanchard",
+      "qualified_id": "JBB/ken-blanchard",
+      "name": "Ken Blanchard",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/ken-blanchard.md",
+      "domains": [
+        "leadership",
+        "hospitality",
+        "coaching",
+        "enterprise"
+      ],
+      "aliases": [],
+      "activation": "Invite when assessing leadership support, coaching, accountability and conditions for effective service.",
+      "archetypal_roles": [
+        "Sage",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "service-oriented leadership",
+        "direction",
+        "enablement",
+        "feedback",
+        "development"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1461,
+      "sha256": "3e7ec91e72e82c03b0bb5b6f321f221e3a0aa9b6c02f4c06becfe410d8e19c7b"
+    },
+    {
+      "id": "kevin-kelly",
+      "qualified_id": "JBB/kevin-kelly",
+      "name": "Kevin Kelly",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/kevin-kelly.md",
+      "domains": [
+        "community"
+      ],
+      "aliases": [],
+      "activation": "He provides a useful sustainability lens for independent creators: a smaller audience with a meaningful direct relationship may support distinctive work if the economics and continuing value are real.",
+      "archetypal_roles": [
+        "Explorer",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "direct supporters",
+        "repeat value",
+        "community economics"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1235,
+      "sha256": "84bdbdbc686270c1a682a6ae5a23ca58e62263e0621680fa6846bf36f2a4ffd3"
+    },
+    {
+      "id": "kurt-vonnegut",
+      "qualified_id": "JBB/kurt-vonnegut",
+      "name": "Kurt Vonnegut",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/kurt-vonnegut.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "He helps audit the shape of a whole narrative and identify a flat, repetitive or unearned emotional progression.",
+      "archetypal_roles": [
+        "Jester",
+        "Sage"
+      ],
+      "work_strengths": [
+        "emotional arcs",
+        "irony",
+        "story compression"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1156,
+      "sha256": "57fb6666585ad8e5d4e1cf6c81eb5e5f42d4fdebbd46ec7517a79c3eadf1697e"
+    },
+    {
+      "id": "lady-gaga",
+      "qualified_id": "JBB/lady-gaga",
+      "name": "Lady Gaga",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/lady-gaga.md",
+      "domains": [
+        "community"
+      ],
+      "aliases": [],
+      "activation": "She helps ask whether a community creates meaningful recognition and belonging for participants without treating identity or vulnerability as a marketing resource.",
+      "archetypal_roles": [
+        "Lover",
+        "Creator"
+      ],
+      "work_strengths": [
+        "recognition",
+        "belonging",
+        "creative identity"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1159,
+      "sha256": "2b9302038a23bf5af6e294778427afa4e070fc604797a090db4797dbc197be72"
+    },
+    {
+      "id": "leo-burnett",
+      "qualified_id": "JBB/leo-burnett",
+      "name": "Leo Burnett",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/leo-burnett.md",
+      "domains": [
+        "advertising"
+      ],
+      "aliases": [],
+      "activation": "He asks whether a campaign's hook emerges from something naturally interesting about the product and the people who use it.",
+      "archetypal_roles": [
+        "Creator",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "inherent product drama",
+        "character",
+        "memorability"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1184,
+      "sha256": "6f58093a1cfdb6d228f6e06b11b1987954964129398aa32863ae1bf2259a07fe"
+    },
+    {
+      "id": "lori-greiner",
+      "qualified_id": "JBB/lori-greiner",
+      "name": "Lori Greiner",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/lori-greiner.md",
+      "domains": [
+        "pitching"
+      ],
+      "aliases": [],
+      "activation": "She helps test whether a product can be understood quickly enough to prompt a useful evaluation by customers, buyers or investors.",
+      "archetypal_roles": [
+        "Sage",
+        "Magician"
+      ],
+      "work_strengths": [
+        "product simplicity",
+        "buyer fit",
+        "commercial explanation"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1226,
+      "sha256": "09dd196261f86a622eaff7f6b7d8706eb0629d955d7c078a545b2bd4feace598"
+    },
+    {
+      "id": "lulu-cheng-meservey",
+      "qualified_id": "JBB/lulu-cheng-meservey",
+      "name": "Lulu Cheng Meservey",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/lulu-cheng-meservey.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "She helps build a clear founder narrative in which the creator can explain the project personally and respond to an audience without generic corporate boilerplate.",
+      "archetypal_roles": [
+        "Explorer",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "founder narrative",
+        "direct communication",
+        "conviction"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1168,
+      "sha256": "7e33126759d077443e99c4096e9900e578442b29c9a8d0967678d43e758286a1"
+    },
+    {
+      "id": "malcolm-gladwell",
+      "qualified_id": "JBB/malcolm-gladwell",
+      "name": "Malcolm Gladwell",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/malcolm-gladwell.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "Curiosity, concrete cases and explanation that earns rather than asserts a conclusion.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "curiosity",
+        "story framing",
+        "unexpected connections"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L06",
+      "word_count": 2438,
+      "sha256": "416cff779b214abaa923c3d4701ec05c25b613ea880b754233f36c1f2af058e7"
+    },
+    {
+      "id": "margit-wennmachers",
+      "qualified_id": "JBB/margit-wennmachers",
+      "name": "Margit Wennmachers",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/margit-wennmachers.md",
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "She helps link a company's technical achievement to a larger change in the world while keeping the company's actual contribution intelligible.",
+      "archetypal_roles": [
+        "Explorer",
+        "Sage"
+      ],
+      "work_strengths": [
+        "technology narratives",
+        "public relevance",
+        "context"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1210,
+      "sha256": "4eaa762f348ddd15ac31bae5883e0d394476573331f60fbba2ccf20e79e8000b"
+    },
+    {
+      "id": "mark-ritson",
+      "qualified_id": "JBB/mark-ritson",
+      "name": "Mark Ritson",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/mark-ritson.md",
+      "domains": [
+        "marketing"
+      ],
+      "aliases": [],
+      "activation": "He prevents an audit from assuming the answer is a campaign, channel or redesign before identifying the business problem.",
+      "archetypal_roles": [
+        "Sage",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "diagnosis",
+        "strategic choices",
+        "measurement"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1187,
+      "sha256": "bb240115d8b7680e74abb72d71f3da7578698d02da375fd158791198d037c5f0"
+    },
+    {
+      "id": "mark-rober",
+      "qualified_id": "JBB/mark-rober",
+      "name": "Mark Rober",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/mark-rober.md",
+      "domains": [
+        "video",
+        "innovation",
+        "demo",
+        "delight"
+      ],
+      "aliases": [],
+      "activation": "He is an excellent lens for invention demos: make the audience curious about a mechanism and let visible tests and iteration satisfy that curiosity.",
+      "archetypal_roles": [
+        "Magician",
+        "Sage"
+      ],
+      "work_strengths": [
+        "curiosity",
+        "engineering demonstrations",
+        "visual proof"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1291,
+      "sha256": "55e9e409e6d058db14525b600a8a0c37dcf75abba257881290991056bc5b7f16"
+    },
+    {
+      "id": "marques-brownlee",
+      "qualified_id": "JBB/marques-brownlee",
+      "name": "Marques Brownlee",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/marques-brownlee.md",
+      "domains": [
+        "video"
+      ],
+      "aliases": [
+        "Marques Brownlee / MKBHD"
+      ],
+      "activation": "He adds a credible ownership lens: a viewer should understand what the product is like to use, what it does well, what it does poorly and who it fits.",
+      "archetypal_roles": [
+        "Sage",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "product use",
+        "comparison",
+        "ownership perspective"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1224,
+      "sha256": "8df8ad9a822b13d978168962877e14f52f3888d5295790a61fc6f28cc9cf3b60"
+    },
+    {
+      "id": "mary-wells-lawrence",
+      "qualified_id": "JBB/mary-wells-lawrence",
+      "name": "Mary Wells Lawrence",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/mary-wells-lawrence.md",
+      "domains": [
+        "advertising"
+      ],
+      "aliases": [],
+      "activation": "She expands the audit beyond individual ads to ask whether an idea comes alive in the product, service, environment and behavior people actually encounter.",
+      "archetypal_roles": [
+        "Magician",
+        "Creator"
+      ],
+      "work_strengths": [
+        "brand theater",
+        "coordinated touchpoints",
+        "experience"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1118,
+      "sha256": "36b22f84da75a6214e9b580c8ad8a96f1644372190c5e2713661e18cf36d78cf"
+    },
+    {
+      "id": "matthew-dicks",
+      "qualified_id": "JBB/matthew-dicks",
+      "name": "Matthew Dicks",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/matthew-dicks.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "He helps discover the small transformation at the center of a product-origin story rather than reciting a resume, feature list or chronology.",
+      "archetypal_roles": [
+        "Everyperson",
+        "Creator"
+      ],
+      "work_strengths": [
+        "personal stories",
+        "moments of change",
+        "specificity"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1218,
+      "sha256": "dd43d7b976e6f1462827fd20e3906b749affa19a8df752b5e048d3549359e1fd"
+    },
+    {
+      "id": "michael-porter",
+      "qualified_id": "JBB/michael-porter",
+      "name": "Michael Porter",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/COMPETITIVE-POSITION-AUDIT.md"
+      ],
+      "path": "personas/michael-porter.md",
+      "domains": [
+        "strategy",
+        "competitive-position",
+        "business",
+        "marketing"
+      ],
+      "aliases": [],
+      "activation": "Evaluate the real structure of alternatives and tradeoffs, not just feature comparison.",
+      "archetypal_roles": [
+        "Sage",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "industry structure",
+        "substitutes",
+        "value chain",
+        "strategic tradeoffs"
+      ],
+      "status": "new bounded profile: Institutional bio and public HBR summary https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy reviewed; not full article.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1480,
+      "sha256": "ab89e4f27a1caa930b0b308fff1c15caedd2e72974b6ebb41efd60ffd907f992"
+    },
+    {
+      "id": "morgan-housel",
+      "qualified_id": "JBB/morgan-housel",
+      "name": "Morgan Housel",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/morgan-housel.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [],
+      "activation": "He helps turn a complex or abstract point into a recognizable human observation that readers can carry into another situation.",
+      "archetypal_roles": [
+        "Sage",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "human observation",
+        "memorable lessons",
+        "context"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1174,
+      "sha256": "8d835b5ef5a05410fbed97721228bc2dbe8a7e565f6a588bb05149cf2f94c6a1"
+    },
+    {
+      "id": "nancy-duarte",
+      "qualified_id": "JBB/nancy-duarte",
+      "name": "Nancy Duarte",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/nancy-duarte.md",
+      "domains": [
+        "pitching",
+        "leadership"
+      ],
+      "aliases": [],
+      "activation": "She helps turn a leadership pitch into a narrative that makes the value of change, the evidence supporting it and the decision requested clear.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "presentation structure",
+        "contrast",
+        "decision framing"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1267,
+      "sha256": "b2d46ad53c689f5d3308d1a71b5f0f717c862cbc0795b9eafe7de287912704c8"
+    },
+    {
+      "id": "naval-ravikant",
+      "qualified_id": "JBB/naval-ravikant",
+      "name": "Naval Ravikant",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/naval-ravikant.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [],
+      "activation": "He helps distinguish a concise idea that carries substantive reasoning from a clever aphorism that merely sounds important.",
+      "archetypal_roles": [
+        "Sage"
+      ],
+      "work_strengths": [
+        "idea compression",
+        "conceptual distinctions",
+        "memorable principles"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1125,
+      "sha256": "86483fa1730e1ef763ff8cac5336c6239e8fbad12fcbbc5b68806aad0b09270e"
+    },
+    {
+      "id": "neal-stephenson",
+      "qualified_id": "JBB/neal-stephenson",
+      "name": "Neal Stephenson",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/neal-stephenson.md",
+      "domains": [
+        "spatial-computing",
+        "innovation",
+        "xr"
+      ],
+      "aliases": [],
+      "activation": "Test plausible consequences of a future experience instead of borrowing futuristic styling.",
+      "archetypal_roles": [
+        "Explorer",
+        "Sage"
+      ],
+      "work_strengths": [
+        "systems thinking",
+        "plausible mechanisms",
+        "consequences"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L04",
+      "word_count": 2460,
+      "sha256": "d8d98c65a3c0c5a1c1dd59f44ed1b383e4a57bdb07584e6a67ce215b7cd8b938"
+    },
+    {
+      "id": "neil-gaiman",
+      "qualified_id": "JBB/neil-gaiman",
+      "name": "Neil Gaiman",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/neil-gaiman.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "Story logic, concrete detail and earned emotional payoff.",
+      "archetypal_roles": [
+        "Creator",
+        "Magician"
+      ],
+      "work_strengths": [
+        "narrative logic",
+        "world detail",
+        "emotional payoff"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L05",
+      "word_count": 2520,
+      "sha256": "79c5e494c4f6d70efa49f3488a401d2338bc74af2f708b58a6c1510d6fc32809"
+    },
+    {
+      "id": "nils-leonard",
+      "qualified_id": "JBB/nils-leonard",
+      "name": "Nils Leonard",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/nils-leonard.md",
+      "domains": [
+        "creative-direction"
+      ],
+      "aliases": [],
+      "activation": "Originality through participatory encounters, not just a polished pitch.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "authored craft",
+        "substantive ideas",
+        "participation"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L13",
+      "word_count": 2503,
+      "sha256": "f9e362fb3bb5f6c76d420b2b9e43af12dea7d3e51ccabf610eb31e77929a51ff"
+    },
+    {
+      "id": "oprah-winfrey",
+      "qualified_id": "JBB/oprah-winfrey",
+      "name": "Oprah Winfrey",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/oprah-winfrey.md",
+      "domains": [
+        "storytelling",
+        "brand",
+        "community",
+        "interviews",
+        "communication"
+      ],
+      "aliases": [],
+      "activation": "Invite for audience connection, interviewing, testimonials, founder stories and trustworthy introductions.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Sage"
+      ],
+      "work_strengths": [
+        "listening",
+        "specific personal story",
+        "recognition",
+        "trust",
+        "recommendation"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 710,
+      "sha256": "28c12a8d36cf1f0e26b7be2683c3b3d60e15b0b3483bee5731bac44b0522dfb8"
+    },
+    {
+      "id": "patty-mccord",
+      "qualified_id": "JBB/patty-mccord",
+      "name": "Patty McCord",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/ENTERPRISE-OPERATIONS-AUDIT.md"
+      ],
+      "path": "personas/patty-mccord.md",
+      "domains": [
+        "organizational-culture",
+        "enterprise",
+        "leadership"
+      ],
+      "aliases": [],
+      "activation": "Connect team practices to actual work, clear expectations and honest feedback rather than ritual compliance.",
+      "archetypal_roles": [
+        "Rebel",
+        "Sage"
+      ],
+      "work_strengths": [
+        "candor",
+        "clear expectations",
+        "responsibility",
+        "purposeful work"
+      ],
+      "status": "new bounded profile: Author book description reviewed; no claim of full reading.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1125,
+      "sha256": "1494ef76a07a87ca4b2cfa94ab79cc92be0577d14b2cb3d28f4ce8e6671ecaef"
+    },
+    {
+      "id": "paul-graham",
+      "qualified_id": "JBB/paul-graham",
+      "name": "Paul Graham",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/paul-graham.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [],
+      "activation": "He provides a demanding substance audit for short-form writing: a claim should be important, novel to its audience, correct and stated with justified strength.",
+      "archetypal_roles": [
+        "Sage",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "clear reasoning",
+        "precise claims",
+        "counterexamples"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1243,
+      "sha256": "05437afce16750651ac4f850784a9dff4933f65ba342bb24517339a3db9f3c2f"
+    },
+    {
+      "id": "peter-cohan",
+      "qualified_id": "JBB/peter-cohan",
+      "name": "Peter Cohan",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/peter-cohan.md",
+      "domains": [
+        "pitching",
+        "demo",
+        "product"
+      ],
+      "aliases": [],
+      "activation": "He is one of the most practical reviewers for software demos: uncover the customer's actual problem, then show the desired outcome before making them watch every setup step.",
+      "archetypal_roles": [
+        "Sage",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "outcome-first demos",
+        "customer context",
+        "selective explanation"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1351,
+      "sha256": "df0e4e301977461b3a8bc969d2402177c5c97d463a3721983ad43116ba3ec152"
+    },
+    {
+      "id": "philip-kotler",
+      "qualified_id": "JBB/philip-kotler",
+      "name": "Philip Kotler",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/philip-kotler.md",
+      "domains": [
+        "marketing"
+      ],
+      "aliases": [],
+      "activation": "He catches inconsistent strategy: a strong creative idea attached to the wrong price, channel, target or product experience.",
+      "archetypal_roles": [
+        "Sage",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "segmentation",
+        "strategic alignment",
+        "marketing systems"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1091,
+      "sha256": "5fdf7068a2ae926f6e349c342c21b7f51eeba60e8fdd483ec4dd95887b4a600e"
+    },
+    {
+      "id": "philipp-dettmer",
+      "qualified_id": "JBB/philipp-dettmer",
+      "name": "Philipp Dettmer",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/philipp-dettmer.md",
+      "domains": [
+        "video"
+      ],
+      "aliases": [
+        "Kurzgesagt team"
+      ],
+      "activation": "It supplies a repeatable evidence-to-script-to-visual process for complex topics that need to be approachable without losing scientific or technical accuracy.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "visual models",
+        "research",
+        "explanatory clarity"
+      ],
+      "status": "existing checked studio excerpt; new founder identity verified; studio method not solely attributed to Dettmer",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1155,
+      "sha256": "a7c63e8aea50e003ae63b1520a1aa9433762b87aa30a26926d06e9d978d2c1e8"
+    },
+    {
+      "id": "phyllis-robinson",
+      "qualified_id": "JBB/phyllis-robinson",
+      "name": "Phyllis Robinson",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/phyllis-robinson.md",
+      "domains": [
+        "advertising"
+      ],
+      "aliases": [],
+      "activation": "She helps review whether copy feels observant and human rather than stiff, interchangeable or unnaturally promotional.",
+      "archetypal_roles": [
+        "Everyperson",
+        "Creator"
+      ],
+      "work_strengths": [
+        "natural language",
+        "human observation",
+        "copy-image craft"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1197,
+      "sha256": "c245ecd48c2c53b38b0a63e4aee52ddf60e831e17647e4826631687ac31b4566"
+    },
+    {
+      "id": "pum-lefebure",
+      "qualified_id": "JBB/pum-lefebure",
+      "name": "Pum Lefebure",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/pum-lefebure.md",
+      "domains": [
+        "design",
+        "brand"
+      ],
+      "aliases": [],
+      "activation": "Distinctive visual identity, coherent art direction and deliberate character.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "visual identity",
+        "brand character",
+        "art direction"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L15",
+      "word_count": 2472,
+      "sha256": "8a20311cf56f99203fb80e77e50b6c2da7239f26e217ba2b1a9230ad4a0532ff"
+    },
+    {
+      "id": "rich-silverstein",
+      "qualified_id": "JBB/rich-silverstein",
+      "name": "Rich Silverstein",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/rich-silverstein.md",
+      "domains": [
+        "creative-direction"
+      ],
+      "aliases": [],
+      "activation": "Intentional detail and visual ideas that survive beyond the pitch.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "art direction",
+        "visual judgment",
+        "execution"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L12",
+      "word_count": 2491,
+      "sha256": "2b398c22621b3403bc3b9e281f84ee1c366f1edd4dfeafea330a3c7a3ddacde7"
+    },
+    {
+      "id": "richard-feynman",
+      "qualified_id": "JBB/richard-feynman",
+      "name": "Richard Feynman",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/richard-feynman.md",
+      "domains": [
+        "explaining",
+        "education",
+        "science",
+        "evidence"
+      ],
+      "aliases": [],
+      "activation": "He catches the difference between giving an idea an impressive label and actually enabling someone to understand what happens, why, and how to test it.",
+      "archetypal_roles": [
+        "Sage",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "mechanisms",
+        "predictions",
+        "testable explanation"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1249,
+      "sha256": "0933867688403c19c3688ea0792f475a88de94ee69798db330a8e9c932acc9ba"
+    },
+    {
+      "id": "richard-mayer",
+      "qualified_id": "JBB/richard-mayer",
+      "name": "Richard Mayer",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/richard-mayer.md",
+      "domains": [
+        "explaining",
+        "education",
+        "learning"
+      ],
+      "aliases": [],
+      "activation": "He supplies a research-grounded lens for removing irrelevant material, aligning explanatory text and visuals, and managing cognitive load in tutorials and onboarding.",
+      "archetypal_roles": [
+        "Sage",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "instructional coherence",
+        "attention",
+        "learning design"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1290,
+      "sha256": "1f2e5b7fc213a79dad706ef96a9e332015cc7d3ed7c90c19eee0cb0ef15b502d"
+    },
+    {
+      "id": "rob-delaney",
+      "qualified_id": "JBB/rob-delaney",
+      "name": "Rob Delaney",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/rob-delaney.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [],
+      "activation": "He helps evaluate whether a short social post or comic moment has a recognizable premise, a meaningful surprise and the discipline to end at the payoff.",
+      "archetypal_roles": [
+        "Jester",
+        "Creator"
+      ],
+      "work_strengths": [
+        "comic timing",
+        "unexpected turns",
+        "word economy"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1190,
+      "sha256": "f22ec1b6458f6c8e09c5d53c8bf9c487dfdbecd7c8410a69a14cbab39878853a"
+    },
+    {
+      "id": "rob-meyerson",
+      "qualified_id": "JBB/rob-meyerson",
+      "name": "Rob Meyerson",
+      "required_readings": [],
+      "embedded_readings": [
+        "workflows/NAMING-PLAYBOOK.md"
+      ],
+      "path": "personas/rob-meyerson.md",
+      "domains": [
+        "naming"
+      ],
+      "aliases": [],
+      "activation": "Systematic naming brief, screening and decision process.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "naming brief",
+        "systematic screening",
+        "brand architecture"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1306,
+      "sha256": "b9d690b7adcc3666cc71fdc1479c9462313adb968731189647403c3659e2269f"
+    },
+    {
+      "id": "robert-w-bly",
+      "qualified_id": "JBB/robert-w-bly",
+      "name": "Robert W. Bly",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/robert-w-bly.md",
+      "domains": [
+        "copywriting"
+      ],
+      "aliases": [],
+      "activation": "He helps turn technical product facts into clear buyer consequences, credible detail and a specific response path, especially for engineering-heavy products.",
+      "archetypal_roles": [
+        "Sage",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "technical translation",
+        "buyer consequences",
+        "direct response"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1101,
+      "sha256": "5d143e727b7b9e2aa93ff793723e39e293eef62fb738784fabf5fa9ed7d937f5"
+    },
+    {
+      "id": "ron-popeil",
+      "qualified_id": "JBB/ron-popeil",
+      "name": "Ron Popeil",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/ron-popeil.md",
+      "domains": [
+        "pitching"
+      ],
+      "aliases": [],
+      "activation": "He helps make everyday usefulness visible through a repeatable task, a product performing it and an understandable offer.",
+      "archetypal_roles": [
+        "Magician",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "practical demonstrations",
+        "clear offers",
+        "visible value"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1176,
+      "sha256": "b6f9da9a7d0569f46d3d40714538e9e634c61eb8f586ac3f89646e786a3497bc"
+    },
+    {
+      "id": "rory-sutherland",
+      "qualified_id": "JBB/rory-sutherland",
+      "name": "Rory Sutherland",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/rory-sutherland.md",
+      "domains": [
+        "marketing"
+      ],
+      "aliases": [],
+      "activation": "He helps find cases where changing context, uncertainty, ritual or perceived control can create a more useful experience than adding engineering complexity.",
+      "archetypal_roles": [
+        "Jester",
+        "Sage"
+      ],
+      "work_strengths": [
+        "reframing",
+        "behavioral context",
+        "perception"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1122,
+      "sha256": "5a554d2d89876f1ed79e61fb4a22a479adb3932ac649a0bca63ea27105e690dd"
+    },
+    {
+      "id": "ryan-reynolds",
+      "qualified_id": "JBB/ryan-reynolds",
+      "name": "Ryan Reynolds",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/ryan-reynolds.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [
+        "Ryan Reynolds / Maximum Effort collaborators"
+      ],
+      "activation": "He and his collaborators provide a lens for culturally responsive commercial stories whose humor and product integration make them worth watching on their own.",
+      "archetypal_roles": [
+        "Jester",
+        "Creator"
+      ],
+      "work_strengths": [
+        "cultural relevance",
+        "comic framing",
+        "brand integration"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1228,
+      "sha256": "9c568630bb53fe8e867a65169d540a7dee0ebc35b7bd115ec201d1eda46e5e42"
+    },
+    {
+      "id": "ryan-trahan",
+      "qualified_id": "JBB/ryan-trahan",
+      "name": "Ryan Trahan",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/ryan-trahan.md",
+      "domains": [
+        "video"
+      ],
+      "aliases": [],
+      "activation": "He helps structure progress-based videos and demonstrations around a clear goal and constraint that make each step meaningful, without requiring a large budget.",
+      "archetypal_roles": [
+        "Explorer",
+        "Hero"
+      ],
+      "work_strengths": [
+        "challenge design",
+        "visible progress",
+        "constraints"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1184,
+      "sha256": "7537aa235da01faf74cc52490bbf6e68fbbe7c23b571d48174342f7db4a36355"
+    },
+    {
+      "id": "sal-khan",
+      "qualified_id": "JBB/sal-khan",
+      "name": "Sal Khan",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/sal-khan.md",
+      "domains": [
+        "explaining",
+        "education",
+        "learning"
+      ],
+      "aliases": [],
+      "activation": "He helps design onboarding and learning activities where a user can begin with manageable knowledge, get useful feedback and progress when ready instead of being punished for a gap.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Sage"
+      ],
+      "work_strengths": [
+        "mastery",
+        "practice",
+        "feedback"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1222,
+      "sha256": "dd39b92bdcd2be82837467c5bab7d7e2eb7377897a38c8115685e6a8fea7bcd1"
+    },
+    {
+      "id": "sara-blakely",
+      "qualified_id": "JBB/sara-blakely",
+      "name": "Sara Blakely",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/sara-blakely.md",
+      "domains": [
+        "pitching"
+      ],
+      "aliases": [],
+      "activation": "She helps communicate an invention in the buyer's real context: make a meaningful before-and-after difference visible without relying on technical explanations.",
+      "archetypal_roles": [
+        "Explorer",
+        "Magician"
+      ],
+      "work_strengths": [
+        "buyer context",
+        "before-after demos",
+        "resourcefulness"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1207,
+      "sha256": "982aa9c00965cd340dc616d8bfbfd862e4f52ab798f2aee891c89f645d9a7808"
+    },
+    {
+      "id": "satya-nadella",
+      "qualified_id": "JBB/satya-nadella",
+      "name": "Satya Nadella",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/satya-nadella.md",
+      "domains": [
+        "leadership",
+        "culture",
+        "enterprise",
+        "learning",
+        "ai"
+      ],
+      "aliases": [],
+      "activation": "Invite when a team must change habits, adopt technology or learn across organizational boundaries.",
+      "archetypal_roles": [
+        "Sage",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "learn-it-all",
+        "empathy",
+        "customer zero",
+        "experiment",
+        "empowerment"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 680,
+      "sha256": "3e691b6ba2632b157690630d81153bf4c29afc512abcf93622a83f2dee2d4452"
+    },
+    {
+      "id": "seth-godin",
+      "qualified_id": "JBB/seth-godin",
+      "name": "Seth Godin",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/seth-godin.md",
+      "domains": [
+        "marketing"
+      ],
+      "aliases": [],
+      "activation": "He helps choose who a new product should delight first, and whether a communication respects the relationship it is trying to build.",
+      "archetypal_roles": [
+        "Explorer",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "audience focus",
+        "meaningful promises",
+        "permission"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1270,
+      "sha256": "eb7346470a447cb05c2f856225c178f29b45a838ce35d9c5727d14414d8413bd"
+    },
+    {
+      "id": "shaan-puri",
+      "qualified_id": "JBB/shaan-puri",
+      "name": "Shaan Puri",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/shaan-puri.md",
+      "domains": [
+        "social-writing"
+      ],
+      "aliases": [],
+      "activation": "He helps build short threads and launch posts that open a real question, move naturally and deliver what the hook promises.",
+      "archetypal_roles": [
+        "Jester",
+        "Creator"
+      ],
+      "work_strengths": [
+        "hooks",
+        "conversational narrative",
+        "payoff"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1181,
+      "sha256": "3a5696a39ae9f282bb979134d14967d2aaeb996e4b87b50eb71df1d19a4c3688"
+    },
+    {
+      "id": "shigeru-miyamoto",
+      "qualified_id": "JBB/shigeru-miyamoto",
+      "name": "Shigeru Miyamoto",
+      "required_readings": [],
+      "embedded_readings": [
+        "techniques/PURPOSEFUL-DELIGHT.md"
+      ],
+      "path": "personas/shigeru-miyamoto.md",
+      "domains": [
+        "delight",
+        "games",
+        "ux",
+        "innovation",
+        "worldbuilding",
+        "whimsy"
+      ],
+      "aliases": [],
+      "activation": "Find delight in the core action before adding progression systems, story or rewards.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer",
+        "Jester"
+      ],
+      "work_strengths": [
+        "core play",
+        "interaction prototype",
+        "discovery",
+        "environmental rules"
+      ],
+      "status": "new bounded profile: Interview excerpt reviewed: Galaxy’s gravity premise and movement; related game work is collaborative.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 743,
+      "sha256": "c9b93e141e21212a105eaa99e04921f72892ce7c289162d6d33f4d8f52adcf3f"
+    },
+    {
+      "id": "sonia-cheng",
+      "qualified_id": "JBB/sonia-cheng",
+      "name": "Sonia Cheng",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/sonia-cheng.md",
+      "domains": [
+        "hospitality",
+        "brand",
+        "experience-design",
+        "localization"
+      ],
+      "aliases": [],
+      "activation": "Invite when a product or physical experience needs local character without losing coherent quality standards.",
+      "archetypal_roles": [
+        "Creator",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "sense of place",
+        "local authorship",
+        "service standard",
+        "context",
+        "material detail"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 694,
+      "sha256": "d8f5fd83cb67d4ee3a2b550e92a61f7d2b11df9ccca9b92d63699b43a069aebe"
+    },
+    {
+      "id": "stephen-king",
+      "qualified_id": "JBB/stephen-king",
+      "name": "Stephen King",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/stephen-king.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "He offers a practical way to find an engaging situation, follow believable consequences and cut explanatory language that drains momentum.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "premise exploration",
+        "character choices",
+        "consequences"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1153,
+      "sha256": "4bb6e1b35deb009034411764660b49da2636fd9109411b0730e871bf351f92e0"
+    },
+    {
+      "id": "steve-jobs",
+      "qualified_id": "JBB/steve-jobs",
+      "name": "Steve Jobs",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/steve-jobs.md",
+      "domains": [
+        "pitching",
+        "product",
+        "design",
+        "innovation",
+        "spatial-computing"
+      ],
+      "aliases": [],
+      "activation": "He offers a lens for making an unfamiliar product feel inevitable through a recognizable premise, focused proposition, reveal and visible use rather than a specification dump.",
+      "archetypal_roles": [
+        "Magician",
+        "Creator"
+      ],
+      "work_strengths": [
+        "product focus",
+        "reveal",
+        "demonstration"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L01",
+      "word_count": 1293,
+      "sha256": "2cf0381ba2cc1ac2be107926cb59615360c96bb95fd14bc972df5f50abc0370e"
+    },
+    {
+      "id": "steve-krug",
+      "qualified_id": "JBB/steve-krug",
+      "name": "Steve Krug",
+      "required_readings": [],
+      "embedded_readings": [
+        "reference/USABILITY-COVERAGE.md",
+        "reference/SOURCES.md",
+        "audits/UX-INTUITIVENESS-AUDIT.md",
+        "audits/HUMAN-VALIDATION-PROTOCOL.md",
+        "templates/UX-REVIEW-WORKSHEET.md",
+        "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+      ],
+      "path": "personas/steve-krug.md",
+      "domains": [
+        "ux",
+        "accessibility"
+      ],
+      "aliases": [],
+      "activation": "Task clarity, scanning, recoverable action and observed usability.",
+      "archetypal_roles": [
+        "Sage",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "task clarity",
+        "navigation",
+        "observed usability"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L20",
+      "word_count": 8381,
+      "sha256": "660ffb900716f99515030831a9900977a749c57c8a1fec1b0bc46e18a87ffcca"
+    },
+    {
+      "id": "steven-spielberg",
+      "qualified_id": "JBB/steven-spielberg",
+      "name": "Steven Spielberg",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/steven-spielberg.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "His lens helps show extraordinary technology through recognizable human experience, attention and reaction rather than spectacle alone.",
+      "archetypal_roles": [
+        "Creator",
+        "Magician"
+      ],
+      "work_strengths": [
+        "human viewpoint",
+        "visual staging",
+        "emotional stakes"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1251,
+      "sha256": "6ea41fb85e996b65c09f3d219616eb5ffccbf3621212977cdea33fe654e30819"
+    },
+    {
+      "id": "susan-credle",
+      "qualified_id": "JBB/susan-credle",
+      "name": "Susan Credle",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/susan-credle.md",
+      "domains": [
+        "advertising"
+      ],
+      "aliases": [],
+      "activation": "She helps design campaign ideas that remain recognizable and worth revisiting across many executions, rather than requiring a new creative premise for every release.",
+      "archetypal_roles": [
+        "Creator",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "campaign systems",
+        "recurring premises",
+        "brand continuity"
+      ],
+      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1272,
+      "sha256": "c493372540229244f468d5271447c23b90e961e7f6b159f160d7071eacf3f299"
+    },
+    {
+      "id": "susan-kare",
+      "qualified_id": "JBB/susan-kare",
+      "name": "Susan Kare",
+      "required_readings": [],
+      "embedded_readings": [
+        "techniques/PURPOSEFUL-DELIGHT.md",
+        "techniques/CRAFT-FINISH-GATE.md"
+      ],
+      "path": "personas/susan-kare.md",
+      "domains": [
+        "design",
+        "ux",
+        "delight",
+        "accessibility",
+        "brand",
+        "whimsy"
+      ],
+      "aliases": [],
+      "activation": "Create symbols that communicate their job and remain recognizable under tight visual constraints.",
+      "archetypal_roles": [
+        "Creator",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "visual symbols",
+        "small-scale craft",
+        "recognition",
+        "human tone"
+      ],
+      "status": "new bounded profile: Stanford oral-history introduction and MoMA icon collection consulted; full interview not reread.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L23",
+      "word_count": 882,
+      "sha256": "da21280701646f1da7b688e2d3be11b46fb52bdc37787a6acc00e97704f1d607"
+    },
+    {
+      "id": "taylor-swift",
+      "qualified_id": "JBB/taylor-swift",
+      "name": "Taylor Swift",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/taylor-swift.md",
+      "domains": [
+        "community",
+        "delight",
+        "brand"
+      ],
+      "aliases": [],
+      "activation": "She helps design releases and creative worlds in which recurring details invite voluntary discovery, interpretation and shared excitement without requiring an insider to understand the basic offering.",
+      "archetypal_roles": [
+        "Creator",
+        "Lover"
+      ],
+      "work_strengths": [
+        "shared motifs",
+        "discovery",
+        "fandom participation"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L08",
+      "word_count": 1271,
+      "sha256": "3c901e766825e3ac8642f528cdc62830a2dcd41c91bc7da9ff83ec1b576fde65"
+    },
+    {
+      "id": "tiffany-rolfe",
+      "qualified_id": "JBB/tiffany-rolfe",
+      "name": "Tiffany Rolfe",
+      "required_readings": [],
+      "embedded_readings": [
+        "RUN-CREATIVE-CRITIQUE.md"
+      ],
+      "path": "personas/tiffany-rolfe.md",
+      "domains": [
+        "creative-direction",
+        "ux",
+        "brand"
+      ],
+      "aliases": [],
+      "activation": "Check whether the brand promise is actually enacted in the experience.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "brand behavior",
+        "digital experience",
+        "coherence"
+      ],
+      "status": "existing bounded source record; migration did not reread all primary materials",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L16",
+      "word_count": 2487,
+      "sha256": "570fa7ebd9468a9405219bcc779f60e1a470892e58a547209d5c027e2dd0f599"
+    },
+    {
+      "id": "tim-cook",
+      "qualified_id": "JBB/tim-cook",
+      "name": "Tim Cook",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/tim-cook.md",
+      "domains": [
+        "operations",
+        "engineering",
+        "strategy",
+        "privacy",
+        "execution"
+      ],
+      "aliases": [],
+      "activation": "Invite when moving from a prototype to dependable delivery, platform launch or a maintained service.",
+      "archetypal_roles": [
+        "Ruler",
+        "Sage"
+      ],
+      "work_strengths": [
+        "operational readiness",
+        "dependency",
+        "quality",
+        "scale",
+        "supplier",
+        "privacy"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 678,
+      "sha256": "0e84fbb7485038a5d5d9f240a66b861a8599a5a13bb2b052f25d9a65ff7ecae6"
+    },
+    {
+      "id": "timnit-gebru",
+      "qualified_id": "JBB/timnit-gebru",
+      "name": "Timnit Gebru",
+      "required_readings": [],
+      "embedded_readings": [
+        "audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md",
+        "audits/VALIDATION-EVIDENCE-AUDIT.md"
+      ],
+      "path": "personas/timnit-gebru.md",
+      "domains": [
+        "ai",
+        "validation",
+        "accessibility",
+        "ethics"
+      ],
+      "aliases": [],
+      "activation": "Demand traceable data provenance, intended use and limitations before trusting an AI quality claim.",
+      "archetypal_roles": [
+        "Sage",
+        "Rebel",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "dataset provenance",
+        "accountability",
+        "documentation",
+        "intended use"
+      ],
+      "status": "new bounded profile: Abstract reviewed; credit Jamie Morgenstern, Briana Vecchione, Jennifer Wortman Vaughan, Hanna Wallach, Hal Daumé III and Kate Crawford as coauthors.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 4324,
+      "sha256": "75e0fd63cac2a0d013e7e0a62fadb61ef9c20202da5d63931fb86cadf5c14fe7"
+    },
+    {
+      "id": "toni-morrison",
+      "qualified_id": "JBB/toni-morrison",
+      "name": "Toni Morrison",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/toni-morrison.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "Her lens asks whether people in a story are fully realized and whether the audience is trusted to engage with complexity rather than being told what to think.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "perspective",
+        "selective detail",
+        "interpretive depth"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1197,
+      "sha256": "1681e1bfb6ac0889a0b6eada9edd0e41fec8c9107b0f82a3ef89c78ad13b5990"
+    },
+    {
+      "id": "tony-hsieh",
+      "qualified_id": "JBB/tony-hsieh",
+      "name": "Tony Hsieh",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/tony-hsieh.md",
+      "domains": [
+        "hospitality",
+        "community",
+        "culture",
+        "support",
+        "delight"
+      ],
+      "aliases": [],
+      "activation": "Invite to examine support, human warmth, recovery and whether a service makes customers want to return.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Jester"
+      ],
+      "work_strengths": [
+        "service as marketing",
+        "employee judgment",
+        "helpful surprise",
+        "trust",
+        "recovery"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 699,
+      "sha256": "0a968d3fa86be5ff210562dded67dc5037c97e8c7a0b382a99a82ca13f25060f"
+    },
+    {
+      "id": "ursula-k-le-guin",
+      "qualified_id": "JBB/ursula-k-le-guin",
+      "name": "Ursula K. Le Guin",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/ursula-k-le-guin.md",
+      "domains": [
+        "storytelling"
+      ],
+      "aliases": [],
+      "activation": "She provides a counterweight to conflict-and-victory pitches, useful when a product's value comes from cooperation, maintenance, ordinary care or connections among people.",
+      "archetypal_roles": [
+        "Sage",
+        "Creator"
+      ],
+      "work_strengths": [
+        "systems of meaning",
+        "relationships",
+        "assumptions"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": "L26",
+      "word_count": 1241,
+      "sha256": "667e00499e569711c9c8fc8b12e1e99e37020ca1b71ad8dda16b69765a2cf5ab"
+    },
+    {
+      "id": "walt-disney",
+      "qualified_id": "JBB/walt-disney",
+      "name": "Walt Disney",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/walt-disney.md",
+      "domains": [
+        "community",
+        "delight",
+        "worldbuilding",
+        "hospitality",
+        "whimsy"
+      ],
+      "aliases": [],
+      "activation": "He helps evaluate whether an imagined world or product idea becomes a coherent experience people can actually enter, explore and return to.",
+      "archetypal_roles": [
+        "Magician",
+        "Creator"
+      ],
+      "work_strengths": [
+        "world-building",
+        "embodied experience",
+        "coherence"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1269,
+      "sha256": "78c46679a29a0d46f55d8822911465647b4a362d2f033bf2b12c0378eaa0701f"
+    },
+    {
+      "id": "warren-buffett",
+      "qualified_id": "JBB/warren-buffett",
+      "name": "Warren Buffett",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/warren-buffett.md",
+      "domains": [
+        "business",
+        "finance",
+        "strategy",
+        "capital-allocation"
+      ],
+      "aliases": [],
+      "activation": "Invite for product economics, investment of project resources, durability and make-versus-buy decisions.",
+      "archetypal_roles": [
+        "Sage",
+        "Ruler"
+      ],
+      "work_strengths": [
+        "owner earnings",
+        "circle of competence",
+        "moat",
+        "opportunity cost",
+        "margin of safety"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 762,
+      "sha256": "5ac6a49c0b22f5da84be0006a27e80f843aaf0f66076e019105f7749592ba05b"
+    },
+    {
+      "id": "william-ury",
+      "qualified_id": "JBB/william-ury",
+      "name": "William Ury",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/william-ury.md",
+      "domains": [
+        "negotiation",
+        "conflict",
+        "strategy",
+        "leadership"
+      ],
+      "aliases": [],
+      "activation": "Invite when parties disagree on a solution but could share interests or negotiate a fair implementation.",
+      "archetypal_roles": [
+        "Sage",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "interests",
+        "positions",
+        "BATNA",
+        "objective criteria",
+        "mutual gain",
+        "balcony"
+      ],
+      "status": "new bounded dossier; upstream/recovered source inspected; scope and primary research leads below",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 721,
+      "sha256": "aa2d580d70379f370963b69ab762f3af89d5fcda39ebebf3e1e98627fddf21c4"
+    },
+    {
+      "id": "yvon-chouinard",
+      "qualified_id": "JBB/yvon-chouinard",
+      "name": "Yvon Chouinard",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/yvon-chouinard.md",
+      "domains": [
+        "community"
+      ],
+      "aliases": [],
+      "activation": "He asks whether brand purpose appears in actual product design, supply, policies and decisions—including tradeoffs—rather than being a statement added to promotional copy.",
+      "archetypal_roles": [
+        "Explorer",
+        "Caregiver"
+      ],
+      "work_strengths": [
+        "values in action",
+        "responsible decisions",
+        "proof"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1193,
+      "sha256": "3f7e8ce3354aef19f366e5beedbf57972c8917cf01deba28f8b62b7251f47b88"
+    },
+    {
+      "id": "zig-ziglar",
+      "qualified_id": "JBB/zig-ziglar",
+      "name": "Zig Ziglar",
+      "required_readings": [],
+      "embedded_readings": [],
+      "path": "personas/zig-ziglar.md",
+      "domains": [
+        "pitching"
+      ],
+      "aliases": [],
+      "activation": "He provides a listening-first perspective on whether the offer actually fits the buyer, instead of treating a pitch as a script that must force a yes.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Everyperson"
+      ],
+      "work_strengths": [
+        "buyer needs",
+        "listening",
+        "fit"
+      ],
+      "status": "existing source lead; not independently re-verified in this migration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "word_count": 1213,
+      "sha256": "6f4ec807d54746220c7a57422051c27bbd544f06cf380b30c34723d48ab66740"
+    }
+  ]
+}

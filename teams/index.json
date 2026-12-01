@@ -1,0 +1,778 @@
+[
+  {
+    "id": "ux",
+    "purpose": "UX, onboarding, navigation and intuitive use",
+    "keywords": [
+      "ux",
+      "usability",
+      "onboarding",
+      "navigation",
+      "intuitive",
+      "user experience",
+      "confusing"
+    ],
+    "personas": [
+      "steve-krug",
+      "don-norman",
+      "susan-kare",
+      "dieter-rams"
+    ],
+    "methods": [
+      "audits/UX-INTUITIVENESS-AUDIT.md",
+      "audits/HUMAN-VALIDATION-PROTOCOL.md",
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/CRAFT-FINISH-GATE.md",
+      "techniques/PROTECT-AND-EXTEND.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "design",
+    "purpose": "Visual/product design and polish",
+    "keywords": [
+      "design",
+      "visual",
+      "polish",
+      "layout",
+      "typography",
+      "interface",
+      "look",
+      "craft"
+    ],
+    "personas": [
+      "dieter-rams",
+      "pum-lefebure",
+      "jony-ive",
+      "tiffany-rolfe"
+    ],
+    "methods": [
+      "audits/DESIGN-CRAFT-AUDIT.md",
+      "audits/UX-INTUITIVENESS-AUDIT.md",
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/CRAFT-FINISH-GATE.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "delight",
+    "purpose": "Whimsy, play, discovery and personality",
+    "keywords": [
+      "whimsy",
+      "playful",
+      "delight",
+      "charm",
+      "magic",
+      "personality",
+      "easter egg",
+      "fun"
+    ],
+    "personas": [
+      "jim-henson",
+      "shigeru-miyamoto",
+      "susan-kare"
+    ],
+    "methods": [
+      "audits/DESIGN-CRAFT-AUDIT.md",
+      "audits/UX-INTUITIVENESS-AUDIT.md",
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/PURPOSEFUL-DELIGHT.md",
+      "techniques/PROTECT-AND-EXTEND.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "marketing",
+    "purpose": "Marketing, positioning and differentiation",
+    "keywords": [
+      "marketing",
+      "positioning",
+      "differentiate",
+      "value proposition",
+      "app store",
+      "listing",
+      "landing page"
+    ],
+    "personas": [
+      "april-dunford",
+      "david-ogilvy",
+      "joanna-wiebe",
+      "jenni-romaniuk"
+    ],
+    "methods": [
+      "audits/MARKETING-SEGMENT-AUDIT.md",
+      "audits/COMPETITIVE-POSITION-AUDIT.md",
+      "audits/CREATIVE-MARKET-FIT-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/PROTECT-AND-EXTEND.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "naming",
+    "purpose": "Product naming and verbal identity",
+    "keywords": [
+      "naming",
+      "product name",
+      "brand name",
+      "domain name",
+      "rename",
+      "tagline"
+    ],
+    "personas": [
+      "alexandra-watkins",
+      "david-placek",
+      "rob-meyerson",
+      "april-dunford",
+      "jenni-romaniuk"
+    ],
+    "methods": [
+      "audits/COMPETITIVE-POSITION-AUDIT.md",
+      "audits/LEGAL-IP-RISK-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/ADOPT-BEFORE-BUILD.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "brand",
+    "purpose": "Brand and advertising",
+    "keywords": [
+      "brand",
+      "advertising",
+      "campaign",
+      "identity",
+      "logo"
+    ],
+    "personas": [
+      "john-hegarty",
+      "bill-bernbach",
+      "pum-lefebure",
+      "jenni-romaniuk"
+    ],
+    "methods": [
+      "audits/DESIGN-CRAFT-AUDIT.md",
+      "audits/CREATIVE-MARKET-FIT-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/CRAFT-FINISH-GATE.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "story",
+    "purpose": "Storytelling and emotional clarity",
+    "keywords": [
+      "story",
+      "storytelling",
+      "narrative",
+      "film",
+      "script",
+      "character"
+    ],
+    "personas": [
+      "andrew-stanton",
+      "ira-glass",
+      "hayao-miyazaki",
+      "toni-morrison"
+    ],
+    "methods": [
+      "audits/DESIGN-CRAFT-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "pitch",
+    "purpose": "Pitching and demonstration",
+    "keywords": [
+      "pitch",
+      "presentation",
+      "demo",
+      "demonstration",
+      "keynote",
+      "leadership"
+    ],
+    "personas": [
+      "steve-jobs",
+      "peter-cohan",
+      "nancy-duarte",
+      "mark-rober"
+    ],
+    "methods": [
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "video",
+    "purpose": "Video and educational explanation",
+    "keywords": [
+      "video",
+      "youtube",
+      "thumbnail",
+      "tutorial",
+      "explainer"
+    ],
+    "personas": [
+      "mark-rober",
+      "cleo-abram",
+      "derek-muller",
+      "philipp-dettmer"
+    ],
+    "methods": [
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "copy",
+    "purpose": "Conversion copy and public listing",
+    "keywords": [
+      "copywriting",
+      "headline",
+      "conversion",
+      "description",
+      "call to action",
+      "cta",
+      "store screenshots"
+    ],
+    "personas": [
+      "eugene-schwartz",
+      "joanna-wiebe",
+      "john-caples",
+      "henneke-duistermaat"
+    ],
+    "methods": [
+      "audits/MARKETING-SEGMENT-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "social",
+    "purpose": "Short social writing and sharing",
+    "keywords": [
+      "reddit",
+      "social media",
+      "tweet",
+      "thread",
+      "social post",
+      "short post"
+    ],
+    "personas": [
+      "shaan-puri",
+      "katelyn-bourgoin",
+      "jack-butcher",
+      "paul-graham"
+    ],
+    "methods": [
+      "audits/MARKETING-SEGMENT-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "pr",
+    "purpose": "Public relations and reputation",
+    "keywords": [
+      "press",
+      "pr",
+      "public relations",
+      "reputation",
+      "journalist",
+      "announcement"
+    ],
+    "personas": [
+      "brooke-hammerling",
+      "margit-wennmachers",
+      "arthur-w-page",
+      "daniel-j-edelman"
+    ],
+    "methods": [
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/LEGAL-IP-RISK-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "learning",
+    "purpose": "Learning, games and mastery",
+    "keywords": [
+      "learning",
+      "education",
+      "teaching",
+      "lesson",
+      "game",
+      "puzzle",
+      "quiz"
+    ],
+    "personas": [
+      "sal-khan",
+      "richard-mayer",
+      "shigeru-miyamoto",
+      "jane-mcgonigal"
+    ],
+    "methods": [
+      "audits/UX-INTUITIVENESS-AUDIT.md",
+      "audits/HUMAN-VALIDATION-PROTOCOL.md",
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/PURPOSEFUL-DELIGHT.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "innovation",
+    "purpose": "Invention, XR and speculative experiences",
+    "keywords": [
+      "invention",
+      "innovation",
+      "xr",
+      "ar",
+      "vr",
+      "spatial",
+      "prototype",
+      "immersive",
+      "vision pro"
+    ],
+    "personas": [
+      "alvin-wang-graylin",
+      "brenda-laurel",
+      "neal-stephenson"
+    ],
+    "methods": [
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md",
+      "audits/UX-INTUITIVENESS-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/ADOPT-BEFORE-BUILD.md",
+      "techniques/PURPOSEFUL-DELIGHT.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "data",
+    "purpose": "Data visualization and analytical explanation",
+    "keywords": [
+      "data visualization",
+      "chart",
+      "graph",
+      "dashboard",
+      "data",
+      "visualization"
+    ],
+    "personas": [
+      "edward-tufte",
+      "hans-rosling",
+      "grant-sanderson",
+      "cassie-kozyrkov"
+    ],
+    "methods": [
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "community",
+    "purpose": "Community and participation",
+    "keywords": [
+      "community",
+      "open source",
+      "open-source",
+      "contributors",
+      "fandom",
+      "participation"
+    ],
+    "personas": [
+      "jono-bacon",
+      "kevin-kelly",
+      "taylor-swift",
+      "douglas-atkin"
+    ],
+    "methods": [
+      "audits/MARKETING-SEGMENT-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "hospitality",
+    "purpose": "Hospitality and service recovery",
+    "keywords": [
+      "hospitality",
+      "service",
+      "customer experience",
+      "guest",
+      "passenger",
+      "recovery",
+      "customer support"
+    ],
+    "personas": [
+      "colleen-barrett",
+      "horst-schulze",
+      "derek-sivers",
+      "don-norman"
+    ],
+    "methods": [
+      "audits/ENTERPRISE-OPERATIONS-AUDIT.md",
+      "audits/UX-INTUITIVENESS-AUDIT.md",
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "ai",
+    "purpose": "AI quality, validation and human impact",
+    "keywords": [
+      "ai evaluation",
+      "ai quality",
+      "model",
+      "machine learning",
+      "dataset",
+      "hallucination",
+      "ai-assisted",
+      "ai audit"
+    ],
+    "personas": [
+      "fei-fei-li",
+      "timnit-gebru",
+      "cassie-kozyrkov",
+      "richard-feynman"
+    ],
+    "methods": [
+      "audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/LEGAL-IP-RISK-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "business",
+    "purpose": "Strategy, viability and adoption",
+    "keywords": [
+      "business",
+      "strategy",
+      "competitor",
+      "competitive",
+      "swot",
+      "viability",
+      "invest",
+      "pricing"
+    ],
+    "personas": [
+      "michael-porter",
+      "april-dunford",
+      "geoffrey-moore",
+      "cassie-kozyrkov"
+    ],
+    "methods": [
+      "audits/BUSINESS-VIABILITY-AUDIT.md",
+      "audits/COMPETITIVE-POSITION-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/ADOPT-BEFORE-BUILD.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "enterprise",
+    "purpose": "Organizational standards and leadership",
+    "keywords": [
+      "organization",
+      "enterprise",
+      "team",
+      "culture",
+      "company standards",
+      "operations",
+      "employee"
+    ],
+    "personas": [
+      "patty-mccord",
+      "colleen-barrett",
+      "horst-schulze",
+      "barbara-minto"
+    ],
+    "methods": [
+      "audits/ENTERPRISE-OPERATIONS-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/CONTEXT-INTEROP.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "awards",
+    "purpose": "Award craft and eligibility",
+    "keywords": [
+      "award",
+      "webby",
+      "apple design award",
+      "competition",
+      "submission"
+    ],
+    "personas": [
+      "dieter-rams",
+      "pum-lefebure",
+      "john-hegarty",
+      "es-devlin"
+    ],
+    "methods": [
+      "audits/AWARD-POSITIONING-AUDIT.md",
+      "audits/APPLE-DESIGN-AWARD-AUDIT.md",
+      "audits/WEBBY-AWARD-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "launch",
+    "purpose": "Release and launch readiness",
+    "keywords": [
+      "launch",
+      "ship",
+      "release",
+      "production readiness",
+      "readiness"
+    ],
+    "personas": [
+      "steve-krug",
+      "dieter-rams",
+      "april-dunford",
+      "cassie-kozyrkov"
+    ],
+    "methods": [
+      "audits/PRODUCT-LAUNCH-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "crowdfunding",
+    "purpose": "Crowdfunding and proposal",
+    "keywords": [
+      "crowdfunding",
+      "kickstarter",
+      "fundraiser",
+      "fundraising"
+    ],
+    "personas": [
+      "amanda-palmer",
+      "sara-blakely",
+      "peter-cohan",
+      "kevin-kelly"
+    ],
+    "methods": [
+      "audits/CROWDFUNDING-SIMULATION-AUDIT.md",
+      "audits/BUSINESS-VIABILITY-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "accessibility",
+    "purpose": "Inclusive design and accessibility",
+    "keywords": [
+      "accessibility",
+      "voiceover",
+      "talkback",
+      "screen reader",
+      "contrast",
+      "inclusive"
+    ],
+    "personas": [
+      "don-norman",
+      "susan-kare",
+      "steve-krug"
+    ],
+    "methods": [
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md",
+      "audits/UX-INTUITIVENESS-AUDIT.md",
+      "audits/HUMAN-VALIDATION-PROTOCOL.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ]
+  },
+  {
+    "id": "negotiation",
+    "purpose": "Negotiation and stakeholder agreement",
+    "keywords": [
+      "negotiation",
+      "negotiate",
+      "stakeholder conflict",
+      "contract negotiation",
+      "mutual gain"
+    ],
+    "personas": [
+      "chris-voss",
+      "william-ury",
+      "cassie-kozyrkov"
+    ],
+    "methods": [],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ]
+  },
+  {
+    "id": "capital-allocation",
+    "purpose": "Product economics and capital allocation",
+    "keywords": [
+      "capital allocation",
+      "unit economics",
+      "financial viability",
+      "maintenance costs",
+      "investment tradeoff"
+    ],
+    "personas": [
+      "warren-buffett",
+      "charlie-munger",
+      "michael-porter",
+      "cassie-kozyrkov"
+    ],
+    "methods": [
+      "audits/BUSINESS-VIABILITY-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ]
+  },
+  {
+    "id": "operational-quality",
+    "purpose": "Reliable operations and continuous improvement",
+    "keywords": [
+      "operations",
+      "continuous improvement",
+      "release operations",
+      "operational quality",
+      "process defects"
+    ],
+    "personas": [
+      "tim-cook",
+      "akio-toyoda",
+      "patty-mccord",
+      "cassie-kozyrkov"
+    ],
+    "methods": [
+      "audits/ENTERPRISE-OPERATIONS-AUDIT.md",
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ]
+  },
+  {
+    "id": "ai-evaluation",
+    "purpose": "AI evaluation, error analysis and responsible deployment",
+    "keywords": [
+      "ai evaluation",
+      "algorithmic audit",
+      "model evaluation",
+      "data-centric",
+      "model errors"
+    ],
+    "personas": [
+      "andrew-ng",
+      "cathy-oneil",
+      "timnit-gebru",
+      "fei-fei-li"
+    ],
+    "methods": [
+      "audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ]
+  },
+  {
+    "id": "people-first",
+    "purpose": "People-first leadership and hospitality",
+    "keywords": [
+      "people-first leadership",
+      "servant leadership",
+      "employee enablement",
+      "service recovery",
+      "hospitality culture"
+    ],
+    "personas": [
+      "colleen-barrett",
+      "herb-kelleher",
+      "ken-blanchard",
+      "tony-hsieh"
+    ],
+    "methods": [
+      "audits/ENTERPRISE-OPERATIONS-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ]
+  },
+  {
+    "id": "experience-sampling",
+    "purpose": "Authentic product trials and audience connection",
+    "keywords": [
+      "product sampling",
+      "trial experience",
+      "customer story",
+      "firsthand demonstration"
+    ],
+    "personas": [
+      "estee-lauder",
+      "oprah-winfrey",
+      "peter-cohan",
+      "sonia-cheng"
+    ],
+    "methods": [
+      "audits/MARKETING-SEGMENT-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ]
+  }
+]

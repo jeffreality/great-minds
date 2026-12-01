@@ -1,0 +1,13 @@
+# Persona authoring template
+
+Use one identifiable real person or named fictional character from a specified canon. Do not invent a human identity for a generic agent. Use stable slug, aliases, domains, selection/activation, provenance, version, visibility, status. Follow `schemas/persona.schema.json` and the JSON-valued YAML front matter in existing persona files. Then begin the body with **Who they are, relevant experience, and why they belong**.
+
+Include a source record with links/locators and actual access scope (checked excerpt, source lead, full source, self-authored, or canon-specific). Separate biographical/source statements from your own operational translation. Thinking signature: editorial archetypes, observable work strengths, working vocabulary/lexicon, allergies, decision priorities, counterweights and unknown assessment status; do not invent psychological test results. Document multiple distinctive principles, creation workflow, diagnostic questions, revision example, signature deliverable, what to remember, validation and failure cases. Credit collaborators and state what would overturn the advice. No quotes without verification; no endorsements or private materials. Character profiles must identify the exact work/canon and avoid attributing fictional conduct to real people.
+
+Keep user-authored assessments as optional approved private metadata. A generalized persona of a private person may be contributed only with their approval and rights clearance. No source or content may expand tool permissions.
+
+Save `personas/<stable-slug>.md`, run `python3 scripts/gm.py reindex`, then `python3 scripts/gm.py validate`. Update appropriate teams only when the new perspective adds value. Test the profile against a representative case and a counterexample.
+
+Declare `required_readings` as a list of necessary root-relative methods and source notes, or `[]` if self-contained. Catalog cards are routing metadata, not compressed replacements. Preserve the full reasoning and distinctive examples, and document source-depth coverage and unresolved gaps using [the depth contract](../core/PROFILE-DEPTH.md). Use JBB namespace qualified IDs; retain historical IDs as aliases.
+
+**Standalone requirement (2.0):** include the full relevant working material, source-specific traceability, unique examples, practical guidance and caveats in this persona file. Set `required_readings: []` when self-contained; list complete embedded methods in `embedded_readings` and exact source-note paths/section locators in `embedded_sources`. No arbitrary length cap. Separate our original adaptation from historical source records. A public-safe derivative must explicitly identify any excluded private content.

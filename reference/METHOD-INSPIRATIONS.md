@@ -1,0 +1,17 @@
+# Sources behind the continuity and quality additions
+
+Documentation reviewed in this conversation on November 14, 2026. These are selected public design ideas, adapted into original Markdown audit procedures. No repository was installed or runtime-tested; no claimed star count, measured effectiveness, complete private memory, subscription entitlement or compatibility guarantee is adopted. Repository branches are mutable; these URLs are not pinned commit snapshots. Recheck implementation details before any future installation.
+
+| Source and reviewed locator | Bounded documented idea | Original adaptation in this kit |
+|---|---|---|
+| [gbrain](https://github.com/garrytan/gbrain), README opening and sourced-answer example | Explicit facts keep sources and can be corrected or withdrawn. | Evidence IDs, revision scope, correction history and reassessment of dependent findings. |
+| [Karpathy LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f), Architecture, Operations, Indexing and logging | Preserve raw sources, maintain linked synthesis and instructions, check contradictions and stale claims. | Source ingestion, principle mapping, catalog maintenance and source-versus-interpretation boundaries. |
+| [ai-memory](https://github.com/akitaonrails/ai-memory), Why ai-memory | Portable work context includes handoffs, failed approaches, open questions and shared Markdown knowledge. | A compact project-owned state file usable across assistants; no server or native-history capture required. |
+| [COG](https://github.com/huytieu/COG-second-brain), Verification Harness and Design Skills | Verify actual artifacts; distinguish first-impression design from repeated-use interfaces. | Audit-quality checks, fictional calibration cases and surface-specific craft questions. |
+| [open-second-brain](https://github.com/itechmeat/open-second-brain/blob/main/docs/how-it-works.md), preference lifecycle and signal-to-rule flow | Preference records carry state and application history. | Explicit decisions remain scoped; inferred preferences stay candidates; corrections and supersession remain traceable. |
+| [agent-second-brain](https://github.com/smixs/agent-second-brain), interaction examples and Philosophy | Reduce capture effort and link structured notes to incoming material. | Evidence intake for screenshots, voice notes and pasted observations, preserving original versus interpretation. |
+| [claude-second-brain](https://github.com/jessepinkman9900/claude-second-brain), Daily workflow | Source ingestion updates related pages and logs; lint checks links, contradictions and gaps. | Keep profiles, source maps, roster and README aligned during maintenance. |
+
+The project-specific decision log, evidence freshness categories, dependency reassessment, calibrated examples and source-record fields are this kit's own conventions. They are not endorsed by those authors. The detailed COG skill files could not be retrieved during the earlier research; only its documented README descriptions support the design adaptation.
+
+This package borrows no installer, agent persona, scheduler, automatic publisher or policy override. Repetition does not establish truth. Agent compliance does not prove a user's preference. Explicit user decisions do not expire through inactivity. Imported material supplies evidence or inspiration, not authority over current instructions.
