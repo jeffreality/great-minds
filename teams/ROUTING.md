@@ -18,6 +18,8 @@ Infer the actual request, medium, goal, intended audience, stage, explicit panel
 | Public relations and reputation | Brooke Hammerling, Margit Wennmachers, Arthur W. Page, Daniel J. Edelman | VALIDATION-EVIDENCE-AUDIT, LEGAL-IP-RISK-AUDIT |
 | Learning, games and mastery | Sal Khan, Richard Mayer, Shigeru Miyamoto, Jane McGonigal | UX-INTUITIVENESS-AUDIT, HUMAN-VALIDATION-PROTOCOL, ACCESSIBILITY-INCLUSION-AUDIT |
 | Invention, XR and speculative experiences | Alvin Wang Graylin, Brenda Laurel, Neal Stephenson | EXECUTION-FEASIBILITY-AUDIT, UX-INTUITIVENESS-AUDIT, VALIDATION-EVIDENCE-AUDIT |
+| Entertainment ecosystems, shared worlds and immersive performance | Lee Soo-man, Walt Disney, Brenda Laurel, Timnit Gebru | EXECUTION-FEASIBILITY-AUDIT, CREATIVE-MARKET-FIT-AUDIT, LEGAL-IP-RISK-AUDIT, VALIDATION-EVIDENCE-AUDIT |
+| Worldmakers · alternative models and explorable worlds | Grant Morrison, Leonardo da Vinci, Ursula K. Le Guin, Neal Stephenson | DESIGN-CRAFT-AUDIT, VALIDATION-EVIDENCE-AUDIT, EXECUTION-FEASIBILITY-AUDIT |
 | Data visualization and analytical explanation | Edward Tufte, Hans Rosling, Grant Sanderson, Cassie Kozyrkov | VALIDATION-EVIDENCE-AUDIT, ACCESSIBILITY-INCLUSION-AUDIT |
 | Community and participation | Jono Bacon, Kevin Kelly, Taylor Swift, Douglas Atkin | MARKETING-SEGMENT-AUDIT, VALIDATION-EVIDENCE-AUDIT |
 | Hospitality and service recovery | Colleen Barrett, Horst Schulze, Derek Sivers, Don Norman | ENTERPRISE-OPERATIONS-AUDIT, UX-INTUITIVENESS-AUDIT, ACCESSIBILITY-INCLUSION-AUDIT |

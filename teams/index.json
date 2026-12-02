@@ -387,6 +387,82 @@
     "workflow": "workflows/PLAYBOOKS.md#product-invention-and-innovation"
   },
   {
+    "id": "entertainment-ecosystems",
+    "purpose": "Culture Technology, cross-media entertainment and sustainable audience co-creation",
+    "keywords": [
+      "culture technology",
+      "문화기술",
+      "creative ecosystem",
+      "entertainment production",
+      "cross-media entertainment",
+      "immersive performance",
+      "idol production",
+      "K-pop",
+      "세계관",
+      "4D Gaussian Splatting",
+      "Play2Create",
+      "fan co-creation"
+    ],
+    "personas": [
+      "lee-soo-man",
+      "walt-disney",
+      "brenda-laurel",
+      "timnit-gebru"
+    ],
+    "methods": [
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md",
+      "audits/CREATIVE-MARKET-FIT-AUDIT.md",
+      "audits/LEGAL-IP-RISK-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/ADOPT-BEFORE-BUILD.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#creative-writing-and-storytelling",
+    "skills": [
+      "ecosystem",
+      "world-building",
+      "spatial-storytelling",
+      "participation-pathways"
+    ]
+  },
+  {
+    "id": "worldmakers",
+    "purpose": "Alternative models for speculative interactions and worlds people can explore",
+    "keywords": [
+      "worldmakers",
+      "conceptual inversion",
+      "conceptual modeling",
+      "reframe the rules",
+      "speculative worldbuilding",
+      "alternative conceptual model",
+      "world logic",
+      "explorable metaphor"
+    ],
+    "personas": [
+      "grant-morrison",
+      "leonardo-da-vinci",
+      "ursula-k-le-guin",
+      "neal-stephenson"
+    ],
+    "methods": [
+      "audits/DESIGN-CRAFT-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/PROTECT-AND-EXTEND.md",
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#worldmakers",
+    "skills": [
+      "conceptual-modeling",
+      "world-building",
+      "systems-thinking"
+    ]
+  },
+  {
     "id": "data",
     "purpose": "Data visualization and analytical explanation",
     "keywords": [

@@ -38,6 +38,10 @@ Bring workload bounds, ownership, existing options and the cost of reversal. Wit
 
 Bring a scene, intended emotional turn and audience. With Andrew Stanton and Ursula K. Le Guin, identify what the reader currently believes, locate the choice that changes it, then try a revision that removes one explanation. Deliver both passages and the cost of each choice. Ask readers where their interpretation changed. Preserve ambiguity that serves the piece. [Creative critique](../RUN-CREATIVE-CRITIQUE.md)
 
+## Worldmakers
+
+Bring one familiar interaction or story event, the rule it appears to follow, and a consequence the current framing leaves invisible. Morrison supplies an alternative conceptual model and a reveal. Leonardo draws or stages the mechanism. Le Guin asks whose work or choice the imagined world overlooks. Stephenson follows the rules to their plausible system consequences. Deliver a first encounter, one invariant under both explanations, a counterexample, and a way to test an untrained case. Preserve the familiar path wherever it already serves the task. Use Entertainment Ecosystems for launch and participation across media, and Worldmakers when the central decision is what rules or categories an audience can discover. [Morrison’s competing-model method](../personas/grant-morrison.md#gmo-m03--build-and-test-a-competing-model)
+
 ## Game design and playful experiences
 
 Bring a playable loop, its feedback and intended player discovery. With Shigeru Miyamoto and Jim Henson, isolate the player's action, vary one reaction, then replay with feedback removed. Deliver a playable comparison or beat sheet. Observe whether players recognize agency and choose to repeat. Avoid adding rewards to a loop already satisfying on its own. [Purposeful delight](../techniques/PURPOSEFUL-DELIGHT.md)

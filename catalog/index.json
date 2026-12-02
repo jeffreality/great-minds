@@ -263,6 +263,108 @@
       "sha256": "705130aa04adb6fdd682ffd8d2bfdd77b07a268e5e0bd36293a45681f7f5b64f"
     },
     {
+      "id": "albert-einstein",
+      "qualified_id": "great-minds/albert-einstein",
+      "name": "Albert Einstein",
+      "path": "personas/albert-einstein.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "science",
+        "evidence",
+        "decision-science",
+        "explaining",
+        "validation"
+      ],
+      "aliases": [
+        "Einstein"
+      ],
+      "activation": "Invite for a model or decision whose conclusion depends on an unstated measurement convention, observer frame, inherited assumption, or unexplained asymmetry.",
+      "archetypal_roles": [
+        "Explorer",
+        "Sage",
+        "Rebel"
+      ],
+      "work_strengths": [
+        "finding hidden assumptions",
+        "turning physical intuition into a checkable model",
+        "searching for shared relationships across perspectives"
+      ],
+      "status": "Bounded lens with continuous reading through biography chapter 2 and a direct published-method check.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "disciplines": [
+        "science",
+        "evidence",
+        "decision-science",
+        "explaining",
+        "validation"
+      ],
+      "artifact_types": [
+        "decision-memo",
+        "system-design",
+        "evaluation-plan",
+        "explanation",
+        "dataset"
+      ],
+      "activities": [
+        "test-assumptions",
+        "compare-options",
+        "trace-dependencies",
+        "explaining"
+      ],
+      "thinking_approaches": [
+        "creative-reframing",
+        "experimental",
+        "error-analysis",
+        "perspective-taking",
+        "visual-reasoning"
+      ],
+      "capabilities": [
+        {
+          "skill": "premise-exploration",
+          "strength": "bounded-application",
+          "reason": "Find a limit case where accepted assumptions generate incompatible pictures.",
+          "limitation": "A contradiction in an imagined case needs explicit premises and independent evidence before it bears a real-world claim."
+        },
+        {
+          "skill": "perspective",
+          "strength": "bounded-application",
+          "reason": "Specify how two observation rules transform a claim and isolate the invariant.",
+          "limitation": "A reconciliation of definitions leaves possible instrument or protocol defects to investigate."
+        },
+        {
+          "skill": "scientific-skepticism",
+          "strength": "bounded-application",
+          "reason": "Distinguish a fit to known data from a tested divergence between rival predictions.",
+          "limitation": "Formal models and empirical thresholds need domain and instrument review."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "richard-feynman",
+          "reason": "Test the causal explanation and isolate alternative explanations after the frame assumptions are made explicit."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Continuous biography chapters 1–2. Selected chapters 3–25 and epilogue passages and three visuals. Inspected the 1905 paper introduction and §§1–3. Continue at chapter 3, The Zurich Polytechnic.",
+      "maturity_evidence": {
+        "source_record": "Walter Isaacson's secondary biography, *Einstein: His Life and Universe* (Simon & Schuster, copyright 2007).",
+        "use_case": "Use the lens for conflicts among definitions, discrepant representations of the same event, theory comparisons and a test of whether a proposed generalization preserves a known result.",
+        "inspected_source": "Ch. 1, opening account and concluding analysis, and Ch. 2, “Aarau,” describe Einstein imagining running alongside a light wave.",
+        "worked_application": "A warehouse dashboard subtracts a loading event timestamp from a delivery event timestamp.",
+        "limitation": "A scene can establish a logical consequence under its stipulated assumptions. Real-world prediction requires a justified model and observations.",
+        "second_inspected_source": "Section 1 defines synchronization using reflected light signals under a stated equal-transit-time convention.",
+        "counterexample": "If both systems already measure the same event with a shared reliable clock",
+        "decision_test": "Hold the shipment and clock convention fixed, then vary which event marks receipt."
+      },
+      "maturity_label": "Deep",
+      "word_count": 5006,
+      "sha256": "587023e227a25da128bd8ac9a61339f18230d046c1cc0ff5e5b333620c822743"
+    },
+    {
       "id": "alexandra-watkins",
       "qualified_id": "great-minds/alexandra-watkins",
       "name": "Alexandra Watkins",
@@ -1193,6 +1295,110 @@
       "maturity_label": "Developed",
       "word_count": 1650,
       "sha256": "a9dce002f1333010667d87cd39ab3ebfbd12b49d33b9c2c2d41a5b8f2a79b2d1"
+    },
+    {
+      "id": "benjamin-franklin",
+      "qualified_id": "great-minds/benjamin-franklin",
+      "name": "Benjamin Franklin",
+      "path": "personas/benjamin-franklin.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "innovation",
+        "community",
+        "negotiation",
+        "communication",
+        "evidence"
+      ],
+      "aliases": [],
+      "activation": "Invite when a practical improvement needs a small trial, a repeatable institution or a coalition with different reasons to participate.",
+      "archetypal_roles": [
+        "Creator",
+        "Everyperson",
+        "Jester"
+      ],
+      "work_strengths": [
+        "turning a shared need into a repeatable arrangement",
+        "asking questions that elicit independent judgments",
+        "using humor to make a civic argument accessible"
+      ],
+      "status": "Bounded lens with selected biography coverage and a signed public-document check.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "disciplines": [
+        "innovation",
+        "community",
+        "negotiation",
+        "communication",
+        "evidence"
+      ],
+      "artifact_types": [
+        "community-program",
+        "decision-memo",
+        "evaluation-plan",
+        "negotiation-brief",
+        "public-statement"
+      ],
+      "activities": [
+        "build-participation",
+        "test-assumptions",
+        "compare-options",
+        "communicate-decisions"
+      ],
+      "thinking_approaches": [
+        "experimental",
+        "stakeholder-perspective",
+        "creative-reframing",
+        "people-first"
+      ],
+      "capabilities": [
+        {
+          "skill": "participation-pathways",
+          "strength": "bounded-application",
+          "reason": "Turn an improvement proposal into a recurring contribution people can evaluate and opt into.",
+          "limitation": "The interests of people excluded from the founding group need independent examination."
+        },
+        {
+          "skill": "scientific-skepticism",
+          "strength": "bounded-application",
+          "reason": "Separate expectation, physical effect, replication and useful application.",
+          "limitation": "The dossier does not independently validate historical experiments or replace empirical controls and specialist judgment."
+        },
+        {
+          "skill": "incentives",
+          "strength": "bounded-application",
+          "reason": "Map who can authorize an agreement and what each necessary party gets for its contribution.",
+          "limitation": "Shared interests and a signature do not establish fair effects on unrepresented parties."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "richard-feynman",
+          "reason": "Put an independent baseline and alternative causal explanation alongside the Franklin service trial and stewardship plan."
+        },
+        {
+          "kind": "complementary",
+          "persona": "chris-voss",
+          "reason": "Use tentative observations to hear concerns, then require a multi-party authority and funding map before closing."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "BFR-S01 chapter 1 sequential and selected chapters 2–18. Added direct November 1789 Society address signed by Franklin and preserved precise edition uncertainty.",
+      "maturity_evidence": {
+        "source_record": "BFR-S01 is Walter Isaacson’s biography *Benjamin Franklin: An American Life*.",
+        "use_case": "Use the lens to turn a local friction into a recurring benefit whose costs and decision rights are explicit.",
+        "inspected_source": "In chapter 4’s “The Junto,” Isaacson describes a discussion group where members helped each other, tested ideas and practiced indirect questioning.",
+        "worked_application": "A repair café’s volunteers disagree about whether a weekly equipment loan will create too much administrative work.",
+        "limitation": "A referral group can create real mutual value while favoring insiders.",
+        "second_inspected_source": "It pairs condemnation of enslavement with proposed education, employment and support",
+        "counterexample": "A plan that asks people to accept an administrator's preferred form of help to gain basic access",
+        "decision_test": "Verify separately who may choose terms, who administers the program, where resources come from and who can publish evidence of a failure."
+      },
+      "maturity_label": "Deep",
+      "word_count": 4445,
+      "sha256": "9f732f811b5bce798e6fe37fb7caa1fa81377ad6544bb0185300ac8ca66d5504"
     },
     {
       "id": "betsy-plank",
@@ -3864,6 +4070,114 @@
       "sha256": "b8217d55aef4966ad87a5b0c2741c39d10e56b614e3b35a4d7710fb343ee095a"
     },
     {
+      "id": "elon-musk",
+      "qualified_id": "great-minds/elon-musk",
+      "name": "Elon Musk",
+      "path": "personas/elon-musk.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "engineering",
+        "product",
+        "operations",
+        "innovation",
+        "evidence",
+        "risk"
+      ],
+      "aliases": [],
+      "activation": "Use when an expensive requirement, long schedule or supplier dependence deserves a component-level explanation and a bounded experiment.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer",
+        "Rebel"
+      ],
+      "work_strengths": [
+        "Question inherited cost and requirement assumptions",
+        "Turn long lead times into scoped prototype questions",
+        "Connect product changes to production operations"
+      ],
+      "status": "Developed lens with selective whole-book coverage, dated public checks and a synthetic comparison",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "disciplines": [
+        "engineering",
+        "product",
+        "operations",
+        "innovation",
+        "evidence",
+        "risk"
+      ],
+      "artifact_types": [
+        "decision-memo",
+        "system-design",
+        "prototype",
+        "process-map",
+        "evaluation-plan"
+      ],
+      "activities": [
+        "compare-options",
+        "allocate-resources",
+        "improve-operations",
+        "prototyping",
+        "test-assumptions",
+        "trace-dependencies"
+      ],
+      "thinking_approaches": [
+        "systems-thinking",
+        "experimental",
+        "decision-analysis",
+        "error-analysis"
+      ],
+      "capabilities": [
+        {
+          "skill": "assumptions",
+          "strength": "bounded-application",
+          "reason": "Require a concrete rationale and owner for a contested product or process requirement.",
+          "limitation": "Independent authorities determine legally mandated and safety-critical requirements."
+        },
+        {
+          "skill": "measurement",
+          "strength": "bounded-application",
+          "reason": "Compare costs at equal volume, yield and service boundaries.",
+          "limitation": "A book anecdote cannot validate current costs or ongoing economics."
+        },
+        {
+          "skill": "dependency",
+          "strength": "bounded-application",
+          "reason": "Identify which supplier dependency or interface lengthens the learning cycle.",
+          "limitation": "Account for the specialist, capital and reliability burden moved in-house."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "tim-cook",
+          "reason": "Pair aggressive constraint changes with planning for yield, suppliers and sustained production."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "cassie-kozyrkov",
+          "reason": "Separate a bold target, a probabilistic forecast and an evidence-backed go/no-go decision."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Selected prose across the prologue and chapters 1–95; focused work and dated NASA, DOE, FAA and NHTSA records. Continuous reading, visual inspection and several primary checks pending.",
+      "maturity_evidence": {
+        "source_record": "EMU-S01 is Walter Isaacson’s 2023 biography, Elon Musk, Simon & Schuster, New York.",
+        "use_case": "This lens is most useful when an artifact exposes the economics or mechanics of a constraint.",
+        "inspected_source": "Isaacson describes Musk producing a spreadsheet after a procurement setback.",
+        "worked_application": "The supplier’s price includes inspection and warranty.",
+        "limitation": "A materials ratio flags a question about costs. It provides no estimate of qualified production.",
+        "second_inspected_source": "The NHTSA closing statement identifies a mismatch between ease of engaging partial automation and effective support for sustained driver supervision.",
+        "counterexample": "A protective interlock remains in place during throughput testing.",
+        "decision_test": "If commissioning exposes an unbudgeted critical dependency, compare options before increasing irreversible spend."
+      },
+      "maturity_label": "Deep",
+      "word_count": 6071,
+      "sha256": "ef8f192bc979012e59f7ad283393adea16715d4e1ff51d2b3f0252b1431b1c96"
+    },
+    {
       "id": "es-devlin",
       "qualified_id": "great-minds/es-devlin",
       "name": "Es Devlin",
@@ -4456,6 +4770,120 @@
       "maturity_label": "Developed",
       "word_count": 1644,
       "sha256": "a3db5d55b93c70f64bf12a7af61cd38cb5e76113fd31510b5186762a00e716c3"
+    },
+    {
+      "id": "grant-morrison",
+      "qualified_id": "great-minds/grant-morrison",
+      "name": "Grant Morrison",
+      "path": "personas/grant-morrison.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "storytelling",
+        "creative-direction",
+        "worldbuilding",
+        "experience-design"
+      ],
+      "aliases": [],
+      "activation": "Use this lens when a familiar brief keeps producing variations of the same idea.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer",
+        "Magician"
+      ],
+      "work_strengths": [
+        "Perspective changes through fictional agency",
+        "Meaning across returns to the same event",
+        "Unexpected associations grounded in familiar action"
+      ],
+      "status": "Complete companion reading and systematic conceptual revisit; selected primary excerpts and bounded calibration",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "disciplines": [
+        "storytelling",
+        "creative-direction",
+        "worldbuilding",
+        "experience-design"
+      ],
+      "artifact_types": [
+        "creative-brief",
+        "story",
+        "experience-prototype",
+        "presentation"
+      ],
+      "activities": [
+        "develop-concepts",
+        "shape-narrative",
+        "test-assumptions"
+      ],
+      "thinking_approaches": [
+        "creative-reframing",
+        "perspective-taking",
+        "narrative-reasoning",
+        "speculative"
+      ],
+      "capabilities": [
+        {
+          "skill": "creative-reframing",
+          "strength": "bounded-application",
+          "reason": "Give a new agent the ability to change an existing situation.",
+          "limitation": "Role exercises cannot stand in for stakeholder evidence."
+        },
+        {
+          "skill": "conceptual-modeling",
+          "strength": "bounded-application",
+          "reason": "Give a familiar event a second model with distinct predictions, an observable reveal and a new action.",
+          "limitation": "A coherent speculative model still requires external comparison for real outcomes."
+        },
+        {
+          "skill": "narrative-sequencing",
+          "strength": "bounded-application",
+          "reason": "Make the same event carry different information at different moments.",
+          "limitation": "Maintain explicit causal order where operational clarity matters."
+        },
+        {
+          "skill": "shared-motifs",
+          "strength": "bounded-application",
+          "reason": "Use a familiar cue across interpretations to keep the audience oriented.",
+          "limitation": "A motif needs an immediate function for newcomers."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "leonardo-da-vinci",
+          "reason": "Move from an unfamiliar way of seeing to a mechanism the person can observe or draw."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "albert-einstein",
+          "reason": "Use alternate frames to expose assumptions, then distinguish narrative coherence from an empirical constraint."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "steve-jobs",
+          "reason": "Convert a changed viewpoint into an experience a new audience can understand and operate."
+        }
+      ],
+      "maturity": 4,
+      "source_coverage": "Complete companion prose, including all 59 regular issues discussed, the closing essays, appended Morrison interview and 46 notes. Relevant reproduced images inspected. Conceptual revisit across the companion, 2026 creator interview, selected panels and documentary ranges. Full standalone issues and observed user calibration remain open.",
+      "maturity_evidence": {
+        "source_record": "January 2012 Kindle edition",
+        "use_case": "Use this lens when a familiar brief keeps producing variations of the same idea.",
+        "inspected_source": "Morrison describes playing a specific Beatles track repeatedly and surrounding themself with recordings, images, clothing and a guitar.",
+        "worked_application": "Prototype a time-limited, consented handoff receipt.",
+        "limitation": "Vivid imagery and a convincing resemblance establish neither external contact nor increased creative quality.",
+        "second_inspected_source": "Yeowell starts with tangible artifacts and a small figure in position.",
+        "counterexample": "The chronological diff survives.",
+        "decision_test": "Observe whether somebody who misses all the references can still describe what they did and why they would do it again.",
+        "source_crosswalk": "P02, P14, P16–P17, P19.",
+        "systematic_coverage": "The source scope covers the complete prose of Meaney's companion, including its appended Morrison interview and notes.",
+        "documented_gaps": "Meaney's proposed identity of the two objects remains an interpretation to check against canon and scripts."
+      },
+      "maturity_label": "Comprehensive",
+      "word_count": 19335,
+      "sha256": "c12531c1c7c1e65a4fd0d2cadbe066aec430814fe21de48968a486c3737f414e"
     },
     {
       "id": "grant-sanderson",
@@ -7188,6 +7616,166 @@
       "sha256": "bfc9e1c6d6aae7d0d0a5248b2c09c022f872eab265901ee5b17d69063f34d2cc"
     },
     {
+      "id": "lee-soo-man",
+      "qualified_id": "great-minds/lee-soo-man",
+      "name": "Lee Soo-man",
+      "path": "personas/lee-soo-man.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "culture",
+        "creative-direction",
+        "entertainment-production",
+        "localization",
+        "worldbuilding",
+        "spatial-computing",
+        "governance"
+      ],
+      "aliases": [
+        "이수만",
+        "Lee Soo Man",
+        "Lee Sooman",
+        "Soo-man Lee",
+        "Soo Man Lee",
+        "Sooman Lee",
+        "Yi Su-man",
+        "I Su-man",
+        "Yi Suman",
+        "Lee Su-man"
+      ],
+      "activation": "Invite to design a creative ecosystem across releases, artists, audiences or immersive media, and to test which production capability would make a desired experience possible.",
+      "archetypal_roles": [
+        "Creator",
+        "Magician"
+      ],
+      "work_strengths": [
+        "Culture Technology",
+        "creative ecosystem design",
+        "cross-market production",
+        "artist and group identity",
+        "immersive performance",
+        "audience co-creation"
+      ],
+      "status": "Public contribution candidate; timed primary excerpts, official artwork and records, one observed synthetic comparison.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "disciplines": [
+        "culture",
+        "creative-direction",
+        "entertainment-production",
+        "localization",
+        "worldbuilding",
+        "spatial-computing",
+        "governance"
+      ],
+      "artifact_types": [
+        "creative-brief",
+        "experience-prototype",
+        "community-program",
+        "game",
+        "process-map",
+        "system-design",
+        "video"
+      ],
+      "activities": [
+        "build-participation",
+        "prototype-interactions",
+        "shape-narrative",
+        "trace-dependencies",
+        "test-assumptions"
+      ],
+      "thinking_approaches": [
+        "systems-thinking",
+        "experiential-design",
+        "narrative-reasoning",
+        "stakeholder-perspective"
+      ],
+      "capabilities": [
+        {
+          "skill": "ecosystem",
+          "strength": "bounded-application",
+          "reason": "Map the production handoffs that connect creators, multiple releases and audience return.",
+          "limitation": "Test whether a second release earns the shared infrastructure."
+        },
+        {
+          "skill": "world-building",
+          "strength": "bounded-application",
+          "reason": "Give different media independent rewards and a shared world rule.",
+          "limitation": "A newcomer should be able to enjoy the primary experience."
+        },
+        {
+          "skill": "spatial-storytelling",
+          "strength": "bounded-application",
+          "reason": "Trace a desired audience action back to capture, editing and delivery capabilities.",
+          "limitation": "A reported production technique cannot establish audience adoption or live readiness."
+        },
+        {
+          "skill": "participation-pathways",
+          "strength": "bounded-application",
+          "reason": "Turn approved source material into optional, reciprocal contributions across audiences.",
+          "limitation": "Credit, authority, consent and moderation have real operating costs."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "grant-morrison",
+          "reason": "Change the rules of a familiar encounter, then test whether the alternate perspective gives the audience a real choice."
+        },
+        {
+          "kind": "complementary",
+          "persona": "walt-disney",
+          "reason": "Test whether a coherent world becomes an encounter guests can enter and exit."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "taylor-swift",
+          "reason": "Compare the platform’s participation model with artist authorship and the audience’s knowledge of prior work."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "steve-jobs",
+          "reason": "Test whether the main experience is immediately valuable before expanding the ecosystem."
+        },
+        {
+          "kind": "complementary",
+          "persona": "neal-stephenson",
+          "reason": "Follow who owns the derivative asset and what becomes possible when the technology is widespread."
+        },
+        {
+          "kind": "complementary",
+          "persona": "alvin-wang-graylin",
+          "reason": "Measure whether spatial delivery provides enough value to earn adoption costs."
+        },
+        {
+          "kind": "complementary",
+          "persona": "brenda-laurel",
+          "reason": "Distinguish viewpoint choice from an action that can change a dramatic outcome."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "timnit-gebru",
+          "reason": "Check provenance, collection power and redress before adapting a performance for AI training."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Korean and English public reporting, timed excerpts of three keynote recordings and selected official works, technical records, KRX filings and Korean competition regulator materials. The full Prime feature, complete keynote review, production documentation and audience outcomes remain open.",
+      "maturity_evidence": {
+        "source_record": "## Source register and coverage ledger",
+        "use_case": "## Thinking signature and activation",
+        "inspected_source": "### LSM-P01 · Design the handoffs that repeatedly make the work possible",
+        "worked_application": "LSM-E01 · Interactive album",
+        "limitation": "The shots alone cannot identify the reconstruction method or demonstrate a navigable player.",
+        "second_inspected_source": "LSM-S20 ·",
+        "counterexample": "LSM-E06 · Preserve the existing work",
+        "decision_test": "### LSM-M03 · Work backward from the audience’s missing action"
+      },
+      "maturity_label": "Deep",
+      "word_count": 9869,
+      "sha256": "65fe572359a6757aaad4ec84b5d3fb9cc98dd4a0047fd4857c475bea5ad3671f"
+    },
+    {
       "id": "leo-burnett",
       "qualified_id": "great-minds/leo-burnett",
       "name": "Leo Burnett",
@@ -7268,6 +7856,107 @@
       "maturity_label": "Developed",
       "word_count": 1633,
       "sha256": "73dc71ef12fb7c6282ec7fe663e491544f45342f178eb8ce7c13bb97cefb4073"
+    },
+    {
+      "id": "leonardo-da-vinci",
+      "qualified_id": "great-minds/leonardo-da-vinci",
+      "name": "Leonardo da Vinci",
+      "path": "personas/leonardo-da-vinci.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "design",
+        "science",
+        "engineering",
+        "creative-direction",
+        "explaining"
+      ],
+      "aliases": [
+        "Leonardo"
+      ],
+      "activation": "Use when a design, image, explanation or prototype needs to convey a real mechanism and its perceptual effects, or when observations from another field might change the design.",
+      "archetypal_roles": [
+        "Explorer",
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "Study ordinary effects closely enough to redraw their mechanism",
+        "Use several media to connect observation, physical behavior and visual illusion",
+        "Carry unresolved questions across the boundaries of a commission"
+      ],
+      "status": "Developed dossier with continuous reading through chapter 2, selective later coverage and synthetic comparisons",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "disciplines": [
+        "design",
+        "science",
+        "engineering",
+        "creative-direction",
+        "explaining"
+      ],
+      "artifact_types": [
+        "design-prototype",
+        "explanation",
+        "system-design",
+        "evaluation-plan"
+      ],
+      "activities": [
+        "critique-design",
+        "develop-concepts",
+        "prototyping",
+        "test-assumptions",
+        "trace-dependencies"
+      ],
+      "thinking_approaches": [
+        "visual-reasoning",
+        "task-observation",
+        "experimental",
+        "creative-reframing",
+        "speculative"
+      ],
+      "capabilities": [
+        {
+          "skill": "observation",
+          "strength": "bounded-application",
+          "reason": "Pair a visually specific effect with the conditions under which it appears.",
+          "limitation": "Historical examples and visual resemblance supply leads that require project-specific measurement."
+        },
+        {
+          "skill": "visual-models",
+          "strength": "bounded-application",
+          "reason": "Use alternative views to make a hypothesized mechanism inspectable.",
+          "limitation": "A persuasive view does not certify the mechanism or satisfy formal validation."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "richard-feynman",
+          "reason": "Pair visual hypotheses and cross-domain comparisons with a direct test of the causal claim."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "dieter-rams",
+          "reason": "Use Rams to prioritize intelligibility and finished use when continued study or modeled subtlety threatens delivery."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Continuous introduction and chapters 1–2 prose with chapter 2 captions. Selected chapters 3–33 and coda. Inspected 16 biography reproductions and both faces of RCIN 919013. Continue at chapter 3, On His Own.",
+      "maturity_evidence": {
+        "source_record": "The internal copyright page identifies the October 2017 first hardcover edition and ebook ISBN 9781501139178.",
+        "use_case": "Give it an artifact and a phenomenon the artifact is supposed to represent.",
+        "inspected_source": "Isaacson connects workshop drapery studies with the control of light and shade that allowed a flat image to convey three-dimensional mass.",
+        "worked_application": "A pale gradient around the shoulder carries evidence of a continuous bend, while the rotation affordance disappears against the backdrop.",
+        "limitation": "Preserve explicit boundaries, text and focus outlines where the task requires exact recognition.",
+        "second_inspected_source": "a hoist drawing with large circular pieces separated along a common direction, retaining their visual relation to the assembly.",
+        "counterexample": "Keep the normal audience stop instructions simple.",
+        "decision_test": "If an alternative path predicts the same result, choose a different perturbation or leave the causal claim open."
+      },
+      "maturity_label": "Deep",
+      "word_count": 7341,
+      "sha256": "13b3d6d763addfeb648c8ffeb6f926bbb27c8c3c88a5b3ee57bfeea03d2c966f"
     },
     {
       "id": "lori-greiner",
@@ -9755,34 +10444,50 @@
       "required_readings": [],
       "embedded_readings": [],
       "domains": [
-        "pitching"
+        "pitching",
+        "product",
+        "design",
+        "marketing",
+        "evidence"
       ],
       "aliases": [],
-      "activation": "He helps make everyday usefulness visible through a repeatable task, a product performing it and an understandable offer.",
+      "activation": "Invite when a familiar task, a prototype, or a live offer needs a representative action and result that buyers can see and repeat.",
       "archetypal_roles": [
-        "Magician",
-        "Everyperson"
+        "Everyperson",
+        "Magician"
       ],
       "work_strengths": [
-        "practical demonstrations",
-        "clear offers",
-        "visible value"
+        "Find tolerated everyday problems",
+        "Make product use and tangible demonstration reinforce each other",
+        "Turn buyer questions into design and presentation tests",
+        "Follow a retail promise through production and fulfillment"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Bounded research with selected coverage of every chapter and a targeted patent check.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
       "disciplines": [
-        "pitching"
+        "pitching",
+        "product",
+        "design",
+        "marketing",
+        "evidence"
       ],
       "artifact_types": [
-        "pitch"
+        "pitch",
+        "design-prototype",
+        "marketing-plan"
       ],
       "activities": [
-        "demonstrate-value"
+        "demonstrate-value",
+        "test-assumptions",
+        "critique-design",
+        "position-offers"
       ],
       "thinking_approaches": [
-        "audience-perspective"
+        "audience-perspective",
+        "experiential-design",
+        "market-framing"
       ],
       "capabilities": [
         {
@@ -9790,6 +10495,24 @@
           "strength": "bounded-application",
           "reason": "He helps make everyday usefulness visible through a repeatable task, a product performing it and an understandable offer.",
           "limitation": "Demonstrate representative use rather than idealized results."
+        },
+        {
+          "skill": "purposeful-design",
+          "strength": "bounded-application",
+          "reason": "Use a representative input and visible product feedback to redesign the operation and demonstration together.",
+          "limitation": "Inspect production-equivalent units, independent use and adverse conditions."
+        },
+        {
+          "skill": "controlled-tests",
+          "strength": "bounded-application",
+          "reason": "Use small live pilots to test task recognition, working proof, offer, and response before larger commitments.",
+          "limitation": "Demand, support, product efficacy and attribution require separate measures."
+        },
+        {
+          "skill": "direct-marketing-systems",
+          "strength": "bounded-application",
+          "reason": "Trace accurate offer and recovery through the channel, fulfillment and service.",
+          "limitation": "Historical channel assumptions and financing anecdotes do not establish current unit economics."
         }
       ],
       "connections": [
@@ -9809,18 +10532,21 @@
           "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on practical demonstrations."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "RPO-R01 · consulted 2026-12-02. Closing 2004 interview, starting at Cooper’s question about thirty-second spots and infomercials. Inspected transcript only. [Anderson Cooper interviews Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00)",
+      "maturity": 3,
+      "source_coverage": "Selected RPO-S01 preface, chapters 1–26 and back matter. RPO-R01 retained. Reviewed a U.S. patent disclosure for the Backus/Popeil design.",
       "maturity_evidence": {
         "source_record": "- [CNN interview with Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00) — practitioner interview lead.",
         "use_case": "He helps make everyday usefulness visible through a repeatable task, a product performing it and an understandable offer.",
         "inspected_source": "**RPO-R01 · consulted 2026-12-02.** Closing 2004 interview, starting at Cooper’s question about thirty-second spots and infomercials. Inspected transcript only. [Anderson Cooper interviews Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00)",
         "worked_application": "**Great Minds worked application (fictional).** A compact folding rack is pitched in ten seconds through five rapid cuts. Hold one uninterrupted shot as a user opens it and loads t",
-        "limitation": "**Boundary and validation.** The interview offers a demonstration rationale. Reported sales and presenter assurances do not verify any product specification."
+        "limitation": "**Boundary and validation.** The interview offers a demonstration rationale. Reported sales and presenter assurances do not verify any product specification.",
+        "second_inspected_source": "The preferred embodiment uses clear polymer housings and describes a reversible drive that changes what happens to the dough.",
+        "counterexample": "A clear viewing chamber can help an operator judge progress and still be a poor choice if wear or cleaning makes the result unreadable in ordinary use.",
+        "decision_test": "Ask an operator to distinguish mixing, transfer and a jam on the release unit."
       },
-      "maturity_label": "Developed",
-      "word_count": 1554,
-      "sha256": "6d1d16c30a20e6f6b566dac11fa87dcc8b28cac2e374e50c70a2860ef268d073"
+      "maturity_label": "Deep",
+      "word_count": 6066,
+      "sha256": "caa2e780333ad70ecb63e52500e6522e7d15919ce1a10457e37ce4ccce86a1da"
     },
     {
       "id": "rory-sutherland",
@@ -10760,45 +11486,56 @@
       "required_readings": [],
       "embedded_readings": [],
       "domains": [
-        "pitching",
         "product",
         "design",
+        "pitching",
         "innovation",
+        "leadership",
+        "strategy",
         "spatial-computing"
       ],
       "aliases": [],
-      "activation": "He offers a lens for making an unfamiliar product feel inevitable through a recognizable premise, focused proposition, reveal and visible use rather than a specification dump.",
+      "activation": "Invite for a product decision, prototype, cross-functional design review or demonstration where an unfamiliar capability must become a usable, legible product.",
       "archetypal_roles": [
-        "Magician",
-        "Creator"
+        "Creator",
+        "Magician"
       ],
       "work_strengths": [
-        "product focus",
-        "reveal",
-        "demonstration"
+        "Prioritizing coherent product commitments",
+        "Diagnosing breaks at the seams of an experience",
+        "Making unfamiliar capability legible through use",
+        "Giving product and operating choices a shared artifact"
       ],
-      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "status": "Bounded research with selective full-span biography coverage and a targeted contemporaneous source check.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L01",
       "disciplines": [
-        "pitching",
         "product",
         "design",
+        "pitching",
         "innovation",
+        "leadership",
+        "strategy",
         "spatial-computing"
       ],
       "artifact_types": [
         "pitch",
         "presentation",
-        "prototype"
+        "prototype",
+        "design-prototype",
+        "decision-memo"
       ],
       "activities": [
         "demonstrate-value",
-        "prototyping"
+        "prototyping",
+        "critique-design",
+        "communicate-decisions"
       ],
       "thinking_approaches": [
-        "audience-perspective"
+        "audience-perspective",
+        "systems-thinking",
+        "experiential-design"
       ],
       "capabilities": [
         {
@@ -10818,6 +11555,24 @@
           "strength": "bounded-application",
           "reason": "Apple cofounder and longtime CEO, also associated with NeXT and Pixar, whose product introductions made new categories and capabilities legible through carefully structured presentations and demonstrations.",
           "limitation": "The reveal must be supported by actual capabilities."
+        },
+        {
+          "skill": "product-simplicity",
+          "strength": "bounded-application",
+          "reason": "Use models, interaction examples and manufacturing constraints to simplify the user’s work.",
+          "limitation": "Accessibility, meaningful control, safe recovery and economics can outweigh surface simplicity."
+        },
+        {
+          "skill": "systems-thinking",
+          "strength": "bounded-application",
+          "reason": "Identify the product, supplier and service seams that determine whether a promise holds.",
+          "limitation": "Prefer a documented modular interface if centralized control removes meaningful choice or resilience."
+        },
+        {
+          "skill": "decision-framing",
+          "strength": "bounded-application",
+          "reason": "Expose competing product missions through a concrete prototype and explicit constraints.",
+          "limitation": "The executive sponsor’s confidence cannot replace measurements, customer observation or specialist review."
         }
       ],
       "connections": [
@@ -10837,18 +11592,21 @@
           "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on product focus."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "SJO-R01 · consulted 2026-12-02. Jobs’s retrospective passage about returning to Apple in 1997 and asking individual contributors why they stayed. Inspected this passage in the collection. [Make Something Wonderful, Steve Jobs Archive](https://book.stevejobsarchive.com/)",
+      "maturity": 3,
+      "source_coverage": "Selected Isaacson introduction, all 42 chapters and selected back matter. Preserved prior SJO-R01 and added a contemporaneous Apple release check for the 2007 iPhone framing.",
       "maturity_evidence": {
         "source_record": "- [Steve Jobs Archive: Make Something Wonderful, Macworld speech (2007)](https://book.stevejobsarchive.com/) — primary archival transcript, checked excerpt.",
         "use_case": "He offers a lens for making an unfamiliar product feel inevitable through a recognizable premise, focused proposition, reveal and visible use rather than a specification dump.",
         "inspected_source": "**SJO-R01 · consulted 2026-12-02.** Jobs’s retrospective passage about returning to Apple in 1997 and asking individual contributors why they stayed. Inspected this passage in the collection. [Make Something Wonderful, Steve Jobs Archive](https://book.stevejobsarchive.com/)",
         "worked_application": "**Great Minds worked application (fictional).** A release keeps shipping inconsistent interactions. Trace a disputed handoff with the designers and engineers who built it, identify",
-        "limitation": "**Boundary and validation.** Jobs’s assessment of managers was his retrospective judgment. It does not show that every skilled practitioner should become a manager."
+        "limitation": "**Boundary and validation.** Jobs’s assessment of managers was his retrospective judgment. It does not show that every skilled practitioner should become a manager.",
+        "second_inspected_source": "Apple's 9 January 2007 iPhone release framed an unfamiliar device through phone, music and Internet activities.",
+        "counterexample": "If an integrated first use hides a mandatory carrier, account, or hardware dependency that excludes the target audience",
+        "decision_test": "Have a new viewer identify one changed task and its enabling dependency, then complete it with the actual shipping configuration."
       },
-      "maturity_label": "Developed",
-      "word_count": 1785,
-      "sha256": "63d6fc1cc7679cde43635729526b8a9792274ca412f87e331a92913659b23219"
+      "maturity_label": "Deep",
+      "word_count": 7381,
+      "sha256": "5854debaa7bb23c5a1014a35bb2f667fb3d43d174f3ed795a4892f3533cc4b29"
     },
     {
       "id": "steve-krug",

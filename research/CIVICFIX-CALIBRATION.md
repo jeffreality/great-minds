@@ -1,0 +1,36 @@
+# Calibration on the CivicFix repair clinic
+
+Run on 2026-12-03 with a synthetic brief. No clinic staff, visitors or live products were involved.
+
+## Shared task
+
+CivicFix is a planned public repair clinic in a library. Its kiosk already gives first-time visitors a large Start button, the next staffed session time and an account-free printed queue slip. A proposed replacement opens with an animated lamp repair and then asks for a personal profile. Volunteers redo intake when an item is unsafe, assigned to the wrong category or needs an unavailable tool. The visitor and volunteer see the same queue number, but only the volunteer knows the available skills. The next visitor can see the kiosk screen. The team has one week and one reversible prototype.
+
+Each response had up to 180 words to identify a strength to preserve, a specific change, why it addressed the brief, a stop condition and an observable test. The baseline ran without a dossier. The Morrison and Leonardo variants each ran in their own agent with their full dossier. One additional agent read both Jobs and Popeil and produced two separately framed responses. A fourth read Einstein, Franklin and Musk and produced three. All used the session's inherited model and the same visible brief and output cap. The dossiers naturally differ in length. Agents in the paired and grouped runs could carry insights across variants. The author of this report compared the actual outputs. The result is a bounded, unblinded editorial evaluation.
+
+## Observed responses
+
+| Response | Prototype or test actually proposed | What it added and where it converged |
+| --- | --- | --- |
+| Strong ordinary review | Preserve all three kiosk features. Run a volunteer-only paper card with safety, category, capacity, and assign/escalate/defer choices. Match four scripted cases and verify unaided slip pickup. | Strong baseline. It reaches the actual intervention, preserves access and protects item privacy. |
+| Morrison | Keep entry and print an explicit invitation to bring the item to the volunteer. Revisit the same queue number at the desk. Give the volunteer information and authority the visitor lacks, and the visitor the choice to return. | Makes the handoff from the kiosk's implied promise to the volunteer's decision explicit. This is a modest refinement of the same triage concept. It rejects a spectacle that would conceal the consequence. |
+| Leonardo | Link public and staff views through the number. Use the same inert item with one condition varied, tool availability. Observe whether the change in availability produces the right change in routing. | Isolates a mechanism. The baseline tests several cases in parallel. This response controls two of the cases against the same item. The proposed interface closely overlaps the Morrison and Jobs responses. |
+| Jobs | Carry the number into the decision the next actor owns. Specify a public reset and a concrete next step if the tool is absent. Observe slip through staff decision and ask what the visitor will do next. | Emphasizes coherence across the seam, and measures whether visitors can finish the user journey unaided. Useful, with substantial overlap with the baseline. |
+| Popeil | Trial a public session-capacity panel next to Start. A slip promises an assessment. Demonstrate an ordinary lamp's journey twice, including the unavailable tool, and count delivered assessments and rework alongside printed slips. | Changes the timing of the intervention and distinguishes demand from delivery. The panel needs reliable current information. If its displayed offer can become stale between checks, the private handoff is safer. |
+| Einstein | Use the same lamp and queue position in two shifts, one with the right tools and one without. Ask visitors what the slip guarantees before triage. | Exposes what the number identifies across both views and what changes with capacity. The test isolates an inference, with no need to change a functioning queue identifier. |
+| Franklin | Give the volunteer routine a named shift owner and backup. Log a missing resource for the next shift, measure maintenance time and observe backup ownership in use. | Makes the institution that sustains the card part of the prototype. A process that relies on one founder or a restrictive category entry would fail Franklin's proposed test. |
+| Musk | Remove provisional assignment in staged intake and let the first volunteer assign a destination once within explicit safety and capacity gates. Count correct dispositions per volunteer-hour and include the time the new check adds. | Changes a step and states a capacity-adjusted measure. The brief documents misassignment but leaves unclear where provisional assignment happens. Verify that it exists upstream before attempting to remove it. |
+
+## Evaluation
+
+All eight responses preserved the plain, account-free path. None had evidence that animation or personal profiling would fix the handoff. The baseline recovered the dominant redesign with no specialist reading. The strongest distinctions appeared in what was tested, what obligation each view made visible, and who would keep the service working. This test did not show that a persona was necessary for the main intervention.
+
+The outcomes distinguish bounded usefulness from proof. For CivicFix the decision stays modest. Preserve the entrance. Give a private field test to the staff handoff. Try Popeil's public capacity statement only if the service can keep it accurate without revealing visitor information. A separate test of Morrison's contribution should use an artifact where a changed vantage point alters a live choice and where the need to keep the original path is less apparent. Independent judges, replication across cases and live participant evidence remain open. Existing dossier maturity levels stay at their recorded evidence scope.
+
+## Observed synthetic comparison · The electric street
+
+A museum's 90-second electricity exhibit already lets visitors use a lever and explain why the street brightened. In the fictional archival record, one shopkeeper declined to connect for fear of a month-end surcharge while engineers sought higher connection rates. The test allowed one optional interaction with the existing lever. An ordinary review and a separate Morrison-packet run used the same brief and a 160-word cap.
+
+Both kept the first pass, gave visitors the shopkeeper's role on return, and restored the documented refusal after the visitor's choice. Morrison made only the shop window respond to the second lever throw while keeping the rest of the street lit. The same scene therefore made the aggregate success and individual risk legible together. It also explicitly marked the choice as a reenactment. The baseline was stronger on asking whether visitors could explain the engineers' objective. Both retained the expressed fear as testimony. There is no evidence yet about how live visitors would interpret the change.
+
+A comparative prototype would give the initial walkthrough to everyone, alternate the two optional treatments, and ask unaided what actually happened, why the shopkeeper chose as they did, and what the engineers wanted. Keep the optional variant only if it improves understanding of both perspectives while maintaining use and comprehension of the first pass.
