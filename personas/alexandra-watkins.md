@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["workflows/NAMING-PLAYBOOK.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["workflows/NAMING-PLAYBOOK.md"]
+disciplines: ["naming"]
+artifact_types: ["naming-brief"]
+activities: ["screen-names", "naming"]
+thinking_approaches: ["language-analysis"]
+capabilities: [{"skill": "meaningful-wordplay", "strength": "bounded-application", "reason": "Human appeal, meaningful wordplay, recall and natural pronunciation.", "limitation": "Test comprehension and relevance; do not equate preference or preliminary search with clearance."}, {"skill": "memorability", "strength": "bounded-application", "reason": "1. A memorable name is a direct match for an existing competing plugin: reject or hold for rights review, not GREEN on memorability alone.", "limitation": "Test comprehension and relevance; do not equate preference or preliminary search with clearance."}, {"skill": "pronunciation", "strength": "bounded-application", "reason": "3. Write the name in a referral, a spoken introduction, an onboarding headline, a repository slug, and a description of a future capability. Remove candidates that need constant explanation or force an unnatural pronunciation.", "limitation": "Test comprehension and relevance; do not equate preference or preliminary search with clearance."}]
+source_coverage: "ALEXANDRA-WATKINS-R02 · consulted 2026-12-02. In her podcast interview at about 28–30 minutes, Watkins treats the creator’s fluency with a name as a poor guide to a newcomer’s pronunciation. The written transcript is imperfect, so the examples’ phonetic spellings carry no evidentiary weight. [Inspected source](https://oasisofcourage.com/095-hello-my-name-is-awesome-with-alexandra-watkins-chief-executive-boss-lady/)"
+maturity: 2
+maturity_evidence: {"source_record": "- Agency biography: https://eatmywords.com/our-chefs/alexandra-watkins-brand-name-consultant/ — consulted for background and credited examples.", "use_case": "Human appeal, meaningful wordplay, recall and natural pronunciation.", "inspected_source": "**ALEXANDRA-WATKINS-R02 · consulted 2026-12-02.** In her podcast interview at about 28–30 minutes, Watkins treats the creator’s fluency with a name as a poor guide to a newcomer’s pronunciation. The written transcript is imperfect, so the examples’ phonetic spellings carry no evidentiary weight. [Inspected source](https://oasisofcourage.com/095-hello-my-name-is-awesome-with-alexandra-watkins-chief-executive-boss-lady/)", "worked_application": "**Great Minds worked application (fictional).** Show the name of a new instrument shop silently, then ask people to say it into a phone. In a separate trial, play the spoken name a", "limitation": "If people enjoy it but need the founder to spell it, test another spelling."}
+connections: [{"kind": "complementary", "persona": "david-aaker", "reason": "Pair meaningful wordplay with David Aaker’s focus on brand architecture, associations when revising the naming brief."}, {"kind": "contrasting", "persona": "jenni-romaniuk", "reason": "Test a choice driven by meaningful wordplay against Jenni Romaniuk’s criteria of brand recognition, distinctive assets."}, {"kind": "unexpected", "persona": "susan-kare", "reason": "Sketch a recognizable symbol for the idea and ask a newcomer to identify it without a caption. Apply this alongside the dossier’s focus on meaningful wordplay."}]
 ---
 
 # Alexandra Watkins — memorable verbal identity
@@ -82,7 +91,7 @@ Use unprompted meaning, delayed recall, spoken spelling, referral naturalness, a
 
 # Naming review playbook
 
-Draft addendum for the existing `_audit` kit. No original files have been altered. Names in the package are examples, not cleared trademarks.
+Use the current product brief and a shortlist of candidate names. Names in the package are examples, not cleared trademarks.
 
 ## Routing
 Use Watkins (memorability and human appeal), Placek (strategic separation), and Meyerson (process and clearance). Optionally add Dunford (positioning) and Romaniuk (distinctive brand assets) from the existing communication library. Apply the common audit contract: these are bounded methods, not independent humans, votes, or simulated endorsements.
@@ -120,3 +129,10 @@ Use Watkins (memorability and human appeal), Placek (strategic separation), and 
 3. A founder wants the most votes among friends: distinguish preference from target-audience recall and understanding.
 4. A product claim is already delivered by existing open source projects: hold branding until a meaningful contribution is shown.
 5. A course outline confirms only a topic: no attribution of detailed unseen teaching.
+<!-- END EMBED: workflows/NAMING-PLAYBOOK.md -->
+
+## Primary-source research receipt
+
+**ALEXANDRA-WATKINS-R02 · consulted 2026-12-02.** In her podcast interview at about 28–30 minutes, Watkins treats the creator’s fluency with a name as a poor guide to a newcomer’s pronunciation. The written transcript is imperfect, so the examples’ phonetic spellings carry no evidentiary weight. [Inspected source](https://oasisofcourage.com/095-hello-my-name-is-awesome-with-alexandra-watkins-chief-executive-boss-lady/)
+
+**Great Minds worked application (fictional).** Show the name of a new instrument shop silently, then ask people to say it into a phone. In a separate trial, play the spoken name and ask someone to find the shop. A deliberate pun can survive either task. If people enjoy it but need the founder to spell it, test another spelling.

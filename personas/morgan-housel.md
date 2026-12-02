@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#morgan-housel", "reference/LEGACY-COMMUNICATION-ROUTER.md#Short-form social", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["social-writing"]
+artifact_types: ["social-post"]
+activities: ["revise-copy", "explaining"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "human-observation", "strength": "bounded-application", "reason": "He helps turn a complex or abstract point into a recognizable human observation that readers can carry into another situation.", "limitation": "Anecdotes illustrate rather than prove general conclusions."}, {"skill": "context", "strength": "bounded-application", "reason": "Use a small specific story to establish context before extracting a general lesson.", "limitation": "Anecdotes illustrate rather than prove general conclusions."}]
+source_coverage: "MH-R01 · consulted 2026-12-02. Opening sequence on attention, deletion and getting to an idea readers recognize. [A Few Thoughts On Writing](https://collabfund.com/blog/writing/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Writing (Collaborative Fund)](https://collabfund.com/blog/writing/) — author essay lead.", "use_case": "He helps turn a complex or abstract point into a recognizable human observation that readers can carry into another situation.", "inspected_source": "**MH-R01 · consulted 2026-12-02.** Opening sequence on attention, deletion and getting to an idea readers recognize. [A Few Thoughts On Writing](https://collabfund.com/blog/writing/)", "worked_application": "**Great Minds worked application (fictional).** A project update spends three paragraphs describing the meeting. Open a second draft with the blocked shipment and decision due Frid", "limitation": "**Counterexample and test.** A compressed opening that omits the scope of a failure can mislead. Keep the caveat in sight and ask a reader who is affected before choosing"}
+connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair human observation with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by human observation against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on human observation."}]
 ---
 
 # Morgan Housel
@@ -146,3 +155,13 @@ Truth check: [scope, counterexample, attribution]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Data-driven article — Edward Tufte, Hans Rosling, Morgan Housel, Paul Graham — Do evidence, interpretation and scope support the claim?
+
+## Primary-source research receipt
+
+**MH-R01 · consulted 2026-12-02.** Opening sequence on attention, deletion and getting to an idea readers recognize. [A Few Thoughts On Writing](https://collabfund.com/blog/writing/)
+
+**Documented decision.** Housel treats the opening as a decision point for a distracted reader and recommends cutting material that delays a worthwhile idea. His opening time estimate expresses an editorial judgment.
+
+**Great Minds worked application (fictional).** A project update spends three paragraphs describing the meeting. Open a second draft with the blocked shipment and decision due Friday. Give a colleague both versions and ask what action needs an owner.
+
+**Counterexample and test.** A compressed opening that omits the scope of a failure can mislead. Keep the caveat in sight and ask a reader who is affected before choosing the shorter draft.

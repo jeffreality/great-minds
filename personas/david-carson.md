@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L18", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["design"]
+artifact_types: ["design-prototype", "icon"]
+activities: ["critique-design"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "expressive-typography", "strength": "bounded-application", "reason": "Use form, typography and rhythm to express meaning without sacrificing necessary comprehension.", "limitation": "Separate intentionally expressive work from required legibility."}]
+source_coverage: "DAVID-CARSON-R02 · consulted 2026-12-02. In the accessible lesson transcript Carson discusses comparing broad typographic categories and pairing an old and new face for Armani. He also considers the risk that an especially recognizable face becomes the focus. Only the public preview was inspected. [Inspected source](https://www.masterclass.com/classes/david-carson-teaches-graphic-design/chapters/send-a-message-with-typography)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Use form, typography and rhythm to express meaning without sacrificing necessary comprehension.", "inspected_source": "**DAVID-CARSON-R02 · consulted 2026-12-02.** In the accessible lesson transcript Carson discusses comparing broad typographic categories and pairing an old and new face for Armani. He also considers the risk that an especially recognizable face becomes the focus. Only the public preview was inspected. [Inspected source](https://www.masterclass.com/classes/david-carson-teaches-graphic-design/chapters/send-a-message-with-typography)", "worked_application": "**Great Minds worked application (fictional).** Set a music program’s cover in two contrasting type combinations with the same photograph. Ask readers to describe the mood and find", "limitation": "Keep a clear conventional listing inside for time and venue."}
+connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair expressive typography with Susan Kare’s focus on visual symbols, small-scale craft when revising the design prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by expressive typography against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on expressive typography."}]
 ---
 
 # David Carson: Typography as expressive communication
@@ -231,3 +240,10 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**DAVID-CARSON-R02 · consulted 2026-12-02.** In the accessible lesson transcript Carson discusses comparing broad typographic categories and pairing an old and new face for Armani. He also considers the risk that an especially recognizable face becomes the focus. Only the public preview was inspected. [Inspected source](https://www.masterclass.com/classes/david-carson-teaches-graphic-design/chapters/send-a-message-with-typography)
+
+**Great Minds worked application (fictional).** Set a music program’s cover in two contrasting type combinations with the same photograph. Ask readers to describe the mood and find the artist’s name. If they identify the font but cannot find the performer, reduce the display treatment. Keep a clear conventional listing inside for time and venue.

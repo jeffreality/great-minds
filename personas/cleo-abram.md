@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#cleo-abram", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["video"]
+artifact_types: ["video", "prototype"]
+activities: ["shape-narrative", "prototyping"]
+thinking_approaches: ["visual-reasoning", "speculative"]
+capabilities: [{"skill": "future-possibilities", "strength": "bounded-application", "reason": "She is particularly valuable for future-facing inventions because she pairs optimism with mechanisms, evidence, visuals and explicit questions about what is possible.", "limitation": "Distinguish plausible futures from demonstrated capabilities."}]
+source_coverage: "CLEO-ABRAM-R02 · consulted 2026-12-02. In the Video Consortium interview Abram says she wanted her independent technology show to be optimistic, rigorous and contextual. She describes developing her production skills before making the series. This records her editorial intention. [Inspected source](https://videoconsortium.org/mag/episode-8-cleo-abram)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Video Consortium interview with Cleo Abram](https://videoconsortium.org/mag/episode-8-cleo-abram) — practitioner interview, checked excerpt.", "use_case": "She is particularly valuable for future-facing inventions because she pairs optimism with mechanisms, evidence, visuals and explicit questions about what is possible.", "inspected_source": "**CLEO-ABRAM-R02 · consulted 2026-12-02.** In the Video Consortium interview Abram says she wanted her independent technology show to be optimistic, rigorous and contextual. She describes developing her production skills before making the series. This records her editorial intention. [Inspected source](https://videoconsortium.org/mag/episode-8-cleo-abram)", "worked_application": "**Great Minds worked application (fictional).** An explainer asks whether an electric ferry could reconnect two islands. Follow one trip and identify the condition under which it w", "limitation": "If only the uplifting ending survives, change the sequence of evidence."}
+connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair future possibilities with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by future possibilities against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on future possibilities."}]
 ---
 
 # Cleo Abram
@@ -147,3 +156,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Emerging-tech documentary — Cleo Abram, Johnny Harris, Kurzgesagt team, Edward Tufte — Does the visual story distinguish facts, mechanisms, and possibilities?
 - Future-facing demonstration film — Abram, Rober, Spielberg, Feynman — Do viewers see why it matters, how it works and what actually exists?
+
+## Primary-source research receipt
+
+**CLEO-ABRAM-R02 · consulted 2026-12-02.** In the Video Consortium interview Abram says she wanted her independent technology show to be optimistic, rigorous and contextual. She describes developing her production skills before making the series. This records her editorial intention. [Inspected source](https://videoconsortium.org/mag/episode-8-cleo-abram)
+
+**Great Minds worked application (fictional).** An explainer asks whether an electric ferry could reconnect two islands. Follow one trip and identify the condition under which it works, such as available charging time. Ask viewers to explain both the opportunity and its dependency. If only the uplifting ending survives, change the sequence of evidence.

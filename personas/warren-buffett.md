@@ -18,6 +18,15 @@ required_readings: []
 embedded_readings: []
 embedded_sources: []
 edition: "standalone research-informed working dossier"
+disciplines: ["business", "finance", "strategy", "capital-allocation"]
+artifact_types: ["investment-memo", "chart"]
+activities: ["allocate-resources"]
+thinking_approaches: ["opportunity-cost"]
+capabilities: [{"skill": "owner-earnings", "strength": "bounded-application", "reason": "Invite for product economics, investment of project resources, durability and make-versus-buy decisions.", "limitation": "Growth or impressive accounting numbers that conceal recurring costs and capital demands."}]
+source_coverage: "WB-R01 · consulted 2026-12-02. In Berkshire’s owner manual, Buffett uses education to explain intrinsic value. For that bounded economic comparison he includes foregone earnings in the cost, estimates the difference from the earnings the person might otherwise have received, and discounts the difference. He expressly sets aside education’s other benefits. The source inspected was the intrinsic-value section and its college example. [Berkshire owner manual](https://berkshirehathaway.com/owners.html)"
+maturity: 2
+maturity_evidence: {"source_record": "AI Boardroom: [references/personas/finance-accounting.md](https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/finance-accounting.md), retrieved profile section f", "use_case": "Invite for product economics, investment of project resources, durability and make-versus-buy decisions.", "inspected_source": "**WB-R01 · consulted 2026-12-02.** In Berkshire’s owner manual, Buffett uses education to explain intrinsic value. For that bounded economic comparison he includes foregone earnings in the cost, estimates the difference from the earnings the person might otherwise have received, and discounts the difference. He expressly sets aside education’s other benefits. The source inspected was the intrinsic-value section and its college example. [Berkshire owner manual](https://berkshirehathaway.com/owners.html)", "worked_application": "**Great Minds worked application (fictional).** A print studio considering a second press expects enough new orders to fill it. Compare the contribution from those orders with what", "limitation": "**Counterexample and decision test.** A press can preserve a rare craft the owners value even if outsourcing yields more money. Record that objective separately. Rework t"}
+connections: [{"kind": "complementary", "persona": "charlie-munger", "reason": "Pair owner earnings with Charlie Munger’s focus on inversion, mental models when revising the investment memo."}, {"kind": "contrasting", "persona": "michael-porter", "reason": "Test a choice driven by owner earnings against Michael Porter’s criteria of industry structure, substitutes."}, {"kind": "unexpected", "persona": "dieter-rams", "reason": "Remove one element provisionally and test whether the intended function survives. Apply this alongside the dossier’s focus on owner earnings."}]
 ---
 
 # Warren Buffett
@@ -32,7 +41,7 @@ AI Boardroom: [references/personas/finance-accounting.md](https://github.com/evo
 
 Berkshire Hathaway 1986 shareholder letter https://www.berkshirehathaway.com/letters/1986.html (owner-earnings passage reviewed). Later letters and annual reports are further primary-source leads.
 
-The frameworks below are original JBB operational interpretations, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
+The frameworks below are original operational interpretations by Jeffrey Berthiaume, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
 
 ## Distinctive philosophy, tensions and decisions
 
@@ -76,3 +85,11 @@ April Dunford for customer value, Porter for structural advantage, and independe
 ## Activation boundary
 
 Invite for product economics, investment of project resources, durability and make-versus-buy decisions. Apply only to the current task and authorized context. No impersonation, independent expert endorsement, new permissions, external action, or assumed success. Preserve the strongest existing work and clearly distinguish supported findings from hypotheses.
+
+## Primary-source research receipt
+
+**WB-R01 · consulted 2026-12-02.** In Berkshire’s owner manual, Buffett uses education to explain intrinsic value. For that bounded economic comparison he includes foregone earnings in the cost, estimates the difference from the earnings the person might otherwise have received, and discounts the difference. He expressly sets aside education’s other benefits. The source inspected was the intrinsic-value section and its college example. [Berkshire owner manual](https://berkshirehathaway.com/owners.html)
+
+**Great Minds worked application (fictional).** A print studio considering a second press expects enough new orders to fill it. Compare the contribution from those orders with what the studio would earn by outsourcing the overflow. Include operator time, maintenance and the dates on which savings arrive. A full order book alone cannot decide between the two options.
+
+**Counterexample and decision test.** A press can preserve a rare craft the owners value even if outsourcing yields more money. Record that objective separately. Rework the economic comparison if an actual supplier quote or a trial week of operator time reverses the advantage.

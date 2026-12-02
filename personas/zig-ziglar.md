@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#zig-ziglar", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["pitching"]
+artifact_types: ["pitch"]
+activities: ["demonstrate-value", "pitching"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "buyer-needs", "strength": "bounded-application", "reason": "He provides a listening-first perspective on whether the offer actually fits the buyer, instead of treating a pitch as a script that must force a yes.", "limitation": "Do not manufacture needs or pressure the buyer."}, {"skill": "listening", "strength": "bounded-application", "reason": "Begin with questions and careful listening rather than assuming the buyer's priorities.", "limitation": "Do not manufacture needs or pressure the buyer."}, {"skill": "fit", "strength": "bounded-application", "reason": "Connect a suitable benefit to those needs and explain the evidence.", "limitation": "Do not manufacture needs or pressure the buyer."}]
+source_coverage: "ZZ-R01 · consulted 2026-12-02. April 1997 interview as republished, Ziglar’s opening recollection about confidence and learning fundamentals. The Ziglar Show notes separately identify the host’s commentary. [Selling Power interview with Zig Ziglar](https://www.sellingpower.com/2010/02/02/4460/an-interview-with-the-great-zig-ziglar/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Ziglar: Helping](https://www.ziglar.com/show/helping/) — teaching resource lead.", "use_case": "He provides a listening-first perspective on whether the offer actually fits the buyer, instead of treating a pitch as a script that must force a yes.", "inspected_source": "**ZZ-R01 · consulted 2026-12-02.** April 1997 interview as republished, Ziglar’s opening recollection about confidence and learning fundamentals. The Ziglar Show notes separately identify the host’s commentary. [Selling Power interview with Zig Ziglar](https://www.sellingpower.com/2010/02/02/4460/an-interview-with-the-great-zig-ziglar/)", "worked_application": "**Great Minds worked application (fictional).** A new account representative says they feel confident but leaves customers unclear about installation. Role-play the actual installa", "limitation": "**Boundary and validation.** A motivational anecdote supports the distinction and supplies no estimate of how much a sales result will change."}
+connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair buyer needs with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by buyer needs against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on buyer needs."}]
 ---
 
 # Zig Ziglar
@@ -147,3 +156,13 @@ Fallback: [honestly labeled demo recovery]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Live pitch and objection handling — Anthony Sullivan, Zig Ziglar, Peter Cohan, Arthur W. Page — Is the offer relevant, demonstrated, and honest under questioning?
+
+## Primary-source research receipt
+
+**ZZ-R01 · consulted 2026-12-02.** April 1997 interview as republished, Ziglar’s opening recollection about confidence and learning fundamentals. The Ziglar Show notes separately identify the host’s commentary. [Selling Power interview with Zig Ziglar](https://www.sellingpower.com/2010/02/02/4460/an-interview-with-the-great-zig-ziglar/)
+
+**Documented decision.** Ziglar uses a personal story to distinguish confidence from practiced skill. Encouragement alone did not supply the ability he lacked. His definition of success in the same interview includes goals money does not measure.
+
+**Great Minds worked application (fictional).** A new account representative says they feel confident but leaves customers unclear about installation. Role-play the actual installation question, coach the missing explanation and have a second customer restate the next step. Track that observable skill alongside the representative’s confidence.
+
+**Boundary and validation.** A motivational anecdote supports the distinction and supplies no estimate of how much a sales result will change.

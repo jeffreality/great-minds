@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/UX-INTUITIVENESS-AUDIT.md", "audits/HUMAN-VALIDATION-PROTOCOL.md", "templates/UX-REVIEW-WORKSHEET.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["audits/UX-INTUITIVENESS-AUDIT.md", "audits/HUMAN-VALIDATION-PROTOCOL.md", "templates/UX-REVIEW-WORKSHEET.md"]
+disciplines: ["ux", "design", "accessibility", "interaction"]
+artifact_types: ["user-journey"]
+activities: ["review-usability"]
+thinking_approaches: ["task-observation"]
+capabilities: [{"skill": "perceived-actions", "strength": "bounded-application", "reason": "Distinguish what people perceive they can do from what the system actually supports; design with people instead of treating imagined users as evidence.", "limitation": "Invisible or misleading controls and assumptions about people who were never consulted."}]
+source_coverage: "DN-R01 · consulted 2026-12-02. Don Norman’s essay, sections “Affordance,” “Perceived Affordance” and “Cultural Constraints, Cultural Conventions.” Norman credits J. J. Gibson for the relational concept and revisits his own use of it in design. [Affordances and Design](https://jnd.org/affordances-and-design/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://jnd.org/affordances-and-design/) — Author essay reviewed; additional community-based design essay https://jnd.org/community-based-human-centered-design/ reviewed.", "use_case": "Distinguish what people perceive they can do from what the system actually supports; design with people instead of treating imagined users as evidence.", "inspected_source": "**DN-R01 · consulted 2026-12-02.** Don Norman’s essay, sections “Affordance,” “Perceived Affordance” and “Cultural Constraints, Cultural Conventions.” Norman credits J. J. Gibson for the relational concept and revisits his own use of it in design. [Affordances and Design](https://jnd.org/affordances-and-design/)", "worked_application": "**Great Minds worked application (fictional).** In a floor-plan editor the same drag pans the drawing on blank space and moves furniture atop a chair. Ask someone to predict what e", "limitation": "This transfer has not been user-tested."}
+connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair perceived actions with Susan Kare’s focus on visual symbols, small-scale craft when revising the user journey."}, {"kind": "contrasting", "persona": "jim-henson", "reason": "Test a choice driven by perceived actions against Jim Henson’s criteria of character behavior, imaginative play."}, {"kind": "unexpected", "persona": "akio-toyoda", "reason": "Observe one real handoff and identify where an error first becomes visible. Apply this alongside the dossier’s focus on perceived actions."}]
 ---
 
 # Don Norman
@@ -264,6 +273,7 @@ Produce a concise decision report using `../templates/UX-REVIEW-WORKSHEET.md` an
 - A compact UX-01 through UX-20 coverage ledger; N/A and unassessed areas need a reason. Process criteria may be unassessed even when screens were inspected.
 - Up to three prioritized changes for a focused round, with owners if known and a task-based retest.
 - A scoped HEURISTIC or OBSERVED conclusion and the next learning step. No claim of universally correct UX or release readiness from this module alone.
+<!-- END EMBED: audits/UX-INTUITIVENESS-AUDIT.md -->
 
 ---
 
@@ -338,6 +348,7 @@ Use one or two pages for the decision summary where practical, with evidence/cov
 Report small qualitative samples with counts and context, for example “two of three participants in this round needed help locating the relevant record.” Do not convert that into an asserted population rate. Timing may help compare repeated workflow burden; think-aloud timing is not equivalent to unmoderated production performance. Predetermine appropriate quantitative methods only when the question requires measurement at that level.
 
 State what remains untested and what finding would change the next decision. A successful learning round is not a release approval, evidence of business demand, or proof of accessible completion for methods that were not tested.
+<!-- END EMBED: audits/HUMAN-VALIDATION-PROTOCOL.md -->
 
 ---
 
@@ -388,3 +399,12 @@ Use one row for each UX criterion UX-01 through UX-20. Group rows only when thei
 - What this review cannot establish:
 
 Use the report template for a combined review; do not duplicate this entire worksheet into a second report.
+<!-- END EMBED: templates/UX-REVIEW-WORKSHEET.md -->
+
+## Primary-source research receipt
+
+**DN-R01 · consulted 2026-12-02.** Don Norman’s essay, sections “Affordance,” “Perceived Affordance” and “Cultural Constraints, Cultural Conventions.” Norman credits J. J. Gibson for the relational concept and revisits his own use of it in design. [Affordances and Design](https://jnd.org/affordances-and-design/)
+
+**Documented decision.** Separate what an actor can physically do, what the actor perceives as meaningful and the feedback given after the action. Norman’s scrollbar example shows how people learn which direction reveals more content. A convention can make a working control unusable when its direction reverses.
+
+**Great Minds worked application (fictional).** In a floor-plan editor the same drag pans the drawing on blank space and moves furniture atop a chair. Ask someone to predict what each drag will do before touching the surface. Then trace the event and state change. Misidentifying the target calls for a stronger cue. Predicting correctly and getting the wrong state calls for inspecting the interaction. A cursor flash alone establishes neither diagnosis. This transfer has not been user-tested.

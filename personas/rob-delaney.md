@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#rob-delaney", "reference/LEGACY-COMMUNICATION-ROUTER.md#Short-form social", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["social-writing"]
+artifact_types: ["social-post"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "comic-timing", "strength": "bounded-application", "reason": "He helps evaluate whether a short social post or comic moment has a recognizable premise, a meaningful surprise and the discipline to end at the payoff.", "limitation": "Not every communication requires humor."}]
+source_coverage: "RDE-R01 · consulted 2026-12-02. Answers to the questions about how Twitter informed his writing and how much material crossed into stand-up. [Daily Dot interview with Rob Delaney](https://dailydot.com/rob-delaney-twitter-exclusive-interview)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Rob Delaney Twitter interview](https://dailydot.com/rob-delaney-twitter-exclusive-interview) — practitioner interview lead.", "use_case": "He helps evaluate whether a short social post or comic moment has a recognizable premise, a meaningful surprise and the discipline to end at the payoff.", "inspected_source": "**RDE-R01 · consulted 2026-12-02.** Answers to the questions about how Twitter informed his writing and how much material crossed into stand-up. [Daily Dot interview with Rob Delaney](https://dailydot.com/rob-delaney-twitter-exclusive-interview)", "worked_application": "**Great Minds worked application (fictional).** For an audio festival, test a compact payoff first as a social post. Rebuild the live version around the sequence that makes the end", "limitation": "**Boundary and validation.** The account describes his process on the platform at that time. Likes cannot establish that a live audience followed the story."}
+connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair comic timing with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by comic timing against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on comic timing."}]
 ---
 
 # Rob Delaney
@@ -146,3 +155,13 @@ Truth check: [scope, counterexample, attribution]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Humorous / timely brand story — Rob Delaney, Ryan Reynolds & Maximum Effort, Dave Trott, Arthur W. Page — Does the humor contribute to meaning without damaging trust?
+
+## Primary-source research receipt
+
+**RDE-R01 · consulted 2026-12-02.** Answers to the questions about how Twitter informed his writing and how much material crossed into stand-up. [Daily Dot interview with Rob Delaney](https://dailydot.com/rob-delaney-twitter-exclusive-interview)
+
+**Documented decision.** Delaney credits short-form practice with tightening punchlines while retaining a story-based stage act. He reports little verbatim crossover. A useful skill can travel even when the finished material cannot.
+
+**Great Minds worked application (fictional).** For an audio festival, test a compact payoff first as a social post. Rebuild the live version around the sequence that makes the ending meaningful in the room. If the post needs three paragraphs of setup, keep that version on stage.
+
+**Boundary and validation.** The account describes his process on the platform at that time. Likes cannot establish that a live audience followed the story.

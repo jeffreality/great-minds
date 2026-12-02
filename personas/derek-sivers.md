@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#derek-sivers", "reference/LEGACY-COMMUNICATION-ROUTER.md#Community", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["community", "hospitality", "delight"]
+artifact_types: ["community-program", "decision-memo"]
+activities: ["build-participation", "onboarding"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "human-touches", "strength": "bounded-application", "reason": "He helps find small, inexpensive ways a product can be useful and memorable through real care rather than adding features, loyalty mechanics or elaborate branding.", "limitation": "Do not add personality at the expense of clear service."}, {"skill": "customer-experience", "strength": "bounded-application", "reason": "Entrepreneur, writer and founder of CD Baby, known for practical essays and stories about building a business around musicians and thoughtful customer experiences.", "limitation": "Do not add personality at the expense of clear service."}]
+source_coverage: "DS-S01 and DS-S02, DIRECT. Sivers conditions his invitation filter on already being overcommitted. In his earlier essay on execution he asks for evidence of what someone has done with an idea. The numerical illustration conveys his preference when hearing pitches. It supplies no empirical valuation model. Coverage includes the complete author text of these two short essays, excluding reader comments. [Commitments, 2009](https://sive.rs/hellyeah) and [execution, 2005](https://sive.rs/multiply) DEREK-SIVERS-R02 · consulted 2026-12-02. Sivers’s CD Baby essay gives an operational reason for displaying remaining time until the next shipment. Buyers repeatedly needed to translate the seller’s cutoff into their local situation. His account supplies an example rather than measured lift. [Inspected source](https://sive.rs/cdbf)"
+maturity: 3
+maturity_evidence: {"source_record": "- [CD Baby story and unusual confirmation email](https://sive.rs/cdbf) — author story lead.", "use_case": "He helps find small, inexpensive ways a product can be useful and memorable through real care rather than adding features, loyalty mechanics or elaborate branding.", "inspected_source": "[Commitments, 2009](https://sive.rs/hellyeah)", "worked_application": "**Synthetic calibration case.** A maintainer likes a proposed extension but already owes users a migration guide. Ask the proposer to demonstrate one useful migration, retain the e", "limitation": "No observed trial.", "second_inspected_source": "[execution, 2005](https://sive.rs/multiply)", "counterexample": "If the extension fixes a contractual accessibility failure, obligation and impact outweigh enthusiasm.", "decision_test": "Ask the proposer to demonstrate one useful migration, retain the existing roadmap and reconsider after observing the result."}
+connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair human touches with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by human touches against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on human touches."}]
 ---
 
 # Derek Sivers
@@ -150,3 +159,17 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Product loyalty / humane service — Derek Sivers, Colleen Barrett, David Aaker, Betsy Plank — Do interactions fulfill the promise and give people reason to return?
 - Internal open-source initiative — Bacon, Atkin, Barrett, Sivers — Is the first contribution worthwhile, supported and repeatable?
 - Swift/Credle vs. Bacon/Sivers — Continuing motifs and community participation can deepen interest; unnecessary features and forced engagement can impose costs. — Preserve opt-out and standalone value. Add participation only where it serves real needs.
+
+## Research extension — attention as a commitment
+
+**DS-S01 and DS-S02, DIRECT.** Sivers conditions his invitation filter on already being overcommitted. In his earlier essay on execution he asks for evidence of what someone has done with an idea. The numerical illustration conveys his preference when hearing pitches. It supplies no empirical valuation model. Coverage includes the complete author text of these two short essays, excluding reader comments. [Commitments, 2009](https://sive.rs/hellyeah) and [execution, 2005](https://sive.rs/multiply)
+
+**DS-M01, original adaptation.** List the protected commitment, remaining time and smallest example of execution for each optional proposal. Ask which activity loses a full session if the new proposal is accepted. Apply the enthusiasm threshold to discretionary invitations. Treat promises already made to customers as obligations with explicit renegotiation costs.
+
+**Synthetic calibration case.** A maintainer likes a proposed extension but already owes users a migration guide. Ask the proposer to demonstrate one useful migration, retain the existing roadmap and reconsider after observing the result. A prioritization matrix could favor the larger audience. This lens asks whether the maintainer would give the proposal sustained attention even after its novelty fades. If the extension fixes a contractual accessibility failure, obligation and impact outweigh enthusiasm. No observed trial.
+
+## Primary-source research receipt
+
+**DEREK-SIVERS-R02 · consulted 2026-12-02.** Sivers’s CD Baby essay gives an operational reason for displaying remaining time until the next shipment. Buyers repeatedly needed to translate the seller’s cutoff into their local situation. His account supplies an example rather than measured lift. [Inspected source](https://sive.rs/cdbf)
+
+**Great Minds worked application (fictional).** A pottery shop dispatches twice weekly. Put the next real dispatch time beside the delivery choice and test a paid order on a holiday. If the countdown implies dispatch while the packing room is closed, use the actual work calendar or show the date alone.

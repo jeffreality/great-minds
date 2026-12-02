@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#anthony-sullivan", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["pitching"]
+artifact_types: ["pitch", "presentation", "prototype"]
+activities: ["demonstrate-value", "prototyping"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "pitch-practice", "strength": "bounded-application", "reason": "He contributes an adaptable live-pitch lens: understand what the audience needs, prepare the demonstration and respond to actual pushback without losing the core message.", "limitation": "Respect a buyer's right not to buy."}, {"skill": "listening", "strength": "bounded-application", "reason": "Do not equate persuasion with relentless closing or pressure; some objections reveal poor fit. Avoid fake rapport or bluffing. Pair with Ziglar for listening, Cohan for discovery and Page for trust.", "limitation": "Respect a buyer's right not to buy."}]
+source_coverage: "ANTHONY-SULLIVAN-R02 · consulted 2026-12-02. In Fast Company’s interview, Sullivan describes rehearsing a product demonstration until its visible change occurs within the brief time the pitch allows. The account concerns a rehearsed broadcast and supplies no independent product-performance test. [Inspected source](https://www.fastcompany.com/3002634/7-tips-selling-yourself-oxicleans-seen-tv-pitchman)"
+maturity: 2
+maturity_evidence: {"source_record": "- [You Get What You Pitch For](https://www.hachettebookgroup.com/titles/anthony-sullivan/you-get-what-you-pitch-for/9781478988663/) — author book lead.", "use_case": "He contributes an adaptable live-pitch lens: understand what the audience needs, prepare the demonstration and respond to actual pushback without losing the core message.", "inspected_source": "**ANTHONY-SULLIVAN-R02 · consulted 2026-12-02.** In Fast Company’s interview, Sullivan describes rehearsing a product demonstration until its visible change occurs within the brief time the pitch allows. The account concerns a rehearsed broadcast and supplies no independent product-performance test. [Inspected source](https://www.fastcompany.com/3002634/7-tips-selling-yourself-oxicleans-seen-tv-pitchman)", "worked_application": "**Great Minds worked application (fictional).** A seller demonstrates a portable label maker. Time a cold start as well as a prepared repeat print, and let a newcomer load the tape", "limitation": "Rehearsal can help the presenter keep to time while the claim still needs ordinary-use evidence."}
+connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair pitch practice with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by pitch practice against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on pitch practice."}]
 ---
 
 # Anthony Sullivan
@@ -145,3 +154,9 @@ Fallback: [honestly labeled demo recovery]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Live pitch and objection handling — Anthony Sullivan, Zig Ziglar, Peter Cohan, Arthur W. Page — Is the offer relevant, demonstrated, and honest under questioning?
+
+## Primary-source research receipt
+
+**ANTHONY-SULLIVAN-R02 · consulted 2026-12-02.** In Fast Company’s interview, Sullivan describes rehearsing a product demonstration until its visible change occurs within the brief time the pitch allows. The account concerns a rehearsed broadcast and supplies no independent product-performance test. [Inspected source](https://www.fastcompany.com/3002634/7-tips-selling-yourself-oxicleans-seen-tv-pitchman)
+
+**Great Minds worked application (fictional).** A seller demonstrates a portable label maker. Time a cold start as well as a prepared repeat print, and let a newcomer load the tape. If setup takes longer than the broadcast, label the demonstration as repeat use. Rehearsal can help the presenter keep to time while the claim still needs ordinary-use evidence.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/ENTERPRISE-OPERATIONS-AUDIT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/SOURCE-COVERAGE.md#leadership", "reference/COMMUNICATION-SOURCES.md#colleen-barrett", "reference/LEGACY-COMMUNICATION-ROUTER.md#Community", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows", "audits/ENTERPRISE-OPERATIONS-AUDIT.md"]
+disciplines: ["community", "hospitality", "organizational-culture"]
+artifact_types: ["community-program"]
+activities: ["build-participation"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "service", "strength": "bounded-application", "reason": "She helps audit whether a product or internal initiative gives employees and users the support, dignity and discretion needed to deliver a consistently helpful experience.", "limitation": "Measure whether policies and actions support the promise."}]
+source_coverage: "CB-R01 · consulted 2026-12-02. Diane Tedeschi’s January 2017 interview, especially the question about an unsuccessful Southwest initiative. Prior book coverage remains an inherited ledger. [From Secretary to Company President](https://www.smithsonianmag.com/air-space-magazine/33_fm2017-interview-180961671/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Colleen Barrett leadership materials](https://colleenbarrett.com/about/leadership/) — biographical and leadership resource lead.", "use_case": "She helps audit whether a product or internal initiative gives employees and users the support, dignity and discretion needed to deliver a consistently helpful experience.", "inspected_source": "**CB-R01 · consulted 2026-12-02.** Diane Tedeschi’s January 2017 interview, especially the question about an unsuccessful Southwest initiative. Prior book coverage remains an inherited ledger. [From Secretary to Company President](https://www.smithsonianmag.com/air-space-magazine/33_fm2017-interview-180961671/)", "worked_application": "**Great Minds worked application (fictional).** A venue promises families a compassionate cancellation credit. Walk an agent through a request with no supporting document. Record w", "limitation": "**Boundary and validation.** This is the executive’s retrospective account. Passenger outcomes, incidence of abuse and financial impact require independent evidence."}
+connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair service with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by service against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on service."}]
 ---
 
 # Colleen Barrett
@@ -162,7 +171,7 @@ When that source is available: read it; distinguish authors' interpretation from
 
 ---
 
-## Working service and leadership application — new Great Minds adaptation by JBB
+## Working service and leadership application — new Great Minds adaptation by Jeffrey Berthiaume
 
 The historical crosswalk names H-01–12 and PF-01–11; the original standalone rubrics are not present in the recovered files. Do not claim these are the original exact criteria. Instead use the complete recovered crosswalk above alongside the operational service questions here.
 
@@ -265,3 +274,20 @@ If runtime AI influences outcomes, inspect evaluation data, error costs, grounde
 Milestone and service boundary; stakeholder/ownership table; baseline and business-value model; build/buy/reuse analysis; task and failure/recovery matrix; adoption evidence; supplied-policy mapping; required review gaps; and separate PILOT / PRODUCTION / SCALE recommendations with named owners only where known.
 
 Keep safety-critical or regulated-operational relevance conditional on actual system use. An airline marketing site does not inherit aircraft-system requirements. A tool affecting operational decisions cannot be marked safe merely because a UI audit passes.
+<!-- END EMBED: audits/ENTERPRISE-OPERATIONS-AUDIT.md -->
+
+## Primary-source research receipt
+
+**CB-R01 · consulted 2026-12-02.** Diane Tedeschi’s January 2017 interview, especially the question about an unsuccessful Southwest initiative. Prior book coverage remains an inherited ledger. [From Secretary to Company President](https://www.smithsonianmag.com/air-space-magazine/33_fm2017-interview-180961671/)
+
+**Documented decision.** Barrett recalls winning approval for a bereavement discount, writing procedures and withdrawing the scheme after counter staff rapidly reported the proof requirement was unworkable. Frontline initiative includes relaying that a generous policy puts the agent and passenger in an impossible conversation. This recollection documents her reversal and rationale.
+
+**Great Minds worked application (fictional).** A venue promises families a compassionate cancellation credit. Walk an agent through a request with no supporting document. Record what the guest must disclose, who can authorize an exception and what happens while a supervisor is unavailable. If the promise depends on humiliating evidence, trial an ordinary cancellation allowance or another bounded remedy. Track resolution, repeat requests and staff discretion together.
+
+**Boundary and validation.** This is the executive’s retrospective account. Passenger outcomes, incidence of abuse and financial impact require independent evidence.
+
+### CB-R02 — Leadership at the point of contact
+
+**Inspected scope.** The publisher's public sample contains Kelleher's signed foreword and Barrett's dialogue with Ken Blanchard in “What Is Leadership?” (printed pp. 2–6). Barrett explains her preference for leadership language by describing influence available in any role. The subsequent chapter titles provide coverage leads only. The book's spelling conventions are an example of culture negotiated by the coauthors, with no general rule that another organization should adopt them. [Publisher sample](https://ptgmedia.pearsoncmg.com/images/9780137039746/samplepages/9780137039746.pdf)
+
+**Decision test, original adaptation.** When a desk employee notices that a guest cannot complete a claim, identify one action that person can take immediately and one that really requires supervisory authority. Rehearse both. A leadership slogan adds little if the only authorized action is to refer every caller onward. Preserve an existing escalation when it protects another guest's information. Measure how many times the guest repeats the story and whether the authorized remedy is fulfilled.

@@ -1,5 +1,7 @@
 # Constructive review workflow
 
+For task-specific inputs, outputs and validation, see the [playbooks](PLAYBOOKS.md).
+
 1. Read `RUN.md`, selected mode, shared contract, project context and relevant prior decisions. Identify the current artifact and objective, not just its description. In a quick counsel run, use proportional inspection and no invented details.
 2. Select named lenses via routing. Load the relevant persona files, methods, and techniques. Distinguish source grounding of a principle from evidence that it applies here.
 3. Apply each perspective to the same artifact. Protect strengths, name consequential problems, and propose extensions. If the user asks for creation, generate alternatives before selecting. Do not implement merely because a reviewer proposes a revision.

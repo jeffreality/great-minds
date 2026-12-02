@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#katelyn-bourgoin", "reference/LEGACY-COMMUNICATION-ROUTER.md#Short-form social", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["social-writing"]
+artifact_types: ["social-post"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "customer-motivation", "strength": "bounded-application", "reason": "She helps identify what people already care about, how they describe it and what actually triggers a purchase instead of inventing a market from social trends.", "limitation": "Verify buyer insights against actual customers."}, {"skill": "behavior", "strength": "bounded-application", "reason": "Distinguish stated preference from observed behavior and actual purchase history.", "limitation": "Verify buyer insights against actual customers."}]
+source_coverage: "KB-R01 · consulted 2026-12-02. Interview exchange about the relationship between her personal identity, Customer Camp and Why We Buy. [Buffer interview](https://buffer.com/resources/social-proof-katelyn-bourgoin/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Why We Buy](https://www.whywebuy.com/) — practitioner newsletter/corpus lead.", "use_case": "She helps identify what people already care about, how they describe it and what actually triggers a purchase instead of inventing a market from social trends.", "inspected_source": "**KB-R01 · consulted 2026-12-02.** Interview exchange about the relationship between her personal identity, Customer Camp and Why We Buy. [Buffer interview](https://buffer.com/resources/social-proof-katelyn-bourgoin/)", "worked_application": "**Great Minds worked application (fictional).** A research studio plans both a personal column and a shared toolkit. Put the writer’s name on the column and name maintainers on the", "limitation": "**Counterexample and test.** Readers may choose a specific person while institutional buyers need continuity. Check the two groups separately before transferring a founde"}
+connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair customer motivation with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by customer motivation against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on customer motivation."}]
 ---
 
 # Katelyn Bourgoin
@@ -146,3 +155,13 @@ Truth check: [scope, counterexample, attribution]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Social thread or post — Shaan Puri, Paul Graham, Katelyn Bourgoin, Jack Butcher — Is the idea useful, truthful, relevant, concise and visually clear?
+
+## Primary-source research receipt
+
+**KB-R01 · consulted 2026-12-02.** Interview exchange about the relationship between her personal identity, Customer Camp and Why We Buy. [Buffer interview](https://buffer.com/resources/social-proof-katelyn-bourgoin/)
+
+**Documented decision.** Bourgoin describes revising an earlier goal of separating the founder from the brand. A change to the business model made a founder-led newsletter a deliberate choice.
+
+**Great Minds worked application (fictional).** A research studio plans both a personal column and a shared toolkit. Put the writer’s name on the column and name maintainers on the toolkit. Ask readers whom they would rely on if the founder stepped away.
+
+**Counterexample and test.** Readers may choose a specific person while institutional buyers need continuity. Check the two groups separately before transferring a founder’s identity across the whole offer.

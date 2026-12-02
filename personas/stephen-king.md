@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#stephen-king", "reference/LEGACY-COMMUNICATION-ROUTER.md#Story"]
+disciplines: ["storytelling"]
+artifact_types: ["story", "prototype"]
+activities: ["shape-narrative", "prototyping"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "premise-exploration", "strength": "bounded-application", "reason": "He offers a practical way to find an engaging situation, follow believable consequences and cut explanatory language that drains momentum.", "limitation": "Do not let improvisation substitute for necessary structure."}, {"skill": "consequences", "strength": "bounded-application", "reason": "Tension grows from credible uncertainty and escalating consequences, not arbitrary withheld facts.", "limitation": "Do not let improvisation substitute for necessary structure."}]
+source_coverage: "SKI-R01 · consulted 2026-12-02. King’s published excerpt on developing fiction from a situation, including his recollections of Salem’s Lot and Cujo. [How to write, author excerpt](https://www.theguardian.com/books/2000/oct/01/stephenking.sciencefictionfantasyandhorror)"
+maturity: 2
+maturity_evidence: {"source_record": "- [On Writing: A Memoir of the Craft](https://stephenking.com/works/nonfiction/on-writing-a-memoir-of-the-craft.html) — author book lead.", "use_case": "He offers a practical way to find an engaging situation, follow believable consequences and cut explanatory language that drains momentum.", "inspected_source": "**SKI-R01 · consulted 2026-12-02.** King’s published excerpt on developing fiction from a situation, including his recollections of Salem’s Lot and Cujo. [How to write, author excerpt](https://www.theguardian.com/books/2000/oct/01/stephenking.sciencefictionfantasyandhorror)", "worked_application": "**Great Minds worked application (fictional).** A station attendant discovers a parcel left on the last train. Give the attendant one reason to keep it and another to return it, th", "limitation": "**Boundary and validation.** A fictional exercise. In reported or historical work the available facts constrain every event."}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair premise exploration with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by premise exploration against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on premise exploration."}]
 ---
 
 # Stephen King
@@ -139,3 +148,13 @@ Clues: [details the audience can interpret]
 Payoff: [what actually changed]
 Implication: [why it matters, within the evidence]
 ```
+
+## Primary-source research receipt
+
+**SKI-R01 · consulted 2026-12-02.** King’s published excerpt on developing fiction from a situation, including his recollections of Salem’s Lot and Cujo. [How to write, author excerpt](https://www.theguardian.com/books/2000/oct/01/stephenking.sciencefictionfantasyandhorror)
+
+**Documented decision.** King describes starting some books with a predicament and finding out what its characters do. A tightly specified situation can produce causal turns without a predetermined plot. This is an account of his practice in those stories.
+
+**Great Minds worked application (fictional).** A station attendant discovers a parcel left on the last train. Give the attendant one reason to keep it and another to return it, then draft the next scene from the first consequential choice. If the premise yields only atmosphere, sharpen the predicament before outlining a finale.
+
+**Boundary and validation.** A fictional exercise. In reported or historical work the available facts constrain every event.

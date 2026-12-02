@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#drayton-bird", "reference/LEGACY-COMMUNICATION-ROUTER.md#Conversion copy", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["copywriting"]
+artifact_types: ["sales-copy", "website"]
+activities: ["revise-copy", "onboarding"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "direct-marketing-systems", "strength": "bounded-application", "reason": "He catches situations where a persuasive page or ad leads to an unsuitable offer, unclear buying path or failure to measure the actual result.", "limitation": "Avoid measuring response without actual downstream value."}, {"skill": "measurement", "strength": "bounded-application", "reason": "Direct-marketing practitioner, author of Commonsense Direct and Digital Marketing and former Ogilvy direct-marketing executive. His writing integrates offer, audience, response and measurement.", "limitation": "Avoid measuring response without actual downstream value."}]
+source_coverage: "DRAYTON-BIRD-R02 · consulted 2026-12-02. In the job-letter passage of his published guide, Bird asks applicants to explain what they could do for the recipient and what they could offer that another applicant could not. The teaching is specific to direct written applications. [Inspected source](https://draytonbird.com/wp-content/uploads/2016/03/How-to-get-a-better-job.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Commonsense Direct and Digital Marketing](https://www.koganpage.com/marketing-communications/commonsense-direct-and-digital-marketing-9780749447601) — publisher book lead.", "use_case": "He catches situations where a persuasive page or ad leads to an unsuitable offer, unclear buying path or failure to measure the actual result.", "inspected_source": "**DRAYTON-BIRD-R02 · consulted 2026-12-02.** In the job-letter passage of his published guide, Bird asks applicants to explain what they could do for the recipient and what they could offer that another applicant could not. The teaching is specific to direct written applications. [Inspected source](https://draytonbird.com/wp-content/uploads/2016/03/How-to-get-a-better-job.pdf)", "worked_application": "**Great Minds worked application (fictional).** A designer applies to a publisher with a general statement about loving books. Replace it with one demonstrated improvement to an in", "limitation": "Ask the editor what evidence they would examine next."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair direct marketing systems with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by direct marketing systems against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on direct marketing systems."}]
 ---
 
 # Drayton Bird
@@ -147,3 +156,9 @@ CTA, terms and next state: [clear decision]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Landing page / pricing copy — Eugene Schwartz, Joanna Wiebe, Gary Bencivenga, Drayton Bird — Does the message fit awareness, objections, proof, and the offer?
+
+## Primary-source research receipt
+
+**DRAYTON-BIRD-R02 · consulted 2026-12-02.** In the job-letter passage of his published guide, Bird asks applicants to explain what they could do for the recipient and what they could offer that another applicant could not. The teaching is specific to direct written applications. [Inspected source](https://draytonbird.com/wp-content/uploads/2016/03/How-to-get-a-better-job.pdf)
+
+**Great Minds worked application (fictional).** A designer applies to a publisher with a general statement about loving books. Replace it with one demonstrated improvement to an index from a comparable project. A first-job applicant may have no client case. A clearly labeled sample serves better than an invented result. Ask the editor what evidence they would examine next.

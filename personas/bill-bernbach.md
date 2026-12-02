@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#bill-bernbach", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["advertising"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "creative-reframing", "strength": "bounded-application", "reason": "He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically.", "limitation": "Novelty without comprehension is not success."}]
+source_coverage: "BILL-BERNBACH-R02 · consulted 2026-12-02. The reproduced agency letter warns that readable layouts and familiar techniques can satisfy review criteria while overlooking persuasion. The text was inspected in a secondary-hosted transcription, without comparison to an archival original. [Inspected source](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Bernbach letters and advertising philosophy](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/) — archived commentary/primary-text lead.", "use_case": "He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically.", "inspected_source": "**BILL-BERNBACH-R02 · consulted 2026-12-02.** The reproduced agency letter warns that readable layouts and familiar techniques can satisfy review criteria while overlooking persuasion. The text was inspected in a secondary-hosted transcription, without comparison to an archival original. [Inspected source](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/)", "worked_application": "**Great Minds worked application (fictional).** Two posters for a night bus both pass the type and contrast checks. Cover their logos and ask a rider what each one gives them a rea", "limitation": "Keep the access requirements through that revision."}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair creative reframing with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by creative reframing against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on creative reframing."}]
 ---
 
 # Bill Bernbach
@@ -149,3 +158,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Brand identity / redesign — Jenni Romaniuk, David Aaker, Bill Bernbach, Edward Tufte — Is the identity distinctive, coherent, useful, and recognizable?
 - Advertisement / campaign concept — David Ogilvy, Bill Bernbach, Leo Burnett, Dave Trott — Does the idea reveal a product truth, earn notice, communicate, and persuade?
 - Bernbach/Wieden vs. Hopkins/Caples — A test needs genuinely different creative hypotheses; empirical response is not a substitute for an interesting idea. — Generate divergent truthful concepts, then use appropriate evidence to choose.
+
+## Primary-source research receipt
+
+**BILL-BERNBACH-R02 · consulted 2026-12-02.** The reproduced agency letter warns that readable layouts and familiar techniques can satisfy review criteria while overlooking persuasion. The text was inspected in a secondary-hosted transcription, without comparison to an archival original. [Inspected source](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/)
+
+**Great Minds worked application (fictional).** Two posters for a night bus both pass the type and contrast checks. Cover their logos and ask a rider what each one gives them a reason to do. If the answer is the same for both and neither explains why this route matters, revise the idea. Keep the access requirements through that revision.

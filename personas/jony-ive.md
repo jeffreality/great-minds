@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["techniques/CRAFT-FINISH-GATE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["techniques/CRAFT-FINISH-GATE.md"]
+disciplines: ["design", "product", "innovation", "creative-direction"]
+artifact_types: ["design-prototype"]
+activities: ["critique-design"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "material-care", "strength": "bounded-application", "reason": "Treat a product as a coherent whole and protect exploration while an idea is still fragile.", "limitation": "Prematurely judging an unfinished concept or polishing disconnected details without resolving the whole."}]
+source_coverage: "JI-R01 · consulted 2026-12-02. Rick Tetzeli’s interview with Ive, question on the “biography of an idea” and Ive’s answer on early objections. [The creative process is fabulously unpredictable](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-creative-process-is-fabulously-unpredictable-a-great-idea-cannot-be-predicted)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-creative-process-is-fabulously-unpredictable-a-great-idea-cannot-be-predicted) — Interview introduction and discussio", "use_case": "Treat a product as a coherent whole and protect exploration while an idea is still fragile.", "inspected_source": "**JI-R01 · consulted 2026-12-02.** Rick Tetzeli’s interview with Ive, question on the “biography of an idea” and Ive’s answer on early objections. [The creative process is fabulously unpredictable](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-creative-process-is-fabulously-unpredictable-a-great-idea-cannot-be-predicted)", "worked_application": "**Great Minds worked application (fictional).** For a portable lamp with a folding base, the objection is tipping. Build a weighted hinge mock-up and test the critical opening angl", "limitation": "**Boundary and validation.** A workshop experiment inferred from an interview. It does not establish a particular Apple or LoveFrom product-development sequence."}
+connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair material care with Susan Kare’s focus on visual symbols, small-scale craft when revising the design prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by material care against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on material care."}]
 ---
 
 # Jony Ive
@@ -85,3 +94,14 @@ Prematurely judging an unfinished concept or polishing disconnected details with
 # Craft finish gate
 
 Inspired by The Agency's finish-oriented specialists and [Impeccable](https://github.com/pbakaus/impeccable). Original local protocol: choose Rams, Ive, Kare, Carson, Lefebure, Rolfe or Hegarty to contribute the named analytical lenses. Inspect the actual artifact at representative sizes, in multiple states and in the intended medium. Check authored visual hierarchy, spacing, typography, density, consistency, affordance, copy, responsive/adaptive behavior, accessibility and errors. Separate intentional expressive choices from accidental inconsistency; do not prescribe one trendy aesthetic. Identify two protected strengths, if evidenced, and the smallest high-impact correction. Compare against the project brief and actual product, not an imagined universal style. Use existing DESIGN-CRAFT, UX and accessibility methods for formal criteria. Do not declare production ready from screenshots.
+<!-- END EMBED: techniques/CRAFT-FINISH-GATE.md -->
+
+## Primary-source research receipt
+
+**JI-R01 · consulted 2026-12-02.** Rick Tetzeli’s interview with Ive, question on the “biography of an idea” and Ive’s answer on early objections. [The creative process is fabulously unpredictable](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/the-creative-process-is-fabulously-unpredictable-a-great-idea-cannot-be-predicted)
+
+**Documented decision.** Ive describes how a tentative thought gains form through conversation, writing, drawings and models. At an early review the objections are demonstrable while the value remains speculative. A useful decision identifies whether a difficulty is solvable and gives the idea a form in which people can investigate it.
+
+**Great Minds worked application (fictional).** For a portable lamp with a folding base, the objection is tipping. Build a weighted hinge mock-up and test the critical opening angle before deciding whether folding is valuable. Keep a failed geometry beside the next model so the change is visible. A polished rendering cannot answer the force question. Stop when the stability constraint defeats the intended use or the new form survives a realistic handling test.
+
+**Boundary and validation.** A workshop experiment inferred from an interview. It does not establish a particular Apple or LoveFrom product-development sequence.

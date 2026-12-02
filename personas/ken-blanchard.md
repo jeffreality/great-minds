@@ -18,6 +18,15 @@ required_readings: []
 embedded_readings: []
 embedded_sources: ["reference/SOURCE-COVERAGE.md#leadership-and-service"]
 edition: "standalone research-informed working dossier"
+disciplines: ["leadership", "hospitality", "coaching", "enterprise"]
+artifact_types: ["team-plan"]
+activities: ["coach-teams"]
+thinking_approaches: ["people-first"]
+capabilities: [{"skill": "service-oriented-leadership", "strength": "bounded-application", "reason": "Invite when assessing leadership support, coaching, accountability and conditions for effective service.", "limitation": "Leadership language that delegates responsibility without supplying the authority and resources to succeed."}, {"skill": "direction", "strength": "bounded-application", "reason": "Leadership author and coauthor with Colleen Barrett of Lead with LUV. His contribution here is grounded in the recovered September chapter/section mapping, which emphasizes giving direction while enabling those responsible for serving others.", "limitation": "Leadership language that delegates responsibility without supplying the authority and resources to succeed."}, {"skill": "feedback", "strength": "bounded-application", "reason": "3. Establish a small enabling change, clear responsibilities and fair feedback channel.", "limitation": "Leadership language that delegates responsibility without supplying the authority and resources to succeed."}]
+source_coverage: "KB-R01 · consulted 2026-12-02. The coauthored opening conversation of Lead with LUV, printed pp. 2–6. Blanchard asks managers about leadership identity and later asks whom they actually learned from. Barrett supplies the account of hiring for leadership and cites her mother. Attribute each speaker's contribution separately. [Publisher sample](https://ptgmedia.pearsoncmg.com/images/9780137039746/samplepages/9780137039746.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "## Source record and scope", "use_case": "Invite when assessing leadership support, coaching, accountability and conditions for effective service.", "inspected_source": "**KB-R01 · consulted 2026-12-02.** The coauthored opening conversation of Lead with LUV, printed pp. 2–6. Blanchard asks managers about leadership identity and later asks whom they actually learned from. Barrett supplies the account of hiring for leadership and cites her mother. Attribute each speaker's contribution separately. [Publisher sample](https://ptgmedia.pearsoncmg.com/images/9780137039746/samplepages/9780137039746.pdf)", "worked_application": "**Great Minds worked application (fictional).** A project names a release manager while a support specialist teaches new colleagues how to recognize a failed update. Ask a new coll", "limitation": "**Boundary and validation.** Blanchard's remembered answers from groups are informal observations. Check the decision path in a real case before redesigning authority or"}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair service-oriented leadership with Richard Feynman’s focus on mechanisms, predictions when revising the team plan."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by service-oriented leadership against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "horst-schulze", "reason": "Walk through a failed interaction from the guest’s perspective and identify who can recover it. Apply this alongside the dossier’s focus on service-oriented leadership."}]
 ---
 
 # Ken Blanchard
@@ -32,7 +41,7 @@ New original lens informed by the recovered research concordance; not an indepen
 
 Recovered concordance to Lead with LUV, especially servant leadership discussion PDF 34–40, strategic direction/support 107–116, and Blanchard-authored epilogue PDF 157–158. This edition did not reread the complete book. Other Blanchard works are separate research leads.
 
-The frameworks below are original JBB operational interpretations, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
+The frameworks below are original operational interpretations by Jeffrey Berthiaume, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
 
 ## Distinctive philosophy, tensions and decisions
 
@@ -119,3 +128,11 @@ The direct Herb-authored source available here is his two-page foreword. The bod
 When that source is available: read it; distinguish authors' interpretation from direct quotations/reported events; map new evidence to existing PF/H criteria; add only supported gaps; preserve historical-versus-current boundaries; and update this coverage table and README. Do not duplicate the same issue under multiple named evaluators.
 
 
+
+## Primary-source research receipt
+
+**KB-R01 · consulted 2026-12-02.** The coauthored opening conversation of Lead with LUV, printed pp. 2–6. Blanchard asks managers about leadership identity and later asks whom they actually learned from. Barrett supplies the account of hiring for leadership and cites her mother. Attribute each speaker's contribution separately. [Publisher sample](https://ptgmedia.pearsoncmg.com/images/9780137039746/samplepages/9780137039746.pdf)
+
+**Great Minds worked application (fictional).** A project names a release manager while a support specialist teaches new colleagues how to recognize a failed update. Ask a new colleague whose intervention actually changed their next action. Protect that specialist's ability to coach, give the release manager a clear escalation role, and rehearse another update. The inquiry can reveal influence hidden by an organization chart.
+
+**Boundary and validation.** Blanchard's remembered answers from groups are informal observations. Check the decision path in a real case before redesigning authority or assigning performance credit.

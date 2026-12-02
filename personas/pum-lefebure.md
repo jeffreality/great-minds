@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L15", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["design", "brand"]
+artifact_types: ["design-prototype", "presentation"]
+activities: ["critique-design"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "visual-identity", "strength": "bounded-application", "reason": "Distinctive visual identity, coherent art direction and deliberate character.", "limitation": "Distinctive aesthetics must not obstruct the task."}, {"skill": "art-direction", "strength": "bounded-application", "reason": "Designer and cofounder of Design Army. Distinctive visual identity, coherent art direction and deliberate character.", "limitation": "Distinctive aesthetics must not obstruct the task."}]
+source_coverage: "PL-R01 · consulted 2026-12-02. Answer on adaptation, including the experiments that preceded the Georgetown Optician campaign. [Golden Drum interview](https://goldendrum.com/en/news/insights-with-pum-lefebure-creativity-branding-and-beyond)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Distinctive visual identity, coherent art direction and deliberate character.", "inspected_source": "**PL-R01 · consulted 2026-12-02.** Answer on adaptation, including the experiments that preceded the Georgetown Optician campaign. [Golden Drum interview](https://goldendrum.com/en/news/insights-with-pum-lefebure-creativity-branding-and-beyond)", "worked_application": "**Great Minds worked application (fictional).** An eyewear studio wants new campaign imagery. First make a few small lighting and composition tests with approved material. Compare", "limitation": "**Counterexample and test.** A novel treatment can obscure the product or compromise rights. A conventional photograph is stronger if prospective buyers can identify the"}
+connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair visual identity with Susan Kare’s focus on visual symbols, small-scale craft when revising the design prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by visual identity against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on visual identity."}]
 ---
 
 # Pum Lefebure: Visual identity with a point of view
@@ -231,3 +240,14 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**PL-R01 · consulted 2026-12-02.** Answer on adaptation, including the experiments that preceded the Georgetown Optician campaign. [Golden Drum interview](https://goldendrum.com/en/news/insights-with-pum-lefebure-creativity-branding-and-beyond)
+
+**Documented decision.** Lefebure describes learning a new image tool through play before using it in a particular client campaign. The work was a team production.
+
+**Great Minds worked application (fictional).** An eyewear studio wants new campaign imagery. First make a few small lighting and composition tests with approved material. Compare the resulting frames against the established art direction and verify that the frames depict the glasses accurately.
+
+**Counterexample and test.** A novel treatment can obscure the product or compromise rights. A conventional photograph is stronger if prospective buyers can identify the frame and the proposed generation cannot meet those constraints.

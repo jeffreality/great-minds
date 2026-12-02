@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/COMPETITIVE-POSITION-AUDIT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["audits/COMPETITIVE-POSITION-AUDIT.md"]
+disciplines: ["strategy", "competitive-position", "business", "marketing"]
+artifact_types: ["strategy-memo"]
+activities: ["compare-options"]
+thinking_approaches: ["decision-analysis"]
+capabilities: [{"skill": "industry-structure", "strength": "bounded-application", "reason": "Evaluate the real structure of alternatives and tradeoffs, not just feature comparison.", "limitation": "An undifferentiated project claiming novelty because direct competitors were overlooked."}, {"skill": "substitutes", "strength": "bounded-application", "reason": "3. **Substitutes** — spreadsheets, notes, consultants, existing workflow, entertainment alternative, donation alternative, etc.", "limitation": "An undifferentiated project claiming novelty because direct competitors were overlooked."}]
+source_coverage: "MP-R01 · consulted 2026-12-02. Public opening of Porter’s HBR article. The full subscription text and historical industry data were outside this pass. [The Five Competitive Forces That Shape Strategy](https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://www.isc.hbs.edu/about-michael-porter/Pages/default.aspx) — Institutional bio and public HBR summary https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy revi", "use_case": "Evaluate the real structure of alternatives and tradeoffs, not just feature comparison.", "inspected_source": "**MP-R01 · consulted 2026-12-02.** Public opening of Porter’s HBR article. The full subscription text and historical industry data were outside this pass. [The Five Competitive Forces That Shape Strategy](https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy)", "worked_application": "**Great Minds worked application (fictional).** For a specialty translation service, compare rival agencies with a buyer’s option to publish only in its first language. Interview a", "limitation": "**Counterexample and test.** A substitute that exists in principle may be unacceptable to this customer. Test whether a real buying decision shifted and what requirement"}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair industry structure with Richard Feynman’s focus on mechanisms, predictions when revising the strategy memo."}, {"kind": "contrasting", "persona": "charlie-munger", "reason": "Test a choice driven by industry structure against Charlie Munger’s criteria of inversion, mental models."}, {"kind": "unexpected", "persona": "dieter-rams", "reason": "Remove one element provisionally and test whether the intended function survives. Apply this alongside the dossier’s focus on industry structure."}]
 ---
 
 # Michael Porter
@@ -331,3 +340,14 @@ Produce:
 12. Evidence-backed SWOT.
 13. Strategic moves: defend / differentiate / narrow / partner / exit.
 14. Confidence and research gaps.
+<!-- END EMBED: audits/COMPETITIVE-POSITION-AUDIT.md -->
+
+## Primary-source research receipt
+
+**MP-R01 · consulted 2026-12-02.** Public opening of Porter’s HBR article. The full subscription text and historical industry data were outside this pass. [The Five Competitive Forces That Shape Strategy](https://hbr.org/2008/01/the-five-competitive-forces-that-shape-strategy)
+
+**Documented decision.** Porter broadens competitive analysis beyond firms selling similar products. Other forces help determine industry structure and the character of rivalry.
+
+**Great Minds worked application (fictional).** For a specialty translation service, compare rival agencies with a buyer’s option to publish only in its first language. Interview a lost prospect about the actual alternative before revising the offer.
+
+**Counterexample and test.** A substitute that exists in principle may be unacceptable to this customer. Test whether a real buying decision shifted and what requirement disqualified the alternative.

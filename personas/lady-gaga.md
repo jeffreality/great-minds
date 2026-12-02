@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#lady-gaga", "reference/LEGACY-COMMUNICATION-ROUTER.md#Community"]
+disciplines: ["community"]
+artifact_types: ["community-program"]
+activities: ["build-participation"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "recognition", "strength": "bounded-application", "reason": "She helps ask whether a community creates meaningful recognition and belonging for participants without treating identity or vulnerability as a marketing resource.", "limitation": "Avoid treating all audience members as one identity."}, {"skill": "belonging", "strength": "bounded-application", "reason": "Singer, songwriter, performer and cofounder of the Born This Way Foundation, associated with an active Little Monsters fan community and themes of self-expression and belonging. Her work is collaborative and spans entertainment and advocacy.", "limitation": "Avoid treating all audience members as one identity."}]
+source_coverage: "LG-R01 · consulted 2026-12-02. Interview answer following the Saturday Night Live discussion, on keeping familiar elements while advancing the writing. [Us interview on Born This Way](https://www.usmagazine.com/entertainment/news/gaga-the-us-interview-201186/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Lady Gaga interview about Little Monsters](https://www.usmagazine.com/entertainment/news/gaga-the-us-interview-201186/) — first-person interview lead.", "use_case": "She helps ask whether a community creates meaningful recognition and belonging for participants without treating identity or vulnerability as a marketing resource.", "inspected_source": "**LG-R01 · consulted 2026-12-02.** Interview answer following the Saturday Night Live discussion, on keeping familiar elements while advancing the writing. [Us interview on Born This Way](https://www.usmagazine.com/entertainment/news/gaga-the-us-interview-201186/)", "worked_application": "**Great Minds worked application (fictional).** For a recurring audio series, keep the recognizable musical entrance while changing how two narrators trade perspectives. Have retur", "limitation": "**Counterexample and test.** Recognition can survive surface repetition while the story stagnates. Ask new listeners to follow the relationship without relying on previou"}
+connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair recognition with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by recognition against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on recognition."}]
 ---
 
 # Lady Gaga
@@ -139,3 +148,13 @@ Deeper participation: [voluntary path]
 Boundaries and governance: [fair norms, opt-out]
 Health evidence: [value, workload, retention, safety]
 ```
+
+## Primary-source research receipt
+
+**LG-R01 · consulted 2026-12-02.** Interview answer following the Saturday Night Live discussion, on keeping familiar elements while advancing the writing. [Us interview on Born This Way](https://www.usmagazine.com/entertainment/news/gaga-the-us-interview-201186/)
+
+**Documented decision.** Gaga identifies specific aspects of earlier music listeners enjoyed and specific dimensions of composition where she wanted the new work to advance. This is her account of intent.
+
+**Great Minds worked application (fictional).** For a recurring audio series, keep the recognizable musical entrance while changing how two narrators trade perspectives. Have returning listeners point to what helped them recognize the series and what they newly understood.
+
+**Counterexample and test.** Recognition can survive surface repetition while the story stagnates. Ask new listeners to follow the relationship without relying on previous episodes.

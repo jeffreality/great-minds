@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#philipp-dettmer", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video"]
+disciplines: ["video"]
+artifact_types: ["video"]
+activities: ["shape-narrative"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "visual-models", "strength": "bounded-application", "reason": "It supplies a repeatable evidence-to-script-to-visual process for complex topics that need to be approachable without losing scientific or technical accuracy.", "limitation": "Simplification must not distort evidence."}, {"skill": "research", "strength": "bounded-application", "reason": "Philipp Dettmer founded Kurzgesagt and wrote Immune. He is a named anchor for the collaborative studio process, not its sole author. The review method below derives from the studio’s work, which includes researchers, writers, designers and animators.", "limitation": "Simplification must not distort evidence."}]
+source_coverage: "PD-R01 · consulted 2026-12-02. Studio’s description of the research phase and sourcesheet, read alongside Dettmer’s founder biography. The production workflow is credited to the team. [Kurzgesagt studio process](https://kurzgesagt.org/what-we-do?visit=videos)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Philipp Dettmer, biography](https://www.philippdettmer.net/about) — checked public biography, 2026-12-01.", "use_case": "It supplies a repeatable evidence-to-script-to-visual process for complex topics that need to be approachable without losing scientific or technical accuracy.", "inspected_source": "**PD-R01 · consulted 2026-12-02.** Studio’s description of the research phase and sourcesheet, read alongside Dettmer’s founder biography. The production workflow is credited to the team. [Kurzgesagt studio process](https://kurzgesagt.org/what-we-do?visit=videos)", "worked_application": "**Great Minds worked application (fictional).** An animation shows a city cooling evenly after new trees are planted. Trace that frame to the underlying evidence, ask a specialist", "limitation": "**Counterexample and test.** A clear picture can incorrectly imply uniform coverage. Ask viewers to describe both the mechanism and its limits, and retain the source note"}
+connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair visual models with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by visual models against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on visual models."}]
 ---
 
 # Philipp Dettmer
@@ -141,3 +150,13 @@ Beats: [question, progress, obstacle, reveal]
 Script: [narration / visual / source for each beat]
 Ending: [delivered payoff and limits]
 ```
+
+## Primary-source research receipt
+
+**PD-R01 · consulted 2026-12-02.** Studio’s description of the research phase and sourcesheet, read alongside Dettmer’s founder biography. The production workflow is credited to the team. [Kurzgesagt studio process](https://kurzgesagt.org/what-we-do?visit=videos)
+
+**Documented decision.** The studio says it reads primary papers and books, consults specialists and prepares a sourcesheet. That creates an inspectable chain from a script claim back to its evidence.
+
+**Great Minds worked application (fictional).** An animation shows a city cooling evenly after new trees are planted. Trace that frame to the underlying evidence, ask a specialist where location and time matter, and revise the animation to show the supported variation.
+
+**Counterexample and test.** A clear picture can incorrectly imply uniform coverage. Ask viewers to describe both the mechanism and its limits, and retain the source note for the revised frame.

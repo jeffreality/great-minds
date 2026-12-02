@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#gary-bencivenga", "reference/LEGACY-COMMUNICATION-ROUTER.md#Conversion copy", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["copywriting"]
+artifact_types: ["sales-copy", "website"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "evidence", "strength": "bounded-application", "reason": "He helps find where compelling-sounding copy fails because readers lack a credible reason to believe it, and how to put the strongest proof where it matters.", "limitation": "No persuasive claim should outrun its evidence."}, {"skill": "proof", "strength": "bounded-application", "reason": "Direct-response advertising copywriter whose Marketing Maxims discuss persuasion, offers, research and proof. He is known for emphasizing the strength of the evidence behind a promise.", "limitation": "No persuasive claim should outrun its evidence."}]
+source_coverage: "GARY-BENCIVENGA-R02 · consulted 2026-12-02. In the tenth Marketing Maxim, Bencivenga treats product demand and the buyer’s reason to believe a specific promise as separate concerns. His ranking of causes is a practitioner’s account. [Inspected source](https://marketingmaxims.com/maxims/ten)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Marketing Maxims archive, especially Maxim 10: Prioritize Your Proof!](https://marketingmaxims.com/maxims/list) — author index, checked excerpt.", "use_case": "He helps find where compelling-sounding copy fails because readers lack a credible reason to believe it, and how to put the strongest proof where it matters.", "inspected_source": "**GARY-BENCIVENGA-R02 · consulted 2026-12-02.** In the tenth Marketing Maxim, Bencivenga treats product demand and the buyer’s reason to believe a specific promise as separate concerns. His ranking of causes is a practitioner’s account. [Inspected source](https://marketingmaxims.com/maxims/ten)", "worked_application": "**Great Minds worked application (fictional).** A repair adhesive promises a clean joint on ceramic. Show the preparation and cured joint under the intended load. Ask a buyer which", "limitation": "Narrow the claim to the demonstrated conditions."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair evidence with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by evidence against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on evidence."}]
 ---
 
 # Gary Bencivenga
@@ -148,3 +157,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Landing page / pricing copy — Eugene Schwartz, Joanna Wiebe, Gary Bencivenga, Drayton Bird — Does the message fit awareness, objections, proof, and the offer?
 - Retail invention pitch — Ron Popeil, Sara Blakely, Lori Greiner, Gary Bencivenga — Can we make practical usefulness visible and support a clear offer?
+
+## Primary-source research receipt
+
+**GARY-BENCIVENGA-R02 · consulted 2026-12-02.** In the tenth Marketing Maxim, Bencivenga treats product demand and the buyer’s reason to believe a specific promise as separate concerns. His ranking of causes is a practitioner’s account. [Inspected source](https://marketingmaxims.com/maxims/ten)
+
+**Great Minds worked application (fictional).** A repair adhesive promises a clean joint on ceramic. Show the preparation and cured joint under the intended load. Ask a buyer which part of the proof matters to their item. A flawless test on decorative tile leaves a hot mug outside scope. Narrow the claim to the demonstrated conditions.

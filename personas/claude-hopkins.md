@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#claude-hopkins", "reference/LEGACY-COMMUNICATION-ROUTER.md#Conversion copy", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["copywriting"]
+artifact_types: ["sales-copy"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "controlled-tests", "strength": "bounded-application", "reason": "He requires evidence that a message produces the desired behavior, and supplies a practical way to compare advertising hypotheses rather than relying on taste alone.", "limitation": "Tests need meaningful outcomes and appropriate controls."}, {"skill": "hypotheses", "strength": "bounded-application", "reason": "Bernbach/Wieden vs. Hopkins/Caples — A test needs genuinely different creative hypotheses; empirical response is not a substitute for an interesting idea. — Generate divergent truthful concepts, then use appropriate evidence to choose.", "limitation": "Tests need meaningful outcomes and appropriate controls."}]
+source_coverage: "CLAUDE-HOPKINS-R02 · consulted 2026-12-02. Hopkins’s chapter on test campaigns lists several ways a trial order can disappoint the advertiser, including acquisition cost and a lack of repeat purchases. He directs the question to actual buyers rather than colleagues’ enthusiasm. [Inspected source](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Scientific Advertising: Test Campaigns](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns) — historical text reproduction lead.", "use_case": "He requires evidence that a message produces the desired behavior, and supplies a practical way to compare advertising hypotheses rather than relying on taste alone.", "inspected_source": "**CLAUDE-HOPKINS-R02 · consulted 2026-12-02.** Hopkins’s chapter on test campaigns lists several ways a trial order can disappoint the advertiser, including acquisition cost and a lack of repeat purchases. He directs the question to actual buyers rather than colleagues’ enthusiasm. [Inspected source](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns)", "worked_application": "**Great Minds worked application (fictional).** A refill brand offers the first pouch at cost. Track what the offer costs to fulfill and whether households order again when the pou", "limitation": "If trial orders surge but repeat contribution cannot cover the offer, revise the economics before expanding."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair controlled tests with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by controlled tests against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on controlled tests."}]
 ---
 
 # Claude Hopkins
@@ -148,3 +157,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Communication experiment — Claude Hopkins, John Caples, Joanna Wiebe, Mark Ritson — Is there a falsifiable hypothesis, comparable evidence and a meaningful result?
 - Bernbach/Wieden vs. Hopkins/Caples — A test needs genuinely different creative hypotheses; empirical response is not a substitute for an interesting idea. — Generate divergent truthful concepts, then use appropriate evidence to choose.
+
+## Primary-source research receipt
+
+**CLAUDE-HOPKINS-R02 · consulted 2026-12-02.** Hopkins’s chapter on test campaigns lists several ways a trial order can disappoint the advertiser, including acquisition cost and a lack of repeat purchases. He directs the question to actual buyers rather than colleagues’ enthusiasm. [Inspected source](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns)
+
+**Great Minds worked application (fictional).** A refill brand offers the first pouch at cost. Track what the offer costs to fulfill and whether households order again when the pouch should run out. A gift purchase needs a separate follow-up window. If trial orders surge but repeat contribution cannot cover the offer, revise the economics before expanding.

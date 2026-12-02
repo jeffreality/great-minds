@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#barbara-minto", "reference/LEGACY-COMMUNICATION-ROUTER.md#Explainer", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["explaining", "leadership"]
+artifact_types: ["explanation", "presentation", "document"]
+activities: ["teach-concepts"]
+thinking_approaches: ["explanation-design"]
+capabilities: [{"skill": "answer-first-structure", "strength": "bounded-application", "reason": "She helps transform a large amount of technical or project evidence into a concise decision memo or presentation that answers the reader's actual question first.", "limitation": "Narrative experiences may need a different order."}]
+source_coverage: "BM-R01 · consulted 2026-12-02. Minto’s direct statements in McKinsey’s alumni interview about the logical rules of the pyramid. [Barbara Minto on the Pyramid Principle](https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Barbara Minto and The Pyramid Principle](https://www.barbaraminto.com/) — author methodology lead.", "use_case": "She helps transform a large amount of technical or project evidence into a concise decision memo or presentation that answers the reader's actual question first.", "inspected_source": "**BM-R01 · consulted 2026-12-02.** Minto’s direct statements in McKinsey’s alumni interview about the logical rules of the pyramid. [Barbara Minto on the Pyramid Principle](https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it)", "worked_application": "**Great Minds worked application (fictional).** A decision slide groups a doubled queue, an extra shift and low morale under “add people.” Separate observations of demand from reme", "limitation": "Testing whether a reader recalls the headline cannot repair an unsupported inference."}
+connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair answer-first structure with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by answer-first structure against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on answer-first structure."}]
 ---
 
 # Barbara Minto
@@ -149,3 +158,11 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Leadership presentation — Nancy Duarte, Barbara Minto, Guy Kawasaki, Geoffrey Moore — Is the decision, evidence, risk, and request clear?
 - Innovation leadership proposal — Duarte, Minto, Moore, Barrett — Does the idea lead to a credible scoped decision that addresses operational and employee needs?
 - Stanton vs. Minto — Discovery can make a story engaging; a decision memo should reveal its recommendation early. — Choose ordering based on the audience's job, not the reviewer's popularity.
+
+## Primary-source research receipt
+
+**BM-R01 · consulted 2026-12-02.** Minto’s direct statements in McKinsey’s alumni interview about the logical rules of the pyramid. [Barbara Minto on the Pyramid Principle](https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it)
+
+**Documented decision.** Each parent proposition must follow from the ideas below it. The grouped ideas must be of the same logical kind and ordered meaningfully. Trying to state the parent reveals whether the writer has finished thinking.
+
+**Great Minds worked application (fictional).** A decision slide groups a doubled queue, an extra shift and low morale under “add people.” Separate observations of demand from remedies and consequences. Ask which evidence establishes a capacity gap after accounting for rework. If that question remains open, the new heading should express a diagnostic decision. Testing whether a reader recalls the headline cannot repair an unsupported inference.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L11", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["advertising"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "human-observation", "strength": "bounded-application", "reason": "Human observation, simple ideas, and memorable reframing.", "limitation": "Surprise must support rather than replace the central promise."}]
+source_coverage: "JG-R01 · consulted 2026-12-02. Opening public transcript in Goodby and Silverstein’s joint course. The remaining lesson was outside this inspection. [Creative vandalism lesson preview](https://www.masterclass.com/classes/jeff-goodby-and-rich-silverstein-teach-advertising-and-creativity/chapters/goodby-s-rules-for-creative-vandalism)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Human observation, simple ideas, and memorable reframing.", "inspected_source": "**JG-R01 · consulted 2026-12-02.** Opening public transcript in Goodby and Silverstein’s joint course. The remaining lesson was outside this inspection. [Creative vandalism lesson preview](https://www.masterclass.com/classes/jeff-goodby-and-rich-silverstein-teach-advertising-and-creativity/chapters/goodby-s-rules-for-creative-vandalism)", "worked_application": "**Great Minds worked application (fictional).** Before presenting an exhibition poster, describe what a passerby first sees and what changes when they take one more step. Mock that", "limitation": "**Counterexample and test.** An interruption that frightens visitors or hides the invitation undercuts the show. Preserve the straightforward entry point and ask visitors"}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair human observation with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by human observation against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on human observation."}]
 ---
 
 # Jeff Goodby: Human observation and memorable reframing
@@ -237,3 +246,14 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**JG-R01 · consulted 2026-12-02.** Opening public transcript in Goodby and Silverstein’s joint course. The remaining lesson was outside this inspection. [Creative vandalism lesson preview](https://www.masterclass.com/classes/jeff-goodby-and-rich-silverstein-teach-advertising-and-creativity/chapters/goodby-s-rules-for-creative-vandalism)
+
+**Documented decision.** Goodby uses his anticipation of the next day’s reaction to a youthful prank as a test for the excitement of releasing creative work. The relevant observation is the imagined moment of discovery.
+
+**Great Minds worked application (fictional).** Before presenting an exhibition poster, describe what a passerby first sees and what changes when they take one more step. Mock that moment at walking speed. Locate the actual surprise instead of labeling the campaign bold.
+
+**Counterexample and test.** An interruption that frightens visitors or hides the invitation undercuts the show. Preserve the straightforward entry point and ask visitors what they discovered and who invited them.

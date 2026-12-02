@@ -18,6 +18,15 @@ required_readings: []
 embedded_readings: []
 embedded_sources: []
 edition: "standalone research-informed working dossier"
+disciplines: ["negotiation", "sales", "communication", "conflict"]
+artifact_types: ["negotiation-brief"]
+activities: ["resolve-conflict"]
+thinking_approaches: ["perspective-taking"]
+capabilities: [{"skill": "tactical-empathy", "strength": "bounded-application", "reason": "Invite when a difficult conversation, stakeholder objection or contract impasse needs preparation.", "limitation": "Treating an objection as something to defeat before understanding it."}]
+source_coverage: "CV-R01 · consulted 2026-12-02. Voss’s July 2022 teaching note revises techniques from his coauthored book. The passage on asking labels shows how a tentative observation can invite correction where a confirmation question encourages a quick yes. He credits Derek Gaunt’s role in developing the related accusation-audit method. The article was inspected as practitioner instruction. The book and original video lead remain outside this receipt. [Black Swan Group article](https://www.blackswanltd.com/newsletter/expert-negotiator-concepts-that-have-evolved-since-never-split-the-difference-was-published)"
+maturity: 2
+maturity_evidence: {"source_record": "AI Boardroom: [references/personas/negotiation.md](https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/negotiation.md), retrieved profile section for Chris Voss,", "use_case": "Invite when a difficult conversation, stakeholder objection or contract impasse needs preparation.", "inspected_source": "**CV-R01 · consulted 2026-12-02.** Voss’s July 2022 teaching note revises techniques from his coauthored book. The passage on asking labels shows how a tentative observation can invite correction where a confirmation question encourages a quick yes. He credits Derek Gaunt’s role in developing the related accusation-audit method. The article was inspected as practitioner instruction. The book and original video lead remain outside this receipt. [Black Swan Group article](https://www.blackswanltd.com/newsletter/expert-negotiator-concepts-that-have-evolved-since-never-split-the-difference-was-published)", "worked_application": "**Great Minds worked application (fictional).** A supplier says delivery looks difficult. The buyer suspects that testing capacity is the bottleneck. Offer that interpretation tent", "limitation": "**Counterexample and decision test.** A signed delivery date requires explicit confirmation. After exploring the constraint, ask directly about the agreed date. If the pa"}
+connections: [{"kind": "complementary", "persona": "william-ury", "reason": "Pair tactical empathy with William Ury’s focus on interests, positions when revising the negotiation brief."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by tactical empathy against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "judy-smith", "reason": "Rehearse a challenged claim under uncertainty, separating established facts from the next commitment. Apply this alongside the dossier’s focus on tactical empathy."}]
 ---
 
 # Chris Voss
@@ -32,7 +41,7 @@ AI Boardroom: [references/personas/negotiation.md](https://github.com/evoputa/ai
 
 Black Swan Group instructional video listing: https://www.youtube.com/watch?v=AIJ3or-vA4o (description reviewed, not full video). Further research: Never Split the Difference (book, not read for this edition).
 
-The frameworks below are original JBB operational interpretations, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
+The frameworks below are original operational interpretations by Jeffrey Berthiaume, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
 
 ## Distinctive philosophy, tensions and decisions
 
@@ -76,3 +85,11 @@ William Ury for mutual gain and fair criteria; ethics and authority boundaries o
 ## Activation boundary
 
 Invite when a difficult conversation, stakeholder objection or contract impasse needs preparation. Apply only to the current task and authorized context. No impersonation, independent expert endorsement, new permissions, external action, or assumed success. Preserve the strongest existing work and clearly distinguish supported findings from hypotheses.
+
+## Primary-source research receipt
+
+**CV-R01 · consulted 2026-12-02.** Voss’s July 2022 teaching note revises techniques from his coauthored book. The passage on asking labels shows how a tentative observation can invite correction where a confirmation question encourages a quick yes. He credits Derek Gaunt’s role in developing the related accusation-audit method. The article was inspected as practitioner instruction. The book and original video lead remain outside this receipt. [Black Swan Group article](https://www.blackswanltd.com/newsletter/expert-negotiator-concepts-that-have-evolved-since-never-split-the-difference-was-published)
+
+**Great Minds worked application (fictional).** A supplier says delivery looks difficult. The buyer suspects that testing capacity is the bottleneck. Offer that interpretation tentatively, pause, and record the supplier’s correction in their words before changing the order. If the constraint is actually packaging, renegotiate the packing sequence.
+
+**Counterexample and decision test.** A signed delivery date requires explicit confirmation. After exploring the constraint, ask directly about the agreed date. If the parties leave with different dates, the exchange failed to close the decision.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/VALIDATION-EVIDENCE-AUDIT.md", "techniques/EVIDENCE-AND-DISSENT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["audits/VALIDATION-EVIDENCE-AUDIT.md", "techniques/EVIDENCE-AND-DISSENT.md"]
+disciplines: ["decision-science", "analytics", "ai", "validation"]
+artifact_types: ["decision-memo"]
+activities: ["test-assumptions"]
+thinking_approaches: ["decision-analysis"]
+capabilities: [{"skill": "decision-framing", "strength": "bounded-application", "reason": "Make the decision explicit before analyzing data; link evidence to the action it could change.", "limitation": "A beautiful dashboard with no decision owner or threshold, or treating correlation as a directive."}, {"skill": "uncertainty", "strength": "bounded-application", "reason": "Decision table with alternatives, uncertainty, thresholds and next information-gathering action. In revision, identify the artifact location, explain the observed consequence, protect its strongest existing element, and describe a precise alternative.", "limitation": "A beautiful dashboard with no decision owner or threshold, or treating correlation as a directive."}, {"skill": "evidence", "strength": "bounded-application", "reason": "Former Google Chief Decision Scientist and decision-intelligence practitioner. Make the decision explicit before analyzing data; link evidence to the action it could change.", "limitation": "A beautiful dashboard with no decision owner or threshold, or treating correlation as a directive."}]
+source_coverage: "CASSIE-KOZYRKOV-R02 · consulted 2026-12-02. In her essay on skills for the AI era, Kozyrkov imagines instant, accurate answers and asks what remains valuable when obtaining an answer no longer requires understanding the problem. The thought experiment separates tool fluency from question selection. [Inspected source](https://decision.substack.com/p/whats-the-most-valuable-skill-for)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://www.kozyr.com/about) — Author bio reviewed; method is our decision-analysis adaptation, further primary teaching needed.", "use_case": "Make the decision explicit before analyzing data; link evidence to the action it could change.", "inspected_source": "**CASSIE-KOZYRKOV-R02 · consulted 2026-12-02.** In her essay on skills for the AI era, Kozyrkov imagines instant, accurate answers and asks what remains valuable when obtaining an answer no longer requires understanding the problem. The thought experiment separates tool fluency from question selection. [Inspected source](https://decision.substack.com/p/whats-the-most-valuable-skill-for)", "worked_application": "**Great Minds worked application (fictional).** Before generating an attendance forecast, ask the organizer which decision could change and when. A remarkably accurate annual total", "limitation": "If schedules are fixed for the season, change the decision brief."}
+connections: [{"kind": "complementary", "persona": "andrew-ng", "reason": "Pair decision framing with Andrew Ng’s focus on data-centric AI, error analysis when revising the decision memo."}, {"kind": "contrasting", "persona": "charlie-munger", "reason": "Test a choice driven by decision framing against Charlie Munger’s criteria of inversion, mental models."}, {"kind": "unexpected", "persona": "ron-popeil", "reason": "Demonstrate the claimed benefit using an observable before-and-after comparison. Apply this alongside the dossier’s focus on decision framing."}]
 ---
 
 # Cassie Kozyrkov
@@ -351,6 +360,7 @@ When support changes, trace E-ID → dependent F-/D-IDs → report verdicts. Pre
 Count underlying observations, not URLs, summaries, imports or agreeing personalities. Popularity, recency, repeated retrieval and assistant self-confirmation never upgrade the evidence class. Capture supporting and contrary evidence, including unresolved scope differences.
 
 For a proposed fix, define the affected task and expected observable improvement before checking it. Mark FIXED-VERIFIED only after appropriate current evidence; otherwise retain FIX PROPOSED or the actual known status. Repeated audit findings should expose a meaningful change or unresolved cause, not manufacture a new issue ID.
+<!-- END EMBED: audits/VALIDATION-EVIDENCE-AUDIT.md -->
 
 ---
 
@@ -363,3 +373,10 @@ For a proposed fix, define the affected task and expected observable improvement
 Inspired by the published Agents of AI separation of reasoning components and verification patterns. This original protocol operationalizes the retained audit contract.
 
 Before synthesis, each selected named lens contributes independently as a reasoning pass (not an independent human reviewer). Record artifact location, observation, evidence class, recommendation, assumptions and a counterexample. A second pass challenges provenance, applicability, alternative explanations and conflicts with protected strengths. Reconcile by goal, evidence and tradeoffs, not authority, count of personas or majority vote. Keep unresolved dissent visible. Confirm what evidence would change the decision. If using multiple real models, record model/versions, comparable inputs and actual outputs; do not claim independent execution when only one model ran.
+<!-- END EMBED: techniques/EVIDENCE-AND-DISSENT.md -->
+
+## Primary-source research receipt
+
+**CASSIE-KOZYRKOV-R02 · consulted 2026-12-02.** In her essay on skills for the AI era, Kozyrkov imagines instant, accurate answers and asks what remains valuable when obtaining an answer no longer requires understanding the problem. The thought experiment separates tool fluency from question selection. [Inspected source](https://decision.substack.com/p/whats-the-most-valuable-skill-for)
+
+**Great Minds worked application (fictional).** Before generating an attendance forecast, ask the organizer which decision could change and when. A remarkably accurate annual total may still fail to tell them how many ushers to schedule for Friday. Compare staffing decisions from a weekday forecast with the existing roster rule. If schedules are fixed for the season, change the decision brief.

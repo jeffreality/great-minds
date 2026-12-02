@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#kevin-kelly", "reference/LEGACY-COMMUNICATION-ROUTER.md#Community", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["community"]
+artifact_types: ["community-program"]
+activities: ["build-participation"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "direct-supporters", "strength": "bounded-application", "reason": "He provides a useful sustainability lens for independent creators: a smaller audience with a meaningful direct relationship may support distinctive work if the economics and continuing value are real.", "limitation": "Fan counts are not a guarantee of sustainability."}]
+source_coverage: "KK-R01 · consulted 2026-12-02. Kelly’s revised author-published essay, opening calculation, direct relationship and concentric circles of supporters. [1,000 True Fans](https://kk.org/thetechnium/1000-true-fans/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [1,000 True Fans](https://kk.org/thetechnium/1000-true-fans/) — primary essay lead.", "use_case": "He provides a useful sustainability lens for independent creators: a smaller audience with a meaningful direct relationship may support distinctive work if the economics and continuing value are real.", "inspected_source": "**KK-R01 · consulted 2026-12-02.** Kelly’s revised author-published essay, opening calculation, direct relationship and concentric circles of supporters. [1,000 True Fans](https://kk.org/thetechnium/1000-true-fans/)", "worked_application": "**Great Minds worked application (fictional).** For a two-person print studio, estimate annual production costs, returns, fulfillment and time spent servicing members. If the ficti", "limitation": "Test one edition and track contribution and repeat orders before expanding."}
+connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair direct supporters with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by direct supporters against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on direct supporters."}]
 ---
 
 # Kevin Kelly
@@ -147,3 +156,11 @@ Health evidence: [value, workload, retention, safety]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Crowdfunding / fan support — Kevin Kelly, Amanda Palmer, Seth Godin, Arthur W. Page — Does the ask arise from real value, trust, consent and feasible economics?
+
+## Primary-source research receipt
+
+**KK-R01 · consulted 2026-12-02.** Kelly’s revised author-published essay, opening calculation, direct relationship and concentric circles of supporters. [1,000 True Fans](https://kk.org/thetechnium/1000-true-fans/)
+
+**Documented decision.** Kelly’s example works only if a creator can produce enough value for repeat buyers and retain enough annual profit per buyer. The required audience changes with team size, intermediary costs and the creator’s required income. Occasional customers also contribute.
+
+**Great Minds worked application (fictional).** For a two-person print studio, estimate annual production costs, returns, fulfillment and time spent servicing members. If the fictional required contribution is 60,000 and each member yields 40 after variable costs, 1,500 renewing members are needed before adding a reserve. Doubling the newsletter list has no necessary effect on paid renewal. Test one edition and track contribution and repeat orders before expanding.

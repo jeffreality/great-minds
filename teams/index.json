@@ -26,7 +26,8 @@
       "techniques/CRAFT-FINISH-GATE.md",
       "techniques/PROTECT-AND-EXTEND.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#ux-and-onboarding"
   },
   {
     "id": "design",
@@ -55,7 +56,8 @@
     "techniques": [
       "techniques/CRAFT-FINISH-GATE.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#website-and-app-design"
   },
   {
     "id": "delight",
@@ -84,7 +86,8 @@
       "techniques/PURPOSEFUL-DELIGHT.md",
       "techniques/PROTECT-AND-EXTEND.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#game-design-and-playful-experiences"
   },
   {
     "id": "marketing",
@@ -112,7 +115,8 @@
     "techniques": [
       "techniques/PROTECT-AND-EXTEND.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#marketing-strategy-and-copywriting"
   },
   {
     "id": "naming",
@@ -139,7 +143,8 @@
     "techniques": [
       "techniques/ADOPT-BEFORE-BUILD.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#brand-identity-and-product-naming"
   },
   {
     "id": "brand",
@@ -164,7 +169,8 @@
     "techniques": [
       "techniques/CRAFT-FINISH-GATE.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#brand-identity-and-product-naming"
   },
   {
     "id": "story",
@@ -188,7 +194,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#creative-writing-and-storytelling"
   },
   {
     "id": "pitch",
@@ -213,7 +220,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#presentation-creation-and-rehearsal"
   },
   {
     "id": "video",
@@ -236,7 +244,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#education-and-explanation"
   },
   {
     "id": "copy",
@@ -262,7 +271,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#marketing-strategy-and-copywriting"
   },
   {
     "id": "social",
@@ -287,7 +297,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#marketing-strategy-and-copywriting"
   },
   {
     "id": "pr",
@@ -312,7 +323,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#public-relations"
   },
   {
     "id": "learning",
@@ -340,7 +352,8 @@
     "techniques": [
       "techniques/PURPOSEFUL-DELIGHT.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#education-and-explanation"
   },
   {
     "id": "innovation",
@@ -370,7 +383,8 @@
       "techniques/ADOPT-BEFORE-BUILD.md",
       "techniques/PURPOSEFUL-DELIGHT.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#product-invention-and-innovation"
   },
   {
     "id": "data",
@@ -395,7 +409,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#education-and-explanation"
   },
   {
     "id": "community",
@@ -420,7 +435,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#open-source-adoption-and-contribution"
   },
   {
     "id": "hospitality",
@@ -447,7 +463,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#business-viability-and-strategy"
   },
   {
     "id": "ai",
@@ -475,7 +492,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#technical-leadership-and-architecture-decisions"
   },
   {
     "id": "business",
@@ -504,7 +522,8 @@
     "techniques": [
       "techniques/ADOPT-BEFORE-BUILD.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#business-viability-and-strategy"
   },
   {
     "id": "enterprise",
@@ -531,7 +550,8 @@
     "techniques": [
       "techniques/CONTEXT-INTEROP.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#business-viability-and-strategy"
   },
   {
     "id": "awards",
@@ -556,7 +576,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#award-positioning-and-submission"
   },
   {
     "id": "launch",
@@ -581,7 +602,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#business-viability-and-strategy"
   },
   {
     "id": "crowdfunding",
@@ -605,7 +627,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#business-viability-and-strategy"
   },
   {
     "id": "accessibility",
@@ -630,7 +653,8 @@
     ],
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#ux-and-onboarding"
   },
   {
     "id": "negotiation",
@@ -651,7 +675,8 @@
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md",
       "techniques/PROTECT-AND-EXTEND.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#negotiation"
   },
   {
     "id": "capital-allocation",
@@ -675,7 +700,8 @@
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md",
       "techniques/PROTECT-AND-EXTEND.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#business-viability-and-strategy"
   },
   {
     "id": "operational-quality",
@@ -700,7 +726,8 @@
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md",
       "techniques/PROTECT-AND-EXTEND.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#technical-leadership-and-architecture-decisions"
   },
   {
     "id": "ai-evaluation",
@@ -725,7 +752,8 @@
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md",
       "techniques/PROTECT-AND-EXTEND.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#technical-leadership-and-architecture-decisions"
   },
   {
     "id": "people-first",
@@ -749,7 +777,8 @@
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md",
       "techniques/PROTECT-AND-EXTEND.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#business-viability-and-strategy"
   },
   {
     "id": "experience-sampling",
@@ -773,6 +802,34 @@
     "techniques": [
       "techniques/EVIDENCE-AND-DISSENT.md",
       "techniques/PROTECT-AND-EXTEND.md"
-    ]
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#business-viability-and-strategy"
+  },
+  {
+    "id": "technical-architecture",
+    "purpose": "Technical architecture, replay behavior, operating constraints and evidence for system decisions",
+    "keywords": [
+      "system architecture",
+      "technical architecture",
+      "architecture decision",
+      "architecture decisions",
+      "technical decision",
+      "queue replay",
+      "replay",
+      "sparse queue"
+    ],
+    "personas": [
+      "jensen-huang",
+      "tim-cook",
+      "andrew-ng"
+    ],
+    "methods": [
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#technical-leadership-and-architecture-decisions"
   }
 ]

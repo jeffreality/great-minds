@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#judy-smith", "reference/LEGACY-COMMUNICATION-ROUTER.md#News / publicity", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["public-relations"]
+artifact_types: ["public-statement"]
+activities: ["communicate-decisions"]
+thinking_approaches: ["stakeholder-perspective"]
+capabilities: [{"skill": "crisis-communication", "strength": "bounded-application", "reason": "She gives us a structured way to review response plans when the audience needs timely facts, an accountable owner and useful action rather than defensive language.", "limitation": "Do not minimize unresolved facts to protect reputation."}, {"skill": "responsibility", "strength": "bounded-application", "reason": "Take responsibility for the action the organization can control; avoid speculation or blame shifting.", "limitation": "Do not minimize unresolved facts to protect reputation."}]
+source_coverage: "JS-R01 · consulted 2026-12-02. Host’s attributed written account of Smith’s comments on rapidly evolving crises involving leaders. The complete video and her clients’ records were outside this inspection. [McChrystal Group conversation summary](https://www.mcchrystalgroup.com/judy-smith) JSM-R02 · consulted 2026-12-02. In the closing exchanges, Smith discusses mapping a thoughtful response to a misstep and maintaining steadiness for people in crisis. This is direct interview evidence distinct from the host summary above. [ELLE interview on crisis management](https://www.elle.com/uk/life-and-culture/culture/a35448861/judy-smith-interview/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Judy Smith biography](https://www.mcchrystalgroup.com/judy-smith) — practitioner biography/interview lead.", "use_case": "She gives us a structured way to review response plans when the audience needs timely facts, an accountable owner and useful action rather than defensive language.", "inspected_source": "**JS-R01 · consulted 2026-12-02.** Host’s attributed written account of Smith’s comments on rapidly evolving crises involving leaders. The complete video and her clients’ records were outside this inspection. [McChrystal Group conversation summary](https://www.mcchrystalgroup.com/judy-smith)", "worked_application": "**Great Minds worked application (fictional).** A ticketing service double-books a venue. Acknowledge the confirmed duplicate reservations, name a resolution owner and set a time f", "limitation": "**Counterexample and test.** A premature cause can direct the wrong remedy. Before publication, ask the team to identify the basis for each factual assertion and whether"}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair crisis communication with Richard Feynman’s focus on mechanisms, predictions when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by crisis communication against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on crisis communication."}]
 ---
 
 # Judy Smith
@@ -146,3 +155,21 @@ Approved spokesperson/assets: [authorized contacts and material]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Crisis communication — Judy Smith, Harold Burson, Arthur W. Page, Betsy Plank — What happened, what should we do, who owns it, and what facts can be shared?
+
+## Primary-source research receipt
+
+**JS-R01 · consulted 2026-12-02.** Host’s attributed written account of Smith’s comments on rapidly evolving crises involving leaders. The complete video and her clients’ records were outside this inspection. [McChrystal Group conversation summary](https://www.mcchrystalgroup.com/judy-smith)
+
+**Documented decision.** The host attributes to Smith a preference for quickly gathering facts, acknowledging responsibility and revising the response as information changes. McChrystal’s separate military example is his own.
+
+**Great Minds worked application (fictional).** A ticketing service double-books a venue. Acknowledge the confirmed duplicate reservations, name a resolution owner and set a time for the next update. Keep guesses about the cause out of the notice.
+
+**Counterexample and test.** A premature cause can direct the wrong remedy. Before publication, ask the team to identify the basis for each factual assertion and whether affected buyers know what to do.
+
+### JSM-R02 — additional inspected source
+
+**JSM-R02 · consulted 2026-12-02.** In the closing exchanges, Smith discusses mapping a thoughtful response to a misstep and maintaining steadiness for people in crisis. This is direct interview evidence distinct from the host summary above. [ELLE interview on crisis management](https://www.elle.com/uk/life-and-culture/culture/a35448861/judy-smith-interview/)
+
+**Great Minds worked application (fictional).** Have the ticketing team rehearse a second update after discovering more affected seats. Keep the first verified statement available, explain the correction and record the next deadline.
+
+**Boundary and validation.** Assurances of calm can lose credibility when the team misses a promised update. Check the response clock and whether the ticket holder has a usable next action.

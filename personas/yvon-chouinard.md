@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#yvon-chouinard", "reference/LEGACY-COMMUNICATION-ROUTER.md#Community", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["community"]
+artifact_types: ["community-program"]
+activities: ["build-participation"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "values-in-action", "strength": "bounded-application", "reason": "He asks whether brand purpose appears in actual product design, supply, policies and decisions—including tradeoffs—rather than being a statement added to promotional copy.", "limitation": "Require operational evidence, not purpose slogans."}]
+source_coverage: "YC-R01 · consulted 2026-12-02. In Chouinard’s signed letter explaining Patagonia’s ownership change, he compares selling the company and donating the proceeds with going public. His concern is what later owners could choose. The structure he describes gives the purpose trust voting control and directs funds remaining after reinvestment toward environmental work through the Holdfast Collective. This records the founder’s stated design and intent at announcement. [Patagonia ownership letter](https://www.patagonia.com/ownership/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Patagonia ownership and purpose statement](https://www.patagonia.com/ownership/) — organization statement lead.", "use_case": "He asks whether brand purpose appears in actual product design, supply, policies and decisions—including tradeoffs—rather than being a statement added to promotional copy.", "inspected_source": "**YC-R01 · consulted 2026-12-02.** In Chouinard’s signed letter explaining Patagonia’s ownership change, he compares selling the company and donating the proceeds with going public. His concern is what later owners could choose. The structure he describes gives the purpose trust voting control and directs funds remaining after reinvestment toward environmental work through the Holdfast Collective. This records the founder’s stated design and intent at announcement. [Patagonia ownership letter](https://www.patagonia.com/ownership/)", "worked_application": "**Great Minds worked application (fictional).** A community theatre promises to keep pay-what-you-can seats after a founder retires. Inspect who can change ticket policy, who alloc", "limitation": "**Counterexample and decision test.** An informal collective may prefer annual discretion to a permanent restriction. Test the actual objective by asking members to choos"}
+connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair values in action with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by values in action against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on values in action."}]
 ---
 
 # Yvon Chouinard
@@ -147,3 +156,11 @@ Health evidence: [value, workload, retention, safety]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Purpose-led brand — Yvon Chouinard, Arthur W. Page, Mark Ritson, Edward Tufte — Do actual decisions and verifiable outcomes support the stated purpose?
+
+## Primary-source research receipt
+
+**YC-R01 · consulted 2026-12-02.** In Chouinard’s signed letter explaining Patagonia’s ownership change, he compares selling the company and donating the proceeds with going public. His concern is what later owners could choose. The structure he describes gives the purpose trust voting control and directs funds remaining after reinvestment toward environmental work through the Holdfast Collective. This records the founder’s stated design and intent at announcement. [Patagonia ownership letter](https://www.patagonia.com/ownership/)
+
+**Great Minds worked application (fictional).** A community theatre promises to keep pay-what-you-can seats after a founder retires. Inspect who can change ticket policy, who allocates the subsidy and which commitment survives a bad season. Work through a proposed budget with a new director and a repair bill due. If the board can remove the policy without considering the founding purpose, the succession plan leaves the promise exposed.
+
+**Counterexample and decision test.** An informal collective may prefer annual discretion to a permanent restriction. Test the actual objective by asking members to choose between retaining subsidized seats and funding an urgent repair, then record who has authority to decide.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L17", "reference/PERSONALITY-SOURCES.md#named-records", "reference/COMMUNICATION-SOURCES.md#john-hegarty", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["advertising", "naming", "creative-direction"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "questioning-conventions", "strength": "bounded-application", "reason": "He challenges the brief itself and helps teams find a simpler, more distinctive concept instead of optimizing a predictable execution.", "limitation": "Difference must serve the actual problem."}, {"skill": "differentiation", "strength": "bounded-application", "reason": "Positioning, constrained launches, campaign concepts and brand differentiation.", "limitation": "Difference must serve the actual problem."}]
+source_coverage: "JHGT-R01 · consulted 2026-12-02. The Guardian’s June 2011 interview, the exchange about mass exposure and social discussion. [John Hegarty on television and advertising](https://www.theguardian.com/media/2011/jun/13/interview-john-hegarty-bbh)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Hegarty on Advertising](https://www.thamesandhudson.com/products/hegarty-on-advertising) — author book lead.", "use_case": "He challenges the brief itself and helps teams find a simpler, more distinctive concept instead of optimizing a predictable execution.", "inspected_source": "**JHGT-R01 · consulted 2026-12-02.** The Guardian’s June 2011 interview, the exchange about mass exposure and social discussion. [John Hegarty on television and advertising](https://www.theguardian.com/media/2011/jun/13/interview-john-hegarty-bbh)", "worked_application": "**Great Minds worked application (fictional).** For a repair festival, replace a calendar of generic social posts with one public repair whose surprising result people can describe", "limitation": "This test supplies no automatic case for buying television time."}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair questioning conventions with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by questioning conventions against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on questioning conventions."}]
 ---
 
 # John Hegarty
@@ -340,3 +349,12 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**JHGT-R01 · consulted 2026-12-02.** The Guardian’s June 2011 interview, the exchange about mass exposure and social discussion. [John Hegarty on television and advertising](https://www.theguardian.com/media/2011/jun/13/interview-john-hegarty-bbh)
+
+**Documented decision.** Hegarty challenges a channel plan that assumes people will talk simply because a campaign has a social presence. He describes BBH’s ambition to make a striking public advertisement give people something specific to share. His television examples reflect the audiences of that period.
+
+**Great Minds worked application (fictional).** For a repair festival, replace a calendar of generic social posts with one public repair whose surprising result people can describe. Ask a viewer what they would tell a friend and what service the event offers. A retellable stunt remembered without its purpose needs a stronger connection. This test supplies no automatic case for buying television time.

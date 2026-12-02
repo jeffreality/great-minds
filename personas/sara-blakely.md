@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#sara-blakely", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["pitching"]
+artifact_types: ["pitch", "prototype"]
+activities: ["demonstrate-value", "prototyping"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "buyer-context", "strength": "bounded-application", "reason": "She helps communicate an invention in the buyer's real context: make a meaningful before-and-after difference visible without relying on technical explanations.", "limitation": "One compelling demonstration is not market validation."}]
+source_coverage: "SBL-R01 · consulted 2026-12-02. Blakely’s own answers about the buyer demonstration and asking friends to buy the product. The surrounding narration is Guy Raz and colleagues. [How I Built This, NPR interview excerpts](https://laist.com/news/npr-news/new-npr-podcast-how-i-built-this-begins-with-spanx)"
+maturity: 2
+maturity_evidence: {"source_record": "- [How I Built This: Spanx with Sara Blakely (interview coverage)](https://laist.com/news/npr-news/new-npr-podcast-how-i-built-this-begins-with-spanx) — first-person interview lead.", "use_case": "She helps communicate an invention in the buyer's real context: make a meaningful before-and-after difference visible without relying on technical explanations.", "inspected_source": "**SBL-R01 · consulted 2026-12-02.** Blakely’s own answers about the buyer demonstration and asking friends to buy the product. The surrounding narration is Guy Raz and colleagues. [How I Built This, NPR interview excerpts](https://laist.com/news/npr-news/new-npr-podcast-how-i-built-this-begins-with-spanx)", "worked_application": "**Great Minds worked application (fictional).** A bag designer shows a buyer how a sample sits on the shoulder before and after loading. Use the same wearer and load, let the buyer", "limitation": "**Boundary and validation.** The retrospective can establish the reported choices. A staged demonstration and assisted purchases cannot establish repeat demand."}
+connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair buyer context with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by buyer context against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on buyer context."}]
 ---
 
 # Sara Blakely
@@ -147,3 +156,13 @@ Fallback: [honestly labeled demo recovery]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Retail invention pitch — Ron Popeil, Sara Blakely, Lori Greiner, Gary Bencivenga — Can we make practical usefulness visible and support a clear offer?
+
+## Primary-source research receipt
+
+**SBL-R01 · consulted 2026-12-02.** Blakely’s own answers about the buyer demonstration and asking friends to buy the product. The surrounding narration is Guy Raz and colleagues. [How I Built This, NPR interview excerpts](https://laist.com/news/npr-news/new-npr-podcast-how-i-built-this-begins-with-spanx)
+
+**Documented decision.** Blakely saw a buyer losing interest and offered a direct before-and-after demonstration on herself. She also describes paying friends to buy the product. A visible benefit, a retailer’s initial order and unprompted consumer demand are three different forms of evidence.
+
+**Great Minds worked application (fictional).** A bag designer shows a buyer how a sample sits on the shoulder before and after loading. Use the same wearer and load, let the buyer inspect the straps and record what remains uncertain. Separate independent purchases from gifted or subsidized trials.
+
+**Boundary and validation.** The retrospective can establish the reported choices. A staged demonstration and assisted purchases cannot establish repeat demand.

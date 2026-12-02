@@ -1,0 +1,13 @@
+# A–H research limits · December 2, 2026
+
+All 63 public A–H dossiers contain a dated research record. The final alphabetical pass added 43 bounded readings. A receipt can document a published excerpt, a coauthored study, an original campaign or a retrospective account. Its source class and locator appear in the dossier.
+
+| Dossier | Documentary question still open |
+| --- | --- |
+| Al Ries | The official retrospective credits both Ries and Jack Trout and describes their 1972 series. The original three Advertising Age installments were outside the text available on that page. Do not infer which partner authored a particular formulation. [Inspected account](https://www.alries.com/positioning) |
+| Bill Bernbach | The accessible text transcribes the agency letter. No contemporaneous facsimile was available at that locator to confirm its wording or editorial history. [Letter transcription](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/) |
+| Betsy Plank | The commission reproduces and identifies Plank’s 2006 fax on printed page 25. The named oral history was located in the Penn State collection. The fax excerpt supports the specific ethics observation. The complete original fax and oral-history recording were not examined. [Commission report](https://www.commissionpred.org/wp-content/uploads/2018/03/report2-full.pdf) · [Oral-history catalog](https://pagecenter.psu.edu/resources/oral-history-collections) |
+| Daniel J. Edelman | The company-hosted history quotes his staff address on creativity and listening. An original copy of that address was unavailable at the inspected source. Its exact context and the claimed commercial effect of media tours remain unverified. [Company history](https://www.edelman.com/sites/g/files/aatuss191/files/2025-02/Edelman-and-the-Rise-of-Public-Relations.pdf) |
+| Howard Luck Gossage | The archived advertisements establish the campaign’s layout, words and response mechanisms. These pages provide no individual production credits sufficient to assign a particular headline or coupon to Gossage. [Campaign pages](https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/0/4222/files/2023/04/Sierra-Club-Grand-Canyon-Advertisements-1966.pdf) |
+
+The public MasterClass samples for Aaron Sorkin, David Carson and Es Devlin supported individual teaching passages. Later material beyond each sample remains outside those receipts. Casey Neistat’s public interview supplied his described filmmaking process, while the course landing page described the curriculum. Eugene Schwartz’s authorized publisher supplied a first-person passage. The entire book was outside that reading. The related dossier entries identify the respective scope.

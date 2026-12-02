@@ -18,6 +18,15 @@ required_readings: []
 embedded_readings: []
 embedded_sources: []
 edition: "standalone research-informed working dossier"
+disciplines: ["ai", "data", "fairness", "governance", "evaluation"]
+artifact_types: ["evaluation-plan"]
+activities: ["test-assumptions"]
+thinking_approaches: ["error-analysis"]
+capabilities: [{"skill": "opacity", "strength": "bounded-application", "reason": "Invite when a score, ranking or automated recommendation affects people and may be difficult to contest.", "limitation": "A high aggregate score treated as proof that a consequential automated decision is fair."}, {"skill": "scale", "strength": "bounded-application", "reason": "Mathematician, former quantitative finance practitioner and author of Weapons of Math Destruction. Her lens asks how opacity, scale and harmful consequences turn an imperfect model into a consequential system.", "limitation": "A high aggregate score treated as proof that a consequential automated decision is fair."}, {"skill": "harm", "strength": "bounded-application", "reason": "Mathematician, former quantitative finance practitioner and author of Weapons of Math Destruction. Her lens asks how opacity, scale and harmful consequences turn an imperfect model into a consequential system.", "limitation": "A high aggregate score treated as proof that a consequential automated decision is fair."}]
+source_coverage: "CON-R01 · consulted 2026-12-02. O’Neil’s signed essay, August 2017, opening account of choosing data and success criteria and the following examples of consequential scoring without effective challenge. [Why We Need Accountable Algorithms](https://www.cato-unbound.org/2017/08/07/cathy-oneil/why-we-need-accountable-algorithms/)"
+maturity: 2
+maturity_evidence: {"source_record": "AI Boardroom: [references/personas/data-analytics.md](https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/data-analytics.md), retrieved profile section for Cathy", "use_case": "Invite when a score, ranking or automated recommendation affects people and may be difficult to contest.", "inspected_source": "**CON-R01 · consulted 2026-12-02.** O’Neil’s signed essay, August 2017, opening account of choosing data and success criteria and the following examples of consequential scoring without effective challenge. [Why We Need Accountable Algorithms](https://www.cato-unbound.org/2017/08/07/cathy-oneil/why-we-need-accountable-algorithms/)", "worked_application": "**Great Minds worked application (fictional).** A fictional library ranks volunteers by hours already logged. Long-serving volunteers score well and receive more desirable shifts.", "limitation": "Merely explaining the formula would leave the allocation loop intact."}
+connections: [{"kind": "complementary", "persona": "cassie-kozyrkov", "reason": "Pair opacity with Cassie Kozyrkov’s focus on decision framing, uncertainty when revising the evaluation plan."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by opacity against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "akio-toyoda", "reason": "Observe one real handoff and identify where an error first becomes visible. Apply this alongside the dossier’s focus on opacity."}]
 ---
 
 # Cathy O'Neil
@@ -32,7 +41,7 @@ AI Boardroom: [references/personas/data-analytics.md](https://github.com/evoputa
 
 TED speaker page https://www.ted.com/speakers/cathy_o_neil (bio/description reviewed). Book and talks are source leads, not full-source study.
 
-The frameworks below are original JBB operational interpretations, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
+The frameworks below are original operational interpretations by Jeffrey Berthiaume, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
 
 ## Distinctive philosophy, tensions and decisions
 
@@ -76,3 +85,11 @@ Ng for practical model evaluation, Gebru for data provenance, independent legal/
 ## Activation boundary
 
 Invite when a score, ranking or automated recommendation affects people and may be difficult to contest. Apply only to the current task and authorized context. No impersonation, independent expert endorsement, new permissions, external action, or assumed success. Preserve the strongest existing work and clearly distinguish supported findings from hypotheses.
+
+## Primary-source research receipt
+
+**CON-R01 · consulted 2026-12-02.** O’Neil’s signed essay, August 2017, opening account of choosing data and success criteria and the following examples of consequential scoring without effective challenge. [Why We Need Accountable Algorithms](https://www.cato-unbound.org/2017/08/07/cathy-oneil/why-we-need-accountable-algorithms/)
+
+**Documented decision.** O’Neil identifies two decisions in a model before its mathematics enters the discussion. Someone chooses which examples enter the history and whose definition of success is optimized. Affected people can bear the consequences while lacking a route to contest the score.
+
+**Great Minds worked application (fictional).** A fictional library ranks volunteers by hours already logged. Long-serving volunteers score well and receive more desirable shifts. Ask who lacked access to the original shifts, how future hours feed back into ranking, who can correct a bad record and which goal the metric serves. Trial a different assignment rule prospectively. Merely explaining the formula would leave the allocation loop intact.

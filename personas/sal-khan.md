@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#sal-khan", "reference/LEGACY-COMMUNICATION-ROUTER.md#Explainer", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["explaining", "education", "learning"]
+artifact_types: ["explanation"]
+activities: ["teach-concepts", "onboarding", "explaining"]
+thinking_approaches: ["explanation-design"]
+capabilities: [{"skill": "mastery", "strength": "bounded-application", "reason": "He helps design onboarding and learning activities where a user can begin with manageable knowledge, get useful feedback and progress when ready instead of being punished for a gap.", "limitation": "Do not turn learning into unnecessary gates."}, {"skill": "practice", "strength": "bounded-application", "reason": "Founder of Khan Academy and educator whose public talks and educational platform emphasize accessible explanations, practice, feedback and mastery rather than simply advancing on a fixed schedule.", "limitation": "Do not turn learning into unnecessary gates."}, {"skill": "feedback", "strength": "bounded-application", "reason": "Founder of Khan Academy and educator whose public talks and educational platform emphasize accessible explanations, practice, feedback and mastery rather than simply advancing on a fixed schedule.", "limitation": "Do not turn learning into unnecessary gates."}]
+source_coverage: "SKH-R01 · consulted 2026-12-02. Khan’s signed note, opening discussion of self-paced mastery, teacher interaction and distinctive school conditions. [Credit the Educators, Not Just the Technology](https://blog.khanacademy.org/credit-the-educators-not-just-the-technology/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Let's teach for mastery — not test scores](https://www.ted.com/talks/sal_khan_let_s_teach_for_mastery_not_test_scores) — primary talk lead.", "use_case": "He helps design onboarding and learning activities where a user can begin with manageable knowledge, get useful feedback and progress when ready instead of being punished for a gap.", "inspected_source": "**SKH-R01 · consulted 2026-12-02.** Khan’s signed note, opening discussion of self-paced mastery, teacher interaction and distinctive school conditions. [Credit the Educators, Not Just the Technology](https://blog.khanacademy.org/credit-the-educators-not-just-the-technology/)", "worked_application": "**Great Minds worked application (fictional).** A fractions tool declares mastery after ten near-identical questions. Ask a learner to explain a new comparison aloud, then give the", "limitation": "**Boundary and validation.** No classroom outcome was measured here. The original TED landing page alone would not establish the implementation conditions."}
+connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair mastery with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by mastery against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on mastery."}]
 ---
 
 # Sal Khan
@@ -147,3 +156,13 @@ Transfer: [new case showing understanding]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Tutorial or onboarding — Julia Child, Sal Khan, Richard Mayer, Derek Sivers — Can a novice begin, succeed, understand errors and recover?
+
+## Primary-source research receipt
+
+**SKH-R01 · consulted 2026-12-02.** Khan’s signed note, opening discussion of self-paced mastery, teacher interaction and distinctive school conditions. [Credit the Educators, Not Just the Technology](https://blog.khanacademy.org/credit-the-educators-not-just-the-technology/)
+
+**Documented decision.** Khan describes software-supported mastery as a means of freeing class time for teachers to interact with learners. He cautions that schools succeeding with technology may have conditions other classrooms cannot reproduce.
+
+**Great Minds worked application (fictional).** A fractions tool declares mastery after ten near-identical questions. Ask a learner to explain a new comparison aloud, then give the teacher time to act on the explanation. Track whether this intervention occurred before attributing a later improvement to the software.
+
+**Boundary and validation.** No classroom outcome was measured here. The original TED landing page alone would not establish the implementation conditions.

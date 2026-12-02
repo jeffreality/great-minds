@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L16", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["creative-direction", "ux", "brand"]
+artifact_types: ["creative-brief", "prototype"]
+activities: ["develop-concepts", "prototyping"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "brand-behavior", "strength": "bounded-application", "reason": "Check whether the brand promise is actually enacted in the experience.", "limitation": "Inspect actual interactions before judging the promise."}, {"skill": "digital-experience", "strength": "bounded-application", "reason": "Advertising and digital experience creative leader. Check whether the brand promise is actually enacted in the experience.", "limitation": "Inspect actual interactions before judging the promise."}]
+source_coverage: "TRO-R01 · consulted 2026-12-02. Questions on intersections of story and technology and her response about the Go Back to Africa project. Rolfe discusses work she admired. [The Webby Awards interview with Tiffany Rolfe](https://www.webbyawards.com/ask-a-webby-judge-tiffany-rolfe-evp-chief-creative-officer-r-ga/)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Check whether the brand promise is actually enacted in the experience.", "inspected_source": "**TRO-R01 · consulted 2026-12-02.** Questions on intersections of story and technology and her response about the Go Back to Africa project. Rolfe discusses work she admired. [The Webby Awards interview with Tiffany Rolfe](https://www.webbyawards.com/ask-a-webby-judge-tiffany-rolfe-evp-chief-creative-officer-r-ga/)", "worked_application": "**Great Minds worked application (fictional).** A fictional repair cooperative wants to reclaim the phrase “beyond repair.” Show its words beside the rescued object, the original c", "limitation": "**Boundary and validation.** The cited project is an example she evaluated. This dossier does not assign her its creation."}
+connections: [{"kind": "complementary", "persona": "pum-lefebure", "reason": "Pair brand behavior with Pum Lefebure’s focus on visual identity, brand character when revising the creative brief."}, {"kind": "contrasting", "persona": "dieter-rams", "reason": "Test a choice driven by brand behavior against Dieter Rams’s criteria of purposeful design, restraint."}, {"kind": "unexpected", "persona": "ursula-k-le-guin", "reason": "Retell the premise from the position of someone subject to its rules and inspect what changes. Apply this alongside the dossier’s focus on brand behavior."}]
 ---
 
 # Tiffany Rolfe: Brand promise enacted through experience
@@ -231,3 +240,14 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**TRO-R01 · consulted 2026-12-02.** Questions on intersections of story and technology and her response about the Go Back to Africa project. Rolfe discusses work she admired. [The Webby Awards interview with Tiffany Rolfe](https://www.webbyawards.com/ask-a-webby-judge-tiffany-rolfe-evp-chief-creative-officer-r-ga/)
+
+**Documented decision.** Rolfe points to an intervention that changes how an existing cultural phrase can be understood. The meaning comes partly from where the phrase already circulates. Evaluating an idea therefore requires reading the audience’s prior context.
+
+**Great Minds worked application (fictional).** A fictional repair cooperative wants to reclaim the phrase “beyond repair.” Show its words beside the rescued object, the original condition and the repairer’s account. Ask regular customers what the phrase meant before and after. If unfamiliar readers see only the negative claim, supply the missing context.
+
+**Boundary and validation.** The cited project is an example she evaluated. This dossier does not assign her its creation.

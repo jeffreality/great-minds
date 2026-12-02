@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["techniques/PROTECT-AND-EXTEND.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#jono-bacon", "reference/LEGACY-COMMUNICATION-ROUTER.md#Community", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows", "techniques/PROTECT-AND-EXTEND.md"]
+disciplines: ["community", "open-source"]
+artifact_types: ["community-program"]
+activities: ["build-participation", "onboarding"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "community-participation", "strength": "bounded-application", "reason": "He supplies a practical method for building developer and open-source communities around clear value, an accessible first contribution and sustained productive participation.", "limitation": "Avoid compulsory or extractive contribution."}, {"skill": "recognition", "strength": "bounded-application", "reason": "Provide documentation, support, norms and recognition that reinforce productive behavior.", "limitation": "Avoid compulsory or extractive contribution."}]
+source_coverage: "JB-R01 · consulted 2026-12-02. Author site, value proposition and program topics listing goals, metrics, member entry, incentives and organizational resourcing. The full book was outside this pass. [People Powered book overview](https://www.jonobacon.com/books/peoplepowered/) JBAC-R02 · consulted 2026-12-02. Bacon’s answer on community metrics starts from a question organizers cannot answer directly. He proposes combining conversations and quantitative signals instead of filling a dashboard first. [Cloud Software Association interview](https://www.cloudsoftwareassociation.com/2018/05/28/ive-learnedwith-jono-bacon/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [People Powered](https://www.jonobacon.com/books/peoplepowered/) — author framework, checked excerpt.", "use_case": "He supplies a practical method for building developer and open-source communities around clear value, an accessible first contribution and sustained productive participation.", "inspected_source": "**JB-R01 · consulted 2026-12-02.** Author site, value proposition and program topics listing goals, metrics, member entry, incentives and organizational resourcing. The full book was outside this pass. [People Powered book overview](https://www.jonobacon.com/books/peoplepowered/)", "worked_application": "**Great Minds worked application (fictional).** For a library volunteer program, ask a newcomer to correct one mislabeled item. Identify who reviews it, how the newcomer learns the", "limitation": "**Counterexample and test.** A short entry task is wasteful if staff cannot act on contributions. Compare accepted corrections and time to a useful response with raw sign"}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair community participation with Richard Feynman’s focus on mechanisms, predictions when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by community participation against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on community participation."}]
 ---
 
 # Jono Bacon
@@ -159,3 +168,22 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 # Protect and extend
 
 Apply before any revision: identify an exact existing strength or accepted decision; capture its value, scope, revision, evidence and invariant. Choose a distinct change that advances the goal. Define a before/after comparison that detects unintended loss of the protected benefit. After an authorized revision, mark it verified only on appropriate evidence. If the prior choice becomes invalid, log the trigger and seek a deliberate decision rather than silently reverting. Reuse finding IDs and the existing evidence and decision templates. No automatic change or redesign.
+<!-- END EMBED: techniques/PROTECT-AND-EXTEND.md -->
+
+## Primary-source research receipt
+
+**JB-R01 · consulted 2026-12-02.** Author site, value proposition and program topics listing goals, metrics, member entry, incentives and organizational resourcing. The full book was outside this pass. [People Powered book overview](https://www.jonobacon.com/books/peoplepowered/)
+
+**Documented decision.** Bacon separates the path a new member can enter from the organizational work needed to maintain that path. The overview identifies both incentives and operating resources.
+
+**Great Minds worked application (fictional).** For a library volunteer program, ask a newcomer to correct one mislabeled item. Identify who reviews it, how the newcomer learns the outcome, and who can answer a follow-up before recruiting a hundred people.
+
+**Counterexample and test.** A short entry task is wasteful if staff cannot act on contributions. Compare accepted corrections and time to a useful response with raw signups.
+
+### JBAC-R02 — additional inspected source
+
+**JBAC-R02 · consulted 2026-12-02.** Bacon’s answer on community metrics starts from a question organizers cannot answer directly. He proposes combining conversations and quantitative signals instead of filling a dashboard first. [Cloud Software Association interview](https://www.cloudsoftwareassociation.com/2018/05/28/ive-learnedwith-jono-bacon/)
+
+**Great Minds worked application (fictional).** If volunteer corrections go unreviewed, interview two contributors who stopped and compare their accounts with time-to-review. The resulting decision is who will respond to a submission and when.
+
+**Boundary and validation.** A rising count of accepted edits can coexist with newcomers feeling ignored. Ask both repeat and first-time contributors about their experience.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#matthew-dicks", "reference/LEGACY-COMMUNICATION-ROUTER.md#Story", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["storytelling"]
+artifact_types: ["story", "prototype"]
+activities: ["shape-narrative", "prototyping"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "personal-stories", "strength": "bounded-application", "reason": "He helps discover the small transformation at the center of a product-origin story rather than reciting a resume, feature list or chronology.", "limitation": "Avoid treating a single anecdote as representative evidence."}]
+source_coverage: "MD-R01 · consulted 2026-12-02. Author’s discussion of very short moments of personal change and why dramatic events alone do not create a story. [The Secret to Great Storytelling](https://www.creativity-portal.com/articles/matthew-dicks/secret-great-storytelling.html)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Storyworthy and storytelling resources](https://matthewdicks.com/storytelling/) — author resource lead.", "use_case": "He helps discover the small transformation at the center of a product-origin story rather than reciting a resume, feature list or chronology.", "inspected_source": "**MD-R01 · consulted 2026-12-02.** Author’s discussion of very short moments of personal change and why dramatic events alone do not create a story. [The Secret to Great Storytelling](https://www.creativity-portal.com/articles/matthew-dicks/secret-great-storytelling.html)", "worked_application": "**Great Minds worked application (fictional).** A launch retrospective recounts three outages in sequence. Locate the moment a developer stopped treating delayed alerts as an annoy", "limitation": "**Counterexample and test.** A factual incident timeline may need exact chronology. Preserve it beside the story and ask readers to name the change in understanding separ"}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair personal stories with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by personal stories against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on personal stories."}]
 ---
 
 # Matthew Dicks
@@ -147,3 +156,13 @@ Implication: [why it matters, within the evidence]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Launch story / founder article — Andrew Stanton, Ira Glass, Matthew Dicks, Brooke Hammerling — Is there a real story with a reason to care and a reportable point?
+
+## Primary-source research receipt
+
+**MD-R01 · consulted 2026-12-02.** Author’s discussion of very short moments of personal change and why dramatic events alone do not create a story. [The Secret to Great Storytelling](https://www.creativity-portal.com/articles/matthew-dicks/secret-great-storytelling.html)
+
+**Documented decision.** Dicks looks for a moment when the storyteller’s understanding or choice changed. That turn can occur in an ordinary situation.
+
+**Great Minds worked application (fictional).** A launch retrospective recounts three outages in sequence. Locate the moment a developer stopped treating delayed alerts as an annoyance and recognized who was waiting for help. Reorder the material around the decision that followed.
+
+**Counterexample and test.** A factual incident timeline may need exact chronology. Preserve it beside the story and ask readers to name the change in understanding separately from the technical cause.

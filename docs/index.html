@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Persona catalog · Great Minds</title>
+  <link rel="stylesheet" href="catalog.css">
+  <script defer src="data.js"></script>
+  <script defer src="catalog.js"></script>
+</head>
+<body>
+  <a class="skip" href="#search">Skip to search</a>
+  <header>
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">✳</span> Great Minds</a>
+    <nav aria-label="Page"><a href="#catalog">Catalog</a><a href="#builder">Your team <span id="nav-count">0</span></a></nav>
+  </header>
+  <main id="top">
+    <section class="intro" aria-labelledby="title"><h1 id="title">Persona catalog<span>.</span></h1>
+    <p>Find a perspective for your next review. Explore the dossiers or assemble a team of up to five.</p></section>
+    <div class="layout">
+      <section id="catalog" aria-label="Find personas">
+        <label for="search">Search the catalog</label>
+        <input id="search" type="search" placeholder="Name, domain, strength, or keyword" autocomplete="off">
+        <details id="filters"><summary>Filter perspectives <span id="filter-count"></span></summary>
+          <div class="filter-body"><fieldset class="match"><legend>Match selected filters</legend>
+            <label><input type="radio" name="match" value="any" checked> Any</label>
+            <label><input type="radio" name="match" value="all"> All</label></fieldset>
+            <div id="facets"></div></div>
+        </details>
+        <div id="suggested-workflows"></div><div class="rule"><h2 id="count" aria-live="polite">Perspectives</h2><button id="reset" class="quiet">Clear search and filters</button></div>
+        <p id="inline-status" role="status"></p><div id="results"></div><button id="more" hidden>Show more perspectives</button>
+      </section>
+      <aside id="builder" tabindex="-1" aria-labelledby="builder-title">
+        <h2 id="builder-title">Your team</h2>
+        <label for="preset">Start with a suggested team</label><select id="preset"><option value="">Build your own</option></select>
+        <div id="workflow"></div><a class="playbooks" href="../workflows/PLAYBOOKS.md">Browse task workflows</a>
+        <h3 id="roster-title">Included · 0 of 5</h3><ul id="included"></ul>
+        <details id="excluded-box"><summary id="excluded-title">Excluded · 0</summary><ul id="excluded"></ul></details>
+        <label for="brief">Review question <small>(optional)</small></label><textarea id="brief" rows="2" placeholder="What decision should this team help make?"></textarea>
+        <div class="actions"><button id="copy" class="primary" disabled>Copy review prompt</button><button id="export" disabled>Export team JSON</button></div>
+        <textarea id="manual-copy" aria-label="Review prompt for manual copying" rows="6" readonly hidden></textarea>
+        <p id="feedback" role="status"></p>
+        <details id="unexpected"><summary>Find an unexpected perspective</summary><div id="suggestion"></div><button id="next">Try another</button></details>
+      </aside>
+    </div>
+    <noscript>Enable JavaScript to search or build a team. <a href="../personas/ROSTER.md">Read the complete roster</a>.</noscript>
+  </main>
+  <footer><a href="../RUN.md">Review guide</a><a href="../personas/ROSTER.md">Complete roster</a></footer>
+</body>
+</html>

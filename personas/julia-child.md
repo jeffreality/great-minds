@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#julia-child", "reference/LEGACY-COMMUNICATION-ROUTER.md#Explainer", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["explaining", "education", "learning"]
+artifact_types: ["explanation", "presentation"]
+activities: ["teach-concepts", "onboarding", "explaining"]
+thinking_approaches: ["explanation-design"]
+capabilities: [{"skill": "demonstration", "strength": "bounded-application", "reason": "She helps design tutorials where people can see the task, understand mistakes and recover confidently instead of watching a flawless sequence they cannot reproduce.", "limitation": "Do not trivialize risks or prerequisites."}, {"skill": "recovery", "strength": "bounded-application", "reason": "Demonstrate process visibly, including common mistakes and practical recovery.", "limitation": "Do not trivialize risks or prerequisites."}]
+source_coverage: "JC-R01 · consulted 2026-12-02. Episode transcript, closing comparison of the fork technique with the shaken-pan technique. Visual timing was outside the text inspection. [The French Omelette transcript](https://pbswisconsin.org/watch/french-chef-julia-child/the-french-omlette-llslnf/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [PBS American Masters: Julia Child](https://www.pbs.org/wnet/americanmasters/julia-child-about-julia-child/) — biographical and program context lead.", "use_case": "She helps design tutorials where people can see the task, understand mistakes and recover confidently instead of watching a flawless sequence they cannot reproduce.", "inspected_source": "**JC-R01 · consulted 2026-12-02.** Episode transcript, closing comparison of the fork technique with the shaken-pan technique. Visual timing was outside the text inspection. [The French Omelette transcript](https://pbswisconsin.org/watch/french-chef-julia-child/the-french-omlette-llslnf/)", "worked_application": "**Great Minds worked application (fictional).** A tutorial for cropping photos starts with handles, then offers a keyboard shortcut. Let a learner produce the same crop with the vi", "limitation": "**Counterexample and test.** An expert may already be fluent in the shortcut. Ask for an unaided crop, then choose which demonstration they need. Track recovery from a ba"}
+connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair demonstration with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by demonstration against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on demonstration."}]
 ---
 
 # Julia Child
@@ -149,3 +158,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Tutorial or onboarding — Julia Child, Sal Khan, Richard Mayer, Derek Sivers — Can a novice begin, succeed, understand errors and recover?
 - first game and clue feedback — Khan, Child, Mayer, Miyazaki — Is it easy to start, rewarding to discover, and possible to recover without unnecessary complexity?
 - Cohan vs. Child/Khan — Result-first is useful in a sales demo; instruction may require prerequisite knowledge and a reproducible process. — Distinguish selling, evaluating and learning. Show outcome early and preserve the necessary path.
+
+## Primary-source research receipt
+
+**JC-R01 · consulted 2026-12-02.** Episode transcript, closing comparison of the fork technique with the shaken-pan technique. Visual timing was outside the text inspection. [The French Omelette transcript](https://pbswisconsin.org/watch/french-chef-julia-child/the-french-omlette-llslnf/)
+
+**Documented decision.** Child demonstrates two ways to arrive at the dish and recommends that a learner master the fork method before attempting the more coordinated shaking motion.
+
+**Great Minds worked application (fictional).** A tutorial for cropping photos starts with handles, then offers a keyboard shortcut. Let a learner produce the same crop with the visible controls first. Show what a correct result looks like before introducing speed.
+
+**Counterexample and test.** An expert may already be fluent in the shortcut. Ask for an unaided crop, then choose which demonstration they need. Track recovery from a bad crop as well as completion.

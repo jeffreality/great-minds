@@ -49,3 +49,5 @@ Proceed autonomously through all accessible research. Do not stop because an ind
 Do not publish, commit, push or submit external contributions without my explicit approval.
 
 The objective is to capture this person's distinctive judgment as comprehensively as the available evidence permits — not to produce a book report.
+
+For a public contribution, use a current dossier and the live schema for the discovery fields. Record disciplines, artifacts, activities, thinking approaches, capabilities with reasons and limits, and relationships with other minds. Set maturity using the cumulative criteria in the [taxonomy](catalog/taxonomy.json) and point to supporting evidence in the dossier. Rebuild discovery data with the canonical CLI and verify the new dossier in both a packet and the offline catalog.

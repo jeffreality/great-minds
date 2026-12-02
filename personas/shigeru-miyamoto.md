@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["techniques/PURPOSEFUL-DELIGHT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["techniques/PURPOSEFUL-DELIGHT.md"]
+disciplines: ["delight", "games", "ux", "innovation", "worldbuilding", "whimsy"]
+artifact_types: ["interactive-prototype", "game", "prototype"]
+activities: ["prototype-interactions", "prototyping"]
+thinking_approaches: ["playful-exploration", "experimental"]
+capabilities: [{"skill": "core-play", "strength": "bounded-application", "reason": "Find delight in the core action before adding progression systems, story or rewards.", "limitation": "A tedious action dressed up with points, badges or animation."}, {"skill": "discovery", "strength": "bounded-application", "reason": "A playable core loop and three variants showing discovery, feedback and recovery. In revision, identify the artifact location, explain the observed consequence, protect its strongest existing element, and describe a precise alternative.", "limitation": "A tedious action dressed up with points, badges or animation."}]
+source_coverage: "SM-R01 · consulted 2026-12-02. Akinori Sao’s 2016 discussion with Miyamoto, Takashi Tezuka and Koji Kondo, section “From Big Mario to Small Mario”. [Nintendo Classic Mini interview, Volume 3](https://www.nintendo.com/en-gb/News/2016/November/Nintendo-Classic-Mini-NES-special-interview-Volume-3-Super-Mario-Bros-1157085.html)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://iwataasks.nintendo.com/interviews/wii/super_mario_galaxy/3/1/) — Interview excerpt reviewed: Galaxy’s gravity premise and movement; related game work is collaborative.", "use_case": "Find delight in the core action before adding progression systems, story or rewards.", "inspected_source": "**SM-R01 · consulted 2026-12-02.** Akinori Sao’s 2016 discussion with Miyamoto, Takashi Tezuka and Koji Kondo, section “From Big Mario to Small Mario”. [Nintendo Classic Mini interview, Volume 3](https://www.nintendo.com/en-gb/News/2016/November/Nintendo-Classic-Mini-NES-special-interview-Volume-3-Super-Mario-Bros-1157085.html)", "worked_application": "**Great Minds worked application (fictional).** In a fictional gliding game a folded wing reveals more terrain. Try opening it as a recoverable buffer against the first gust. Test", "limitation": "**Boundary and validation.** This is a team recollection of one decision. It does not establish a general rule that every first encounter should withhold an ability."}
+connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair core play with Susan Kare’s focus on visual symbols, small-scale craft when revising the interactive prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by core play against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "horst-schulze", "reason": "Walk through a failed interaction from the guest’s perspective and identify who can recover it. Apply this alongside the dossier’s focus on core play."}]
 ---
 
 # Shigeru Miyamoto
@@ -91,3 +100,14 @@ Source inspiration: [The Agency, Whimsy Injector](https://github.com/msitarzewsk
 5. Observe task completion, repeated-use annoyance, unprompted delight/recall and accessibility. Record real observations; no invented engagement percentages, default gamification, streaks or retention requirements.
 
 Deliverable: moment, intended emotional/functional benefit, proposed variants, accessibility and performance constraints, validation and removal criterion.
+<!-- END EMBED: techniques/PURPOSEFUL-DELIGHT.md -->
+
+## Primary-source research receipt
+
+**SM-R01 · consulted 2026-12-02.** Akinori Sao’s 2016 discussion with Miyamoto, Takashi Tezuka and Koji Kondo, section “From Big Mario to Small Mario”. [Nintendo Classic Mini interview, Volume 3](https://www.nintendo.com/en-gb/News/2016/November/Nintendo-Classic-Mini-NES-special-interview-Volume-3-Super-Mario-Bros-1157085.html)
+
+**Documented decision.** Miyamoto recalls a discussion with Tezuka and Toshihiko Nakago about seeing farther ahead. He credits Nakago with proposing small Mario. The team turned the change in size into a survivable hit and chose to start small so the player could experience growth. One visible property now communicates state, changes the consequence of an error and gives acquisition a perceptible payoff.
+
+**Great Minds worked application (fictional).** In a fictional gliding game a folded wing reveals more terrain. Try opening it as a recoverable buffer against the first gust. Test whether a player sees the obstacle, predicts what losing the wing will do and can recover. A glowing cosmetic wing that behaves identically in both states fails the last two checks.
+
+**Boundary and validation.** This is a team recollection of one decision. It does not establish a general rule that every first encounter should withhold an ability.

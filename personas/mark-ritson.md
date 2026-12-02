@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#mark-ritson", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["marketing"]
+artifact_types: ["marketing-plan"]
+activities: ["position-offers"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "diagnosis", "strength": "bounded-application", "reason": "He prevents an audit from assuming the answer is a campaign, channel or redesign before identifying the business problem.", "limitation": "Do not confuse rhetorical certainty with market evidence."}, {"skill": "measurement", "strength": "bounded-application", "reason": "Distinguish a useful measurement from a convenient vanity metric.", "limitation": "Do not confuse rhetorical certainty with market evidence."}]
+source_coverage: "MR-R01 · consulted 2026-12-02. Author’s discussion of the distinction between market diagnosis and choosing targets, including the discussion of mass reach. [Three axioms and three questions](https://minimba.com/articles/three-axioms-brand-strategy)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Three axioms of brand strategy](https://minimba.com/articles/three-axioms-brand-strategy) — training article lead.", "use_case": "He prevents an audit from assuming the answer is a campaign, channel or redesign before identifying the business problem.", "inspected_source": "**MR-R01 · consulted 2026-12-02.** Author’s discussion of the distinction between market diagnosis and choosing targets, including the discussion of mass reach. [Three axioms and three questions](https://minimba.com/articles/three-axioms-brand-strategy)", "worked_application": "**Great Minds worked application (fictional).** A small training firm finds that experienced technicians and hobbyists both view its demos. Compare the groups’ need, cost of delive", "limitation": "**Counterexample and test.** A broadly distributed offer can justify reaching both. State what capacity or cost constraint would make the proposed exclusion unnecessary."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair diagnosis with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by diagnosis against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on diagnosis."}]
 ---
 
 # Mark Ritson
@@ -147,3 +156,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Purpose-led brand — Yvon Chouinard, Arthur W. Page, Mark Ritson, Edward Tufte — Do actual decisions and verifiable outcomes support the stated purpose?
 - Communication experiment — Claude Hopkins, John Caples, Joanna Wiebe, Mark Ritson — Is there a falsifiable hypothesis, comparable evidence and a meaningful result?
+
+## Primary-source research receipt
+
+**MR-R01 · consulted 2026-12-02.** Author’s discussion of the distinction between market diagnosis and choosing targets, including the discussion of mass reach. [Three axioms and three questions](https://minimba.com/articles/three-axioms-brand-strategy)
+
+**Documented decision.** Ritson treats targeting as a resource decision informed by an account of the market and competition. Discovering a segment does not by itself commit the brand to serving it.
+
+**Great Minds worked application (fictional).** A small training firm finds that experienced technicians and hobbyists both view its demos. Compare the groups’ need, cost of delivery and available channels before assigning the next workshop budget.
+
+**Counterexample and test.** A broadly distributed offer can justify reaching both. State what capacity or cost constraint would make the proposed exclusion unnecessary.

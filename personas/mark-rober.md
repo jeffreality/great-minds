@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#mark-rober", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["video", "innovation", "demo", "delight"]
+artifact_types: ["video"]
+activities: ["shape-narrative"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "curiosity", "strength": "bounded-application", "reason": "He is an excellent lens for invention demos: make the audience curious about a mechanism and let visible tests and iteration satisfy that curiosity.", "limitation": "Staged demonstrations do not establish broad reliability."}]
+source_coverage: "MR-R01 · consulted 2026-12-02. At 00:03:52, Rober recalls applying swim goggles to an onion-cutting problem as a child. [ReThinking interview transcript](https://www.ted.com/podcasts/how-mark-rober-hides-science-vegetables-in-viral-videos-transcript)"
+maturity: 2
+maturity_evidence: {"source_record": "- [How Mark Rober hides science vegetables in viral videos (TED, 2024)](https://www.ted.com/podcasts/how-mark-rober-hides-science-vegetables-in-viral-videos-transcript) — first-person interview, checked excerpt.", "use_case": "He is an excellent lens for invention demos: make the audience curious about a mechanism and let visible tests and iteration satisfy that curiosity.", "inspected_source": "**MR-R01 · consulted 2026-12-02.** At 00:03:52, Rober recalls applying swim goggles to an onion-cutting problem as a child. [ReThinking interview transcript](https://www.ted.com/podcasts/how-mark-rober-hides-science-vegetables-in-viral-videos-transcript)", "worked_application": "**Great Minds worked application (fictional).** In a maker workshop, let learners identify an everyday nuisance and borrow an unrelated object to test a solution. Ask what changed", "limitation": "**Counterexample and test.** An entertaining disguise could receive applause without improving the task. Compare the original and modified setup under the same conditions"}
+connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair curiosity with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by curiosity against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on curiosity."}]
 ---
 
 # Mark Rober
@@ -149,3 +158,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - YouTube video packaging / pacing — MrBeast team, Ryan Trahan, Casey Neistat, Mark Rober — Does the premise earn attention and does the video fulfill it?
 - visual identifier introduction — Jobs, Cohan, Rober, Brownlee — Does a newcomer see the difference and an actual representative scan before implementation detail?
 - Future-facing demonstration film — Abram, Rober, Spielberg, Feynman — Do viewers see why it matters, how it works and what actually exists?
+
+## Primary-source research receipt
+
+**MR-R01 · consulted 2026-12-02.** At 00:03:52, Rober recalls applying swim goggles to an onion-cutting problem as a child. [ReThinking interview transcript](https://www.ted.com/podcasts/how-mark-rober-hides-science-vegetables-in-viral-videos-transcript)
+
+**Documented decision.** Rober remembers a parent responding positively when he moved an ordinary tool into an unfamiliar setting. The anecdote illustrates how a response can encourage exploration.
+
+**Great Minds worked application (fictional).** In a maker workshop, let learners identify an everyday nuisance and borrow an unrelated object to test a solution. Ask what changed when the object was introduced and where their first attempt failed.
+
+**Counterexample and test.** An entertaining disguise could receive applause without improving the task. Compare the original and modified setup under the same conditions before celebrating the result.

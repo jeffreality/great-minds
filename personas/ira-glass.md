@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#ira-glass", "reference/LEGACY-COMMUNICATION-ROUTER.md#Story", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["storytelling"]
+artifact_types: ["story"]
+activities: ["shape-narrative"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "narrative-sequencing", "strength": "bounded-application", "reason": "A strong lens for turning development histories, user interviews and founder anecdotes into articles that move and have a point.", "limitation": "Do not force reflection where a direct answer suffices."}, {"skill": "reflection", "strength": "bounded-application", "reason": "Reflection tells listeners why this event deserves their attention. Alternate motion and meaning instead of piling all context at the front.", "limitation": "Do not force reflection where a direct answer suffices."}]
+source_coverage: "IG-R01 · consulted 2026-12-02. Glass’s comments on predictable broadcast rhythm and the accompanying tape of the subway-platform setup. [Glass on making better radio](https://current.org/2016/02/tips-from-ira-glass-on-better-radio/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Ira Glass on storytelling](https://transom.org/2004/ira-glass/) — craft interview/primary instruction.", "use_case": "A strong lens for turning development histories, user interviews and founder anecdotes into articles that move and have a point.", "inspected_source": "**IG-R01 · consulted 2026-12-02.** Glass’s comments on predictable broadcast rhythm and the accompanying tape of the subway-platform setup. [Glass on making better radio](https://current.org/2016/02/tips-from-ira-glass-on-better-radio/)", "worked_application": "**Great Minds worked application (fictional).** A report about missing deliveries alternates an expert comment with each statistic. Follow one parcel through its first two handoffs", "limitation": "**Counterexample and test.** A safety announcement needs its instruction immediately. Ask listeners what question they wanted answered and whether delaying the explanatio"}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair narrative sequencing with Richard Feynman’s focus on mechanisms, predictions when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by narrative sequencing against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on narrative sequencing."}]
 ---
 
 # Ira Glass
@@ -147,3 +156,13 @@ Implication: [why it matters, within the evidence]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Launch story / founder article — Andrew Stanton, Ira Glass, Matthew Dicks, Brooke Hammerling — Is there a real story with a reason to care and a reportable point?
+
+## Primary-source research receipt
+
+**IG-R01 · consulted 2026-12-02.** Glass’s comments on predictable broadcast rhythm and the accompanying tape of the subway-platform setup. [Glass on making better radio](https://current.org/2016/02/tips-from-ira-glass-on-better-radio/)
+
+**Documented decision.** Glass describes tiring of a predictable alternation between script and clip. In the subway example the narration lets the listener encounter a repeating action before disclosing its meaning.
+
+**Great Minds worked application (fictional).** A report about missing deliveries alternates an expert comment with each statistic. Follow one parcel through its first two handoffs. Hold the explanation until the listener can identify the point at which the trail goes cold.
+
+**Counterexample and test.** A safety announcement needs its instruction immediately. Ask listeners what question they wanted answered and whether delaying the explanation helped them follow the evidence.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#steven-spielberg", "reference/LEGACY-COMMUNICATION-ROUTER.md#Story", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["storytelling"]
+artifact_types: ["story", "prototype"]
+activities: ["shape-narrative"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "human-viewpoint", "strength": "bounded-application", "reason": "His lens helps show extraordinary technology through recognizable human experience, attention and reaction rather than spectacle alone.", "limitation": "Avoid spectacle that overwhelms a simple purpose."}]
+source_coverage: "SSP-R01 · consulted 2026-12-02. Answers comparing planning on Duel, Raiders of the Lost Ark and the opening of Saving Private Ryan. [Directors Guild interview with Steven Spielberg](https://www.dga.org/craft/dgaq/issues/0604-winter-2006/dga-interview-steven-spielberg)"
+maturity: 2
+maturity_evidence: {"source_record": "- [DGA interview with Steven Spielberg](https://www.dga.org/craft/dgaq/issues/0604-winter-2006/dga-interview-steven-spielberg) — craft interview.", "use_case": "His lens helps show extraordinary technology through recognizable human experience, attention and reaction rather than spectacle alone.", "inspected_source": "**SSP-R01 · consulted 2026-12-02.** Answers comparing planning on Duel, Raiders of the Lost Ark and the opening of Saving Private Ryan. [Directors Guild interview with Steven Spielberg](https://www.dga.org/craft/dgaq/issues/0604-winter-2006/dga-interview-steven-spielberg)", "worked_application": "**Great Minds worked application (fictional).** For a chase across three adjoining museum rooms, map entrances, exits and sightlines before drawing dramatic angles. In an intimate", "limitation": "**Boundary and validation.** These are different productions. Schedule differences have more causes than the director’s choice of planning method."}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair human viewpoint with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by human viewpoint against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on human viewpoint."}]
 ---
 
 # Steven Spielberg
@@ -148,3 +157,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Immersive world / experiential design — Walt Disney, Hayao Miyazaki, Steven Spielberg, Bret Victor — Is the imagined experience coherent, delightful and usable?
 - Future-facing demonstration film — Abram, Rober, Spielberg, Feynman — Do viewers see why it matters, how it works and what actually exists?
+
+## Primary-source research receipt
+
+**SSP-R01 · consulted 2026-12-02.** Answers comparing planning on Duel, Raiders of the Lost Ark and the opening of Saving Private Ryan. [Directors Guild interview with Steven Spielberg](https://www.dga.org/craft/dgaq/issues/0604-winter-2006/dga-interview-steven-spielberg)
+
+**Documented decision.** Spielberg describes mapping spatial set pieces for Duel, storyboarding Raiders extensively and working without boards for a later sequence informed by prior reading. The planning artifact changes with the problem the scene presents.
+
+**Great Minds worked application (fictional).** For a chase across three adjoining museum rooms, map entrances, exits and sightlines before drawing dramatic angles. In an intimate reaction scene test whether planning each expression flattens the actor’s discovery. Check continuity with viewers who have never seen the floor plan.
+
+**Boundary and validation.** These are different productions. Schedule differences have more causes than the director’s choice of planning method.

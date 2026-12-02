@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#seth-godin", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["marketing"]
+artifact_types: ["marketing-plan"]
+activities: ["position-offers", "pitching"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "audience-focus", "strength": "bounded-application", "reason": "He helps choose who a new product should delight first, and whether a communication respects the relationship it is trying to build.", "limitation": "Early niche fit is not proof of broad-market demand."}, {"skill": "permission", "strength": "bounded-application", "reason": "Marketer and author of Permission Marketing, Purple Cow, This Is Marketing and a longstanding daily blog. His work emphasizes audience trust, remarkable offerings and voluntary attention.", "limitation": "Early niche fit is not proof of broad-market demand."}]
+source_coverage: "SG-R01 · consulted 2026-12-02. Read Godin’s complete June 1, 2015 essay on selling an idea inside an organization, including the passages on voluntary attention, internal retelling, risk and early adopters. He proposes listening for what colleagues say about a project when its sponsor leaves the room. He also asks whether a proposal addresses the outcome and risk that matter to those colleagues. This is practitioner teaching about internal adoption. [Marketing to the organization](https://seths.blog/2015/06/marketing-to-the-organization/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The smallest viable audience](https://seths.blog/2022/05/the-smallest-viable-audience/) — primary essay.", "use_case": "He helps choose who a new product should delight first, and whether a communication respects the relationship it is trying to build.", "inspected_source": "**SG-R01 · consulted 2026-12-02.** Read Godin’s complete June 1, 2015 essay on selling an idea inside an organization, including the passages on voluntary attention, internal retelling, risk and early adopters. He proposes listening for what colleagues say about a project when its sponsor leaves the room. He also asks whether a proposal addresses the outcome and risk that matter to those colleagues. This is practitioner teaching about internal adoption. [Marketing to the organization](https://seths.blog/2015/06/marketing-to-the-organization/)", "worked_application": "**Great Minds worked application (fictional).** A service manager likes a proposed four-week trial. Her colleagues will inherit the queue when the trial ends. Give her a short acco", "limitation": "**Counterexample.** A confidential staffing proposal may properly have a single recipient. In that case, the recipient’s private account of the decision can expose misund"}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair audience focus with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by audience focus against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on audience focus."}]
 ---
 
 # Seth Godin
@@ -148,3 +157,11 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - New product positioning — April Dunford, Seth Godin, Geoffrey Moore, Byron Sharp — Who needs this, what do they compare it to, and how should it be framed?
 - Crowdfunding / fan support — Kevin Kelly, Amanda Palmer, Seth Godin, Arthur W. Page — Does the ask arise from real value, trust, consent and feasible economics?
 - Godin/Moore vs. Sharp — An initial beachhead needs fit and a whole product; broader brand growth needs availability and reach. — State stage and objective. Do not treat a niche launch plan as a perpetual growth strategy.
+
+## Primary-source research receipt
+
+**SG-R01 · consulted 2026-12-02.** Read Godin’s complete June 1, 2015 essay on selling an idea inside an organization, including the passages on voluntary attention, internal retelling, risk and early adopters. He proposes listening for what colleagues say about a project when its sponsor leaves the room. He also asks whether a proposal addresses the outcome and risk that matter to those colleagues. This is practitioner teaching about internal adoption. [Marketing to the organization](https://seths.blog/2015/06/marketing-to-the-organization/)
+
+**Great Minds worked application (fictional).** A service manager likes a proposed four-week trial. Her colleagues will inherit the queue when the trial ends. Give her a short account of who takes the queue back, how much time the trial requires and which decision it buys. During rehearsal, invite a colleague who missed the pitch to explain the trial after hearing it from her. If the testing period disappears in the retelling or sounds like a permanent transfer of work, revise the terms before polishing the deck.
+
+**Counterexample.** A confidential staffing proposal may properly have a single recipient. In that case, the recipient’s private account of the decision can expose misunderstanding. Forwarding or spontaneous chatter would be a poor success measure.

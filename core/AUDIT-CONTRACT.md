@@ -6,7 +6,7 @@ This contract defines interpretation across this kit. Follow user instructions a
 
 Within this kit, this contract controls interpretation of module instructions. Read the active profile for selection, the manifest for routing, and only the relevant methods and personalities. The default profile remains GENERIC; personal excellence is an explicit selection. Project/user instructions and actual permissions still take precedence.
 
-`../audits/` contains reusable methods; `../personalities/` contains named, bounded review lenses; `../profiles/` contains run configurations. A personality is not an independent reviewer, a vote, or an extra score. Krug routes to the full usability method; Rams owns the ten-principle review. Count each finding once.
+`../audits/` contains reusable methods; `../personas/` contains named, bounded review lenses; `../profiles/` contains run configurations. A personality is not an independent reviewer, a vote, or an extra score. Krug routes to the full usability method; Rams owns the ten-principle review. Count each finding once.
 
 `../archive/` contains historical material, not current audit instructions or current project evidence. Do not ingest it by default or inherit old job-specific approval gates. Open it only for explicitly requested historical research. A current user request still determines the actual authorized scope.
 

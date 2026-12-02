@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#margit-wennmachers", "reference/LEGACY-COMMUNICATION-ROUTER.md#News / publicity", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["public-relations"]
+artifact_types: ["public-statement", "prototype"]
+activities: ["communicate-decisions", "prototyping"]
+thinking_approaches: ["stakeholder-perspective", "speculative"]
+capabilities: [{"skill": "technology-narratives", "strength": "bounded-application", "reason": "She helps link a company's technical achievement to a larger change in the world while keeping the company's actual contribution intelligible.", "limitation": "Keep the actual product contribution bounded."}, {"skill": "context", "strength": "bounded-application", "reason": "Rather than saying 'AI transforms every job,' identify one role, a real workflow that is changing and what the prototype can demonstrably do. Use the broader trend as context, not as proof that the product wins.", "limitation": "Keep the actual product contribution bounded."}]
+source_coverage: "MW-R01 · consulted 2026-12-02. Wennmachers’s transcript exchanges on discovering stories, choosing a teller, and identifying the facts an outlet would need. [How to Manage a PR Agency](https://a16z.com/podcast/a16z-podcast-how-to-manage-a-pr-agency/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Brand Building, Ideas, and People (a16z podcast)](https://a16z.com/podcast/a16z-podcast-brand-building-ideas-and-people/) — practitioner discussion lead.", "use_case": "She helps link a company's technical achievement to a larger change in the world while keeping the company's actual contribution intelligible.", "inspected_source": "**MW-R01 · consulted 2026-12-02.** Wennmachers’s transcript exchanges on discovering stories, choosing a teller, and identifying the facts an outlet would need. [How to Manage a PR Agency](https://a16z.com/podcast/a16z-podcast-how-to-manage-a-pr-agency/)", "worked_application": "**Great Minds worked application (fictional).** A transport startup claims its routing system saved a depot time. Give a journalist the dispatcher, comparable shifts and exceptions", "limitation": "**Counterexample and test.** A reporter may reach a different conclusion. The revision succeeds when the story can be checked independently and sources can discuss what t"}
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair technology narratives with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by technology narratives against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on technology narratives."}]
 ---
 
 # Margit Wennmachers
@@ -146,3 +155,13 @@ Approved spokesperson/assets: [authorized contacts and material]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Press release / media kit — Brooke Hammerling, Margit Wennmachers, Daniel Edelman, Arthur W. Page — Is it understandable, externally relevant, reportable and true?
+
+## Primary-source research receipt
+
+**MW-R01 · consulted 2026-12-02.** Wennmachers’s transcript exchanges on discovering stories, choosing a teller, and identifying the facts an outlet would need. [How to Manage a PR Agency](https://a16z.com/podcast/a16z-podcast-how-to-manage-a-pr-agency/)
+
+**Documented decision.** Wennmachers describes opening the organization to fact-finding, looking for tension and matching the account to an interested reporter. Telling the reporter what to conclude skips the evidentiary work.
+
+**Great Minds worked application (fictional).** A transport startup claims its routing system saved a depot time. Give a journalist the dispatcher, comparable shifts and exceptions. Make it possible to discover whether a new loading schedule better explains the result.
+
+**Counterexample and test.** A reporter may reach a different conclusion. The revision succeeds when the story can be checked independently and sources can discuss what the headline leaves out.

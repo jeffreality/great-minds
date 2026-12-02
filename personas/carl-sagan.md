@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#carl-sagan", "reference/LEGACY-COMMUNICATION-ROUTER.md#Explainer"]
+disciplines: ["explaining"]
+artifact_types: ["explanation", "presentation", "prototype"]
+activities: ["teach-concepts", "prototyping"]
+thinking_approaches: ["explanation-design", "speculative"]
+capabilities: [{"skill": "scientific-perspective", "strength": "bounded-application", "reason": "He offers a way to make technical or scientific possibilities emotionally meaningful while preserving the distinction between wonder, evidence and speculation.", "limitation": "Keep evocative rhetoric distinct from factual claims."}, {"skill": "wonder", "strength": "bounded-application", "reason": "Treat extraordinary claims as requiring commensurate evidence; wonder is compatible with skepticism.", "limitation": "Keep evocative rhetoric distinct from factual claims."}]
+source_coverage: "CARL-SAGAN-R02 · consulted 2026-12-02. The Planetary Society pairs the Voyager image’s physical context with Sagan’s published passage placing human lives and conflicts on its small visible point. The photograph and Sagan’s interpretation do different explanatory work. [Inspected source](https://www.planetary.org/worlds/pale-blue-dot)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The Planetary Society: Pale Blue Dot](https://www.planetary.org/worlds/pale-blue-dot) — primary quotation/image context lead.", "use_case": "He offers a way to make technical or scientific possibilities emotionally meaningful while preserving the distinction between wonder, evidence and speculation.", "inspected_source": "**CARL-SAGAN-R02 · consulted 2026-12-02.** The Planetary Society pairs the Voyager image’s physical context with Sagan’s published passage placing human lives and conflicts on its small visible point. The photograph and Sagan’s interpretation do different explanatory work. [Inspected source](https://www.planetary.org/worlds/pale-blue-dot)", "worked_application": "**Great Minds worked application (fictional).** In a river exhibit, show the drainage basin and then locate the visitor’s town on it. Ask what upstream event could reach the town.", "limitation": "If visitors leave impressed by scale but place the town on the wrong tributary, restore a labeled local inset."}
+connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair scientific perspective with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by scientific perspective against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on scientific perspective."}]
 ---
 
 # Carl Sagan
@@ -139,3 +148,9 @@ Practice or prediction: [testable task]
 Correction/recovery: [help when wrong]
 Transfer: [new case showing understanding]
 ```
+
+## Primary-source research receipt
+
+**CARL-SAGAN-R02 · consulted 2026-12-02.** The Planetary Society pairs the Voyager image’s physical context with Sagan’s published passage placing human lives and conflicts on its small visible point. The photograph and Sagan’s interpretation do different explanatory work. [Inspected source](https://www.planetary.org/worlds/pale-blue-dot)
+
+**Great Minds worked application (fictional).** In a river exhibit, show the drainage basin and then locate the visitor’s town on it. Ask what upstream event could reach the town. Preserve the regional view if it reveals a dependency. If visitors leave impressed by scale but place the town on the wrong tributary, restore a labeled local inset.

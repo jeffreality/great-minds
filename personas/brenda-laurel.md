@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["techniques/PURPOSEFUL-DELIGHT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["techniques/PURPOSEFUL-DELIGHT.md"]
+disciplines: ["spatial-computing", "interaction", "storytelling", "innovation"]
+artifact_types: ["experience-prototype", "game", "prototype"]
+activities: ["prototype-interactions", "prototyping"]
+thinking_approaches: ["experiential-design"]
+capabilities: [{"skill": "agency", "strength": "bounded-application", "reason": "Review interaction as something a person enacts, with actions and consequences rather than a collection of screens.", "limitation": "An immersive scenario with no meaningful agency, or theatrical framing that obscures necessary choices."}, {"skill": "consequence", "strength": "bounded-application", "reason": "Interaction researcher and author of Computers as Theatre, which connects dramatic structure with human-computer activity. Review interaction as something a person enacts, with actions and consequences rather than a collection of screens.", "limitation": "An immersive scenario with no meaningful agency, or theatrical framing that obscures necessary choices."}]
+source_coverage: "BL-R01 · consulted 2026-12-02. Laurel’s first-person account of Purple Moon, research-question revision, interviewing and synthesis with Cheskin. The book Computers as Theatre is a separate lead. [New Players, New Games](https://www.tauzero.com/Brenda_Laurel/Recent_Talks/NewPlayersNewGames.html)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://books.google.com/books/about/Computers_as_Theatre.html?id=NedQAAAAMAAJ) — Publisher/book synopsis only; source lead for further reading, not a full reading.", "use_case": "Review interaction as something a person enacts, with actions and consequences rather than a collection of screens.", "inspected_source": "**BL-R01 · consulted 2026-12-02.** Laurel’s first-person account of Purple Moon, research-question revision, interviewing and synthesis with Cheskin. The book Computers as Theatre is a separate lead. [New Players, New Games](https://www.tauzero.com/Brenda_Laurel/Recent_Talks/NewPlayersNewGames.html)", "worked_application": "**Great Minds worked application (fictional).** For a collaborative drawing game, observe how friends share paper, negotiate turns and rescue a spoiled picture before choosing app", "limitation": "**Boundary and validation.** This is a historical team’s interpretation. Its categories require fresh testing with the particular audience, and the commercial outcome can"}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair agency with Richard Feynman’s focus on mechanisms, predictions when revising the experience prototype."}, {"kind": "contrasting", "persona": "don-norman", "reason": "Test a choice driven by agency against Don Norman’s criteria of perceived actions, conventions."}, {"kind": "unexpected", "persona": "es-devlin", "reason": "Stage the sequence at human scale and inspect what the audience can perceive at each transition. Apply this alongside the dossier’s focus on agency."}]
 ---
 
 # Brenda Laurel
@@ -91,3 +100,14 @@ Source inspiration: [The Agency, Whimsy Injector](https://github.com/msitarzewsk
 5. Observe task completion, repeated-use annoyance, unprompted delight/recall and accessibility. Record real observations; no invented engagement percentages, default gamification, streaks or retention requirements.
 
 Deliverable: moment, intended emotional/functional benefit, proposed variants, accessibility and performance constraints, validation and removal criterion.
+<!-- END EMBED: techniques/PURPOSEFUL-DELIGHT.md -->
+
+## Primary-source research receipt
+
+**BL-R01 · consulted 2026-12-02.** Laurel’s first-person account of Purple Moon, research-question revision, interviewing and synthesis with Cheskin. The book Computers as Theatre is a separate lead. [New Players, New Games](https://www.tauzero.com/Brenda_Laurel/Recent_Talks/NewPlayersNewGames.html)
+
+**Documented decision.** Laurel describes broadening a question about the commercial absence of games for girls into a study of play across age and gender. Cheskin’s mapping and segmentation helped the team construct characters and relationships. Observing activities outside the product gave the design team material that a question about preferred software could miss.
+
+**Great Minds worked application (fictional).** For a collaborative drawing game, observe how friends share paper, negotiate turns and rescue a spoiled picture before choosing app features. Translate a specific observed negotiation into a reversible joint action. If the studies cover one friendship group, recruit a group with different play habits before treating its choices as a segment. Test whether the proposed action creates a meaningful social consequence.
+
+**Boundary and validation.** This is a historical team’s interpretation. Its categories require fresh testing with the particular audience, and the commercial outcome cannot validate each inference.

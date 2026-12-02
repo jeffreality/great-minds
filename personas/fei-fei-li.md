@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md", "audits/VALIDATION-EVIDENCE-AUDIT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md", "audits/VALIDATION-EVIDENCE-AUDIT.md"]
+disciplines: ["ai", "spatial-computing", "innovation", "validation"]
+artifact_types: ["evaluation-plan"]
+activities: ["test-assumptions"]
+thinking_approaches: ["error-analysis"]
+capabilities: [{"skill": "human-centered-ai", "strength": "bounded-application", "reason": "Evaluate AI in terms of the people and environments it serves, not just the capabilities it demonstrates.", "limitation": "A model demo treated as evidence of reliable real-world performance."}]
+source_coverage: "FEI-FEI-LI-R02 · consulted 2026-12-02. Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li and Li Fei-Fei describe ImageNet in their 2009 paper. In the recognition experiments, they compare nearest-neighbor voting with candidate images and with cleaned data on 16 shared categories. The comparison is specific to that task and test set. [Inspected source](https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://hai.stanford.edu/people/fei-fei-li) — Institutional biography and research scope reviewed; detailed methods remain original review adaptations.", "use_case": "Evaluate AI in terms of the people and environments it serves, not just the capabilities it demonstrates.", "inspected_source": "**FEI-FEI-LI-R02 · consulted 2026-12-02.** Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li and Li Fei-Fei describe ImageNet in their 2009 paper. In the recognition experiments, they compare nearest-neighbor voting with candidate images and with cleaned data on 16 shared categories. The comparison is specific to that task and test set. [Inspected source](https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf)", "worked_application": "**Great Minds worked application (fictional).** For a museum photo index, hold the search method fixed while comparing candidate images with a curator-checked sample. Count plausib", "limitation": "If curators disagree about whether a vessel is a ship or a pot, settle the catalog meaning before expanding labeling work."}
+connections: [{"kind": "complementary", "persona": "cassie-kozyrkov", "reason": "Pair human-centered AI with Cassie Kozyrkov’s focus on decision framing, uncertainty when revising the evaluation plan."}, {"kind": "contrasting", "persona": "cathy-oneil", "reason": "Test a choice driven by human-centered AI against Cathy O'Neil’s criteria of opacity, scale."}, {"kind": "unexpected", "persona": "akio-toyoda", "reason": "Observe one real handoff and identify where an error first becomes visible. Apply this alongside the dossier’s focus on human-centered AI."}]
 ---
 
 # Fei-Fei Li
@@ -560,6 +569,7 @@ The audit should make that evidence visible.
 # Configuration classification
 
 Classify credentials and configuration by actual capability and provider rules. Public project IDs or client configuration are not automatically secrets; private keys, privileged tokens, passwords, and signing material are. Do not claim that hiding a public identifier secures a backend. Inspect authorization and data-access controls. Never request production secrets merely to improve audit reproducibility.
+<!-- END EMBED: audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md -->
 
 ---
 
@@ -836,3 +846,10 @@ When support changes, trace E-ID → dependent F-/D-IDs → report verdicts. Pre
 Count underlying observations, not URLs, summaries, imports or agreeing personalities. Popularity, recency, repeated retrieval and assistant self-confirmation never upgrade the evidence class. Capture supporting and contrary evidence, including unresolved scope differences.
 
 For a proposed fix, define the affected task and expected observable improvement before checking it. Mark FIXED-VERIFIED only after appropriate current evidence; otherwise retain FIX PROPOSED or the actual known status. Repeated audit findings should expose a meaningful change or unresolved cause, not manufacture a new issue ID.
+<!-- END EMBED: audits/VALIDATION-EVIDENCE-AUDIT.md -->
+
+## Primary-source research receipt
+
+**FEI-FEI-LI-R02 · consulted 2026-12-02.** Jia Deng, Wei Dong, Richard Socher, Li-Jia Li, Kai Li and Li Fei-Fei describe ImageNet in their 2009 paper. In the recognition experiments, they compare nearest-neighbor voting with candidate images and with cleaned data on 16 shared categories. The comparison is specific to that task and test set. [Inspected source](https://www.image-net.org/static_files/papers/imagenet_cvpr09.pdf)
+
+**Great Minds worked application (fictional).** For a museum photo index, hold the search method fixed while comparing candidate images with a curator-checked sample. Count plausible wrong results for a term such as vessel across both collections. If curators disagree about whether a vessel is a ship or a pot, settle the catalog meaning before expanding labeling work.

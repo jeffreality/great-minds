@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#peter-cohan", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["pitching", "demo", "product"]
+artifact_types: ["pitch", "presentation"]
+activities: ["demonstrate-value", "onboarding", "pitching"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "outcome-first-demos", "strength": "bounded-application", "reason": "He is one of the most practical reviewers for software demos: uncover the customer's actual problem, then show the desired outcome before making them watch every setup step.", "limitation": "Do not conceal prerequisites that matter to the buyer."}]
+source_coverage: "PC-R01 · consulted 2026-12-02. Cohan’s June 23, 2025 article, sections defining an Illustration and the completed-invoice example. [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-doing-the-last-thing-first/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-article-doing-the-last-thing-first/) — practitioner article, checked excerpt.", "use_case": "He is one of the most practical reviewers for software demos: uncover the customer's actual problem, then show the desired outcome before making them watch every setup step.", "inspected_source": "**PC-R01 · consulted 2026-12-02.** Cohan’s June 23, 2025 article, sections defining an Illustration and the completed-invoice example. [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-doing-the-last-thing-first/)", "worked_application": "**Great Minds worked application (fictional).** A demo of a captioning tool begins with a finished caption file. What the producer cares about is whether a changed timecode can be", "limitation": "Actual comparison requires the former workflow and representative files."}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair outcome-first demos with Richard Feynman’s focus on mechanisms, predictions when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by outcome-first demos against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on outcome-first demos."}]
 ---
 
 # Peter Cohan
@@ -150,3 +159,11 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Live pitch and objection handling — Anthony Sullivan, Zig Ziglar, Peter Cohan, Arthur W. Page — Is the offer relevant, demonstrated, and honest under questioning?
 - visual identifier introduction — Jobs, Cohan, Rober, Brownlee — Does a newcomer see the difference and an actual representative scan before implementation detail?
 - Cohan vs. Child/Khan — Result-first is useful in a sales demo; instruction may require prerequisite knowledge and a reproducible process. — Distinguish selling, evaluating and learning. Show outcome early and preserve the necessary path.
+
+## Primary-source research receipt
+
+**PC-R01 · consulted 2026-12-02.** Cohan’s June 23, 2025 article, sections defining an Illustration and the completed-invoice example. [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-doing-the-last-thing-first/)
+
+**Documented decision.** Begin with an output the prospect recognizes as the reason the workflow exists. An improved process can produce a document that looks exactly like its predecessor. In that case the demonstration must make the important difference in how it is produced or tracked observable.
+
+**Great Minds worked application (fictional).** A demo of a captioning tool begins with a finished caption file. What the producer cares about is whether a changed timecode can be corrected before delivery. Show the finished artifact, change one cue and inspect the resulting export with the producer. A scripted click-through cannot establish a labor saving. Actual comparison requires the former workflow and representative files.

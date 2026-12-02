@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#ryan-trahan", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["video"]
+artifact_types: ["video", "prototype"]
+activities: ["shape-narrative", "prototyping"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "challenge-design", "strength": "bounded-application", "reason": "He helps structure progress-based videos and demonstrations around a clear goal and constraint that make each step meaningful, without requiring a large budget.", "limitation": "Avoid artificial stakes or escalating hazards."}, {"skill": "visible-progress", "strength": "bounded-application", "reason": "2. Establish a visible progress indicator", "limitation": "Avoid artificial stakes or escalating hazards."}, {"skill": "constraints", "strength": "bounded-application", "reason": "A challenge can create artificial stakes, pressure participants or oversimplify technical evaluation. Avoid misleading edits or unsafe constraints. Pair with Rober for mechanisms, Glass for narrative and Hopkins for test integrity.", "limitation": "Avoid artificial stakes or escalating hazards."}]
+source_coverage: "RTR-R01 · consulted 2026-12-02. Questions about producing a thumbnail and choosing complementary words. [YouTube creator interview with Ryan Trahan](https://blog.youtube/creator-and-artist-stories/ryan-trahan-thumbnail-editing-secrets-to-going-viral/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [YouTube interview: What's Ryan Trahan's secret to going viral?](https://blog.youtube/creator-and-artist-stories/ryan-trahan-thumbnail-editing-secrets-to-going-viral/) — practitioner interview, checked excerpt.", "use_case": "He helps structure progress-based videos and demonstrations around a clear goal and constraint that make each step meaningful, without requiring a large budget.", "inspected_source": "**RTR-R01 · consulted 2026-12-02.** Questions about producing a thumbnail and choosing complementary words. [YouTube creator interview with Ryan Trahan](https://blog.youtube/creator-and-artist-stories/ryan-trahan-thumbnail-editing-secrets-to-going-viral/)", "worked_application": "**Great Minds worked application (fictional).** A creator films a week repairing one bicycle. Compare the same title with a photo of the broken wheel and a photo of the finished ri", "limitation": "**Boundary and validation.** The reported production effort describes one shoot. An image count and a click rate are poor proxies for honest expectation-setting."}
+connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair challenge design with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by challenge design against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on challenge design."}]
 ---
 
 # Ryan Trahan
@@ -146,3 +155,13 @@ Ending: [delivered payoff and limits]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - YouTube video packaging / pacing — MrBeast team, Ryan Trahan, Casey Neistat, Mark Rober — Does the premise earn attention and does the video fulfill it?
+
+## Primary-source research receipt
+
+**RTR-R01 · consulted 2026-12-02.** Questions about producing a thumbnail and choosing complementary words. [YouTube creator interview with Ryan Trahan](https://blog.youtube/creator-and-artist-stories/ryan-trahan-thumbnail-editing-secrets-to-going-viral/)
+
+**Documented decision.** Trahan describes varying light, face and prop position across many candidate photographs and trying short subtitle alternatives. He treats the relationship between image and text as a decision that requires looking at actual versions.
+
+**Great Minds worked application (fictional).** A creator films a week repairing one bicycle. Compare the same title with a photo of the broken wheel and a photo of the finished ride. Ask viewers to predict the video’s challenge before playing it. Keep a candidate only when that expectation matches the episode.
+
+**Boundary and validation.** The reported production effort describes one shoot. An image count and a click rate are poor proxies for honest expectation-setting.

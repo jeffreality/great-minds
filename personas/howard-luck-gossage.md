@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#howard-luck-gossage", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["advertising"]
+artifact_types: ["campaign", "prototype"]
+activities: ["develop-concepts", "prototyping"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "participation", "strength": "editorial-fit", "reason": "He treats advertising as a possible conversation and invitation to participate, especially useful for launches and campaigns that can evolve from real audience responses.", "limitation": "Do not demand engagement where no value is offered."}, {"skill": "conversation", "strength": "editorial-fit", "reason": "Follow the conversation into future executions without manufacturing enthusiasm.", "limitation": "Do not demand engagement where no value is offered."}]
+source_coverage: "HOWARD-LUCK-GOSSAGE-R02 · consulted 2026-12-02. The surviving 1966 Sierra Club Grand Canyon advertisements show addressed response forms with different requests for different recipients. This is direct evidence of the campaign artifact. The pages do not establish that Gossage alone wrote or designed those elements, or that the coupons independently changed the vote. [Inspected source](https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/0/4222/files/2023/04/Sierra-Club-Grand-Canyon-Advertisements-1966.pdf)"
+maturity: 1
+maturity_evidence: {"source_record": "- [Communication Arts: Pioneers](https://www.commarts.com/favorites/pioneers) — historical craft archive lead.", "use_case": "He treats advertising as a possible conversation and invitation to participate, especially useful for launches and campaigns that can evolve from real audience responses.", "worked_application": "**Great Minds worked application (fictional).** A theatre asks local residents to preserve its rehearsal building. Give them the date of the hearing and the question the relevant b", "limitation": "If the decision belongs to a different body, rewrite the route to participation before treating reply counts as influence."}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair participation with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by participation against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on participation."}]
 ---
 
 # Howard Luck Gossage
@@ -147,3 +156,9 @@ Desired response: [appropriate next action]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Ongoing series / campaign platform — Susan Credle, John Hegarty, Jenni Romaniuk, Howard Gossage — Can the idea continue without becoming repetitive or disconnected?
+
+## Primary-source research receipt
+
+**HOWARD-LUCK-GOSSAGE-R02 · consulted 2026-12-02.** The surviving 1966 Sierra Club Grand Canyon advertisements show addressed response forms with different requests for different recipients. This is direct evidence of the campaign artifact. The pages do not establish that Gossage alone wrote or designed those elements, or that the coupons independently changed the vote. [Inspected source](https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/0/4222/files/2023/04/Sierra-Club-Grand-Canyon-Advertisements-1966.pdf)
+
+**Great Minds worked application (fictional).** A theatre asks local residents to preserve its rehearsal building. Give them the date of the hearing and the question the relevant body can decide. Invite residents to explain their own experience. If the decision belongs to a different body, rewrite the route to participation before treating reply counts as influence.

@@ -18,6 +18,15 @@ required_readings: []
 embedded_readings: []
 embedded_sources: []
 edition: "standalone research-informed working dossier"
+disciplines: ["marketing", "brand", "sales", "product-demo", "hospitality"]
+artifact_types: ["marketing-plan"]
+activities: ["position-offers"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "sampling", "strength": "bounded-application", "reason": "Invite to design a trial, sampling experience, premium introduction or first-hand demonstration.", "limitation": "Asking customers to believe a product benefit that they have no useful way to experience."}, {"skill": "consultation", "strength": "bounded-application", "reason": "Cosmetics entrepreneur who built a business around hands-on product demonstration, personal consultation and sampling. Her example offers a practical bridge between persuasive promise and actual customer experience.", "limitation": "Asking customers to believe a product benefit that they have no useful way to experience."}]
+source_coverage: "EL-R01 · consulted 2026-12-02. In a March 1985 interview with Bettyjane Levine, Lauder recalled adding a small extra to purchases at her salon counter. Her priority claim is unverified. [Los Angeles Times interview](https://www.latimes.com/archives/la-xpm-1985-03-29-vw-20595-story.html)"
+maturity: 2
+maturity_evidence: {"source_record": "AI Boardroom: [references/personas/marketing-sales.md](https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/marketing-sales.md), retrieved profile section for Est", "use_case": "Invite to design a trial, sampling experience, premium introduction or first-hand demonstration.", "inspected_source": "**EL-R01 · consulted 2026-12-02.** In a March 1985 interview with Bettyjane Levine, Lauder recalled adding a small extra to purchases at her salon counter. Her priority claim is unverified. [Los Angeles Times interview](https://www.latimes.com/archives/la-xpm-1985-03-29-vw-20595-story.html)", "worked_application": "**Great Minds worked application (fictional).** A tea seller includes one sample of a second blend with a paid order. Decide whether the sample is meant to reward the purchase, tea", "limitation": "**Counterexample and decision test.** A buyer who ordered a gift may pass the whole parcel on. Treat no repeat order from that buyer as inconclusive. If recipients rememb"}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair sampling with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by sampling against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on sampling."}]
 ---
 
 # Estée Lauder
@@ -32,7 +41,7 @@ AI Boardroom: [references/personas/marketing-sales.md](https://github.com/evoput
 
 Company heritage account https://www.elcompanies.com/en/who-we-are/our-heritage/the-lauder-family (official history reviewed; company account, not independent evidence of conversion).
 
-The frameworks below are original JBB operational interpretations, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
+The frameworks below are original operational interpretations by Jeffrey Berthiaume, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
 
 ## Distinctive philosophy, tensions and decisions
 
@@ -76,3 +85,11 @@ Popeil and Cohan for demonstration; Wiebe for customer language; Hopkins for evi
 ## Activation boundary
 
 Invite to design a trial, sampling experience, premium introduction or first-hand demonstration. Apply only to the current task and authorized context. No impersonation, independent expert endorsement, new permissions, external action, or assumed success. Preserve the strongest existing work and clearly distinguish supported findings from hypotheses.
+
+## Primary-source research receipt
+
+**EL-R01 · consulted 2026-12-02.** In a March 1985 interview with Bettyjane Levine, Lauder recalled adding a small extra to purchases at her salon counter. Her priority claim is unverified. [Los Angeles Times interview](https://www.latimes.com/archives/la-xpm-1985-03-29-vw-20595-story.html)
+
+**Great Minds worked application (fictional).** A tea seller includes one sample of a second blend with a paid order. Decide whether the sample is meant to reward the purchase, teach a brewing method or prompt discovery. For discovery, enclose enough for a full cup and the name needed to find the blend again. Ask returning customers which tea they tried and whether they could identify it.
+
+**Counterexample and decision test.** A buyer who ordered a gift may pass the whole parcel on. Treat no repeat order from that buyer as inconclusive. If recipients remember the surprise but cannot identify the blend, improve the sample label before increasing its value.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#henneke-duistermaat", "reference/LEGACY-COMMUNICATION-ROUTER.md#Conversion copy"]
+disciplines: ["copywriting"]
+artifact_types: ["sales-copy"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "plain-language", "strength": "bounded-application", "reason": "She is useful for removing abstract AI-like marketing language and making a product's consequence understandable and human.", "limitation": "Do not remove necessary precision for friendliness."}]
+source_coverage: "HD-R01 · consulted 2026-12-02. Read Duistermaat’s author-published article from the bicycle-shop opening through the closing advice about learning what buyers want. In the oven example she follows a specification through successive consequences. In the later bicycle example she presents a separate editorial choice. The same component can help a rider obtain a desired experience or avoid an unwelcome one. She proposes asking readers or comparing copy to decide which matters to them. The examples illustrate a writing technique. [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/) — practitioner teaching lead.", "use_case": "She is useful for removing abstract AI-like marketing language and making a product's consequence understandable and human.", "inspected_source": "**HD-R01 · consulted 2026-12-02.** Read Duistermaat’s author-published article from the bicycle-shop opening through the closing advice about learning what buyers want. In the oven example she follows a specification through successive consequences. In the later bicycle example she presents a separate editorial choice. The same component can help a rider obtain a desired experience or avoid an unwelcome one. She proposes asking readers or comparing copy to decide which matters to them. The examples illustrate a writing technique. [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/)", "worked_application": "**Great Minds worked application (fictional).** A rehearsal recorder saves a take as soon as recording stops. The same behavior could support “Listen while the last run is fresh” o", "limitation": "**Counterexample and falsifier.** A technician buying for a studio might need the sample format first to determine compatibility. If benefit-led variants conceal that dec"}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair plain language with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by plain language against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on plain language."}]
 ---
 
 # Henneke Duistermaat
@@ -139,3 +148,11 @@ Proof: [proportionate to claim]
 Objections: [real concerns + useful answers]
 CTA, terms and next state: [clear decision]
 ```
+
+## Primary-source research receipt
+
+**HD-R01 · consulted 2026-12-02.** Read Duistermaat’s author-published article from the bicycle-shop opening through the closing advice about learning what buyers want. In the oven example she follows a specification through successive consequences. In the later bicycle example she presents a separate editorial choice. The same component can help a rider obtain a desired experience or avoid an unwelcome one. She proposes asking readers or comparing copy to decide which matters to them. The examples illustrate a writing technique. [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/)
+
+**Great Minds worked application (fictional).** A rehearsal recorder saves a take as soon as recording stops. The same behavior could support “Listen while the last run is fresh” or “Keep your take when you leave for the stage.” First verify that the take really survives closing the app. Then ask musicians about the last time they needed the recording at rehearsal. Compare which version helps them identify the moment they would use it and what they expect to happen.
+
+**Counterexample and falsifier.** A technician buying for a studio might need the sample format first to determine compatibility. If benefit-led variants conceal that decision, keep the technical fact prominent. If the app loses an unsynced take on exit, withdraw the second promise regardless of preference.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#guy-kawasaki", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["pitching"]
+artifact_types: ["pitch", "presentation"]
+activities: ["demonstrate-value"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "presentation-constraints", "strength": "bounded-application", "reason": "He provides a useful constraint for investment or approval decks: choose a small set of meaningful concepts, make slides readable and leave room for discussion.", "limitation": "Slide count is a starting discipline, not universal law."}]
+source_coverage: "GUY-KAWASAKI-R02 · consulted 2026-12-02. Kawasaki’s venture-pitch essay pairs a short talk with larger type and a limited number of slides. The suggested twenty minutes sits inside a longer meeting, leaving room for discussion and practical delays. [Inspected source](https://guykawasaki.com/the_102030_rule/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The 10/20/30 Rule of PowerPoint](https://guykawasaki.com/the_102030_rule/) — primary essay, checked excerpt.", "use_case": "He provides a useful constraint for investment or approval decks: choose a small set of meaningful concepts, make slides readable and leave room for discussion.", "inspected_source": "**GUY-KAWASAKI-R02 · consulted 2026-12-02.** Kawasaki’s venture-pitch essay pairs a short talk with larger type and a limited number of slides. The suggested twenty minutes sits inside a longer meeting, leaving room for discussion and practical delays. [Inspected source](https://guykawasaki.com/the_102030_rule/)", "worked_application": "**Great Minds worked application (fictional).** Book the final part of a forty-minute demo meeting for questions about a pilot. Rehearse with a late start. If the pilot decision va", "limitation": "A data-room review serves a different purpose and can retain detailed exhibits for study."}
+connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair presentation constraints with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by presentation constraints against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on presentation constraints."}]
 ---
 
 # Guy Kawasaki
@@ -147,3 +156,9 @@ Fallback: [honestly labeled demo recovery]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Leadership presentation — Nancy Duarte, Barbara Minto, Guy Kawasaki, Geoffrey Moore — Is the decision, evidence, risk, and request clear?
+
+## Primary-source research receipt
+
+**GUY-KAWASAKI-R02 · consulted 2026-12-02.** Kawasaki’s venture-pitch essay pairs a short talk with larger type and a limited number of slides. The suggested twenty minutes sits inside a longer meeting, leaving room for discussion and practical delays. [Inspected source](https://guykawasaki.com/the_102030_rule/)
+
+**Great Minds worked application (fictional).** Book the final part of a forty-minute demo meeting for questions about a pilot. Rehearse with a late start. If the pilot decision vanishes, remove a less consequential slide. A data-room review serves a different purpose and can retain detailed exhibits for study.

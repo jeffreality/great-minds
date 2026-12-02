@@ -43,3 +43,5 @@ Additional communication combinations and templates remain in [the inherited rou
 | experience-sampling | Lauder, Winfrey, Cohan, Cheng | Authentic first payoff, trust and contextual experience |
 
 All original 24 teams remain. Use `teams/index.json` for exact method lists and stable IDs. Narrow by actual purpose; no obligation to invite every suggested lens.
+
+The technical-architecture panel brings Tim Cook and Andrew Ng to questions about replay, failure recovery and representative test workloads. Each panel in the index points to a task workflow with its own decision, deliverable and validation procedure. Adjust the suggested team for the actual brief.

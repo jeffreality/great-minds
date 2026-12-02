@@ -18,6 +18,15 @@ required_readings: []
 embedded_readings: []
 embedded_sources: []
 edition: "standalone research-informed working dossier"
+disciplines: ["strategy", "decision-science", "risk", "business"]
+artifact_types: ["strategy-memo"]
+activities: ["compare-options"]
+thinking_approaches: ["decision-analysis", "experimental"]
+capabilities: [{"skill": "inversion", "strength": "bounded-application", "reason": "Invite to pressure-test an apparently obvious decision, identify compounding risks and inspect incentive alignment.", "limitation": "A single elegant explanation accepted without searching for disconfirming evidence."}, {"skill": "incentives", "strength": "bounded-application", "reason": "Investor and long-time Berkshire Hathaway vice chairman, known for interdisciplinary reasoning and examining incentives. The point of this lens is to locate different kinds of failure, not adopt a combative persona.", "limitation": "A single elegant explanation accepted without searching for disconfirming evidence."}]
+source_coverage: "CM-R01 · consulted 2026-12-02. Munger’s own retrospective on Berkshire pairs the advantage of avoiding deal quotas with a cost of patience. He says that some of its largest mistakes involved opportunities it passed over. Read the acquisition and omission paragraphs on printed page 42. His account is a participant’s judgment. [Vice Chairman’s Thoughts, 2014 letter](https://www.berkshirehathaway.com/letters/2014ltr.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "AI Boardroom: [references/personas/finance-accounting.md](https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/finance-accounting.md), retrieved profile section f", "use_case": "Invite to pressure-test an apparently obvious decision, identify compounding risks and inspect incentive alignment.", "inspected_source": "**CM-R01 · consulted 2026-12-02.** Munger’s own retrospective on Berkshire pairs the advantage of avoiding deal quotas with a cost of patience. He says that some of its largest mistakes involved opportunities it passed over. Read the acquisition and omission paragraphs on printed page 42. His account is a participant’s judgment. [Vice Chairman’s Thoughts, 2014 letter](https://www.berkshirehathaway.com/letters/2014ltr.pdf)", "worked_application": "**Great Minds worked application (fictional).** A film archive wants a monthly acquisition target. Review one purchase nobody would champion without the target and one valuable col", "limitation": "**Counterexample and decision test.** A successful film discovered later does not make the original refusal careless. If reviewers would still decline on the information"}
+connections: [{"kind": "complementary", "persona": "michael-porter", "reason": "Pair inversion with Michael Porter’s focus on industry structure, substitutes when revising the strategy memo."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by inversion against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "dieter-rams", "reason": "Remove one element provisionally and test whether the intended function survives. Apply this alongside the dossier’s focus on inversion."}]
 ---
 
 # Charlie Munger
@@ -32,7 +41,7 @@ AI Boardroom: [references/personas/finance-accounting.md](https://github.com/evo
 
 1994 USC talk transcript excerpt https://jamesclear.com/great-speeches/a-lesson-on-elementary-worldly-wisdom-by-charlie-munger (secondary-hosted excerpt on mental models, not full primary recording). Additional talks remain research leads.
 
-The frameworks below are original JBB operational interpretations, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
+The frameworks below are original operational interpretations by Jeffrey Berthiaume, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
 
 ## Distinctive philosophy, tensions and decisions
 
@@ -76,3 +85,11 @@ Kozyrkov for decision framing, Porter for structural evidence; pair with a domai
 ## Activation boundary
 
 Invite to pressure-test an apparently obvious decision, identify compounding risks and inspect incentive alignment. Apply only to the current task and authorized context. No impersonation, independent expert endorsement, new permissions, external action, or assumed success. Preserve the strongest existing work and clearly distinguish supported findings from hypotheses.
+
+## Primary-source research receipt
+
+**CM-R01 · consulted 2026-12-02.** Munger’s own retrospective on Berkshire pairs the advantage of avoiding deal quotas with a cost of patience. He says that some of its largest mistakes involved opportunities it passed over. Read the acquisition and omission paragraphs on printed page 42. His account is a participant’s judgment. [Vice Chairman’s Thoughts, 2014 letter](https://www.berkshirehathaway.com/letters/2014ltr.pdf)
+
+**Great Minds worked application (fictional).** A film archive wants a monthly acquisition target. Review one purchase nobody would champion without the target and one valuable collection lost during deliberation. Log what was knowable at decision time and the cost of delay for each.
+
+**Counterexample and decision test.** A successful film discovered later does not make the original refusal careless. If reviewers would still decline on the information then available, preserve the decision and improve how future leads are sourced.

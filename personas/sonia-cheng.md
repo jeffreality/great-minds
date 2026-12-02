@@ -18,6 +18,15 @@ required_readings: []
 embedded_readings: []
 embedded_sources: []
 edition: "standalone research-informed working dossier"
+disciplines: ["hospitality", "brand", "experience-design", "localization"]
+artifact_types: ["service-blueprint"]
+activities: ["design-service"]
+thinking_approaches: ["customer-perspective"]
+capabilities: [{"skill": "sense-of-place", "strength": "bounded-application", "reason": "Invite when a product or physical experience needs local character without losing coherent quality standards.", "limitation": "A globally consistent brand achieved by erasing the things that make each location meaningful."}, {"skill": "context", "strength": "bounded-application", "reason": "3. Develop a small number of context-specific elements tied to actual visitor needs and the brand promise.", "limitation": "A globally consistent brand achieved by erasing the things that make each location meaningful."}]
+source_coverage: "SC-R01 · consulted 2026-12-02. Cheng’s interview credits Tony Chi and his team for refining the Hong Kong property and describes protecting the character of New York’s Carlyle during renovation. Rosewood’s own project announcement identifies the design practice and the local references used for the rooms. These sources establish the brief and credited work. Residents’ or guests’ experience requires separate evidence. [Cheng interview](https://hospitalitydesign.com/people/sonia-cheng-rosewood/126450) and [Carlyle renovation announcement](https://www.rosewoodhotels.com/en/global/media-hub/press-releases/the-carlyle-a-rosewood-hotel-unveils-multi-year-transformation-of-the/)"
+maturity: 2
+maturity_evidence: {"source_record": "AI Boardroom: [references/personas/customer-experience.md](https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/customer-experience.md), retrieved profile section", "use_case": "Invite when a product or physical experience needs local character without losing coherent quality standards.", "inspected_source": "**SC-R01 · consulted 2026-12-02.** Cheng’s interview credits Tony Chi and his team for refining the Hong Kong property and describes protecting the character of New York’s Carlyle during renovation. Rosewood’s own project announcement identifies the design practice and the local references used for the rooms. These sources establish the brief and credited work. Residents’ or guests’ experience requires separate evidence. [Cheng interview](https://hospitalitydesign.com/people/sonia-cheng-rosewood/126450) and [Carlyle renovation announcement](https://www.rosewoodhotels.com/en/global/media-hub/press-releases/the-carlyle-a-rosewood-hotel-unveils-multi-year-transformation-of-the/)", "worked_application": "**Great Minds worked application (fictional).** Before redesigning a small town’s inn, ask regulars which weekly gathering would be displaced by the proposed lobby layout. Draw it", "limitation": "**Counterexample and decision test.** A recently established property may be creating a gathering place for the first time. Work with prospective hosts on an event they w"}
+connections: [{"kind": "complementary", "persona": "colleen-barrett", "reason": "Pair sense of place with Colleen Barrett’s focus on service, empowerment when revising the service blueprint."}, {"kind": "contrasting", "persona": "akio-toyoda", "reason": "Test a choice driven by sense of place against Akio Toyoda’s criteria of go and see, kaizen."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on sense of place."}]
 ---
 
 # Sonia Cheng
@@ -32,7 +41,7 @@ AI Boardroom: [references/personas/customer-experience.md](https://github.com/ev
 
 Actual AI Boardroom customer-experience profile retrieved. Primary research lead: Rosewood’s published A Sense of Place brand philosophy and specific property case studies (not independently read here).
 
-The frameworks below are original JBB operational interpretations, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
+The frameworks below are original operational interpretations by Jeffrey Berthiaume, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
 
 ## Distinctive philosophy, tensions and decisions
 
@@ -76,3 +85,11 @@ Romaniuk for distinctive recognition, Barrett for service basics, local particip
 ## Activation boundary
 
 Invite when a product or physical experience needs local character without losing coherent quality standards. Apply only to the current task and authorized context. No impersonation, independent expert endorsement, new permissions, external action, or assumed success. Preserve the strongest existing work and clearly distinguish supported findings from hypotheses.
+
+## Primary-source research receipt
+
+**SC-R01 · consulted 2026-12-02.** Cheng’s interview credits Tony Chi and his team for refining the Hong Kong property and describes protecting the character of New York’s Carlyle during renovation. Rosewood’s own project announcement identifies the design practice and the local references used for the rooms. These sources establish the brief and credited work. Residents’ or guests’ experience requires separate evidence. [Cheng interview](https://hospitalitydesign.com/people/sonia-cheng-rosewood/126450) and [Carlyle renovation announcement](https://www.rosewoodhotels.com/en/global/media-hub/press-releases/the-carlyle-a-rosewood-hotel-unveils-multi-year-transformation-of-the/)
+
+**Great Minds worked application (fictional).** Before redesigning a small town’s inn, ask regulars which weekly gathering would be displaced by the proposed lobby layout. Draw it at its usual size and time in the new plan. Give the group a chance to use the room before commissioning a mural of the neighborhood.
+
+**Counterexample and decision test.** A recently established property may be creating a gathering place for the first time. Work with prospective hosts on an event they want to repeat. A locally themed opening night alone supplies little evidence of lasting use.

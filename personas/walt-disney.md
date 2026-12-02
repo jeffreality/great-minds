@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#walt-disney", "reference/LEGACY-COMMUNICATION-ROUTER.md#Community", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["community", "delight", "worldbuilding", "hospitality", "whimsy"]
+artifact_types: ["community-program"]
+activities: ["build-participation"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "world-building", "strength": "bounded-application", "reason": "He helps evaluate whether an imagined world or product idea becomes a coherent experience people can actually enter, explore and return to.", "limitation": "Do not confuse imaginative immersion with evidence of usability."}, {"skill": "coherence", "strength": "bounded-application", "reason": "Maintain coherence across environments, transitions and service behavior.", "limitation": "Do not confuse imaginative immersion with evidence of usability."}]
+source_coverage: "WD-R01 · consulted 2026-12-02. Walt Disney Family Museum’s collection of attributed remarks contrasting the park with a completed film. [In Walt’s Own Words: Plussing Disneyland](https://www.waltdisney.org/blog/walts-own-words-plussing-disneyland)"
+maturity: 2
+maturity_evidence: {"source_record": "- [D23: About Walt Disney](https://d23.com/about-walt-disney/) — company historical biography lead.", "use_case": "He helps evaluate whether an imagined world or product idea becomes a coherent experience people can actually enter, explore and return to.", "inspected_source": "**WD-R01 · consulted 2026-12-02.** Walt Disney Family Museum’s collection of attributed remarks contrasting the park with a completed film. [In Walt’s Own Words: Plussing Disneyland](https://www.waltdisney.org/blog/walts-own-words-plussing-disneyland)", "worked_application": "**Great Minds worked application (fictional).** For a seasonal light walk, identify one scene whose meaning changes as leaves fill in and one transition visitors repeatedly miss. R", "limitation": "**Boundary and validation.** The museum preserves selected remarks. They do not identify who designed every attraction or establish the effectiveness of a proposed modifi"}
+connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair world-building with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by world-building against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on world-building."}]
 ---
 
 # Walt Disney
@@ -149,3 +158,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Immersive world / experiential design — Walt Disney, Hayao Miyazaki, Steven Spielberg, Bret Victor — Is the imagined experience coherent, delightful and usable?
 - Story-world participation / releases — Taylor Swift, Walt Disney, Susan Credle, Hayao Miyazaki — Can people enjoy the basic experience and discover more voluntarily?
 - Wells/Disney vs. Krug/Mayer — Immersive expression may delight; task-critical information should be straightforward. — Protect core tasks and accessibility; add experiential detail where it earns its place.
+
+## Primary-source research receipt
+
+**WD-R01 · consulted 2026-12-02.** Walt Disney Family Museum’s collection of attributed remarks contrasting the park with a completed film. [In Walt’s Own Words: Plussing Disneyland](https://www.waltdisney.org/blog/walts-own-words-plussing-disneyland)
+
+**Documented decision.** Disney describes the park as a work that can respond to what the public likes after opening. Even planted trees alter the experience over time. A visitor-facing environment creates opportunities for maintenance and revision that a released film print cannot offer.
+
+**Great Minds worked application (fictional).** For a seasonal light walk, identify one scene whose meaning changes as leaves fill in and one transition visitors repeatedly miss. Revisit the route in season before commissioning a new attraction. Verify that the change improves the passage without obscuring an existing favorite.
+
+**Boundary and validation.** The museum preserves selected remarks. They do not identify who designed every attraction or establish the effectiveness of a proposed modification.

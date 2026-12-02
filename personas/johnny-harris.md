@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#johnny-harris", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["video"]
+artifact_types: ["video"]
+activities: ["shape-narrative"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "visual-anchors", "strength": "bounded-application", "reason": "He helps ensure a visual narrative is organized around meaningful evidence and geography or context, instead of using generic footage to accompany a script.", "limitation": "Check visual evidence and avoid misleading causality."}, {"skill": "context", "strength": "bounded-application", "reason": "Build context in the order needed to interpret the evidence.", "limitation": "Check visual evidence and avoid misleading causality."}]
+source_coverage: "JH-R01 · consulted 2026-12-02. Public descriptions of the linear and nonlinear storytelling lessons co-taught with Nathaniel Drew. The paid video lessons were outside this inspection. [Bright Trip course outline](https://www.brighttrip.com/courses/visual-storytelling)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Visual Storytelling course (Bright Trip)](https://www.brighttrip.com/courses/visual-storytelling) — practitioner teaching lead.", "use_case": "He helps ensure a visual narrative is organized around meaningful evidence and geography or context, instead of using generic footage to accompany a script.", "inspected_source": "**JH-R01 · consulted 2026-12-02.** Public descriptions of the linear and nonlinear storytelling lessons co-taught with Nathaniel Drew. The paid video lessons were outside this inspection. [Bright Trip course outline](https://www.brighttrip.com/courses/visual-storytelling)", "worked_application": "**Great Minds worked application (fictional).** A restoration diary proceeds from arrival to departure. Mark the moment the conservator discovers a second image. Try opening at tha", "limitation": "**Counterexample and test.** Chronology may be essential to demonstrate custody. Have viewers reconstruct the order and distinguish footage showing a change from footage"}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair visual anchors with Richard Feynman’s focus on mechanisms, predictions when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by visual anchors against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on visual anchors."}]
 ---
 
 # Johnny Harris
@@ -146,3 +155,13 @@ Ending: [delivered payoff and limits]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Emerging-tech documentary — Cleo Abram, Johnny Harris, Kurzgesagt team, Edward Tufte — Does the visual story distinguish facts, mechanisms, and possibilities?
+
+## Primary-source research receipt
+
+**JH-R01 · consulted 2026-12-02.** Public descriptions of the linear and nonlinear storytelling lessons co-taught with Nathaniel Drew. The paid video lessons were outside this inspection. [Bright Trip course outline](https://www.brighttrip.com/courses/visual-storytelling)
+
+**Documented decision.** The outline separates chronological documentation with forward motion from editing that adds tension and contextual information. Both instructors critique examples of their own work.
+
+**Great Minds worked application (fictional).** A restoration diary proceeds from arrival to departure. Mark the moment the conservator discovers a second image. Try opening at that discovery, then return to the initial inspection so the reason for the new process becomes visible.
+
+**Counterexample and test.** Chronology may be essential to demonstrate custody. Have viewers reconstruct the order and distinguish footage showing a change from footage explaining its meaning.

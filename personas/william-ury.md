@@ -18,6 +18,15 @@ required_readings: []
 embedded_readings: []
 embedded_sources: []
 edition: "standalone research-informed working dossier"
+disciplines: ["negotiation", "conflict", "strategy", "leadership"]
+artifact_types: ["negotiation-brief"]
+activities: ["resolve-conflict"]
+thinking_approaches: ["perspective-taking"]
+capabilities: [{"skill": "interests", "strength": "bounded-application", "reason": "Invite when parties disagree on a solution but could share interests or negotiate a fair implementation.", "limitation": "A negotiation framed as defeating the other person rather than addressing the shared problem."}, {"skill": "objective-criteria", "strength": "bounded-application", "reason": "What objective criteria would be accepted?", "limitation": "A negotiation framed as defeating the other person rather than addressing the shared problem."}]
+source_coverage: "WU-R01 · consulted 2026-12-02. In his Author Talks interview, Ury describes drafting what the other negotiator could say to their constituents after accepting an agreement. His exercise includes anticipating difficult questions from those constituents. It is a rehearsal of a possible account and needs correction by the actual people involved. Read the questions on the victory speech and on third parties. [Author Talks interview](https://www.williamury.com/author-talks-the-formula-for-successful-negotiation/)"
+maturity: 2
+maturity_evidence: {"source_record": "AI Boardroom: [references/personas/negotiation.md](https://github.com/evoputa/ai-advisory-board/blob/8b950a5bcb091ee0954e4f5cb54635c5c88f4311/references/personas/negotiation.md), retrieved profile section for William Ury", "use_case": "Invite when parties disagree on a solution but could share interests or negotiate a fair implementation.", "inspected_source": "**WU-R01 · consulted 2026-12-02.** In his Author Talks interview, Ury describes drafting what the other negotiator could say to their constituents after accepting an agreement. His exercise includes anticipating difficult questions from those constituents. It is a rehearsal of a possible account and needs correction by the actual people involved. Read the questions on the victory speech and on third parties. [Author Talks interview](https://www.williamury.com/author-talks-the-formula-for-successful-negotiation/)", "worked_application": "**Great Minds worked application (fictional).** A museum wants a volunteer group to staff a later opening. Imagine its coordinator explaining the agreement to people who rely on th", "limitation": "**Counterexample and decision test.** The deal can still fail because members have already used their available hours. If the coordinator identifies that limit, change th"}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair interests with Richard Feynman’s focus on mechanisms, predictions when revising the negotiation brief."}, {"kind": "contrasting", "persona": "chris-voss", "reason": "Test a choice driven by interests against Chris Voss’s criteria of tactical empathy, labels."}, {"kind": "unexpected", "persona": "judy-smith", "reason": "Rehearse a challenged claim under uncertainty, separating established facts from the next commitment. Apply this alongside the dossier’s focus on interests."}]
 ---
 
 # William Ury
@@ -32,7 +41,7 @@ AI Boardroom: [references/personas/negotiation.md](https://github.com/evoputa/ai
 
 Author interview https://www.williamury.com/bfm-interviews-william-ury/ (interview excerpt reviewed; balcony and alternatives). Book is a research lead, not completed reading.
 
-The frameworks below are original JBB operational interpretations, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
+The frameworks below are original operational interpretations by Jeffrey Berthiaume, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
 
 ## Distinctive philosophy, tensions and decisions
 
@@ -76,3 +85,11 @@ Voss for surfacing unspoken concerns; independent legal and organizational autho
 ## Activation boundary
 
 Invite when parties disagree on a solution but could share interests or negotiate a fair implementation. Apply only to the current task and authorized context. No impersonation, independent expert endorsement, new permissions, external action, or assumed success. Preserve the strongest existing work and clearly distinguish supported findings from hypotheses.
+
+## Primary-source research receipt
+
+**WU-R01 · consulted 2026-12-02.** In his Author Talks interview, Ury describes drafting what the other negotiator could say to their constituents after accepting an agreement. His exercise includes anticipating difficult questions from those constituents. It is a rehearsal of a possible account and needs correction by the actual people involved. Read the questions on the victory speech and on third parties. [Author Talks interview](https://www.williamury.com/author-talks-the-formula-for-successful-negotiation/)
+
+**Great Minds worked application (fictional).** A museum wants a volunteer group to staff a later opening. Imagine its coordinator explaining the agreement to people who rely on the last bus. The line about wider access fails as soon as someone asks how they get home. Offer a shorter shift ending before that departure. Ask the coordinator what concern remains and have a volunteer check it against the real timetable.
+
+**Counterexample and decision test.** The deal can still fail because members have already used their available hours. If the coordinator identifies that limit, change the staffing proposal or decline the extension. Better wording cannot supply another shift.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L14", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["creative-direction"]
+artifact_types: ["creative-brief"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "strategic-surprise", "strength": "bounded-application", "reason": "Find a strategically surprising alternative to familiar category language.", "limitation": "A surprising idea must be strategically relevant."}]
+source_coverage: "GREG-HAHN-R02 · consulted 2026-12-02. In the 2025 Famous Campaigns Q&A, Hahn describes HBO Voyeur as nine synchronized short stories staged for a life-size building projection. He credits Jake Scott’s film work and recalls extensive rehearsal. This is an account of making the installation. [Inspected source](https://www.famouscampaigns.com/2025/11/the-famous-qa-with-greg-hahn/)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Find a strategically surprising alternative to familiar category language.", "inspected_source": "**GREG-HAHN-R02 · consulted 2026-12-02.** In the 2025 Famous Campaigns Q&A, Hahn describes HBO Voyeur as nine synchronized short stories staged for a life-size building projection. He credits Jake Scott’s film work and recalls extensive rehearsal. This is an account of making the installation. [Inspected source](https://www.famouscampaigns.com/2025/11/the-famous-qa-with-greg-hahn/)", "worked_application": "**Great Minds worked application (fictional).** A festival projects three rehearsals into adjacent windows. Stage one beat that travels visibly from one window to the next. Ask vis", "limitation": "If the intended relationship depends on watching from the start, revise the loop."}
+connections: [{"kind": "complementary", "persona": "pum-lefebure", "reason": "Pair strategic surprise with Pum Lefebure’s focus on visual identity, brand character when revising the creative brief."}, {"kind": "contrasting", "persona": "dieter-rams", "reason": "Test a choice driven by strategic surprise against Dieter Rams’s criteria of purposeful design, restraint."}, {"kind": "unexpected", "persona": "ursula-k-le-guin", "reason": "Retell the premise from the position of someone subject to its rules and inspect what changes. Apply this alongside the dossier’s focus on strategic surprise."}]
 ---
 
 # Greg Hahn: Strategic surprise and distinctiveness
@@ -231,3 +240,10 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**GREG-HAHN-R02 · consulted 2026-12-02.** In the 2025 Famous Campaigns Q&A, Hahn describes HBO Voyeur as nine synchronized short stories staged for a life-size building projection. He credits Jake Scott’s film work and recalls extensive rehearsal. This is an account of making the installation. [Inspected source](https://www.famouscampaigns.com/2025/11/the-famous-qa-with-greg-hahn/)
+
+**Great Minds worked application (fictional).** A festival projects three rehearsals into adjacent windows. Stage one beat that travels visibly from one window to the next. Ask visitors who entered at different times which connection they saw. If each story can stand alone, preserve that entry point. If the intended relationship depends on watching from the start, revise the loop.

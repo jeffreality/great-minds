@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L13", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["creative-direction"]
+artifact_types: ["creative-brief", "presentation", "prototype"]
+activities: ["develop-concepts", "prototyping", "pitching"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "authored-craft", "strength": "bounded-application", "reason": "Originality through participatory encounters, not just a polished pitch.", "limitation": "Do not mistake cultural ambition for actual audience value."}, {"skill": "participation", "strength": "bounded-application", "reason": "Brand ideas, cultural projects, launch experiences and campaigns with public participation.", "limitation": "Do not mistake cultural ambition for actual audience value."}]
+source_coverage: "NL-R01 · consulted 2026-12-02. Barcelona interview, answer describing the first discussion after an agency brief lands. [People of Print interview](https://peopleofprint.com/editorial/interviews/nils-leonard-on-craft-culture-and-why-print-still-matters/)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Originality through participatory encounters, not just a polished pitch.", "inspected_source": "**NL-R01 · consulted 2026-12-02.** Barcelona interview, answer describing the first discussion after an agency brief lands. [People of Print interview](https://peopleofprint.com/editorial/interviews/nils-leonard-on-craft-culture-and-why-print-still-matters/)", "worked_application": "**Great Minds worked application (fictional).** A gallery requests an “unconventional poster.” Ask which audience action would make it worth commissioning and what the gallery is w", "limitation": "**Counterexample and test.** Sometimes a client needs dependable execution of an agreed system. Confirm that constraint openly and compare the two sketches against the ac"}
+connections: [{"kind": "complementary", "persona": "pum-lefebure", "reason": "Pair authored craft with Pum Lefebure’s focus on visual identity, brand character when revising the creative brief."}, {"kind": "contrasting", "persona": "dieter-rams", "reason": "Test a choice driven by authored craft against Dieter Rams’s criteria of purposeful design, restraint."}, {"kind": "unexpected", "persona": "ursula-k-le-guin", "reason": "Retell the premise from the position of someone subject to its rules and inspect what changes. Apply this alongside the dossier’s focus on authored craft."}]
 ---
 
 # Nils Leonard: An idea people can encounter and participate in
@@ -231,3 +240,14 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**NL-R01 · consulted 2026-12-02.** Barcelona interview, answer describing the first discussion after an agency brief lands. [People of Print interview](https://peopleofprint.com/editorial/interviews/nils-leonard-on-craft-culture-and-why-print-still-matters/)
+
+**Documented decision.** Leonard describes replacing an impulse to impress prospective clients with a question about why they came to the studio. Establishing shared intent early changes whether the team takes on the work.
+
+**Great Minds worked application (fictional).** A gallery requests an “unconventional poster.” Ask which audience action would make it worth commissioning and what the gallery is willing to change. Sketch two directions that expose a disagreement about invitation versus provocation.
+
+**Counterexample and test.** Sometimes a client needs dependable execution of an agreed system. Confirm that constraint openly and compare the two sketches against the actual commission.

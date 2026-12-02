@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#naval-ravikant", "reference/LEGACY-COMMUNICATION-ROUTER.md#Short-form social"]
+disciplines: ["social-writing"]
+artifact_types: ["social-post"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "idea-compression", "strength": "bounded-application", "reason": "He helps distinguish a concise idea that carries substantive reasoning from a clever aphorism that merely sounds important.", "limitation": "Compressed statements can omit necessary conditions."}]
+source_coverage: "NR-R01 · consulted 2026-12-02. Opening conversation with Nivi distinguishing wealth, money, status and freedom. Later interview sections and the recording were outside this pass. [How to Get Rich transcript](https://nav.al/rich)"
+maturity: 2
+maturity_evidence: {"source_record": "- [How to Get Rich (without getting lucky)](https://nav.al/rich) — author's thread and expanded commentary lead.", "use_case": "He helps distinguish a concise idea that carries substantive reasoning from a clever aphorism that merely sounds important.", "inspected_source": "**NR-R01 · consulted 2026-12-02.** Opening conversation with Nivi distinguishing wealth, money, status and freedom. Later interview sections and the recording were outside this pass. [How to Get Rich transcript](https://nav.al/rich)", "worked_application": "**Great Minds worked application (fictional).** A creator writes that an archive gives contributors “ownership.” Contrast three concrete situations: attribution on a page, permissi", "limitation": "**Counterexample and test.** An aphorism can collapse legal or accounting distinctions. Ask someone to apply the revised sentence to a contributor who leaves before using"}
+connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair idea compression with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by idea compression against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on idea compression."}]
 ---
 
 # Naval Ravikant
@@ -138,3 +147,13 @@ Payoff: [insight, evidence or demonstration]
 Next step: [optional, useful, proportionate]
 Truth check: [scope, counterexample, attribution]
 ```
+
+## Primary-source research receipt
+
+**NR-R01 · consulted 2026-12-02.** Opening conversation with Nivi distinguishing wealth, money, status and freedom. Later interview sections and the recording were outside this pass. [How to Get Rich transcript](https://nav.al/rich)
+
+**Documented decision.** Ravikant opens by separating terms people often use interchangeably and explains the distinction through the capacity of an asset to earn independently. This defines his argument, without promising a financial result.
+
+**Great Minds worked application (fictional).** A creator writes that an archive gives contributors “ownership.” Contrast three concrete situations: attribution on a page, permission to edit, and a share of receipts. Replace the broad promise with the right actually granted.
+
+**Counterexample and test.** An aphorism can collapse legal or accounting distinctions. Ask someone to apply the revised sentence to a contributor who leaves before using it in an agreement.

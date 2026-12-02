@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#andrew-stanton", "reference/LEGACY-COMMUNICATION-ROUTER.md#Story", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["storytelling"]
+artifact_types: ["story", "document"]
+activities: ["shape-narrative", "onboarding", "naming"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "narrative-inference", "strength": "bounded-application", "reason": "He tests whether the audience has a reason to care and can infer meaning instead of being spoon-fed it. Particularly valuable for an origin story or a product whose concept feels unfamiliar.", "limitation": "Do not hide essential instructions to manufacture suspense."}]
+source_coverage: "ANDREW-STANTON-R02 · consulted 2026-12-02. In his TED talk, Stanton credits his Finding Nemo writing work with Bob Peterson when explaining how ordered clues let viewers supply a conclusion. Inspected the transcript passage about audience inference. No independent viewing or audience study was performed. [Inspected source](https://nntrn.github.io/read-tedx/transcripts/andrew_stanton_the_clues_to_a_great_story.html)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The clues to a great story (TED, 2012)](https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story?view=transcript) — primary talk transcript.", "use_case": "He tests whether the audience has a reason to care and can infer meaning instead of being spoon-fed it. Particularly valuable for an origin story or a product whose concept feels unfamiliar.", "inspected_source": "**ANDREW-STANTON-R02 · consulted 2026-12-02.** In his TED talk, Stanton credits his Finding Nemo writing work with Bob Peterson when explaining how ordered clues let viewers supply a conclusion. Inspected the transcript passage about audience inference. No independent viewing or audience study was performed. [Inspected source](https://nntrn.github.io/read-tedx/transcripts/andrew_stanton_the_clues_to_a_great_story.html)", "worked_application": "**Great Minds worked application (fictional).** A short film opens on two mugs, a packed suitcase and a canceled bus ticket. Ask viewers what they think happened, then change only", "limitation": "If the next scene depends on knowing who left, make that clue specific."}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair narrative inference with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by narrative inference against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on narrative inference."}]
 ---
 
 # Andrew Stanton
@@ -149,3 +158,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Launch story / founder article — Andrew Stanton, Ira Glass, Matthew Dicks, Brooke Hammerling — Is there a real story with a reason to care and a reportable point?
 - article about personal investment performance versus a market ticker — Dunford, Stanton, Tufte, Wiebe — Does the contrast make personal performance understandable and supported by the visuals?
 - Stanton vs. Minto — Discovery can make a story engaging; a decision memo should reveal its recommendation early. — Choose ordering based on the audience's job, not the reviewer's popularity.
+
+## Primary-source research receipt
+
+**ANDREW-STANTON-R02 · consulted 2026-12-02.** In his TED talk, Stanton credits his Finding Nemo writing work with Bob Peterson when explaining how ordered clues let viewers supply a conclusion. Inspected the transcript passage about audience inference. No independent viewing or audience study was performed. [Inspected source](https://nntrn.github.io/read-tedx/transcripts/andrew_stanton_the_clues_to_a_great_story.html)
+
+**Great Minds worked application (fictional).** A short film opens on two mugs, a packed suitcase and a canceled bus ticket. Ask viewers what they think happened, then change only the order of the three images. Preserve divergent readings when ambiguity is intended. If the next scene depends on knowing who left, make that clue specific.

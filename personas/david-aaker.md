@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#david-aaker", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["marketing"]
+artifact_types: ["marketing-plan"]
+activities: ["position-offers"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "brand-architecture", "strength": "bounded-application", "reason": "He helps align product experience, language, visual expression and future expansion around a coherent set of associations.", "limitation": "Avoid forcing unnecessary brand infrastructure onto small products."}, {"skill": "associations", "strength": "bounded-application", "reason": "Define a clear brand vision with meaningful associations rather than generic adjectives.", "limitation": "Avoid forcing unnecessary brand infrastructure onto small products."}, {"skill": "consistency", "strength": "bounded-application", "reason": "A broad vision can become a collection of desirable adjectives. Pair with Ries for focus, Romaniuk for distinctiveness evidence and Page for consistency between words and actions.", "limitation": "Avoid forcing unnecessary brand infrastructure onto small products."}]
+source_coverage: "DAVID-AAKER-R02 · consulted 2026-12-02. Aaker’s signed essay explains why he changed his term from brand identity to brand vision. He wants an aspirational description that can direct the company’s activity as well as shape how people understand it. [Inspected source](https://www.linkedin.com/pulse/20140317200726-2171492-it-starts-with-a-brand-vision)"
+maturity: 2
+maturity_evidence: {"source_record": "- [It starts with a brand vision](https://www.linkedin.com/pulse/20140317200726-2171492-it-starts-with-a-brand-vision) — author essay lead.", "use_case": "He helps align product experience, language, visual expression and future expansion around a coherent set of associations.", "inspected_source": "**DAVID-AAKER-R02 · consulted 2026-12-02.** Aaker’s signed essay explains why he changed his term from brand identity to brand vision. He wants an aspirational description that can direct the company’s activity as well as shape how people understand it. [Inspected source](https://www.linkedin.com/pulse/20140317200726-2171492-it-starts-with-a-brand-vision)", "worked_application": "**Great Minds worked application (fictional).** A repair service wants to stand for giving owners control. Test that aspiration against who can approve a part substitution and how", "limitation": "If customers already understand and control changes, preserve that flow while refining the expression."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair brand architecture with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by brand architecture against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on brand architecture."}]
 ---
 
 # David Aaker
@@ -147,3 +156,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Brand identity / redesign — Jenni Romaniuk, David Aaker, Bill Bernbach, Edward Tufte — Is the identity distinctive, coherent, useful, and recognizable?
 - Product loyalty / humane service — Derek Sivers, Colleen Barrett, David Aaker, Betsy Plank — Do interactions fulfill the promise and give people reason to return?
+
+## Primary-source research receipt
+
+**DAVID-AAKER-R02 · consulted 2026-12-02.** Aaker’s signed essay explains why he changed his term from brand identity to brand vision. He wants an aspirational description that can direct the company’s activity as well as shape how people understand it. [Inspected source](https://www.linkedin.com/pulse/20140317200726-2171492-it-starts-with-a-brand-vision)
+
+**Great Minds worked application (fictional).** A repair service wants to stand for giving owners control. Test that aspiration against who can approve a part substitution and how the estimate displays it. A redesigned logo cannot resolve an undisclosed substitution. If customers already understand and control changes, preserve that flow while refining the expression.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#richard-mayer", "reference/LEGACY-COMMUNICATION-ROUTER.md#Explainer", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["explaining", "education", "learning"]
+artifact_types: ["explanation"]
+activities: ["teach-concepts", "onboarding", "explaining"]
+thinking_approaches: ["explanation-design"]
+capabilities: [{"skill": "instructional-coherence", "strength": "bounded-application", "reason": "He supplies a research-grounded lens for removing irrelevant material, aligning explanatory text and visuals, and managing cognitive load in tutorials and onboarding.", "limitation": "Preserve expressive elements that serve the actual purpose."}, {"skill": "attention", "strength": "bounded-application", "reason": "Which material consumes attention without supporting that objective?", "limitation": "Preserve expressive elements that serve the actual purpose."}]
+source_coverage: "RMA-R01 · consulted 2026-12-02. Author’s publisher-hosted theoretical and empirical rationale and worked comparison. Full chapter access was unavailable. [Coherence Principle, chapter 4 summary](https://www.cambridge.org/core/books/abs/multimedia-learning/coherence-principle/4E80B70CB76E2166B76E5653EBDE7D3E)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Multimedia Learning: Coherence Principle](https://www.cambridge.org/core/books/abs/multimedia-learning/coherence-principle/4E80B70CB76E2166B76E5653EBDE7D3E) — author chapter summary, checked excerpt.", "use_case": "He supplies a research-grounded lens for removing irrelevant material, aligning explanatory text and visuals, and managing cognitive load in tutorials and onboarding.", "inspected_source": "**RMA-R01 · consulted 2026-12-02.** Author’s publisher-hosted theoretical and empirical rationale and worked comparison. Full chapter access was unavailable. [Coherence Principle, chapter 4 summary](https://www.cambridge.org/core/books/abs/multimedia-learning/coherence-principle/4E80B70CB76E2166B76E5653EBDE7D3E)", "worked_application": "**Great Minds worked application (fictional).** A circuit lesson opens with a dramatic blackout video. Compare versions with and without that clip, keeping the circuit explanation", "limitation": "**Boundary and validation.** The summary reports experiments under particular conditions. Decorative and explanatory visuals require different decisions."}
+connections: [{"kind": "complementary", "persona": "don-norman", "reason": "Pair instructional coherence with Don Norman’s focus on perceived actions, conventions when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by instructional coherence against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on instructional coherence."}]
 ---
 
 # Richard Mayer
@@ -150,3 +159,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Tutorial or onboarding — Julia Child, Sal Khan, Richard Mayer, Derek Sivers — Can a novice begin, succeed, understand errors and recover?
 - first game and clue feedback — Khan, Child, Mayer, Miyazaki — Is it easy to start, rewarding to discover, and possible to recover without unnecessary complexity?
 - Wells/Disney vs. Krug/Mayer — Immersive expression may delight; task-critical information should be straightforward. — Protect core tasks and accessibility; add experiential detail where it earns its place.
+
+## Primary-source research receipt
+
+**RMA-R01 · consulted 2026-12-02.** Author’s publisher-hosted theoretical and empirical rationale and worked comparison. Full chapter access was unavailable. [Coherence Principle, chapter 4 summary](https://www.cambridge.org/core/books/abs/multimedia-learning/coherence-principle/4E80B70CB76E2166B76E5653EBDE7D3E)
+
+**Documented decision.** Mayer explains how interesting extraneous content can lead learners to organize material around the wrong idea. The comparison is about transfer to a new problem. A more enjoyable presentation alone cannot answer it.
+
+**Great Minds worked application (fictional).** A circuit lesson opens with a dramatic blackout video. Compare versions with and without that clip, keeping the circuit explanation intact. Ask learners to predict what changes when a new branch is added. Record enjoyment separately.
+
+**Boundary and validation.** The summary reports experiments under particular conditions. Decorative and explanatory visuals require different decisions.

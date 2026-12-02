@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/ENTERPRISE-OPERATIONS-AUDIT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["audits/ENTERPRISE-OPERATIONS-AUDIT.md"]
+disciplines: ["organizational-culture", "enterprise", "leadership"]
+artifact_types: ["team-plan"]
+activities: ["coach-teams"]
+thinking_approaches: ["people-first"]
+capabilities: [{"skill": "candor", "strength": "bounded-application", "reason": "Connect team practices to actual work, clear expectations and honest feedback rather than ritual compliance.", "limitation": "A process that rewards reporting activity while hiding delivery problems or unclear ownership."}, {"skill": "clear-expectations", "strength": "bounded-application", "reason": "Former Netflix chief talent officer and author of Powerful: Building a Culture of Freedom and Responsibility. Connect team practices to actual work, clear expectations and honest feedback rather than ritual compliance.", "limitation": "A process that rewards reporting activity while hiding delivery problems or unclear ownership."}, {"skill": "responsibility", "strength": "bounded-application", "reason": "Former Netflix chief talent officer and author of Powerful: Building a Culture of Freedom and Responsibility. Connect team practices to actual work, clear expectations and honest feedback rather than ritual compliance.", "limitation": "A process that rewards reporting activity while hiding delivery problems or unclear ownership."}]
+source_coverage: "PM-R01 · consulted 2026-12-02. Book site’s introductory synopsis and displayed chapter headings on business understanding, candor and debate. This was an overview inspection. [Powerful author-site overview](https://pattymccord.com/book/) PMC-R02 · consulted 2026-12-02. The event account directly quotes McCord describing a shift in remote work from observing presence to assessing completed work. Other event commentary is the reporter’s summary. [Oslo Business Forum session account](https://www.obforum.com/article/patty-mccord-a-team-not-a-family)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://pattymccord.com/book/) — Author book description reviewed; no claim of full reading.", "use_case": "Connect team practices to actual work, clear expectations and honest feedback rather than ritual compliance.", "inspected_source": "**PM-R01 · consulted 2026-12-02.** Book site’s introductory synopsis and displayed chapter headings on business understanding, candor and debate. This was an overview inspection. [Powerful author-site overview](https://pattymccord.com/book/)", "worked_application": "**Great Minds worked application (fictional).** A team spends two afternoons producing a monthly risk deck that nobody uses in planning. Ask its readers which decision it ever chan", "limitation": "**Counterexample and test.** A rarely read report can still support an essential control. Check the obligations and downstream users before replacing it and compare decis"}
+connections: [{"kind": "complementary", "persona": "ken-blanchard", "reason": "Pair candor with Ken Blanchard’s focus on service-oriented leadership, direction when revising the team plan."}, {"kind": "contrasting", "persona": "herb-kelleher", "reason": "Test a choice driven by candor against Herb Kelleher’s criteria of dignity, fairness."}, {"kind": "unexpected", "persona": "jono-bacon", "reason": "Walk through a newcomer’s first contribution. Find where the invitation lacks a workable next action. Apply this alongside the dossier’s focus on candor."}]
 ---
 
 # Patty McCord
@@ -134,3 +143,22 @@ If runtime AI influences outcomes, inspect evaluation data, error costs, grounde
 Milestone and service boundary; stakeholder/ownership table; baseline and business-value model; build/buy/reuse analysis; task and failure/recovery matrix; adoption evidence; supplied-policy mapping; required review gaps; and separate PILOT / PRODUCTION / SCALE recommendations with named owners only where known.
 
 Keep safety-critical or regulated-operational relevance conditional on actual system use. An airline marketing site does not inherit aircraft-system requirements. A tool affecting operational decisions cannot be marked safe merely because a UI audit passes.
+<!-- END EMBED: audits/ENTERPRISE-OPERATIONS-AUDIT.md -->
+
+## Primary-source research receipt
+
+**PM-R01 · consulted 2026-12-02.** Book site’s introductory synopsis and displayed chapter headings on business understanding, candor and debate. This was an overview inspection. [Powerful author-site overview](https://pattymccord.com/book/)
+
+**Documented decision.** The overview tests inherited practices against their purposes and costs. The chapter sequence connects candid feedback to sharing the business challenge with employees.
+
+**Great Minds worked application (fictional).** A team spends two afternoons producing a monthly risk deck that nobody uses in planning. Ask its readers which decision it ever changed, then pilot a short decision log with an owner and revisit date.
+
+**Counterexample and test.** A rarely read report can still support an essential control. Check the obligations and downstream users before replacing it and compare decisions handled after the pilot.
+
+### PMC-R02 — additional inspected source
+
+**PMC-R02 · consulted 2026-12-02.** The event account directly quotes McCord describing a shift in remote work from observing presence to assessing completed work. Other event commentary is the reporter’s summary. [Oslo Business Forum session account](https://www.obforum.com/article/patty-mccord-a-team-not-a-family)
+
+**Great Minds worked application (fictional).** A manager counts green status lights during a migration. Review completed and verified transfer batches, reopenings and unresolved owners with the team instead. Ask a remote contributor which part of the process the completion count obscures.
+
+**Boundary and validation.** A count of batches can reward splitting work unnecessarily. Use the migration’s agreed acceptance conditions and make dependencies visible before comparing performance.

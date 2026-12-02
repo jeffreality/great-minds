@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#ryan-reynolds", "reference/LEGACY-COMMUNICATION-ROUTER.md#Short-form social", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["social-writing"]
+artifact_types: ["social-post"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "cultural-relevance", "strength": "bounded-application", "reason": "He and his collaborators provide a lens for culturally responsive commercial stories whose humor and product integration make them worth watching on their own.", "limitation": "Credit collaborators and avoid forced cultural references."}]
+source_coverage: "RRE-R01 · consulted 2026-12-02. Reynolds’s exchange with John August about writing alternate jokes for performers in Deadpool & Wolverine. [Scriptnotes episode 657](https://johnaugust.com/2024/scriptnotes-episode-657-deadpool-with-ryan-reynolds-transcript)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Scriptnotes episode 657 interview](https://johnaugust.com/2024/scriptnotes-episode-657-deadpool-with-ryan-reynolds-transcript) — practitioner interview lead.", "use_case": "He and his collaborators provide a lens for culturally responsive commercial stories whose humor and product integration make them worth watching on their own.", "inspected_source": "**RRE-R01 · consulted 2026-12-02.** Reynolds’s exchange with John August about writing alternate jokes for performers in Deadpool & Wolverine. [Scriptnotes episode 657](https://johnaugust.com/2024/scriptnotes-episode-657-deadpool-with-ryan-reynolds-transcript)", "worked_application": "**Great Minds worked application (fictional).** For a fictional launch film, hold the customer’s decision fixed and write three substantially different reactions for the technician", "limitation": "**Boundary and validation.** No claim of sole authorship of the film or of a causal effect on sales."}
+connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair cultural relevance with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by cultural relevance against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on cultural relevance."}]
 ---
 
 # Ryan Reynolds
@@ -146,3 +155,13 @@ Truth check: [scope, counterexample, attribution]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Humorous / timely brand story — Rob Delaney, Ryan Reynolds & Maximum Effort, Dave Trott, Arthur W. Page — Does the humor contribute to meaning without damaging trust?
+
+## Primary-source research receipt
+
+**RRE-R01 · consulted 2026-12-02.** Reynolds’s exchange with John August about writing alternate jokes for performers in Deadpool & Wolverine. [Scriptnotes episode 657](https://johnaugust.com/2024/scriptnotes-episode-657-deadpool-with-ryan-reynolds-transcript)
+
+**Documented decision.** Reynolds describes preparing multiple alternate lines even when the performance feels improvised. He writes different sets for different performers. The craft decision survives in the available alternatives and the way they play against the shared scene.
+
+**Great Minds worked application (fictional).** For a fictional launch film, hold the customer’s decision fixed and write three substantially different reactions for the technician. Read them with the other performer. Keep the line that still lets a viewer explain what changed. If the laugh contradicts the product claim, remove it.
+
+**Boundary and validation.** No claim of sole authorship of the film or of a causal effect on sales.

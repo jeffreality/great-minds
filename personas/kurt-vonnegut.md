@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#kurt-vonnegut", "reference/LEGACY-COMMUNICATION-ROUTER.md#Story"]
+disciplines: ["storytelling"]
+artifact_types: ["story", "chart"]
+activities: ["shape-narrative"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "emotional-arcs", "strength": "bounded-application", "reason": "He helps audit the shape of a whole narrative and identify a flat, repetitive or unearned emotional progression.", "limitation": "An emotional curve alone does not make a coherent story."}]
+source_coverage: "KV-R01 · consulted 2026-12-02. Author’s discussion of Hamlet and the uncertainty attached to the ghost’s appearance. The rest of the book was outside this inspection. [Creative writing excerpt from A Man Without a Country](https://languagelog.ldc.upenn.edu/myl/VonnegutLessonInCreativeWriting.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The shapes of stories (recorded lecture)](https://ed.ted.com/best_of_web/ZG7Q2obA/digdeeper) — teaching/video lead.", "use_case": "He helps audit the shape of a whole narrative and identify a flat, repetitive or unearned emotional progression.", "inspected_source": "**KV-R01 · consulted 2026-12-02.** Author’s discussion of Hamlet and the uncertainty attached to the ghost’s appearance. The rest of the book was outside this inspection. [Creative writing excerpt from A Man Without a Country](https://languagelog.ldc.upenn.edu/myl/VonnegutLessonInCreativeWriting.pdf)", "worked_application": "**Great Minds worked application (fictional).** Two editors chart a detective meeting an anonymous witness. One marks relief, the other suspicion. Preserve the disagreement and ide", "limitation": "**Counterexample and test.** An ambiguous turn is valuable if the story earns it. Ask whether readers can name the uncertainty and its stakes without forcing them to agre"}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair emotional arcs with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by emotional arcs against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on emotional arcs."}]
 ---
 
 # Kurt Vonnegut
@@ -139,3 +148,13 @@ Clues: [details the audience can interpret]
 Payoff: [what actually changed]
 Implication: [why it matters, within the evidence]
 ```
+
+## Primary-source research receipt
+
+**KV-R01 · consulted 2026-12-02.** Author’s discussion of Hamlet and the uncertainty attached to the ghost’s appearance. The rest of the book was outside this inspection. [Creative writing excerpt from A Man Without a Country](https://languagelog.ldc.upenn.edu/myl/VonnegutLessonInCreativeWriting.pdf)
+
+**Documented decision.** Vonnegut puts his own fortune-curve device under pressure. A development cannot reliably be marked up or down when neither audience nor protagonist can know its significance.
+
+**Great Minds worked application (fictional).** Two editors chart a detective meeting an anonymous witness. One marks relief, the other suspicion. Preserve the disagreement and identify which later revelation would justify either reading before revising the scene.
+
+**Counterexample and test.** An ambiguous turn is valuable if the story earns it. Ask whether readers can name the uncertainty and its stakes without forcing them to agree about the sign of the change.

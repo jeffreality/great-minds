@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#hayao-miyazaki", "reference/LEGACY-COMMUNICATION-ROUTER.md#Story", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["storytelling", "delight", "worldbuilding", "education", "whimsy"]
+artifact_types: ["story"]
+activities: ["shape-narrative"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "world-building", "strength": "bounded-application", "reason": "He challenges the assumption that constant stimulation is necessary. Especially helpful when an invention aims to create wonder, a gentle learning experience or a believable world.", "limitation": "Distinguish expressive pacing from task friction."}, {"skill": "observation", "strength": "bounded-application", "reason": "Japanese filmmaker, animator and Studio Ghibli co-founder, known for works including My Neighbor Totoro, Spirited Away and Princess Mononoke. His films and interviews reward observation of movement, place and everyday life.", "limitation": "Distinguish expressive pacing from task friction."}]
+source_coverage: "HAYAO-MIYAZAKI-R02 · consulted 2026-12-02. In the Spirited Away production notes, Miyazaki describes beginning production while story development is still underway. The notes present this as his working process. The excerpt was read in a publicly hosted copy of the production notes. [Inspected source](https://www.nausicaa.net/miyazaki/sen/ProductionNotes.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Roger Ebert interview with Miyazaki](https://www.rogerebert.com/interviews/hayao-miyazaki-interview) — primary interview.", "use_case": "He challenges the assumption that constant stimulation is necessary. Especially helpful when an invention aims to create wonder, a gentle learning experience or a believable world.", "inspected_source": "**HAYAO-MIYAZAKI-R02 · consulted 2026-12-02.** In the Spirited Away production notes, Miyazaki describes beginning production while story development is still underway. The notes present this as his working process. The excerpt was read in a publicly hosted copy of the production notes. [Inspected source](https://www.nausicaa.net/miyazaki/sen/ProductionNotes.pdf)", "worked_application": "**Great Minds worked application (fictional).** For a hand-drawn short, animate one unresolved character encounter roughly before fixing the ending. Use what the movement reveals t", "limitation": "Discovering the story in production has a real coordination cost."}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair world-building with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by world-building against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on world-building."}]
 ---
 
 # Hayao Miyazaki
@@ -150,3 +159,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Story-world participation / releases — Taylor Swift, Walt Disney, Susan Credle, Hayao Miyazaki — Can people enjoy the basic experience and discover more voluntarily?
 - first game and clue feedback — Khan, Child, Mayer, Miyazaki — Is it easy to start, rewarding to discover, and possible to recover without unnecessary complexity?
 - MrBeast team vs. Miyazaki — Pacing can prevent boredom; meaningful pauses support atmosphere and observation. — Remove redundant time, keep time that performs an emotional or cognitive job.
+
+## Primary-source research receipt
+
+**HAYAO-MIYAZAKI-R02 · consulted 2026-12-02.** In the Spirited Away production notes, Miyazaki describes beginning production while story development is still underway. The notes present this as his working process. The excerpt was read in a publicly hosted copy of the production notes. [Inspected source](https://www.nausicaa.net/miyazaki/sen/ProductionNotes.pdf)
+
+**Great Minds worked application (fictional).** For a hand-drawn short, animate one unresolved character encounter roughly before fixing the ending. Use what the movement reveals to revise the storyboard. If a later change would invalidate another team’s finished sequence, introduce a decision date and communicate the dependency. Discovering the story in production has a real coordination cost.

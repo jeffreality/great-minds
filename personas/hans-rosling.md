@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#hans-rosling", "reference/LEGACY-COMMUNICATION-ROUTER.md#Explainer", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["explaining"]
+artifact_types: ["explanation", "presentation", "prototype"]
+activities: ["teach-concepts", "prototyping"]
+thinking_approaches: ["explanation-design"]
+capabilities: [{"skill": "data-distributions", "strength": "bounded-application", "reason": "He helps identify whether a compelling story rests on distorted categories, extreme anecdotes or outdated assumptions instead of actual distributions and trends.", "limitation": "Do not use selected evidence to imply false certainty."}]
+source_coverage: "HR-R01 · consulted 2026-12-02. Gapminder’s first-party Factfulness material, section “Look for the Majority,” covers group averages, extremes and the observer’s vantage point. The public teaching page represents the collaborative work of Hans Rosling, Ola Rosling and Anna Rosling Rönnlund. [The Gap Instinct](https://www.gapminder.org/factfulness/gap/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Gapminder: The Gap Instinct](https://www.gapminder.org/factfulness/gap/) — coauthored framework lead.", "use_case": "He helps identify whether a compelling story rests on distorted categories, extreme anecdotes or outdated assumptions instead of actual distributions and trends.", "inspected_source": "**HR-R01 · consulted 2026-12-02.** Gapminder’s first-party Factfulness material, section “Look for the Majority,” covers group averages, extremes and the observer’s vantage point. The public teaching page represents the collaborative work of Hans Rosling, Ola Rosling and Anna Rosling Rönnlund. [The Gap Instinct](https://www.gapminder.org/factfulness/gap/)", "worked_application": "**Great Minds worked application (fictional).** A slide contrasts a two-day wait in one city with a twenty-day wait in another. Obtain the denominators, date range and individual w", "limitation": "The dataset, viewer response and distribution remain to be observed."}
+connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair data distributions with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by data distributions against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on data distributions."}]
 ---
 
 # Hans Rosling
@@ -147,3 +156,11 @@ Transfer: [new case showing understanding]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Data-driven article — Edward Tufte, Hans Rosling, Morgan Housel, Paul Graham — Do evidence, interpretation and scope support the claim?
+
+## Primary-source research receipt
+
+**HR-R01 · consulted 2026-12-02.** Gapminder’s first-party Factfulness material, section “Look for the Majority,” covers group averages, extremes and the observer’s vantage point. The public teaching page represents the collaborative work of Hans Rosling, Ola Rosling and Anna Rosling Rönnlund. [The Gap Instinct](https://www.gapminder.org/factfulness/gap/)
+
+**Documented decision.** Put the observations between two reported endpoints back into the comparison. Differences in group means can survive substantial overlap. Each extreme may be real while the binary interpretation remains misleading.
+
+**Great Minds worked application (fictional).** A slide contrasts a two-day wait in one city with a twenty-day wait in another. Obtain the denominators, date range and individual waits for both. Show the central mass and the tails side by side. Ask a viewer whether the observations support a typical tenfold difference and which long waits still need attention. An overlap result could overturn the headline while preserving the service problem. The dataset, viewer response and distribution remain to be observed.

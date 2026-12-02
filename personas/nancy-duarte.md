@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#nancy-duarte", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["pitching", "leadership"]
+artifact_types: ["pitch", "presentation", "prototype"]
+activities: ["demonstrate-value", "prototyping", "pitching"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "presentation-structure", "strength": "bounded-application", "reason": "She helps turn a leadership pitch into a narrative that makes the value of change, the evidence supporting it and the decision requested clear.", "limitation": "Do not exaggerate the future state to heighten contrast."}, {"skill": "contrast", "strength": "bounded-application", "reason": "Build meaningful contrast between what exists and what could exist.", "limitation": "Do not exaggerate the future state to heighten contrast."}]
+source_coverage: "ND-R01 · consulted 2026-12-02. Opening section on reports, stories and explanatory presentations. Other chapters and the entire edition were outside this pass. [Resonate, chapter 2](https://www.resonatebook.com/chapter-2/) ND-R02 also inspects the presentation-contour discussion and Nehru example later in the same chapter."
+maturity: 2
+maturity_evidence: {"source_record": "- [Resonate, chapter 2: What is a Sparkline?](https://www.resonatebook.com/chapter-2/) — primary book excerpt, checked.", "use_case": "She helps turn a leadership pitch into a narrative that makes the value of change, the evidence supporting it and the decision requested clear.", "inspected_source": "**ND-R01 · consulted 2026-12-02.** Opening section on reports, stories and explanatory presentations. Other chapters and the entire edition were outside this pass. [Resonate, chapter 2](https://www.resonatebook.com/chapter-2/)", "worked_application": "**Great Minds worked application (fictional).** For a board reviewing a pilot, distribute the table of results and present one participant’s decision alongside the relevant compari", "limitation": "**Counterexample and test.** When people need to verify exact figures during the meeting, keep the table accessible. Ask listeners to state both the decision and the evid"}
+connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair presentation structure with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by presentation structure against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on presentation structure."}]
 ---
 
 # Nancy Duarte
@@ -148,3 +157,21 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Leadership presentation — Nancy Duarte, Barbara Minto, Guy Kawasaki, Geoffrey Moore — Is the decision, evidence, risk, and request clear?
 - Innovation leadership proposal — Duarte, Minto, Moore, Barrett — Does the idea lead to a credible scoped decision that addresses operational and employee needs?
+
+## Primary-source research receipt
+
+**ND-R01 · consulted 2026-12-02.** Opening section on reports, stories and explanatory presentations. Other chapters and the entire edition were outside this pass. [Resonate, chapter 2](https://www.resonatebook.com/chapter-2/)
+
+**Documented decision.** Duarte distinguishes material people study independently from a sequence a speaker guides in real time. She combines a factual case with a story to make the facts intelligible.
+
+**Great Minds worked application (fictional).** For a board reviewing a pilot, distribute the table of results and present one participant’s decision alongside the relevant comparison. Rehearse the transition from that example to the proposed funding choice.
+
+**Counterexample and test.** When people need to verify exact figures during the meeting, keep the table accessible. Ask listeners to state both the decision and the evidence that limits it.
+
+### ND-R02 — Temporal contrast
+
+**Further inspection, 2026-12-02.** The “What is a Sparkline?” section of the same chapter and its accompanying account of Nehru's speech extend ND-R01. Duarte uses temporal contour to analyze changes between present conditions and a possible future, as well as changes in delivery. Her interpretation of one speech provides a case for analysis. The recorded speech, all diagrams and the full book were outside this inspection. [Resonate, chapter 2](https://www.resonatebook.com/chapter-2/)
+
+**Great Minds worked application (fictional).** A five-minute budget pitch alternates current delays and promised savings six times. Annotate the recording by the question each transition answers. If four transitions simply repeat the promise, replace them with one credible before/after demonstration and give the audience time to inspect the evidence. Supply the assumptions in a readable handout for the decision owner.
+
+**Boundary and validation.** Test two versions with the same evidence, time and decision request. Ask listeners which change they believe is feasible and which assumption they would challenge. A steadier delivery may be appropriate when the decision depends on understanding one comparison. The exercise is proposed.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#marques-brownlee", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["video"]
+artifact_types: ["video"]
+activities: ["shape-narrative"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "product-use", "strength": "bounded-application", "reason": "He adds a credible ownership lens: a viewer should understand what the product is like to use, what it does well, what it does poorly and who it fits.", "limitation": "A review must disclose test limitations."}, {"skill": "comparison", "strength": "bounded-application", "reason": "Technology reviewer and founder of the MKBHD video brand, with a team producing device reviews, comparisons, interviews and technology coverage.", "limitation": "A review must disclose test limitations."}]
+source_coverage: "MB-R01 · consulted 2026-12-02. Answer on the purpose of product reviews and later exchange about viewers learning the reviewer’s preferences. [Think with Google interview](https://business.google.com/en-all/think/search-and-video/marques-brownlee-interview/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Google interview with Marques Brownlee](https://business.google.com/en-all/think/search-and-video/marques-brownlee-interview/) — practitioner discussion lead.", "use_case": "He adds a credible ownership lens: a viewer should understand what the product is like to use, what it does well, what it does poorly and who it fits.", "inspected_source": "**MB-R01 · consulted 2026-12-02.** Answer on the purpose of product reviews and later exchange about viewers learning the reviewer’s preferences. [Think with Google interview](https://business.google.com/en-all/think/search-and-video/marques-brownlee-interview/)", "worked_application": "**Great Minds worked application (fictional).** Review a portable keyboard after packing it, pairing it with two devices and recharging it. Separate the reviewer’s preference for k", "limitation": "**Counterexample and test.** A reviewer using one device daily may miss the cost of switching. Ask a second user to reproduce the reconnection sequence before claiming a"}
+connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair product use with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by product use against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on product use."}]
 ---
 
 # Marques Brownlee
@@ -147,3 +156,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Product demo / new technology — Steve Jobs, Peter Cohan, Mark Rober, Marques Brownlee — Can an outsider grasp the promise, see the result and understand actual use?
 - visual identifier introduction — Jobs, Cohan, Rober, Brownlee — Does a newcomer see the difference and an actual representative scan before implementation detail?
+
+## Primary-source research receipt
+
+**MB-R01 · consulted 2026-12-02.** Answer on the purpose of product reviews and later exchange about viewers learning the reviewer’s preferences. [Think with Google interview](https://business.google.com/en-all/think/search-and-video/marques-brownlee-interview/)
+
+**Documented decision.** Brownlee frames a review as a preview of ownership and includes shortcomings, competing alternatives and his own judgment. Returning viewers learn where their preferences differ from his.
+
+**Great Minds worked application (fictional).** Review a portable keyboard after packing it, pairing it with two devices and recharging it. Separate the reviewer’s preference for key travel from an observed failure to reconnect. Give the exact operating conditions.
+
+**Counterexample and test.** A reviewer using one device daily may miss the cost of switching. Ask a second user to reproduce the reconnection sequence before claiming a general defect.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L05", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["storytelling"]
+artifact_types: ["story"]
+activities: ["shape-narrative"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "narrative-logic", "strength": "bounded-application", "reason": "Story logic, concrete detail and earned emotional payoff.", "limitation": "Do not impose story conventions on purely utilitarian tasks."}, {"skill": "emotional-payoff", "strength": "bounded-application", "reason": "Author and screenwriter whose published craft teaching addresses story and revision. Story logic, concrete detail and earned emotional payoff.", "limitation": "Do not impose story conventions on purely utilitarian tasks."}]
+source_coverage: "NG-R01 · consulted 2026-12-02. Gaiman’s 2013 Reading Agency lecture argues that children’s voluntary genre choices can sustain reading. Inspected the passage addressing adults who discourage those choices. [Edited lecture](https://www.theguardian.com/books/2013/oct/15/neil-gaiman-future-libraries-reading-daydreaming)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Story logic, concrete detail and earned emotional payoff.", "inspected_source": "**NG-R01 · consulted 2026-12-02.** Gaiman’s 2013 Reading Agency lecture argues that children’s voluntary genre choices can sustain reading. Inspected the passage addressing adults who discourage those choices. [Edited lecture](https://www.theguardian.com/books/2013/oct/15/neil-gaiman-future-libraries-reading-daydreaming)", "worked_application": "**Great Minds worked application (fictional).** A library exhibit begins with a compulsory introduction to its graphic novels. Try giving a visitor the opening spread of the volume", "limitation": "**Counterexample and decision test.** A class learning how to evaluate historical sources has a specific shared reading task. Keep a required passage where it serves that"}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair narrative logic with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by narrative logic against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on narrative logic."}]
 ---
 
 # Neil Gaiman: Story logic and emotional payoff
@@ -231,3 +240,12 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**NG-R01 · consulted 2026-12-02.** Gaiman’s 2013 Reading Agency lecture argues that children’s voluntary genre choices can sustain reading. Inspected the passage addressing adults who discourage those choices. [Edited lecture](https://www.theguardian.com/books/2013/oct/15/neil-gaiman-future-libraries-reading-daydreaming)
+
+**Great Minds worked application (fictional).** A library exhibit begins with a compulsory introduction to its graphic novels. Try giving a visitor the opening spread of the volume they select and make the curator’s introduction available alongside it. Watch whether a visitor reads past the opening and seeks another volume without a prompt. These are proposed observations.
+
+**Counterexample and decision test.** A class learning how to evaluate historical sources has a specific shared reading task. Keep a required passage where it serves that objective. Compare whether students use its evidence accurately before treating voluntary continuation as success.

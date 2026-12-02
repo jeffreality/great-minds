@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/COMPETITIVE-POSITION-AUDIT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#april-dunford", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows", "audits/COMPETITIVE-POSITION-AUDIT.md"]
+disciplines: ["marketing", "positioning", "naming"]
+artifact_types: ["marketing-plan", "app"]
+activities: ["position-offers", "pitching"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "positioning", "strength": "bounded-application", "reason": "Essential for products whose capabilities are interesting but hard to categorize. She offers a method to choose the context in which the value becomes clear.", "limitation": "Differentiate only on value that customers can recognize."}, {"skill": "competitive-alternatives", "strength": "bounded-application", "reason": "1. List real competitive alternatives", "limitation": "Differentiate only on value that customers can recognize."}, {"skill": "customer-value", "strength": "bounded-application", "reason": "3. Translate capabilities into customer value", "limitation": "Differentiate only on value that customers can recognize."}]
+source_coverage: "APRIL-DUNFORD-R02 · consulted 2026-12-02. Dunford’s article opens with calls to buyers of a struggling database. A customer who used it on salespeople’s laptops revealed a comparison the original positioning had missed. The case records her retrospective experience. [Inspected source](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning)"
+maturity: 2
+maturity_evidence: {"source_record": "- [A Quickstart Guide to Positioning](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning) — primary essay, checked excerpt.", "use_case": "Essential for products whose capabilities are interesting but hard to categorize. She offers a method to choose the context in which the value becomes clear.", "inspected_source": "**APRIL-DUNFORD-R02 · consulted 2026-12-02.** Dunford’s article opens with calls to buyers of a struggling database. A customer who used it on salespeople’s laptops revealed a comparison the original positioning had missed. The case records her retrospective experience. [Inspected source](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning)", "worked_application": "**Great Minds worked application (fictional).** A labeling app is sold as a desktop publishing tool. One buyer uses it to mark produce at a market stall. Find out what that stall u", "limitation": "One anecdote is a thin basis for relaunching a category."}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair positioning with Richard Feynman’s focus on mechanisms, predictions when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by positioning against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on positioning."}]
 ---
 
 # April Dunford
@@ -404,3 +413,10 @@ Produce:
 12. Evidence-backed SWOT.
 13. Strategic moves: defend / differentiate / narrow / partner / exit.
 14. Confidence and research gaps.
+<!-- END EMBED: audits/COMPETITIVE-POSITION-AUDIT.md -->
+
+## Primary-source research receipt
+
+**APRIL-DUNFORD-R02 · consulted 2026-12-02.** Dunford’s article opens with calls to buyers of a struggling database. A customer who used it on salespeople’s laptops revealed a comparison the original positioning had missed. The case records her retrospective experience. [Inspected source](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning)
+
+**Great Minds worked application (fictional).** A labeling app is sold as a desktop publishing tool. One buyer uses it to mark produce at a market stall. Find out what that stall used before, how it handles wet labels, and whether other stalls share the problem. An unusual happy customer justifies investigation. One anecdote is a thin basis for relaunching a category.

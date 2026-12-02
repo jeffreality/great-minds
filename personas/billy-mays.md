@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#billy-mays", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo"]
+disciplines: ["pitching"]
+artifact_types: ["pitch", "presentation", "prototype"]
+activities: ["demonstrate-value", "prototyping"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "product-demonstration", "strength": "bounded-application", "reason": "He helps inspect whether a short advertisement carries a viewer from a recognizable problem through visible evidence to a clear buying decision.", "limitation": "Avoid overclaiming or high-pressure tactics."}]
+source_coverage: "BILLY-MAYS-R02 · consulted 2026-12-02. In On the Media’s transcript, Mays describes the turn in a live pitch, the moment a prepared audience is actually asked to buy. The recording also includes demonstration clips. Coverage here is the printed exchange. [Inspected source](https://www.wnycstudios.org/podcasts/otm/segments/132367-pitch-perfect)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Pitch Perfect (WNYC On the Media)](https://www.wnycstudios.org/podcasts/otm/segments/132367-pitch-perfect) — interview/program lead.", "use_case": "He helps inspect whether a short advertisement carries a viewer from a recognizable problem through visible evidence to a clear buying decision.", "inspected_source": "**BILLY-MAYS-R02 · consulted 2026-12-02.** In On the Media’s transcript, Mays describes the turn in a live pitch, the moment a prepared audience is actually asked to buy. The recording also includes demonstration clips. Coverage here is the printed exchange. [Inspected source](https://www.wnycstudios.org/podcasts/otm/segments/132367-pitch-perfect)", "worked_application": "**Great Minds worked application (fictional).** Let someone watch the complete demonstration of a folding stand. Before giving the next speech, see whether they can identify the pr", "limitation": "Better timing for the ask cannot answer a missing fit question."}
+connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair product demonstration with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by product demonstration against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on product demonstration."}]
 ---
 
 # Billy Mays
@@ -139,3 +148,9 @@ Evidence / risks / economics: [material facts]
 Ask: [specific, voluntary next action]
 Fallback: [honestly labeled demo recovery]
 ```
+
+## Primary-source research receipt
+
+**BILLY-MAYS-R02 · consulted 2026-12-02.** In On the Media’s transcript, Mays describes the turn in a live pitch, the moment a prepared audience is actually asked to buy. The recording also includes demonstration clips. Coverage here is the printed exchange. [Inspected source](https://www.wnycstudios.org/podcasts/otm/segments/132367-pitch-perfect)
+
+**Great Minds worked application (fictional).** Let someone watch the complete demonstration of a folding stand. Before giving the next speech, see whether they can identify the price and how to place an order. If they still doubt whether their instrument fits, demonstrate that limit first. Better timing for the ask cannot answer a missing fit question.

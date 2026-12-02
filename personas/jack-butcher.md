@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#jack-butcher", "reference/LEGACY-COMMUNICATION-ROUTER.md#Short-form social", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["social-writing"]
+artifact_types: ["social-post"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "visual-compression", "strength": "bounded-application", "reason": "He is useful when a single image can communicate a distinction more efficiently than a feature explanation or a long caption.", "limitation": "A striking visual is not automatically an accurate model."}]
+source_coverage: "JB-R01 · consulted 2026-12-02. Final interview exchange on describing his style. [AOTM interview](https://aotm.gallery/jack-butchers-visual-eloquence-simplifying-complexity/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Visualize Value](https://visualizevalue.com/) — primary work corpus.", "use_case": "He is useful when a single image can communicate a distinction more efficiently than a feature explanation or a long caption.", "inspected_source": "**JB-R01 · consulted 2026-12-02.** Final interview exchange on describing his style. [AOTM interview](https://aotm.gallery/jack-butchers-visual-eloquence-simplifying-complexity/)", "worked_application": "**Great Minds worked application (fictional).** A guide confuses the number of open reports with their severity. Keep the marks uniform and compare drawings that encode count alone", "limitation": "**Counterexample and test.** A tiny diagram can conceal units or an exception. Preserve the labeled table where decisions depend on exact values."}
+connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair visual compression with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by visual compression against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on visual compression."}]
 ---
 
 # Jack Butcher
@@ -147,3 +156,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Social thread or post — Shaan Puri, Paul Graham, Katelyn Bourgoin, Jack Butcher — Is the idea useful, truthful, relevant, concise and visually clear?
 - Butcher vs. Tufte — A minimal conceptual visual can clarify one relationship; analytical evidence may need labels, scale and context. — Identify whether the asset explains an idea or supports a quantitative claim. Preserve necessary evidence.
+
+## Primary-source research receipt
+
+**JB-R01 · consulted 2026-12-02.** Final interview exchange on describing his style. [AOTM interview](https://aotm.gallery/jack-butchers-visual-eloquence-simplifying-complexity/)
+
+**Documented decision.** Butcher fixes the background, lettering and geometric vocabulary. The constraint tests whether the idea has a relationship he can make visible.
+
+**Great Minds worked application (fictional).** A guide confuses the number of open reports with their severity. Keep the marks uniform and compare drawings that encode count alone or count and urgency. Ask readers which incident they would address first.
+
+**Counterexample and test.** A tiny diagram can conceal units or an exception. Preserve the labeled table where decisions depend on exact values.

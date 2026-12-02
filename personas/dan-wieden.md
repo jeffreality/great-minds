@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#dan-wieden", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["advertising"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "creative-exploration", "strength": "bounded-application", "reason": "He helps audit the creative process itself: whether a team has made room for a strong unexpected idea before prematurely standardizing the work.", "limitation": "Explore alternatives without losing the brief."}, {"skill": "expression", "strength": "bounded-application", "reason": "Courageous expression still needs relevance, integrity and craft.", "limitation": "Explore alternatives without losing the brief."}]
+source_coverage: "DAN-WIEDEN-R02 · consulted 2026-12-02. In Design Indaba’s interview excerpts, Wieden connects openness in hiring with a willingness to hand work to people who bring an unfamiliar sensibility. He describes the Old Spice campaign as their work. Reported commercial results remain a retrospective account. [Inspected source](https://www.designindaba.com/videos/interviews/dan-wieden-part-2-%E2%80%9Cjust-do-it%E2%80%9D)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Dan Wieden on Just Do It (Design Indaba)](https://www.designindaba.com/videos/interviews/dan-wieden-part-2-%E2%80%9Cjust-do-it%E2%80%9D) — practitioner interview lead.", "use_case": "He helps audit the creative process itself: whether a team has made room for a strong unexpected idea before prematurely standardizing the work.", "inspected_source": "**DAN-WIEDEN-R02 · consulted 2026-12-02.** In Design Indaba’s interview excerpts, Wieden connects openness in hiring with a willingness to hand work to people who bring an unfamiliar sensibility. He describes the Old Spice campaign as their work. Reported commercial results remain a retrospective account. [Inspected source](https://www.designindaba.com/videos/interviews/dan-wieden-part-2-%E2%80%9Cjust-do-it%E2%80%9D)", "worked_application": "**Great Minds worked application (fictional).** An agency rejects a rough comic sketch because its pacing differs from the house reel. Give the creators a short animatic brief with", "limitation": "If viewers remember the gag but attribute it to a competitor, preserve the timing experiment and change how the product participates."}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair creative exploration with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by creative exploration against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on creative exploration."}]
 ---
 
 # Dan Wieden
@@ -147,3 +156,9 @@ Desired response: [appropriate next action]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Bernbach/Wieden vs. Hopkins/Caples — A test needs genuinely different creative hypotheses; empirical response is not a substitute for an interesting idea. — Generate divergent truthful concepts, then use appropriate evidence to choose.
+
+## Primary-source research receipt
+
+**DAN-WIEDEN-R02 · consulted 2026-12-02.** In Design Indaba’s interview excerpts, Wieden connects openness in hiring with a willingness to hand work to people who bring an unfamiliar sensibility. He describes the Old Spice campaign as their work. Reported commercial results remain a retrospective account. [Inspected source](https://www.designindaba.com/videos/interviews/dan-wieden-part-2-%E2%80%9Cjust-do-it%E2%80%9D)
+
+**Great Minds worked application (fictional).** An agency rejects a rough comic sketch because its pacing differs from the house reel. Give the creators a short animatic brief with the product fact held fixed. If viewers remember the gag but attribute it to a competitor, preserve the timing experiment and change how the product participates.

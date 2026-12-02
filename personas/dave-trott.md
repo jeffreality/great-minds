@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#dave-trott", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["advertising"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "attention", "strength": "bounded-application", "reason": "He diagnoses the order in which an ad must work: be noticed, communicate something and make that something persuasive. Particularly helpful for finding the exact failure in a busy design.", "limitation": "Impact cannot substitute for understanding or evidence."}, {"skill": "persuasion", "strength": "bounded-application", "reason": "Impact, communication and persuasion are different tasks; passing one does not imply passing the next.", "limitation": "Impact cannot substitute for understanding or evidence."}]
+source_coverage: "DAVE-TROTT-R02 · consulted 2026-12-02. Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [We've got Descartes before the horse](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/) — primary blog lead.", "use_case": "He diagnoses the order in which an ad must work: be noticed, communicate something and make that something persuasive. Particularly helpful for finding the exact failure in a busy design.", "inspected_source": "**DAVE-TROTT-R02 · consulted 2026-12-02.** Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/)", "worked_application": "**Great Minds worked application (fictional).** A bus ad for a ticketing app promises a new relationship with movement. Show it at a stop and ask what a waiting rider could do with", "limitation": "A poetry commission at the same stop has a different purpose."}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair attention with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by attention against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on attention."}]
 ---
 
 # Dave Trott
@@ -148,3 +157,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Advertisement / campaign concept — David Ogilvy, Bill Bernbach, Leo Burnett, Dave Trott — Does the idea reveal a product truth, earn notice, communicate, and persuade?
 - Humorous / timely brand story — Rob Delaney, Ryan Reynolds & Maximum Effort, Dave Trott, Arthur W. Page — Does the humor contribute to meaning without damaging trust?
+
+## Primary-source research receipt
+
+**DAVE-TROTT-R02 · consulted 2026-12-02.** Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/)
+
+**Great Minds worked application (fictional).** A bus ad for a ticketing app promises a new relationship with movement. Show it at a stop and ask what a waiting rider could do with that information. If they actually need to know whether their pass covers the airport, test that answer in the ad. A poetry commission at the same stop has a different purpose.

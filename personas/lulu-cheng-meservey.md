@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#lulu-cheng-meservey", "reference/LEGACY-COMMUNICATION-ROUTER.md#News / publicity"]
+disciplines: ["public-relations"]
+artifact_types: ["public-statement"]
+activities: ["communicate-decisions"]
+thinking_approaches: ["stakeholder-perspective"]
+capabilities: [{"skill": "founder-narrative", "strength": "bounded-application", "reason": "She helps build a clear founder narrative in which the creator can explain the project personally and respond to an audience without generic corporate boilerplate.", "limitation": "Conviction must remain subordinate to verified evidence."}, {"skill": "direct-communication", "strength": "bounded-application", "reason": "Communications strategist and founder of Rostra, formerly associated with communications at Substack and Activision Blizzard. Her public commentary and practice emphasize direct communication by founders and leaders.", "limitation": "Conviction must remain subordinate to verified evidence."}, {"skill": "conviction", "strength": "bounded-application", "reason": "Match the story to evidence and actual behavior; conviction is not evidence of truth.", "limitation": "Conviction must remain subordinate to verified evidence."}]
+source_coverage: "LCM-R01 · consulted 2026-12-02. Rostra’s public thesis, opening passages on founders as communicators. This is the firm’s stated position. [Rostra founding thesis](https://rostra.co/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Rostra](https://rostra.co/) — firm/practitioner resource lead.", "use_case": "She helps build a clear founder narrative in which the creator can explain the project personally and respond to an audience without generic corporate boilerplate.", "inspected_source": "**LCM-R01 · consulted 2026-12-02.** Rostra’s public thesis, opening passages on founders as communicators. This is the firm’s stated position. [Rostra founding thesis](https://rostra.co/)", "worked_application": "**Great Minds worked application (fictional).** For a materials startup, record the inventor explaining which early attempt failed and what changed in the production sample. Let th", "limitation": "**Counterexample and test.** The founder may lack knowledge of working conditions in the factory. Route that question to the people who observed the process and test whet"}
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair founder narrative with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by founder narrative against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on founder narrative."}]
 ---
 
 # Lulu Cheng Meservey
@@ -138,3 +147,13 @@ Evidence: [demonstration, data, documentation]
 Availability and limits: [actual status]
 Approved spokesperson/assets: [authorized contacts and material]
 ```
+
+## Primary-source research receipt
+
+**LCM-R01 · consulted 2026-12-02.** Rostra’s public thesis, opening passages on founders as communicators. This is the firm’s stated position. [Rostra founding thesis](https://rostra.co/)
+
+**Documented decision.** Rostra argues for putting the person with firsthand product knowledge and durable conviction at the center of a new enterprise’s story. Its thesis addresses founder communication.
+
+**Great Minds worked application (fictional).** For a materials startup, record the inventor explaining which early attempt failed and what changed in the production sample. Let the communications team check intelligibility and verify the resulting claims.
+
+**Counterexample and test.** The founder may lack knowledge of working conditions in the factory. Route that question to the people who observed the process and test whether listeners can identify the evidence behind each claim.

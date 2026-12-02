@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#phyllis-robinson", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["advertising"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "natural-language", "strength": "bounded-application", "reason": "She helps review whether copy feels observant and human rather than stiff, interchangeable or unnaturally promotional.", "limitation": "Do not use familiar behavior to flatten the audience into stereotypes."}, {"skill": "human-observation", "strength": "bounded-application", "reason": "Human observation: [recognizable situation]", "limitation": "Do not use familiar behavior to flatten the audience into stereotypes."}]
+source_coverage: "PR-R01 · consulted 2026-12-02. Robinson’s reproduced account of working with Bob Gage, before the reprinted IDEA interview. This pass inspected the recollection, not original production records. [Robinson’s recollection of DDB collaboration](https://davedye.com/2021/03/30/the-women-who-built-ddb-1-phyllis-robinson/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The women who built DDB: Phyllis Robinson](https://davedye.com/2021/03/30/the-women-who-built-ddb-1-phyllis-robinson/) — archival work and interview lead.", "use_case": "She helps review whether copy feels observant and human rather than stiff, interchangeable or unnaturally promotional.", "inspected_source": "**PR-R01 · consulted 2026-12-02.** Robinson’s reproduced account of working with Bob Gage, before the reprinted IDEA interview. This pass inspected the recollection, not original production records. [Robinson’s recollection of DDB collaboration](https://davedye.com/2021/03/30/the-women-who-built-ddb-1-phyllis-robinson/)", "worked_application": "**Great Minds worked application (fictional).** A headline and photograph each communicate the same punch line. Give writer and art director a night apart, then ask each to remove", "limitation": "**Counterexample and test.** Repeated questioning can become indecision. Keep the original if unfamiliar readers understand its value more clearly and the alternative add"}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair natural language with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by natural language against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on natural language."}]
 ---
 
 # Phyllis Robinson
@@ -147,3 +156,13 @@ Desired response: [appropriate next action]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Social reply / brand personality — Amy Brown, Phyllis Robinson, Arthur W. Page — Does it answer the real interaction with humanity and factual care?
+
+## Primary-source research receipt
+
+**PR-R01 · consulted 2026-12-02.** Robinson’s reproduced account of working with Bob Gage, before the reprinted IDEA interview. This pass inspected the recollection, not original production records. [Robinson’s recollection of DDB collaboration](https://davedye.com/2021/03/30/the-women-who-built-ddb-1-phyllis-robinson/)
+
+**Documented decision.** Robinson recalls Gage questioning whether an idea had already been done, then reopening a concept they had both liked after a night away. The exchange credits both collaborators.
+
+**Great Minds worked application (fictional).** A headline and photograph each communicate the same punch line. Give writer and art director a night apart, then ask each to remove one redundant signal without losing the product’s distinctive claim. Compare with the first mockup.
+
+**Counterexample and test.** Repeated questioning can become indecision. Keep the original if unfamiliar readers understand its value more clearly and the alternative adds only novelty.

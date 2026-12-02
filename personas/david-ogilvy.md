@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#david-ogilvy", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["advertising", "positioning"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "research", "strength": "bounded-application", "reason": "He disciplines creative work around interesting product truth, a substantial benefit and specific evidence rather than decorative or generic copy.", "limitation": "Test the relevance and truth of the promise."}, {"skill": "headlines", "strength": "bounded-application", "reason": "Advertising copywriter and founder of the agency that became Ogilvy, author of Confessions of an Advertising Man and Ogilvy on Advertising. His campaigns are known for research, product-specific headlines, copy and imagery.", "limitation": "Test the relevance and truth of the promise."}]
+source_coverage: "DAVID-OGILVY-R02 · consulted 2026-12-02. The book’s campaign-preparation passage describes interviewing engineers and reading product literature before selecting a claim. Ogilvy recounts historical sales figures, which this reading does not isolate from other influences. [Inspected source](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Ogilvy on Advertising](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1) — book excerpt/resource lead.", "use_case": "He disciplines creative work around interesting product truth, a substantial benefit and specific evidence rather than decorative or generic copy.", "inspected_source": "**DAVID-OGILVY-R02 · consulted 2026-12-02.** The book’s campaign-preparation passage describes interviewing engineers and reading product literature before selecting a claim. Ogilvy recounts historical sales figures, which this reading does not isolate from other influences. [Inspected source](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1)", "worked_application": "**Great Minds worked application (fictional).** An agency proposes describing a new bicycle hub as effortless. Let a mechanic demonstrate one maintenance operation and establish th", "limitation": "If a special tool is required, name it before promising convenience."}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair research with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by research against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on research."}]
 ---
 
 # David Ogilvy
@@ -147,3 +156,9 @@ Desired response: [appropriate next action]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Advertisement / campaign concept — David Ogilvy, Bill Bernbach, Leo Burnett, Dave Trott — Does the idea reveal a product truth, earn notice, communicate, and persuade?
+
+## Primary-source research receipt
+
+**DAVID-OGILVY-R02 · consulted 2026-12-02.** The book’s campaign-preparation passage describes interviewing engineers and reading product literature before selecting a claim. Ogilvy recounts historical sales figures, which this reading does not isolate from other influences. [Inspected source](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1)
+
+**Great Minds worked application (fictional).** An agency proposes describing a new bicycle hub as effortless. Let a mechanic demonstrate one maintenance operation and establish the conditions where it works. Check the resulting sentence against the manual and watch an owner attempt the task. If a special tool is required, name it before promising convenience.

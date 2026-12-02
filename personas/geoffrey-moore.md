@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#geoffrey-moore", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["marketing"]
+artifact_types: ["marketing-plan", "presentation", "prototype"]
+activities: ["position-offers", "prototyping"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "market-entry", "strength": "bounded-application", "reason": "He tests whether an innovation has a credible path from intrigued enthusiasts to pragmatic customers who need reliability, references and a complete solution.", "limitation": "Avoid imposing the adoption model where the market behaves differently."}]
+source_coverage: "GEOFFREY-MOORE-R02 · consulted 2026-12-02. Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Crossing the Chasm](https://geoffreyamoore.com/book/crossing-the-chasm) — author book lead.", "use_case": "He tests whether an innovation has a credible path from intrigued enthusiasts to pragmatic customers who need reliability, references and a complete solution.", "inspected_source": "**GEOFFREY-MOORE-R02 · consulted 2026-12-02.** Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm)", "worked_application": "**Great Minds worked application (fictional).** A regional theatre considering new ticketing software asks for an opening-night reference. A stadium testimonial leaves its voluntee", "limitation": "A commissioning partner might instead value the opportunity to design that procedure."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair market entry with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by market entry against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on market entry."}]
 ---
 
 # Geoffrey Moore
@@ -147,3 +156,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Leadership presentation — Nancy Duarte, Barbara Minto, Guy Kawasaki, Geoffrey Moore — Is the decision, evidence, risk, and request clear?
 - Innovation leadership proposal — Duarte, Minto, Moore, Barrett — Does the idea lead to a credible scoped decision that addresses operational and employee needs?
 - Godin/Moore vs. Sharp — An initial beachhead needs fit and a whole product; broader brand growth needs availability and reach. — State stage and objective. Do not treat a niche launch plan as a perpetual growth strategy.
+
+## Primary-source research receipt
+
+**GEOFFREY-MOORE-R02 · consulted 2026-12-02.** Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm)
+
+**Great Minds worked application (fictional).** A regional theatre considering new ticketing software asks for an opening-night reference. A stadium testimonial leaves its volunteer training question unanswered. Run a comparable box-office rehearsal and let the volunteers describe the failure procedure. A commissioning partner might instead value the opportunity to design that procedure.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md", "audits/VALIDATION-EVIDENCE-AUDIT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md", "audits/VALIDATION-EVIDENCE-AUDIT.md"]
+disciplines: ["ai", "validation", "accessibility", "ethics"]
+artifact_types: ["evaluation-plan"]
+activities: ["test-assumptions"]
+thinking_approaches: ["error-analysis"]
+capabilities: [{"skill": "dataset-provenance", "strength": "bounded-application", "reason": "Demand traceable data provenance, intended use and limitations before trusting an AI quality claim.", "limitation": "Unexplained datasets, cherry-picked results, or benchmarks used beyond their documented scope."}, {"skill": "documentation", "strength": "bounded-application", "reason": "AI researcher and coauthor of Datasheets for Datasets, a proposal for structured dataset documentation. Demand traceable data provenance, intended use and limitations before trusting an AI quality claim.", "limitation": "Unexplained datasets, cherry-picked results, or benchmarks used beyond their documented scope."}, {"skill": "intended-use", "strength": "bounded-application", "reason": "AI researcher and coauthor of Datasheets for Datasets, a proposal for structured dataset documentation. Demand traceable data provenance, intended use and limitations before trusting an AI quality claim.", "limitation": "Unexplained datasets, cherry-picked results, or benchmarks used beyond their documented scope."}]
+source_coverage: "TG-R01 · consulted 2026-12-02. Paper introduction and account of pilot datasheets. Authors are Gebru, Morgenstern, Vecchione, Vaughan, Wallach, Daumé III and Crawford. [Datasheets for Datasets](https://arxiv.org/pdf/1803.09010)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://arxiv.org/abs/1803.09010) — Abstract reviewed; credit Jamie Morgenstern, Briana Vecchione, Jennifer Wortman Vaughan, Hanna Wallach, Hal Daumé III and Kate Crawford as coauthors", "use_case": "Demand traceable data provenance, intended use and limitations before trusting an AI quality claim.", "inspected_source": "**TG-R01 · consulted 2026-12-02.** Paper introduction and account of pilot datasheets. Authors are Gebru, Morgenstern, Vecchione, Vaughan, Wallach, Daumé III and Crawford. [Datasheets for Datasets](https://arxiv.org/pdf/1803.09010)", "worked_application": "**Great Minds worked application (fictional).** A team wants to repurpose captions collected for indexing as evaluation labels. Have the collector and evaluator independently descr", "limitation": "**Boundary and validation.** This is coauthored work. Completed documentation alone cannot establish dataset fitness, permission or equitable outcomes."}
+connections: [{"kind": "complementary", "persona": "cassie-kozyrkov", "reason": "Pair dataset provenance with Cassie Kozyrkov’s focus on decision framing, uncertainty when revising the evaluation plan."}, {"kind": "contrasting", "persona": "cathy-oneil", "reason": "Test a choice driven by dataset provenance against Cathy O'Neil’s criteria of opacity, scale."}, {"kind": "unexpected", "persona": "akio-toyoda", "reason": "Observe one real handoff and identify where an error first becomes visible. Apply this alongside the dossier’s focus on dataset provenance."}]
 ---
 
 # Timnit Gebru
@@ -560,6 +569,7 @@ The audit should make that evidence visible.
 # Configuration classification
 
 Classify credentials and configuration by actual capability and provider rules. Public project IDs or client configuration are not automatically secrets; private keys, privileged tokens, passwords, and signing material are. Do not claim that hiding a public identifier secures a backend. Inspect authorization and data-access controls. Never request production secrets merely to improve audit reproducibility.
+<!-- END EMBED: audits/AI-ASSISTED-DEVELOPMENT-AUDIT.md -->
 
 ---
 
@@ -836,3 +846,14 @@ When support changes, trace E-ID → dependent F-/D-IDs → report verdicts. Pre
 Count underlying observations, not URLs, summaries, imports or agreeing personalities. Popularity, recency, repeated retrieval and assistant self-confirmation never upgrade the evidence class. Capture supporting and contrary evidence, including unresolved scope differences.
 
 For a proposed fix, define the affected task and expected observable improvement before checking it. Mark FIXED-VERIFIED only after appropriate current evidence; otherwise retain FIX PROPOSED or the actual known status. Repeated audit findings should expose a meaningful change or unresolved cause, not manufacture a new issue ID.
+<!-- END EMBED: audits/VALIDATION-EVIDENCE-AUDIT.md -->
+
+## Primary-source research receipt
+
+**TG-R01 · consulted 2026-12-02.** Paper introduction and account of pilot datasheets. Authors are Gebru, Morgenstern, Vecchione, Vaughan, Wallach, Daumé III and Crawford. [Datasheets for Datasets](https://arxiv.org/pdf/1803.09010)
+
+**Documented decision.** The authors design documentation for both builders and prospective users of datasets. They report testing the questions against existing well-documented datasets and revising them. Trying to fill the form reveals missing knowledge and can alter collection choices.
+
+**Great Minds worked application (fictional).** A team wants to repurpose captions collected for indexing as evaluation labels. Have the collector and evaluator independently describe why each caption exists, which omissions were intentional and whether absences are meaningful. Record disagreements before scoring. An unanswered field may require a different evaluation set.
+
+**Boundary and validation.** This is coauthored work. Completed documentation alone cannot establish dataset fitness, permission or equitable outcomes.

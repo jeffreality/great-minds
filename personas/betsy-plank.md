@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#betsy-plank", "reference/LEGACY-COMMUNICATION-ROUTER.md#News / publicity", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["public-relations"]
+artifact_types: ["public-statement"]
+activities: ["communicate-decisions"]
+thinking_approaches: ["stakeholder-perspective"]
+capabilities: [{"skill": "professional-ethics", "strength": "bounded-application", "reason": "She helps audit whether communicators' daily conduct, professional standards and treatment of stakeholders match the values they proclaim.", "limitation": "Require actual behavior to substantiate values."}]
+source_coverage: "BETSY-PLANK-R02 · consulted 2026-12-02. On printed page 25 of The Professional Bond, the commission quotes Plank’s July 22, 2006 fax to Dean Kruckeberg. She questions what reciting an ethics code achieves if students plagiarize or faculty overlook it. The inspected passage is her attributed statement within a collective report. [Inspected source](https://www.commissionpred.org/wp-content/uploads/2018/03/report2-full.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Commission on Public Relations Education ethics resources](https://www.commissionpred.org/the-professional-bond/ethics/) — professional education context lead.", "use_case": "She helps audit whether communicators' daily conduct, professional standards and treatment of stakeholders match the values they proclaim.", "inspected_source": "**BETSY-PLANK-R02 · consulted 2026-12-02.** On printed page 25 of The Professional Bond, the commission quotes Plank’s July 22, 2006 fax to Dean Kruckeberg. She questions what reciting an ethics code achieves if students plagiarize or faculty overlook it. The inspected passage is her attributed statement within a collective report. [Inspected source](https://www.commissionpred.org/wp-content/uploads/2018/03/report2-full.pdf)", "worked_application": "**Great Minds worked application (fictional).** Give a communications class a convincing but unattributed draft for an actual assignment. Check whether students locate the source,", "limitation": "A properly credited common fact should not be penalized merely to force a finding."}
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair professional ethics with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by professional ethics against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on professional ethics."}]
 ---
 
 # Betsy Plank
@@ -148,3 +157,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Crisis communication — Judy Smith, Harold Burson, Arthur W. Page, Betsy Plank — What happened, what should we do, who owns it, and what facts can be shared?
 - Product loyalty / humane service — Derek Sivers, Colleen Barrett, David Aaker, Betsy Plank — Do interactions fulfill the promise and give people reason to return?
 - Bernays/Lee historical approaches vs. Page/Plank — Influence mechanisms are worth understanding critically; truthful disclosure and autonomy are non-negotiable. — Reject covert manipulation and claims unsupported by conduct.
+
+## Primary-source research receipt
+
+**BETSY-PLANK-R02 · consulted 2026-12-02.** On printed page 25 of The Professional Bond, the commission quotes Plank’s July 22, 2006 fax to Dean Kruckeberg. She questions what reciting an ethics code achieves if students plagiarize or faculty overlook it. The inspected passage is her attributed statement within a collective report. [Inspected source](https://www.commissionpred.org/wp-content/uploads/2018/03/report2-full.pdf)
+
+**Great Minds worked application (fictional).** Give a communications class a convincing but unattributed draft for an actual assignment. Check whether students locate the source, seek permission where needed and correct the attribution before publication. Recalling the code is a separate exercise. A properly credited common fact should not be penalized merely to force a finding.

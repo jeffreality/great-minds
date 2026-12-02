@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#richard-feynman", "reference/LEGACY-COMMUNICATION-ROUTER.md#Explainer", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["explaining", "education", "science", "evidence"]
+artifact_types: ["explanation"]
+activities: ["teach-concepts", "naming", "explaining"]
+thinking_approaches: ["explanation-design"]
+capabilities: [{"skill": "mechanisms", "strength": "bounded-application", "reason": "He catches the difference between giving an idea an impressive label and actually enabling someone to understand what happens, why, and how to test it.", "limitation": "Avoid pretending that simplification resolves real unknowns."}]
+source_coverage: "RF-R01 · consulted 2026-12-02. In the 1974 Caltech address, Feynman describes asking a student to reproduce a previous result on her own apparatus before varying a condition. His account of a corridor experiment illustrates how subjects may respond to an incidental cue. These episodes support his argument for reporting plausible alternative explanations. The historical experiments themselves were not independently examined. [Cargo Cult Science](https://calteches.library.caltech.edu/51/2/CargoCult.htm)"
+maturity: 2
+maturity_evidence: {"source_record": "- [What Is Science? (1966 lecture, published 1969)](https://feynman.com/science/what-is-science/) — primary lecture reproduction lead.", "use_case": "He catches the difference between giving an idea an impressive label and actually enabling someone to understand what happens, why, and how to test it.", "inspected_source": "**RF-R01 · consulted 2026-12-02.** In the 1974 Caltech address, Feynman describes asking a student to reproduce a previous result on her own apparatus before varying a condition. His account of a corridor experiment illustrates how subjects may respond to an incidental cue. These episodes support his argument for reporting plausible alternative explanations. The historical experiments themselves were not independently examined. [Cargo Cult Science](https://calteches.library.caltech.edu/51/2/CargoCult.htm)", "worked_application": "**Great Minds worked application (fictional).** An exhibit claims a new legend helps visitors identify bird migration routes. The demonstration uses a brighter display and starts o", "limitation": "**Counterexample and decision test.** A descriptive exhibit walkthrough can establish that its controls function without isolating a causal effect. Record the successful"}
+connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair mechanisms with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "don-norman", "reason": "Test a choice driven by mechanisms against Don Norman’s criteria of perceived actions, conventions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on mechanisms."}]
 ---
 
 # Richard Feynman
@@ -148,3 +157,11 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Technical explainer — Richard Feynman, Grant Sanderson, Derek Muller, Richard Mayer — Can a person build a correct mental model and apply it?
 - Future-facing demonstration film — Abram, Rober, Spielberg, Feynman — Do viewers see why it matters, how it works and what actually exists?
+
+## Primary-source research receipt
+
+**RF-R01 · consulted 2026-12-02.** In the 1974 Caltech address, Feynman describes asking a student to reproduce a previous result on her own apparatus before varying a condition. His account of a corridor experiment illustrates how subjects may respond to an incidental cue. These episodes support his argument for reporting plausible alternative explanations. The historical experiments themselves were not independently examined. [Cargo Cult Science](https://calteches.library.caltech.edu/51/2/CargoCult.htm)
+
+**Great Minds worked application (fictional).** An exhibit claims a new legend helps visitors identify bird migration routes. The demonstration uses a brighter display and starts on a shorter route. Reproduce the old legend on that display with the same route, then rotate the route assignments. Ask visitors to explain which mark signaled direction. If the improvement follows the route, withdraw the legend claim.
+
+**Counterexample and decision test.** A descriptive exhibit walkthrough can establish that its controls function without isolating a causal effect. Record the successful walkthrough for what it demonstrates, and reserve the comparison for claims about improved understanding.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#jenni-romaniuk", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["marketing", "brand", "naming"]
+artifact_types: ["marketing-plan"]
+activities: ["position-offers"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "brand-recognition", "strength": "bounded-application", "reason": "She separates aesthetically pleasing brand elements from assets that actually help people identify the product across contexts.", "limitation": "A memorable asset does not replace meaningful product value."}, {"skill": "distinctive-assets", "strength": "bounded-application", "reason": "Distinctive assets help recognition even when a wordmark is small, obscured or absent.", "limitation": "A memorable asset does not replace meaningful product value."}]
+source_coverage: "JR-R01 · consulted 2026-12-02. Romaniuk’s signed Ehrenberg-Bass Institute article, passage on fame, uniqueness and the four asset-grid quadrants. [Brands of Distinction](https://marketingscience.info/news-and-insights/brands-of-distinction)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Brands of distinction](https://marketingscience.info/news-and-insights/brands-of-distinction) — institute research explanation lead.", "use_case": "She separates aesthetically pleasing brand elements from assets that actually help people identify the product across contexts.", "inspected_source": "**JR-R01 · consulted 2026-12-02.** Romaniuk’s signed Ehrenberg-Bass Institute article, passage on fame, uniqueness and the four asset-grid quadrants. [Brands of Distinction](https://marketingscience.info/news-and-insights/brands-of-distinction)", "worked_application": "**Great Minds worked application (fictional).** A delivery company plans to replace a striped crate with a leaf. Test the stripe and the leaf independently with the brand name hidd", "limitation": "Results remain unmeasured."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair brand recognition with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by brand recognition against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on brand recognition."}]
 ---
 
 # Jenni Romaniuk
@@ -147,3 +156,11 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Brand identity / redesign — Jenni Romaniuk, David Aaker, Bill Bernbach, Edward Tufte — Is the identity distinctive, coherent, useful, and recognizable?
 - Ongoing series / campaign platform — Susan Credle, John Hegarty, Jenni Romaniuk, Howard Gossage — Can the idea continue without becoming repetitive or disconnected?
+
+## Primary-source research receipt
+
+**JR-R01 · consulted 2026-12-02.** Romaniuk’s signed Ehrenberg-Bass Institute article, passage on fame, uniqueness and the four asset-grid quadrants. [Brands of Distinction](https://marketingscience.info/news-and-insights/brands-of-distinction)
+
+**Documented decision.** Romaniuk asks whether buyers associate the cue with this brand and whether it also cues competitors. A recognizable category convention can fail the second test. Review retired assets before spending on a visual refresh.
+
+**Great Minds worked application (fictional).** A delivery company plans to replace a striped crate with a leaf. Test the stripe and the leaf independently with the brand name hidden. Record unaided brand associations, rival attributions and “unknown.” A frequently recognized leaf may mostly retrieve competitors, while a little-known stripe could be worth building if the people who recognize it correctly identify the company. Compare the decision with a preference poll that only asks which design people like. Results remain unmeasured.

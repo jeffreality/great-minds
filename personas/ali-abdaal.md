@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#ali-abdaal", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video"]
+disciplines: ["video"]
+artifact_types: ["video"]
+activities: ["shape-narrative"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "audience-usefulness", "strength": "bounded-application", "reason": "He helps design a video series or content channel that repeatedly delivers a concrete benefit to a defined viewer, rather than producing unrelated one-off launches.", "limitation": "Do not force recurring content or habits without value."}, {"skill": "learning", "strength": "bounded-application", "reason": "Physician by training, author and video creator known for educational content about learning, productivity and creator business. His public materials discuss identifying audiences, useful topics and repeatable publishing practices.", "limitation": "Do not force recurring content or habits without value."}]
+source_coverage: "ALI-ABDAAL-R02 · consulted 2026-12-02. In the architect and archaeologist section, Abdaal advises beginning creators to let making videos reveal a niche. He also acknowledges why a specific audience helps people discover a channel. The advice addresses novices and supplies no audience-growth guarantee. [Inspected source](https://aliabdaal.com/youtube/the-pd-matrix-finding-your-youtube-niche/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The PD Matrix: Finding your YouTube niche](https://aliabdaal.com/youtube/the-pd-matrix-finding-your-youtube-niche/) — creator teaching lead.", "use_case": "He helps design a video series or content channel that repeatedly delivers a concrete benefit to a defined viewer, rather than producing unrelated one-off launches.", "inspected_source": "**ALI-ABDAAL-R02 · consulted 2026-12-02.** In the architect and archaeologist section, Abdaal advises beginning creators to let making videos reveal a niche. He also acknowledges why a specific audience helps people discover a channel. The advice addresses novices and supplies no audience-growth guarantee. [Inspected source](https://aliabdaal.com/youtube/the-pd-matrix-finding-your-youtube-niche/)", "worked_application": "**Great Minds worked application (fictional).** A new channel has three ideas about restoring household objects. Make comparable short pilots and log which viewer questions the mak", "limitation": "A commissioned course with an agreed audience already has a different brief."}
+connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair audience usefulness with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by audience usefulness against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on audience usefulness."}]
 ---
 
 # Ali Abdaal
@@ -138,3 +147,9 @@ Beats: [question, progress, obstacle, reveal]
 Script: [narration / visual / source for each beat]
 Ending: [delivered payoff and limits]
 ```
+
+## Primary-source research receipt
+
+**ALI-ABDAAL-R02 · consulted 2026-12-02.** In the architect and archaeologist section, Abdaal advises beginning creators to let making videos reveal a niche. He also acknowledges why a specific audience helps people discover a channel. The advice addresses novices and supplies no audience-growth guarantee. [Inspected source](https://aliabdaal.com/youtube/the-pd-matrix-finding-your-youtube-niche/)
+
+**Great Minds worked application (fictional).** A new channel has three ideas about restoring household objects. Make comparable short pilots and log which viewer questions the maker wants and is equipped to answer next. A popular pilot that requires rare equipment every week may be a poor series. A commissioned course with an agreed audience already has a different brief.

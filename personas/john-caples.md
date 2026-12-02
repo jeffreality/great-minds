@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#john-caples", "reference/LEGACY-COMMUNICATION-ROUTER.md#Conversion copy", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["copywriting"]
+artifact_types: ["sales-copy", "app", "game"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "headline-hypotheses", "strength": "bounded-application", "reason": "He helps develop multiple substantive headline propositions and use response evidence to judge them, instead of choosing among superficial wording variations.", "limitation": "High clicks do not prove that the message helped the reader."}]
+source_coverage: "JC-R01 · consulted 2026-12-02. December 1927 magazine scan, advertisement on PDF page 100. The Smithsonian’s John Caples Papers finding aid identifies his piano advertisement. The ad is a creative artifact rather than an audited performance report. [U.S. School of Music advertisement](https://s3.us-west-1.wasabisys.com/luminist/PU/GH_1927_12.pdf#page=100)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Tested Advertising Methods](https://books.google.com/books/about/Tested_Advertising_Methods.html?id=kB7ZAAAAMAAJ) — book catalog lead; verify edition and later edits.", "use_case": "He helps develop multiple substantive headline propositions and use response evidence to judge them, instead of choosing among superficial wording variations.", "inspected_source": "**JC-R01 · consulted 2026-12-02.** December 1927 magazine scan, advertisement on PDF page 100. The Smithsonian’s John Caples Papers finding aid identifies his piano advertisement. The ad is a creative artifact rather than an audited performance report. [U.S. School of Music advertisement](https://s3.us-west-1.wasabisys.com/luminist/PU/GH_1927_12.pdf#page=100)", "worked_application": "**Great Minds worked application (fictional).** For an introductory language workshop, compare an opening about a first conversation with a plainly described sample lesson. Use a r", "limitation": "**Counterexample and test.** An invented success story presented as testimony would misrepresent the offer. Compare qualified trial requests and understanding of the comm"}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair headline hypotheses with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by headline hypotheses against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on headline hypotheses."}]
 ---
 
 # John Caples
@@ -147,3 +156,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - App Store screenshots — April Dunford, Edward Tufte, Joanna Wiebe, John Caples — Do images communicate a specific benefit with legible proof and a credible next step?
 - Communication experiment — Claude Hopkins, John Caples, Joanna Wiebe, Mark Ritson — Is there a falsifiable hypothesis, comparable evidence and a meaningful result?
 - Bernbach/Wieden vs. Hopkins/Caples — A test needs genuinely different creative hypotheses; empirical response is not a substitute for an interesting idea. — Generate divergent truthful concepts, then use appropriate evidence to choose.
+
+## Primary-source research receipt
+
+**JC-R01 · consulted 2026-12-02.** December 1927 magazine scan, advertisement on PDF page 100. The Smithsonian’s John Caples Papers finding aid identifies his piano advertisement. The ad is a creative artifact rather than an audited performance report. [U.S. School of Music advertisement](https://s3.us-west-1.wasabisys.com/luminist/PU/GH_1927_12.pdf#page=100)
+
+**Documented decision.** The scene begins with a public risk, delays the explanation until after the reaction, then connects the outcome to a demonstration lesson. The narrator’s success is an advertising claim.
+
+**Great Minds worked application (fictional).** For an introductory language workshop, compare an opening about a first conversation with a plainly described sample lesson. Use a real recording or a clearly labeled illustration, then ask readers what the lesson actually includes.
+
+**Counterexample and test.** An invented success story presented as testimony would misrepresent the offer. Compare qualified trial requests and understanding of the commitment before claiming that the story works.

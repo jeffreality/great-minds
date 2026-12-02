@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#toni-morrison", "reference/LEGACY-COMMUNICATION-ROUTER.md#Story"]
+disciplines: ["storytelling"]
+artifact_types: ["story", "manuscript"]
+activities: ["shape-narrative"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "perspective", "strength": "bounded-application", "reason": "Her lens asks whether people in a story are fully realized and whether the audience is trusted to engage with complexity rather than being told what to think.", "limitation": "Preserve complexity without obscuring essential meaning."}]
+source_coverage: "TM-R01 · consulted 2026-12-02. Inspected the opening encounter, the later reinterpretation of the young visitors’ question, their reply and the closing exchange in Morrison’s 1993 Nobel lecture as published by the Nobel Foundation. Morrison revisits an apparently decisive reply from the viewpoint of its young recipients. A response that initially reads as a wise transfer of responsibility can also sound like an adult evading an obligation. The young speakers’ ensuing story changes what the old woman can acknowledge. [Nobel lecture](https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [National Endowment for the Arts: A Conversation with Toni Morrison](https://www.arts.gov/stories/blog/2021/conversation-toni-morrison) — interview lead.", "use_case": "Her lens asks whether people in a story are fully realized and whether the audience is trusted to engage with complexity rather than being told what to think.", "inspected_source": "**TM-R01 · consulted 2026-12-02.** Inspected the opening encounter, the later reinterpretation of the young visitors’ question, their reply and the closing exchange in Morrison’s 1993 Nobel lecture as published by the Nobel Foundation. Morrison revisits an apparently decisive reply from the viewpoint of its young recipients. A response that initially reads as a wise transfer of responsibility can also sound like an adult evading an obligation. The young speakers’ ensuing story changes what the old woman can acknowledge. [Nobel lecture](https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/)", "worked_application": "**Great Minds worked application (fictional).** In a story about a youth radio station, the founder gives a departing volunteer a polished speech about finding her voice. End a sec", "limitation": "**Counterexample and test.** Silence can carry a deliberate refusal or protect a character whose motives the reader should work to discern. Read both endings to someone u"}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair perspective with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by perspective against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on perspective."}]
 ---
 
 # Toni Morrison
@@ -139,3 +148,11 @@ Clues: [details the audience can interpret]
 Payoff: [what actually changed]
 Implication: [why it matters, within the evidence]
 ```
+
+## Primary-source research receipt
+
+**TM-R01 · consulted 2026-12-02.** Inspected the opening encounter, the later reinterpretation of the young visitors’ question, their reply and the closing exchange in Morrison’s 1993 Nobel lecture as published by the Nobel Foundation. Morrison revisits an apparently decisive reply from the viewpoint of its young recipients. A response that initially reads as a wise transfer of responsibility can also sound like an adult evading an obligation. The young speakers’ ensuing story changes what the old woman can acknowledge. [Nobel lecture](https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/)
+
+**Great Minds worked application (fictional).** In a story about a youth radio station, the founder gives a departing volunteer a polished speech about finding her voice. End a second draft one exchange later. Let the volunteer name the editorial decision she had been asking to make. The author now has a specific choice about whether the founder heard her and what happens to the unfinished programme. The reply should draw on the volunteer’s earlier conduct and circumstances.
+
+**Counterexample and test.** Silence can carry a deliberate refusal or protect a character whose motives the reader should work to discern. Read both endings to someone unfamiliar with the draft. Ask what each speaker wanted and what in the scene supports that reading. Keep the shorter ending if adding a reply merely states an inference the scene already earned.

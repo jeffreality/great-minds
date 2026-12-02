@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#edward-bernays", "reference/LEGACY-COMMUNICATION-ROUTER.md#News / publicity", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["public-relations"]
+artifact_types: ["public-statement"]
+activities: ["communicate-decisions"]
+thinking_approaches: ["stakeholder-perspective"]
+capabilities: [{"skill": "social-influence", "strength": "bounded-application", "reason": "Useful as a critical historical lens for understanding how ideas spread via institutions, social groups and influential interpreters, and how such methods can be misused.", "limitation": "Analyze influence critically; reject deceptive manipulation."}]
+source_coverage: "EDWARD-BERNAYS-R02 · consulted 2026-12-02. In Crystallizing Public Opinion, the hypothetical hotel anniversary committee illustrates how visible associates could confer prestige. Bernays presents the case as a proposed construction. It documents his persuasive reasoning and supplies no observed public response. [Inspected source](https://www.virtualibrary.org/book/61364/html)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Crystallizing Public Opinion](https://www.gutenberg.org/cache/epub/61364/pg61364-images.html) — primary historical text lead.", "use_case": "Useful as a critical historical lens for understanding how ideas spread via institutions, social groups and influential interpreters, and how such methods can be misused.", "inspected_source": "**EDWARD-BERNAYS-R02 · consulted 2026-12-02.** In Crystallizing Public Opinion, the hypothetical hotel anniversary committee illustrates how visible associates could confer prestige. Bernays presents the case as a proposed construction. It documents his persuasive reasoning and supplies no observed public response. [Inspected source](https://www.virtualibrary.org/book/61364/html)", "worked_application": "**Great Minds worked application (fictional).** A museum centenary lists famous patrons as evidence of community support. Ask each organization named what it actually contributed a", "limitation": "A documented loan of an object justifies crediting the lender."}
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair social influence with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by social influence against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on social influence."}]
 ---
 
 # Edward Bernays
@@ -146,3 +155,9 @@ Approved spokesperson/assets: [authorized contacts and material]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Bernays/Lee historical approaches vs. Page/Plank — Influence mechanisms are worth understanding critically; truthful disclosure and autonomy are non-negotiable. — Reject covert manipulation and claims unsupported by conduct.
+
+## Primary-source research receipt
+
+**EDWARD-BERNAYS-R02 · consulted 2026-12-02.** In Crystallizing Public Opinion, the hypothetical hotel anniversary committee illustrates how visible associates could confer prestige. Bernays presents the case as a proposed construction. It documents his persuasive reasoning and supplies no observed public response. [Inspected source](https://www.virtualibrary.org/book/61364/html)
+
+**Great Minds worked application (fictional).** A museum centenary lists famous patrons as evidence of community support. Ask each organization named what it actually contributed and whether it approved public attribution. If the list mainly confers borrowed status, describe the support precisely or remove that inference. A documented loan of an object justifies crediting the lender.

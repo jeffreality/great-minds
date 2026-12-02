@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#amanda-palmer", "reference/LEGACY-COMMUNICATION-ROUTER.md#Community", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["community"]
+artifact_types: ["community-program", "prototype"]
+activities: ["build-participation", "prototyping"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "reciprocity", "strength": "bounded-application", "reason": "She offers a lens for whether an invitation to support creative work is grounded in real reciprocal value and trust, rather than a transaction disguised as intimacy.", "limitation": "Respect boundaries and voluntary participation."}]
+source_coverage: "AMP-R01 · consulted 2026-12-02. Palmer’s author-published text, the section of the 2013 keynote moving from intermediaries to inviting an audience into the process. [The essence of crowdfunding, Grub Street keynote](https://blog.amandapalmer.net/20130529/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The art of asking](https://www.ted.com/talks/amanda_palmer_the_art_of_asking) — primary talk lead.", "use_case": "She offers a lens for whether an invitation to support creative work is grounded in real reciprocal value and trust, rather than a transaction disguised as intimacy.", "inspected_source": "**AMP-R01 · consulted 2026-12-02.** Palmer’s author-published text, the section of the 2013 keynote moving from intermediaries to inviting an audience into the process. [The essence of crowdfunding, Grub Street keynote](https://blog.amandapalmer.net/20130529/)", "worked_application": "**Great Minds worked application (fictional).** A neighborhood ensemble invites listeners who have attended rehearsals to support a recording. State what the money enables, when su", "limitation": "A mailing list or pledge total alone cannot establish a sustainable relationship."}
+connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair reciprocity with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by reciprocity against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on reciprocity."}]
 ---
 
 # Amanda Palmer
@@ -147,3 +156,11 @@ Health evidence: [value, workload, retention, safety]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Crowdfunding / fan support — Kevin Kelly, Amanda Palmer, Seth Godin, Arthur W. Page — Does the ask arise from real value, trust, consent and feasible economics?
+
+## Primary-source research receipt
+
+**AMP-R01 · consulted 2026-12-02.** Palmer’s author-published text, the section of the 2013 keynote moving from intermediaries to inviting an audience into the process. [The essence of crowdfunding, Grub Street keynote](https://blog.amandapalmer.net/20130529/)
+
+**Documented decision.** Palmer describes direct support as a relationship with people who want to participate in making the work. Distribution technology changes whom a creator can reach, while the emotional labor of asking, being seen and hearing criticism remains. Her account acknowledges that different artists have very different appetites for this labor.
+
+**Great Minds worked application (fictional).** A neighborhood ensemble invites listeners who have attended rehearsals to support a recording. State what the money enables, when supporters will hear the work and how someone can keep attending without contributing. If fulfilling the promised invitations consumes rehearsal time, reduce the interaction promise. A mailing list or pledge total alone cannot establish a sustainable relationship.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["workflows/NAMING-PLAYBOOK.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["workflows/NAMING-PLAYBOOK.md"]
+disciplines: ["naming"]
+artifact_types: ["naming-brief"]
+activities: ["screen-names", "naming"]
+thinking_approaches: ["language-analysis"]
+capabilities: [{"skill": "naming-brief", "strength": "bounded-application", "reason": "Systematic naming brief, screening and decision process.", "limitation": "Test comprehension and relevance; do not equate preference or preliminary search with clearance."}]
+source_coverage: "RME-R01 · consulted 2026-12-02. Interview exchanges on the naming brief, geographic use, preliminary screening and comparing finalists. The cited chapter preview ends after its opening. [Verbal Identity with Rob Meyerson](https://www.brandtuned.com/Verbal%20Identity%20with%20Rob%20Meyerson)"
+maturity: 2
+maturity_evidence: {"source_record": "- https://www.heirloomagency.com/about-rob-meyerson — biography consulted.", "use_case": "Systematic naming brief, screening and decision process.", "inspected_source": "**RME-R01 · consulted 2026-12-02.** Interview exchanges on the naming brief, geographic use, preliminary screening and comparing finalists. The cited chapter preview ends after its opening. [Verbal Identity with Rob Meyerson](https://www.brandtuned.com/Verbal%20Identity%20with%20Rob%20Meyerson)", "worked_application": "**Great Minds worked application (fictional).** A studio proposes a coined company name for every membership tier. Write the tier’s job on the brief and compare a clear descriptor.", "limitation": "**Boundary and validation.** This interview supplies a naming workflow. Actual clearance requires appropriate professional review in the intended markets."}
+connections: [{"kind": "complementary", "persona": "david-aaker", "reason": "Pair naming brief with David Aaker’s focus on brand architecture, associations when revising the naming brief."}, {"kind": "contrasting", "persona": "jenni-romaniuk", "reason": "Test a choice driven by naming brief against Jenni Romaniuk’s criteria of brand recognition, distinctive assets."}, {"kind": "unexpected", "persona": "susan-kare", "reason": "Sketch a recognizable symbol for the idea and ask a newcomer to identify it without a caption. Apply this alongside the dossier’s focus on naming brief."}]
 ---
 
 # Rob Meyerson — rigorous brand naming and selection
@@ -85,7 +94,7 @@ Record the brief version, candidate territories, rejected directions, shortliste
 
 # Naming review playbook
 
-Draft addendum for the existing `_audit` kit. No original files have been altered. Names in the package are examples, not cleared trademarks.
+Use the current product brief and a shortlist of candidate names. Names in the package are examples, not cleared trademarks.
 
 ## Routing
 Use Watkins (memorability and human appeal), Placek (strategic separation), and Meyerson (process and clearance). Optionally add Dunford (positioning) and Romaniuk (distinctive brand assets) from the existing communication library. Apply the common audit contract: these are bounded methods, not independent humans, votes, or simulated endorsements.
@@ -123,3 +132,14 @@ Use Watkins (memorability and human appeal), Placek (strategic separation), and 
 3. A founder wants the most votes among friends: distinguish preference from target-audience recall and understanding.
 4. A product claim is already delivered by existing open source projects: hold branding until a meaningful contribution is shown.
 5. A course outline confirms only a topic: no attribution of detailed unseen teaching.
+<!-- END EMBED: workflows/NAMING-PLAYBOOK.md -->
+
+## Primary-source research receipt
+
+**RME-R01 · consulted 2026-12-02.** Interview exchanges on the naming brief, geographic use, preliminary screening and comparing finalists. The cited chapter preview ends after its opening. [Verbal Identity with Rob Meyerson](https://www.brandtuned.com/Verbal%20Identity%20with%20Rob%20Meyerson)
+
+**Documented decision.** Meyerson establishes intended uses and naming constraints with the client. He describes preliminary checks before presentation and a finalist scorecard with distinct judgments, including a specialist assessment. A name for an ordinary service may have different needs from a company name.
+
+**Great Minds worked application (fictional).** A studio proposes a coined company name for every membership tier. Write the tier’s job on the brief and compare a clear descriptor. Have a buyer choose the right tier in a mock receipt. Keep a separate record of outstanding screening questions before anyone treats a favorite as available.
+
+**Boundary and validation.** This interview supplies a naming workflow. Actual clearance requires appropriate professional review in the intended markets.

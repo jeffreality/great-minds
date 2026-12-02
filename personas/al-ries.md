@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#al-ries", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning"]
+disciplines: ["marketing"]
+artifact_types: ["marketing-plan"]
+activities: ["position-offers"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "category-positioning", "strength": "bounded-application", "reason": "He asks whether an audience can form a clear, durable mental association for an offering in a crowded landscape.", "limitation": "Test whether simplified positioning actually matches buying contexts."}, {"skill": "focus", "strength": "bounded-application", "reason": "Positioning strategist and author, coauthor with Jack Trout of Positioning: The Battle for Your Mind and later books on branding and focus.", "limitation": "Test whether simplified positioning actually matches buying contexts."}]
+source_coverage: "AL-RIES-R02 · consulted 2026-12-02. The Ries site’s retrospective describes a proposed differentiating concept that prospects could readily accept, credits Jack Trout with suggesting the term position, and identifies the subsequent jointly authored series. This is an institutional history of the idea. [Inspected source](https://www.alries.com/positioning)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Positioning resources](https://www.alries.com/positioning) — strategy resource lead.", "use_case": "He asks whether an audience can form a clear, durable mental association for an offering in a crowded landscape.", "inspected_source": "**AL-RIES-R02 · consulted 2026-12-02.** The Ries site’s retrospective describes a proposed differentiating concept that prospects could readily accept, credits Jack Trout with suggesting the term position, and identifies the subsequent jointly authored series. This is an institutional history of the idea. [Inspected source](https://www.alries.com/positioning)", "worked_application": "**Great Minds worked application (fictional).** Try positioning a night bakery around its closing time. Ask a late-shift worker what business they already associate with that momen", "limitation": "If nobody needs late service, a free association alone cannot sustain the offer."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair category positioning with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by category positioning against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on category positioning."}]
 ---
 
 # Al Ries
@@ -138,3 +147,9 @@ Customer consequence: [valuable outcome]
 Market frame: [understandable category/context]
 Proof and remaining uncertainty: [source/test]
 ```
+
+## Primary-source research receipt
+
+**AL-RIES-R02 · consulted 2026-12-02.** The Ries site’s retrospective describes a proposed differentiating concept that prospects could readily accept, credits Jack Trout with suggesting the term position, and identifies the subsequent jointly authored series. This is an institutional history of the idea. [Inspected source](https://www.alries.com/positioning)
+
+**Great Minds worked application (fictional).** Try positioning a night bakery around its closing time. Ask a late-shift worker what business they already associate with that moment and where they would go tonight. If another bakery owns that association, find a demonstrable difference. If nobody needs late service, a free association alone cannot sustain the offer.

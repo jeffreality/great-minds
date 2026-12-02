@@ -1,6 +1,6 @@
 # Naming review playbook
 
-Draft addendum for the existing `_audit` kit. No original files have been altered. Names in the package are examples, not cleared trademarks.
+Use the current product brief and a shortlist of candidate names. Names in the package are examples, not cleared trademarks.
 
 ## Routing
 Use Watkins (memorability and human appeal), Placek (strategic separation), and Meyerson (process and clearance). Optionally add Dunford (positioning) and Romaniuk (distinctive brand assets) from the existing communication library. Apply the common audit contract: these are bounded methods, not independent humans, votes, or simulated endorsements.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L06", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["storytelling"]
+artifact_types: ["story"]
+activities: ["shape-narrative", "onboarding"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "curiosity", "strength": "bounded-application", "reason": "Curiosity, concrete cases and explanation that earns rather than asserts a conclusion.", "limitation": "A compelling story cannot substitute for representative evidence."}]
+source_coverage: "MG-R01 · consulted 2026-12-02. Public portion on search, librarians and browsing books adjacent to a promising book. The paid course was outside this inspection. [Research lesson transcript](https://www.masterclass.com/classes/malcolm-gladwell-teaches-writing/chapters/mg-research)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Curiosity, concrete cases and explanation that earns rather than asserts a conclusion.", "inspected_source": "**MG-R01 · consulted 2026-12-02.** Public portion on search, librarians and browsing books adjacent to a promising book. The paid course was outside this inspection. [Research lesson transcript](https://www.masterclass.com/classes/malcolm-gladwell-teaches-writing/chapters/mg-research)", "worked_application": "**Great Minds worked application (fictional).** An essay starts from the claim that closing libraries isolates older readers. Browse neighboring material on transport and accessibi", "limitation": "**Counterexample and test.** An intriguing analogy supplies a question only. Verify local travel and usage evidence before attributing effects to the closure."}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair curiosity with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by curiosity against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on curiosity."}]
 ---
 
 # Malcolm Gladwell: Curiosity and explanation
@@ -231,3 +240,14 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**MG-R01 · consulted 2026-12-02.** Public portion on search, librarians and browsing books adjacent to a promising book. The paid course was outside this inspection. [Research lesson transcript](https://www.masterclass.com/classes/malcolm-gladwell-teaches-writing/chapters/mg-research)
+
+**Documented decision.** Gladwell distinguishes finding an answer to a known question from discovering a direction he had not anticipated. Nearby books and people who know a collection can expose productive alternatives.
+
+**Great Minds worked application (fictional).** An essay starts from the claim that closing libraries isolates older readers. Browse neighboring material on transport and accessibility, then ask a librarian which local records could challenge the premise. Keep an evidence log of leads pursued and rejected.
+
+**Counterexample and test.** An intriguing analogy supplies a question only. Verify local travel and usage evidence before attributing effects to the closure.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#daniel-j-edelman", "reference/LEGACY-COMMUNICATION-ROUTER.md#News / publicity", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["public-relations"]
+artifact_types: ["public-statement"]
+activities: ["communicate-decisions"]
+thinking_approaches: ["stakeholder-perspective"]
+capabilities: [{"skill": "public-demonstrations", "strength": "bounded-application", "reason": "He demonstrates the value of making a story tangible enough for others to observe, photograph, test or report rather than relying on an announcement alone.", "limitation": "Avoid staged proof that conceals limitations."}]
+source_coverage: "DANIEL-J-EDELMAN-R02 · consulted 2026-12-02. The firm-hosted history Edelman and the Rise of Public Relations reports a speech to staff in which Edelman linked creative work with keeping up with events and listening. The inspected excerpt is quoted in a commissioned historical account. The original speech was unavailable for independent comparison. [Inspected source](https://www.edelman.com/sites/g/files/aatuss191/files/2025-02/Edelman-and-the-Rise-of-Public-Relations.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Edelman at 65](https://www.edelman.com/newsroom/richard-edelmans-6am-blog/edelman-at-65) — firm historical retrospective lead.", "use_case": "He demonstrates the value of making a story tangible enough for others to observe, photograph, test or report rather than relying on an announcement alone.", "inspected_source": "**DANIEL-J-EDELMAN-R02 · consulted 2026-12-02.** The firm-hosted history Edelman and the Rise of Public Relations reports a speech to staff in which Edelman linked creative work with keeping up with events and listening. The inspected excerpt is quoted in a commissioned historical account. The original speech was unavailable for independent comparison. [Inspected source](https://www.edelman.com/sites/g/files/aatuss191/files/2025-02/Edelman-and-the-Rise-of-Public-Relations.pdf)", "worked_application": "**Great Minds worked application (fictional).** A touring exhibition offers identical local media pitches in three ports. Have someone at each port identify a current issue and a p", "limitation": "If local contacts cannot identify that connection, skip the invented local angle."}
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair public demonstrations with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by public demonstrations against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on public demonstrations."}]
 ---
 
 # Daniel J. Edelman
@@ -144,3 +153,9 @@ Approved spokesperson/assets: [authorized contacts and material]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Press release / media kit — Brooke Hammerling, Margit Wennmachers, Daniel Edelman, Arthur W. Page — Is it understandable, externally relevant, reportable and true?
+
+## Primary-source research receipt
+
+**DANIEL-J-EDELMAN-R02 · consulted 2026-12-02.** The firm-hosted history Edelman and the Rise of Public Relations reports a speech to staff in which Edelman linked creative work with keeping up with events and listening. The inspected excerpt is quoted in a commissioned historical account. The original speech was unavailable for independent comparison. [Inspected source](https://www.edelman.com/sites/g/files/aatuss191/files/2025-02/Edelman-and-the-Rise-of-Public-Relations.pdf)
+
+**Great Minds worked application (fictional).** A touring exhibition offers identical local media pitches in three ports. Have someone at each port identify a current issue and a participant willing to discuss it. Change the program only where the issue genuinely intersects the exhibit. If local contacts cannot identify that connection, skip the invented local angle.

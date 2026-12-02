@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#shaan-puri", "reference/LEGACY-COMMUNICATION-ROUTER.md#Short-form social", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["social-writing"]
+artifact_types: ["social-post"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "hooks", "strength": "bounded-application", "reason": "He helps build short threads and launch posts that open a real question, move naturally and deliver what the hook promises.", "limitation": "Curiosity must pay off without misleading the reader."}, {"skill": "payoff", "strength": "bounded-application", "reason": "Make the payoff useful enough to justify attention; calibrate enthusiasm to evidence.", "limitation": "Curiosity must pay off without misleading the reader."}]
+source_coverage: "SPU-R01 · consulted 2026-12-02. Reproduction of the author’s linked thread, item 5 on workplace writing. The direct X link returned an access error. The Maven article is a course-site paraphrase. [Puri’s seven writing tips, archived post](https://threadreaderapp.com/thread/1489012995388628998.html)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Shaan Puri on writing](https://maven.com/articles/shaan-puri-writing) — practitioner teaching lead.", "use_case": "He helps build short threads and launch posts that open a real question, move naturally and deliver what the hook promises.", "inspected_source": "**SPU-R01 · consulted 2026-12-02.** Reproduction of the author’s linked thread, item 5 on workplace writing. The direct X link returned an access error. The Maven article is a course-site paraphrase. [Puri’s seven writing tips, archived post](https://threadreaderapp.com/thread/1489012995388628998.html)", "worked_application": "**Great Minds worked application (fictional).** Instead of opening an incident memo with a tease, state which shipment slipped, distinguish the confirmed delay from its suspected c", "limitation": "**Boundary and validation.** The archive preserves the post text. It does not verify the thread’s commercial effect or the full paid course."}
+connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair hooks with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by hooks against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on hooks."}]
 ---
 
 # Shaan Puri
@@ -146,3 +155,13 @@ Truth check: [scope, counterexample, attribution]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Social thread or post — Shaan Puri, Paul Graham, Katelyn Bourgoin, Jack Butcher — Is the idea useful, truthful, relevant, concise and visually clear?
+
+## Primary-source research receipt
+
+**SPU-R01 · consulted 2026-12-02.** Reproduction of the author’s linked thread, item 5 on workplace writing. The direct X link returned an access error. The Maven article is a course-site paraphrase. [Puri’s seven writing tips, archived post](https://threadreaderapp.com/thread/1489012995388628998.html)
+
+**Documented decision.** Puri uses a compact sequence for a decision update: identify the event, explain the reason and say what action follows. He adapts those prompts for a proposed project. That sequence serves a different purpose from a public curiosity hook.
+
+**Great Minds worked application (fictional).** Instead of opening an incident memo with a tease, state which shipment slipped, distinguish the confirmed delay from its suspected cause, and say who will decide the revised date. Ask a reader to repeat the needed decision without inventing a reason.
+
+**Boundary and validation.** The archive preserves the post text. It does not verify the thread’s commercial effect or the full paid course.

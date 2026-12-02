@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#lori-greiner", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["pitching"]
+artifact_types: ["pitch", "prototype"]
+activities: ["demonstrate-value", "prototyping", "pitching", "explaining"]
+thinking_approaches: ["audience-perspective", "speculative"]
+capabilities: [{"skill": "product-simplicity", "strength": "bounded-application", "reason": "She helps test whether a product can be understood quickly enough to prompt a useful evaluation by customers, buyers or investors.", "limitation": "Avoid premature rejection solely because a product takes time to explain."}]
+source_coverage: "LG-R01 · consulted 2026-12-02. Direct answers on explaining the product to a new listener and weighing the entrepreneur alongside the product. [Interview on pitching](https://www.chron.com/news/article/Lori-Greiner-of-Shark-Tank-Talks-13017276.php)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Interview on pitching in Shark Tank](https://finance.yahoo.com/news/shark-tank-investor-lori-greiner-185730643.html) — practitioner interview lead.", "use_case": "She helps test whether a product can be understood quickly enough to prompt a useful evaluation by customers, buyers or investors.", "inspected_source": "**LG-R01 · consulted 2026-12-02.** Direct answers on explaining the product to a new listener and weighing the entrepreneur alongside the product. [Interview on pitching](https://www.chron.com/news/article/Lori-Greiner-of-Shark-Tank-Talks-13017276.php)", "worked_application": "**Great Minds worked application (fictional).** Pitch a reusable produce sleeve to an unfamiliar shopkeeper. Demonstrate what changes during unpacking and say who will organize ret", "limitation": "**Counterexample and test.** If reuse depends on washing logistics, brevity must leave room for that constraint. Confident recall of the name alone cannot establish buyer"}
+connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair product simplicity with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by product simplicity against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on product simplicity."}]
 ---
 
 # Lori Greiner
@@ -147,3 +156,13 @@ Fallback: [honestly labeled demo recovery]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Retail invention pitch — Ron Popeil, Sara Blakely, Lori Greiner, Gary Bencivenga — Can we make practical usefulness visible and support a clear offer?
+
+## Primary-source research receipt
+
+**LG-R01 · consulted 2026-12-02.** Direct answers on explaining the product to a new listener and weighing the entrepreneur alongside the product. [Interview on pitching](https://www.chron.com/news/article/Lori-Greiner-of-Shark-Tank-Talks-13017276.php)
+
+**Documented decision.** Greiner asks for an economical description because the audience has spent less time thinking about the offer. She also considers the person who would execute it.
+
+**Great Minds worked application (fictional).** Pitch a reusable produce sleeve to an unfamiliar shopkeeper. Demonstrate what changes during unpacking and say who will organize returns. Then have the buyer explain both the benefit and the operational obligation.
+
+**Counterexample and test.** If reuse depends on washing logistics, brevity must leave room for that constraint. Confident recall of the name alone cannot establish buyer understanding.

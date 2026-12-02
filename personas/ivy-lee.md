@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#ivy-lee", "reference/LEGACY-COMMUNICATION-ROUTER.md#News / publicity"]
+disciplines: ["public-relations"]
+artifact_types: ["public-statement"]
+activities: ["communicate-decisions"]
+thinking_approaches: ["stakeholder-perspective"]
+capabilities: [{"skill": "timely-facts", "strength": "bounded-application", "reason": "He provides a starting lens for timely factual information that can be independently checked, while highlighting why claims of transparency need actual verification.", "limitation": "Fact release is not permission to omit material context."}]
+source_coverage: "IL-R01 · consulted 2026-12-02. Textbook preview reproducing Lee’s declaration as published by Sherman Morse. The original circular was outside this inspection. [Reproduced declaration](https://api.pageplace.de/preview/DT0400.9781292321769_A42820255/preview-9781292321769_A42820255.pdf#page=39)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Museum of Public Relations timeline](https://www.prmuseum.org/pr-timeline) — historical resource lead.", "use_case": "He provides a starting lens for timely factual information that can be independently checked, while highlighting why claims of transparency need actual verification.", "inspected_source": "**IL-R01 · consulted 2026-12-02.** Textbook preview reproducing Lee’s declaration as published by Sherman Morse. The original circular was outside this inspection. [Reproduced declaration](https://api.pageplace.de/preview/DT0400.9781292321769_A42820255/preview-9781292321769_A42820255.pdf#page=39)", "worked_application": "**Great Minds worked application (fictional).** A transit operator announces that a line reopened. Attach the operator’s identity, service logs, the affected stops and a contact ab", "limitation": "**Counterexample and test.** Some logs include passenger details. Offer a checkable redacted record. Ask an independent editor which claims can actually be verified."}
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair timely facts with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by timely facts against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on timely facts."}]
 ---
 
 # Ivy Lee
@@ -138,3 +147,13 @@ Evidence: [demonstration, data, documentation]
 Availability and limits: [actual status]
 Approved spokesperson/assets: [authorized contacts and material]
 ```
+
+## Primary-source research receipt
+
+**IL-R01 · consulted 2026-12-02.** Textbook preview reproducing Lee’s declaration as published by Sherman Morse. The original circular was outside this inspection. [Reproduced declaration](https://api.pageplace.de/preview/DT0400.9781292321769_A42820255/preview-9781292321769_A42820255.pdf#page=39)
+
+**Documented decision.** Lee offered editors access to additional details, direct verification and the identity of the party behind the news. These were public commitments. The text alone cannot verify how his clients behaved.
+
+**Great Minds worked application (fictional).** A transit operator announces that a line reopened. Attach the operator’s identity, service logs, the affected stops and a contact able to verify the first train. Distinguish scheduled service from an observed departure.
+
+**Counterexample and test.** Some logs include passenger details. Offer a checkable redacted record. Ask an independent editor which claims can actually be verified.

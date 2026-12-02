@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#brooke-hammerling", "reference/LEGACY-COMMUNICATION-ROUTER.md#News / publicity", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["public-relations"]
+artifact_types: ["public-statement"]
+activities: ["communicate-decisions", "explaining"]
+thinking_approaches: ["stakeholder-perspective"]
+capabilities: [{"skill": "plain-explanation", "strength": "bounded-application", "reason": "She catches the classic problem of an ambitious founder describing a mission without explaining what the product actually does or why someone outside the company should care.", "limitation": "A reportable story needs verifiable facts."}]
+source_coverage: "BROOKE-HAMMERLING-R02 · consulted 2026-12-02. In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Why Most Startups Don't 'Get' Press](https://review.firstround.com/why-most-startups-dont-get-press/) — first-person interview, checked excerpt.", "use_case": "She catches the classic problem of an ambitious founder describing a mission without explaining what the product actually does or why someone outside the company should care.", "inspected_source": "**BROOKE-HAMMERLING-R02 · consulted 2026-12-02.** In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/)", "worked_application": "**Great Minds worked application (fictional).** Have a founder describe one completed customer task in a sentence. Hand it to an editor unfamiliar with the category and ask what th", "limitation": "If the editor can answer but still asks why the change matters now, the next evidence needed is a newsworthy development rather than another rewrite."}
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair plain explanation with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by plain explanation against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on plain explanation."}]
 ---
 
 # Brooke Hammerling
@@ -145,3 +154,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Launch story / founder article — Andrew Stanton, Ira Glass, Matthew Dicks, Brooke Hammerling — Is there a real story with a reason to care and a reportable point?
 - Press release / media kit — Brooke Hammerling, Margit Wennmachers, Daniel Edelman, Arthur W. Page — Is it understandable, externally relevant, reportable and true?
+
+## Primary-source research receipt
+
+**BROOKE-HAMMERLING-R02 · consulted 2026-12-02.** In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/)
+
+**Great Minds worked application (fictional).** Have a founder describe one completed customer task in a sentence. Hand it to an editor unfamiliar with the category and ask what the product actually does. If the editor can answer but still asks why the change matters now, the next evidence needed is a newsworthy development rather than another rewrite.

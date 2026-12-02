@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["techniques/PURPOSEFUL-DELIGHT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["techniques/PURPOSEFUL-DELIGHT.md"]
+disciplines: ["delight", "worldbuilding", "creative-direction", "innovation", "whimsy"]
+artifact_types: ["interactive-prototype"]
+activities: ["prototype-interactions"]
+thinking_approaches: ["playful-exploration"]
+capabilities: [{"skill": "character-behavior", "strength": "bounded-application", "reason": "Bring playfulness to an encounter through character and behavior, not arbitrary decoration.", "limitation": "A decorative mascot that never meaningfully responds, or a joke that gets in the way of a task."}]
+source_coverage: "JH-R01 · consulted 2026-12-02. May 1983 puppetry publication, interview exchange on combining film and puppetry techniques for The Dark Crystal. Other magazine articles are outside scope. [Peter Seaborn interviews Jim Henson](https://www.unima.org.au/wordpress/wp-content/uploads/2021/01/May-83sml.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://www.henson.com/our-founders/) — Official biography and credited work reviewed; no comprehensive study of his personal methods.", "use_case": "Bring playfulness to an encounter through character and behavior, not arbitrary decoration.", "inspected_source": "**JH-R01 · consulted 2026-12-02.** May 1983 puppetry publication, interview exchange on combining film and puppetry techniques for The Dark Crystal. Other magazine articles are outside scope. [Peter Seaborn interviews Jim Henson](https://www.unima.org.au/wordpress/wp-content/uploads/2021/01/May-83sml.pdf)", "worked_application": "**Great Minds worked application (fictional).** A museum guide creature must lift a map and then react to a visitor. Build the hand action and expressive face independently and cut", "limitation": "**Boundary and validation.** Proposed transfer exercise. The interview supports the film mechanism, while its value for an exhibition needs an audience test."}
+connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair character behavior with Susan Kare’s focus on visual symbols, small-scale craft when revising the interactive prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by character behavior against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "horst-schulze", "reason": "Walk through a failed interaction from the guest’s perspective and identify who can recover it. Apply this alongside the dossier’s focus on character behavior."}]
 ---
 
 # Jim Henson
@@ -91,3 +100,14 @@ Source inspiration: [The Agency, Whimsy Injector](https://github.com/msitarzewsk
 5. Observe task completion, repeated-use annoyance, unprompted delight/recall and accessibility. Record real observations; no invented engagement percentages, default gamification, streaks or retention requirements.
 
 Deliverable: moment, intended emotional/functional benefit, proposed variants, accessibility and performance constraints, validation and removal criterion.
+<!-- END EMBED: techniques/PURPOSEFUL-DELIGHT.md -->
+
+## Primary-source research receipt
+
+**JH-R01 · consulted 2026-12-02.** May 1983 puppetry publication, interview exchange on combining film and puppetry techniques for The Dark Crystal. Other magazine articles are outside scope. [Peter Seaborn interviews Jim Henson](https://www.unima.org.au/wordpress/wp-content/uploads/2021/01/May-83sml.pdf)
+
+**Documented decision.** Henson describes changing the operating method or physical puppet across an edit. The character can appear continuous because the camera shows only what the shot requires. His account credits Brian Froud’s contribution to story and David Odell’s script. A character’s performance is collaborative.
+
+**Great Minds worked application (fictional).** A museum guide creature must lift a map and then react to a visitor. Build the hand action and expressive face independently and cut between the two. Record the cut at audience scale. If the gaze changes direction or the object jumps hands, fix the performance continuity before adding animation. In an uninterrupted live encounter, the cut is unavailable, so rehearse a visible handoff or simplify the gesture.
+
+**Boundary and validation.** Proposed transfer exercise. The interview supports the film mechanism, while its value for an exhibition needs an audience test.

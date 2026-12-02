@@ -115,7 +115,7 @@ Do not add generic advice, invented frameworks, made-up quotations, unsupported 
 
 ## 7. Classify every substantive principle
 
-Use stable IDs (`<slug>-P01`, `<slug>-M01`, `<slug>-Q01`, `<slug>-E01` or the existing prefix convention). JBB retains its established IDs, including `JBB-Q1` through `JBB-Q10`. Do not renumber existing IDs to make new ones fit.
+Use stable IDs (`<slug>-P01`, `<slug>-M01`, `<slug>-Q01`, `<slug>-E01` or the existing prefix convention). Jeffrey Berthiaume’s dossier retains its established IDs, including `JBB-Q1` through `JBB-Q10`. Do not renumber existing IDs to make new ones fit.
 
 Each principle record contains:
 
@@ -171,13 +171,13 @@ Build an editorial thinking signature:
 - **Decision priorities:** the actual trade-offs and hierarchy of outcomes. Include what can outweigh the default.
 - **Activation:** when to invite this mind, desired output, artifact types, typical user requests, and when not to select it.
 - **Counterweights:** neighboring perspectives or empirical methods that balance it. State the specific tension rather than listing famous names at random.
-- **Assessment status:** unknown by default. Record documented, consented self-reported results only when appropriate to the edition. Do not guess MBTI, CliftonStrengths, Enneagram or clinical traits, reproduce proprietary assessments, or present an editorial mapping as test results. Open descriptive strengths are sufficient. JBB's approved private assessment data may remain in the private dossier subject to applicable rights and authorization.
+- **Assessment status:** unknown by default. Record documented, consented self-reported results only when appropriate to the edition. Do not guess MBTI, CliftonStrengths, Enneagram or clinical traits, reproduce proprietary assessments, or present an editorial mapping as test results. Open descriptive strengths are sufficient. Jeffrey Berthiaume’s approved private assessment data may remain in the private dossier subject to applicable rights and authorization.
 
 ## 9. Assemble the canonical Markdown file
 
 Save as `personas/<stable-slug>.md` if integration is authorized; otherwise produce a standalone draft with that intended name outside the checkout. Use the live schema. The archived Great Minds 2.0 parser expects **one key and JSON value per line** between `---` delimiters (not ordinary multiline YAML). In particular, arrays and objects must be valid JSON on one line. Do not introduce unrecognized schema versions or change the project namespace. JBB is a personal identifier; the project is Great Minds.
 
-Illustrative front matter — replace every placeholder with verified or explicitly bounded values; retain existing IDs/aliases on update:
+Partial illustration of the inherited identity fields. Complete the discovery and maturity fields using the [live authoring template](PERSONA-TEMPLATE.md), [schema](../schemas/persona.schema.json), and [taxonomy](../catalog/taxonomy.json). For the identity fields below, replace every placeholder with verified or explicitly bounded values; retain existing IDs/aliases on update:
 
 ```yaml
 ---
@@ -315,7 +315,7 @@ python3 scripts/gm.py validate
 python3 -m unittest discover -s tests
 ```
 
-- Test search and packet generation for relevant teams using the actual current CLI (`--team`, `--include`, `--exclude` where supported). Confirm that the entire selected dossier, its applicable operational guidance and source-depth corrections are present. Never include private material in an unapproved packet. For JBB full-dossier use, honor the internal/local opt-in and approved destination; public checkout excludes that profile unless explicitly cleared in the future.
+- Test search and packet generation for relevant teams using the actual current CLI (`--team`, `--include`, `--exclude` where supported). Confirm that the entire selected dossier, its applicable operational guidance and source-depth corrections are present. Never include private material in an unapproved packet. For use of Jeffrey Berthiaume’s full dossier, honor the internal/local opt-in and approved destination; public checkout excludes that profile unless explicitly cleared in the future.
 - Check public export/privacy tests against actual content, not merely visibility labels. Don't assume the exporter filters every new private file. If a new visibility case is unsupported, do not publish or export it; report the need for a safe implementation.
 - No Git commit, push, public PR, external publication or changes to installed client skills unless explicitly authorized. Never publish raw source documents, protected records or an unapproved persona in the public repository.
 
@@ -350,3 +350,18 @@ The dossier is satisfactory when an AI can use it to understand the person's dis
 The source coverage is honest; important nuances and original research are retained; the advice is useful on work the person never encountered; and it is clear where the person ends and our analytical adaptation begins.
 
 **A Great Minds persona is accumulated, applicable wisdom — not an impersonation, a book report, or a collection of inspirational quotes.**
+
+## 3.0 maturity rubric
+
+Assign the highest cumulative level supported by identifiable evidence in the dossier. Name the research scope first, including editions and inaccessible sections. The CLI checks evidence pointers and required fields. The editor judges whether a passage supports the criterion.
+
+| Level | Evidence required |
+|---|---|
+| 0 · Candidate | An identified mind and a plausible research question. Direct study or an operational use case is still missing. Candidate names awaiting implementation can stay in the existing backlog. |
+| 1 · Foundation | A traceable source record and a specific task for which the lens might help. An inherited source lead is explicitly labeled. |
+| 2 · Developed | An identifiable source passage actually examined, an original worked application, and a meaningful limitation on transferring the idea. Name the speaker or collaborators and distinguish the source claim from the application. |
+| 3 · Deep | A second inspected source of evidence, a counterexample that changes the recommendation, and a decision test. Identify dependencies between sources so a repeated anecdote cannot count as independent corroboration. |
+| 4 · Comprehensive | For a declared body of material, a source-to-principle crosswalk, systematic coverage of that scope and a disposition for every missing, contradictory or irrelevant unit. Significant gaps must be compatible with the stated scope. |
+| 5 · Calibrated | Observed results on comparable tasks, a comparison with a neighboring lens and a strong ordinary prompt, and a case that correctly preserves the existing work. Record who evaluated what, the failing cases, and which outcomes remain untested. |
+
+Record why the next level would change a user's confidence or choice. Large files, a prestigious source, a full embedded method, and the number of people using a panel supply no independent maturity evidence.

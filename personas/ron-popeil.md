@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#ron-popeil", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["pitching"]
+artifact_types: ["pitch"]
+activities: ["demonstrate-value"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "practical-demonstrations", "strength": "bounded-application", "reason": "He helps make everyday usefulness visible through a repeatable task, a product performing it and an understandable offer.", "limitation": "Demonstrate representative use rather than idealized results."}]
+source_coverage: "RPO-R01 · consulted 2026-12-02. Closing 2004 interview, starting at Cooper’s question about thirty-second spots and infomercials. Inspected transcript only. [Anderson Cooper interviews Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00)"
+maturity: 2
+maturity_evidence: {"source_record": "- [CNN interview with Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00) — practitioner interview lead.", "use_case": "He helps make everyday usefulness visible through a repeatable task, a product performing it and an understandable offer.", "inspected_source": "**RPO-R01 · consulted 2026-12-02.** Closing 2004 interview, starting at Cooper’s question about thirty-second spots and infomercials. Inspected transcript only. [Anderson Cooper interviews Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00)", "worked_application": "**Great Minds worked application (fictional).** A compact folding rack is pitched in ten seconds through five rapid cuts. Hold one uninterrupted shot as a user opens it and loads t", "limitation": "**Boundary and validation.** The interview offers a demonstration rationale. Reported sales and presenter assurances do not verify any product specification."}
+connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair practical demonstrations with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by practical demonstrations against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on practical demonstrations."}]
 ---
 
 # Ron Popeil
@@ -147,3 +156,13 @@ Fallback: [honestly labeled demo recovery]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Retail invention pitch — Ron Popeil, Sara Blakely, Lori Greiner, Gary Bencivenga — Can we make practical usefulness visible and support a clear offer?
+
+## Primary-source research receipt
+
+**RPO-R01 · consulted 2026-12-02.** Closing 2004 interview, starting at Cooper’s question about thirty-second spots and infomercials. Inspected transcript only. [Anderson Cooper interviews Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00)
+
+**Documented decision.** Popeil describes the short spot as trying to compress product, problem, cost and purchase route into one burst. The longer format earns time to show how the product works and let a viewer examine the result.
+
+**Great Minds worked application (fictional).** A compact folding rack is pitched in ten seconds through five rapid cuts. Hold one uninterrupted shot as a user opens it and loads the stated weight. Reveal the price and storage dimensions before the close. Ask viewers whether the footage supports the load claim.
+
+**Boundary and validation.** The interview offers a demonstration rationale. Reported sales and presenter assurances do not verify any product specification.

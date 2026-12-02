@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#eugene-schwartz", "reference/LEGACY-COMMUNICATION-ROUTER.md#Conversion copy", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["copywriting"]
+artifact_types: ["sales-copy", "website"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "awareness", "strength": "bounded-application", "reason": "He helps match a headline and page to what the reader already knows and wants, rather than presenting the same message to a cold audience and an informed prospect.", "limitation": "Never exploit insecurity or invent buyer motivation."}, {"skill": "desire", "strength": "bounded-application", "reason": "Direct-response copywriter and author of Breakthrough Advertising, whose influential work describes market awareness, sophistication and existing desires as determinants of persuasive messaging.", "limitation": "Never exploit insecurity or invent buyer motivation."}, {"skill": "market-sophistication", "strength": "bounded-application", "reason": "Market sophistication concerns the claims and mechanisms audiences have encountered, requiring believable differentiation.", "limitation": "Never exploit insecurity or invent buyer motivation."}]
+source_coverage: "EUGENE-SCHWARTZ-R02 · consulted 2026-12-02. The authorized publisher’s page reproduces a first-person passage in which Schwartz describes directing existing desires toward products capable of satisfying them. The cited reading covers that passage, without a claim of full-book access or verification of the sales figures. [Inspected source](https://breakthroughadvertisingbook.com/ba-plus/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Breakthrough Advertising](https://breakthroughadvertisingbook.com/) — book resource lead; verify terminology against the original text.", "use_case": "He helps match a headline and page to what the reader already knows and wants, rather than presenting the same message to a cold audience and an informed prospect.", "inspected_source": "**EUGENE-SCHWARTZ-R02 · consulted 2026-12-02.** The authorized publisher’s page reproduces a first-person passage in which Schwartz describes directing existing desires toward products capable of satisfying them. The cited reading covers that passage, without a claim of full-book access or verification of the sales figures. [Inspected source](https://breakthroughadvertisingbook.com/ba-plus/)", "worked_application": "**Great Minds worked application (fictional).** A writer sells balcony planters to people who already grow herbs. Explore whether their recurring problem is wind, lack of space or", "limitation": "A novel design can also introduce a use nobody had considered, so a weak response to one headline alone cannot disprove demand."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair awareness with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by awareness against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on awareness."}]
 ---
 
 # Eugene Schwartz
@@ -146,3 +155,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Landing page / pricing copy — Eugene Schwartz, Joanna Wiebe, Gary Bencivenga, Drayton Bird — Does the message fit awareness, objections, proof, and the offer?
 - Schwartz vs. Graham — Match message to reader awareness; never weaken factual standards for a more effective hook. — Change the amount and order of context, not the truth of the claim.
+
+## Primary-source research receipt
+
+**EUGENE-SCHWARTZ-R02 · consulted 2026-12-02.** The authorized publisher’s page reproduces a first-person passage in which Schwartz describes directing existing desires toward products capable of satisfying them. The cited reading covers that passage, without a claim of full-book access or verification of the sales figures. [Inspected source](https://breakthroughadvertisingbook.com/ba-plus/)
+
+**Great Minds worked application (fictional).** A writer sells balcony planters to people who already grow herbs. Explore whether their recurring problem is wind, lack of space or poor drainage. Demonstrate the planter against the concern they actually name. A novel design can also introduce a use nobody had considered, so a weak response to one headline alone cannot disprove demand.

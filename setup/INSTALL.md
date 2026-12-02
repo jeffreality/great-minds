@@ -9,3 +9,5 @@ python3 scripts/gm.py route 'review the onboarding UX'
 python3 scripts/gm.py packet --team ux
 python3 scripts/gm.py validate
 ```
+
+For offline browsing, open `docs/index.html` directly from the checkout. Keep the adjacent CSS, JavaScript and generated data files together. Select a suggested team or assemble a custom panel, then copy the prompt or export the selection. The export includes a CLI command for that exact panel. A Markdown-only host can start with [the task workflows](../workflows/PLAYBOOKS.md) and [roster](../personas/ROSTER.md).

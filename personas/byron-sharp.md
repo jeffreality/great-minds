@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#byron-sharp", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["marketing"]
+artifact_types: ["marketing-plan"]
+activities: ["position-offers"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "market-evidence", "strength": "bounded-application", "reason": "A useful counterweight when a strategy assumes passionate fans or deep differentiation are sufficient for growth.", "limitation": "Do not let broad reach erase a specific buyer problem."}, {"skill": "availability", "strength": "bounded-application", "reason": "Marketing science researcher and author of How Brands Grow, associated with the Ehrenberg-Bass Institute. His work emphasizes empirical regularities in brand buying, mental availability and physical availability.", "limitation": "Do not let broad reach erase a specific buyer problem."}, {"skill": "reach", "strength": "bounded-application", "reason": "Growth often depends on reaching more category buyers, including infrequent buyers, rather than only intensifying loyalty.", "limitation": "Do not let broad reach erase a specific buyer problem."}]
+source_coverage: "BYRON-SHARP-R02 · consulted 2026-12-02. Sharp’s essay on reasons to avoid a purchase distinguishes entry into the small set people consider from evaluation within that set. A feature can also discourage buyers. This is the author’s explanatory argument rather than a project-specific sales estimate. [Inspected source](https://marketingscience.info/news-and-insights/reasons-not-to-buy)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Ehrenberg-Bass Institute: Reasons not to buy](https://marketingscience.info/news-and-insights/reasons-not-to-buy) — institute research explanation lead.", "use_case": "A useful counterweight when a strategy assumes passionate fans or deep differentiation are sufficient for growth.", "inspected_source": "**BYRON-SHARP-R02 · consulted 2026-12-02.** Sharp’s essay on reasons to avoid a purchase distinguishes entry into the small set people consider from evaluation within that set. A feature can also discourage buyers. This is the author’s explanatory argument rather than a project-specific sales estimate. [Inspected source](https://marketingscience.info/news-and-insights/reasons-not-to-buy)", "worked_application": "**Great Minds worked application (fictional).** For an attractive reusable bottle, watch someone look for a bottle that fits a cycle cage before showing the product. Then check act", "limitation": "A premium buyer carrying it by hand poses a different test."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair market evidence with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by market evidence against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on market evidence."}]
 ---
 
 # Byron Sharp
@@ -147,3 +156,9 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - New product positioning — April Dunford, Seth Godin, Geoffrey Moore, Byron Sharp — Who needs this, what do they compare it to, and how should it be framed?
 - Godin/Moore vs. Sharp — An initial beachhead needs fit and a whole product; broader brand growth needs availability and reach. — State stage and objective. Do not treat a niche launch plan as a perpetual growth strategy.
+
+## Primary-source research receipt
+
+**BYRON-SHARP-R02 · consulted 2026-12-02.** Sharp’s essay on reasons to avoid a purchase distinguishes entry into the small set people consider from evaluation within that set. A feature can also discourage buyers. This is the author’s explanatory argument rather than a project-specific sales estimate. [Inspected source](https://marketingscience.info/news-and-insights/reasons-not-to-buy)
+
+**Great Minds worked application (fictional).** For an attractive reusable bottle, watch someone look for a bottle that fits a cycle cage before showing the product. Then check actual fit. If the bottle entered consideration but was too wide, further recall advertising leaves the obstacle in place. A premium buyer carrying it by hand poses a different test.

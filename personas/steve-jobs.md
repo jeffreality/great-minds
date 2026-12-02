@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#steve-jobs", "reference/LEGACY-COMMUNICATION-ROUTER.md#Live pitch / demo", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["pitching", "product", "design", "innovation", "spatial-computing"]
+artifact_types: ["pitch", "presentation", "prototype"]
+activities: ["demonstrate-value", "prototyping"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "product-focus", "strength": "bounded-application", "reason": "He offers a lens for making an unfamiliar product feel inevitable through a recognizable premise, focused proposition, reveal and visible use rather than a specification dump.", "limitation": "The reveal must be supported by actual capabilities."}, {"skill": "reveal", "strength": "bounded-application", "reason": "Is the reveal grounded in product truth?", "limitation": "The reveal must be supported by actual capabilities."}, {"skill": "demonstration", "strength": "bounded-application", "reason": "Apple cofounder and longtime CEO, also associated with NeXT and Pixar, whose product introductions made new categories and capabilities legible through carefully structured presentations and demonstrations.", "limitation": "The reveal must be supported by actual capabilities."}]
+source_coverage: "SJO-R01 · consulted 2026-12-02. Jobs’s retrospective passage about returning to Apple in 1997 and asking individual contributors why they stayed. Inspected this passage in the collection. [Make Something Wonderful, Steve Jobs Archive](https://book.stevejobsarchive.com/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Steve Jobs Archive: Make Something Wonderful, Macworld speech (2007)](https://book.stevejobsarchive.com/) — primary archival transcript, checked excerpt.", "use_case": "He offers a lens for making an unfamiliar product feel inevitable through a recognizable premise, focused proposition, reveal and visible use rather than a specification dump.", "inspected_source": "**SJO-R01 · consulted 2026-12-02.** Jobs’s retrospective passage about returning to Apple in 1997 and asking individual contributors why they stayed. Inspected this passage in the collection. [Make Something Wonderful, Steve Jobs Archive](https://book.stevejobsarchive.com/)", "worked_application": "**Great Minds worked application (fictional).** A release keeps shipping inconsistent interactions. Trace a disputed handoff with the designers and engineers who built it, identify", "limitation": "**Boundary and validation.** Jobs’s assessment of managers was his retrospective judgment. It does not show that every skilled practitioner should become a manager."}
+connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair product focus with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by product focus against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on product focus."}]
 ---
 
 # Steve Jobs
@@ -147,3 +156,13 @@ Fallback: [honestly labeled demo recovery]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Product demo / new technology — Steve Jobs, Peter Cohan, Mark Rober, Marques Brownlee — Can an outsider grasp the promise, see the result and understand actual use?
+
+## Primary-source research receipt
+
+**SJO-R01 · consulted 2026-12-02.** Jobs’s retrospective passage about returning to Apple in 1997 and asking individual contributors why they stayed. Inspected this passage in the collection. [Make Something Wonderful, Steve Jobs Archive](https://book.stevejobsarchive.com/)
+
+**Documented decision.** Jobs distinguishes the quality of individual contributors from the performance of the organization managing them. He describes asking experienced contributors to take responsibility for teams they cared about. That is a different intervention from assuming struggling products mean weak individual craft.
+
+**Great Minds worked application (fictional).** A release keeps shipping inconsistent interactions. Trace a disputed handoff with the designers and engineers who built it, identify who can settle it and trial a single accountable decision owner. Check whether the next handoff actually resolves the conflict.
+
+**Boundary and validation.** Jobs’s assessment of managers was his retrospective judgment. It does not show that every skilled practitioner should become a manager.

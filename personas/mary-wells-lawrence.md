@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#mary-wells-lawrence", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept"]
+disciplines: ["advertising"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "brand-theater", "strength": "bounded-application", "reason": "She expands the audit beyond individual ads to ask whether an idea comes alive in the product, service, environment and behavior people actually encounter.", "limitation": "Do not overstage basic service interactions."}, {"skill": "experience", "strength": "bounded-application", "reason": "Advertising executive and founder of Wells Rich Greene, known for theatrical integrated campaigns including Braniff International and Alka-Seltzer. Her memoir A Big Life in Advertising records creative and business experience.", "limitation": "Do not overstage basic service interactions."}]
+source_coverage: "MWL-R01 · consulted 2026-12-02. Braniff segment of the archived interview, in which Wells Lawrence recounts visiting terminals and noticing the color of the category. [Fresh Air archive interview](https://freshairarchive.org/segments/advertising-great-mary-wells-lawrence)"
+maturity: 2
+maturity_evidence: {"source_record": "- [A Big Life in Advertising](https://www.simonandschuster.com/books/A-Big-Life-In-Advertising/Mary-Lawrence/9780743245869) — memoir publisher lead.", "use_case": "She expands the audit beyond individual ads to ask whether an idea comes alive in the product, service, environment and behavior people actually encounter.", "inspected_source": "**MWL-R01 · consulted 2026-12-02.** Braniff segment of the archived interview, in which Wells Lawrence recounts visiting terminals and noticing the color of the category. [Fresh Air archive interview](https://freshairarchive.org/segments/advertising-great-mary-wells-lawrence)", "worked_application": "**Great Minds worked application (fictional).** Before refreshing a regional theater, visit three neighboring venues during entrance, interval and exit. Identify one repeated visua", "limitation": "**Counterexample and test.** Category conventions can aid wayfinding. Have first-time visitors locate their seats under ordinary lighting before extending a distinctive t"}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair brand theater with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by brand theater against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on brand theater."}]
 ---
 
 # Mary Wells Lawrence
@@ -137,3 +146,13 @@ Image or action: [what reinforces the promise]
 Proof: [why believe it]
 Desired response: [appropriate next action]
 ```
+
+## Primary-source research receipt
+
+**MWL-R01 · consulted 2026-12-02.** Braniff segment of the archived interview, in which Wells Lawrence recounts visiting terminals and noticing the color of the category. [Fresh Air archive interview](https://freshairarchive.org/segments/advertising-great-mary-wells-lawrence)
+
+**Documented decision.** Wells Lawrence describes observing a common visual environment across rival airlines before proposing a dramatic application of color. Her account links the idea to what travelers actually encountered.
+
+**Great Minds worked application (fictional).** Before refreshing a regional theater, visit three neighboring venues during entrance, interval and exit. Identify one repeated visual convention, then prototype a distinctive alternative at the ticket counter and on the ticket itself.
+
+**Counterexample and test.** Category conventions can aid wayfinding. Have first-time visitors locate their seats under ordinary lighting before extending a distinctive treatment across the venue.

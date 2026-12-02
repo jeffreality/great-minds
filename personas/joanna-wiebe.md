@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/MARKETING-SEGMENT-AUDIT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#joanna-wiebe", "reference/LEGACY-COMMUNICATION-ROUTER.md#Conversion copy", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows", "audits/MARKETING-SEGMENT-AUDIT.md"]
+disciplines: ["copywriting"]
+artifact_types: ["sales-copy", "website", "app"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "customer-research", "strength": "bounded-application", "reason": "She makes customer language, objections and proof traceable through the actual writing workflow, particularly useful for landing pages, store copy and activation flows.", "limitation": "Do not copy customer language outside its proper context."}, {"skill": "conversion", "strength": "bounded-application", "reason": "Conversion copywriter and founder of Copyhackers, with experience in agency and in-house writing including Intuit. She teaches conversion writing as a research-led, experimentally evaluated process.", "limitation": "Do not copy customer language outside its proper context."}]
+source_coverage: "JW-R01 · consulted 2026-12-02. Wiebe’s tutorial transcript, especially the validation and experimentation segment beginning 07:30 and the later side-by-side writing demonstration. [The three-part conversion copywriting process](https://copyhackers.com/3-part-conversion-copywriting-process-for-newbies/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The 3-part conversion copywriting process for newbies](https://copyhackers.com/3-part-conversion-copywriting-process-for-newbies/) — primary tutorial transcript, checked excerpt.", "use_case": "She makes customer language, objections and proof traceable through the actual writing workflow, particularly useful for landing pages, store copy and activation flows.", "inspected_source": "**JW-R01 · consulted 2026-12-02.** Wiebe’s tutorial transcript, especially the validation and experimentation segment beginning 07:30 and the later side-by-side writing demonstration. [The three-part conversion copywriting process](https://copyhackers.com/3-part-conversion-copywriting-process-for-newbies/)", "worked_application": "**Great Minds worked application (fictional).** A studio-booking page promises flexibility. Potential customers asking whether they can reschedule before rehearsal are describing a", "limitation": "Any change in booking behavior needs separate evidence."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair customer research with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by customer research against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on customer research."}]
 ---
 
 # Joanna Wiebe
@@ -436,3 +445,12 @@ Produce:
 12. Cheapest validation experiments.
 13. 30-day validation plan.
 14. 90-day decision gate.
+<!-- END EMBED: audits/MARKETING-SEGMENT-AUDIT.md -->
+
+## Primary-source research receipt
+
+**JW-R01 · consulted 2026-12-02.** Wiebe’s tutorial transcript, especially the validation and experimentation segment beginning 07:30 and the later side-by-side writing demonstration. [The three-part conversion copywriting process](https://copyhackers.com/3-part-conversion-copywriting-process-for-newbies/)
+
+**Documented decision.** Wiebe describes writing with customer research physically visible beside the draft. Even a strong research basis leaves open whether the resulting copy persuades or confuses. Showing the draft to likely readers can help diagnose where their attention or understanding fails when a suitable randomized experiment is unavailable.
+
+**Great Minds worked application (fictional).** A studio-booking page promises flexibility. Potential customers asking whether they can reschedule before rehearsal are describing a specific uncertainty. Draft an accurate sentence answering the question beside the booking control. Ask a suitable reader to explain the policy and identify the next step. Comprehension can be checked this way. Any change in booking behavior needs separate evidence.

@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#rory-sutherland", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning"]
+disciplines: ["marketing"]
+artifact_types: ["marketing-plan"]
+activities: ["position-offers"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "reframing", "strength": "bounded-application", "reason": "He helps find cases where changing context, uncertainty, ritual or perceived control can create a more useful experience than adding engineering complexity.", "limitation": "Do not mistake clever anecdotes for causal evidence."}]
+source_coverage: "RSU-R01 · consulted 2026-12-02. Ben Lillie’s follow-up interview, answer discussing which part of a rail journey travelers value. The original talk page provided descriptive material. [TED interview with Rory Sutherland](https://blog.ted.com/listen-to-creative-people-qa-with-rory-sutherland/amp/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Perspective is everything](https://www.ted.com/talks/rory_sutherland_perspective_is_everything?view=transcript) — primary talk.", "use_case": "He helps find cases where changing context, uncertainty, ritual or perceived control can create a more useful experience than adding engineering complexity.", "inspected_source": "**RSU-R01 · consulted 2026-12-02.** Ben Lillie’s follow-up interview, answer discussing which part of a rail journey travelers value. The original talk page provided descriptive material. [TED interview with Rory Sutherland](https://blog.ted.com/listen-to-creative-people-qa-with-rory-sutherland/amp/)", "worked_application": "**Great Minds worked application (fictional).** For a repair appointment, compare an earlier arrival with an accurate arrival window. Ask which uncertainty actually forces someone", "limitation": "**Boundary and validation.** His rail example proposes a rival explanation. It cannot establish local riders’ preferences or justify concealing material delays."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair reframing with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by reframing against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on reframing."}]
 ---
 
 # Rory Sutherland
@@ -138,3 +147,13 @@ Customer consequence: [valuable outcome]
 Market frame: [understandable category/context]
 Proof and remaining uncertainty: [source/test]
 ```
+
+## Primary-source research receipt
+
+**RSU-R01 · consulted 2026-12-02.** Ben Lillie’s follow-up interview, answer discussing which part of a rail journey travelers value. The original talk page provided descriptive material. [TED interview with Rory Sutherland](https://blog.ted.com/listen-to-creative-people-qa-with-rory-sutherland/amp/)
+
+**Documented decision.** Sutherland challenges the choice of objective before optimizing a train journey. Time on the train can be tolerable while purchasing, reaching the station or navigating it carries the unpleasant burden. The most expensive segment to alter may be the wrong segment to improve.
+
+**Great Minds worked application (fictional).** For a repair appointment, compare an earlier arrival with an accurate arrival window. Ask which uncertainty actually forces someone to stay home. Measure total time lost and perceived control, and keep urgent repairs on an explicit priority path.
+
+**Boundary and validation.** His rail example proposes a rival explanation. It cannot establish local riders’ preferences or justify concealing material delays.

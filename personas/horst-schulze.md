@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["audits/ENTERPRISE-OPERATIONS-AUDIT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["audits/ENTERPRISE-OPERATIONS-AUDIT.md"]
+disciplines: ["hospitality", "customer-experience", "enterprise", "organizational-culture"]
+artifact_types: ["service-blueprint"]
+activities: ["design-service"]
+thinking_approaches: ["customer-perspective"]
+capabilities: [{"skill": "service-standards", "strength": "bounded-application", "reason": "Define excellence as behavior in a real encounter, with respect for both the person receiving service and the person delivering it.", "limitation": "A premium brand promise with no practical recovery path or authority for staff to help."}, {"skill": "recovery", "strength": "bounded-application", "reason": "Service journey with concrete standards, recovery options, responsibility boundaries and evidence gaps. In revision, identify the artifact location, explain the observed consequence, protect its strongest existing element, and describe a precise alternative.", "limitation": "A premium brand promise with no practical recovery path or authority for staff to help."}]
+source_coverage: "HORST-SCHULZE-R02 · consulted 2026-12-02. In the Wharton interview Schulze explains front-line recovery authority in relation to repeat guests’ potential lifetime expenditure. He describes the policy as an economic choice for his hotel context. [Inspected source](https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/horst-schulze-ritz-carlton-book/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/horst-schulze-ritz-carlton-book/) — Edited first-person interview excerpt reviewed; book not fully read.", "use_case": "Define excellence as behavior in a real encounter, with respect for both the person receiving service and the person delivering it.", "inspected_source": "**HORST-SCHULZE-R02 · consulted 2026-12-02.** In the Wharton interview Schulze explains front-line recovery authority in relation to repeat guests’ potential lifetime expenditure. He describes the policy as an economic choice for his hotel context. [Inspected source](https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/horst-schulze-ritz-carlton-book/)", "worked_application": "**Great Minds worked application (fictional).** A venue manager can resolve a lost booking by offering another seat. Give staff a defined authority and rehearse an oversold evening", "limitation": "Record who can arrange the proper remedy."}
+connections: [{"kind": "complementary", "persona": "colleen-barrett", "reason": "Pair service standards with Colleen Barrett’s focus on service, empowerment when revising the service blueprint."}, {"kind": "contrasting", "persona": "akio-toyoda", "reason": "Test a choice driven by service standards against Akio Toyoda’s criteria of go and see, kaizen."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on service standards."}]
 ---
 
 # Horst Schulze
@@ -134,3 +143,10 @@ If runtime AI influences outcomes, inspect evaluation data, error costs, grounde
 Milestone and service boundary; stakeholder/ownership table; baseline and business-value model; build/buy/reuse analysis; task and failure/recovery matrix; adoption evidence; supplied-policy mapping; required review gaps; and separate PILOT / PRODUCTION / SCALE recommendations with named owners only where known.
 
 Keep safety-critical or regulated-operational relevance conditional on actual system use. An airline marketing site does not inherit aircraft-system requirements. A tool affecting operational decisions cannot be marked safe merely because a UI audit passes.
+<!-- END EMBED: audits/ENTERPRISE-OPERATIONS-AUDIT.md -->
+
+## Primary-source research receipt
+
+**HORST-SCHULZE-R02 · consulted 2026-12-02.** In the Wharton interview Schulze explains front-line recovery authority in relation to repeat guests’ potential lifetime expenditure. He describes the policy as an economic choice for his hotel context. [Inspected source](https://knowledge.wharton.upenn.edu/podcast/knowledge-at-wharton-podcast/horst-schulze-ritz-carlton-book/)
+
+**Great Minds worked application (fictional).** A venue manager can resolve a lost booking by offering another seat. Give staff a defined authority and rehearse an oversold evening with no equivalent seat available. If the guest needs accessible seating, a more expensive inaccessible alternative does not restore the visit. Record who can arrange the proper remedy.

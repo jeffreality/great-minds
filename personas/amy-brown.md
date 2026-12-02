@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#amy-brown", "reference/LEGACY-COMMUNICATION-ROUTER.md#Short-form social", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["social-writing"]
+artifact_types: ["social-post"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "brand-conversation", "strength": "bounded-application", "reason": "She offers a more specific lens for replies and timing than general influencer writing: react to an actual conversation with a relevant brand fact and personality.", "limitation": "A joke should not harm users or obscure relevant facts."}]
+source_coverage: "AMY-BROWN-R02 · consulted 2026-12-02. Brown’s Daily Dot interview describes finding the post through routine monitoring, how often the refrigeration question arose and her surprise at the reach of the exchange. This account concerns a particular conversation and placement beneath a promoted post. [Inspected source](https://dailydot.com/wendys-twitter-burn-interview)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Interview about Wendy's Twitter voice](https://dailydot.com/wendys-twitter-burn-interview) — practitioner interview lead.", "use_case": "She offers a more specific lens for replies and timing than general influencer writing: react to an actual conversation with a relevant brand fact and personality.", "inspected_source": "**AMY-BROWN-R02 · consulted 2026-12-02.** Brown’s Daily Dot interview describes finding the post through routine monitoring, how often the refrigeration question arose and her surprise at the reach of the exchange. This account concerns a particular conversation and placement beneath a promoted post. [Inspected source](https://dailydot.com/wendys-twitter-burn-interview)", "worked_application": "**Great Minds worked application (fictional).** A café gets a skeptical reply about its dairy-free sorbet. Draft a playful reply and a plain answer. Have a newcomer identify what t", "limitation": "Reserve that approach for a conversational exchange where the factual answer stays unmistakable."}
+connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair brand conversation with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by brand conversation against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on brand conversation."}]
 ---
 
 # Amy Brown
@@ -144,3 +153,9 @@ Truth check: [scope, counterexample, attribution]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Social reply / brand personality — Amy Brown, Phyllis Robinson, Arthur W. Page — Does it answer the real interaction with humanity and factual care?
+
+## Primary-source research receipt
+
+**AMY-BROWN-R02 · consulted 2026-12-02.** Brown’s Daily Dot interview describes finding the post through routine monitoring, how often the refrigeration question arose and her surprise at the reach of the exchange. This account concerns a particular conversation and placement beneath a promoted post. [Inspected source](https://dailydot.com/wendys-twitter-burn-interview)
+
+**Great Minds worked application (fictional).** A café gets a skeptical reply about its dairy-free sorbet. Draft a playful reply and a plain answer. Have a newcomer identify what the product contains from each. A joke that leaves an ingredient question unresolved loses. Reserve that approach for a conversational exchange where the factual answer stays unmistakable.

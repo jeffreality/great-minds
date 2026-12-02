@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#paul-graham", "reference/LEGACY-COMMUNICATION-ROUTER.md#Short-form social", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["social-writing"]
+artifact_types: ["social-post"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "clear-reasoning", "strength": "bounded-application", "reason": "He provides a demanding substance audit for short-form writing: a claim should be important, novel to its audience, correct and stated with justified strength.", "limitation": "Qualify claims when relevant evidence is missing."}, {"skill": "counterexamples", "strength": "bounded-application", "reason": "Revise the idea itself when evidence or counterexamples contradict the draft.", "limitation": "Qualify claims when relevant evidence is missing."}]
+source_coverage: "PG-S01, DIRECT. In the opening and “Recruit” section of his July 2013 essay, Graham describes the Collison brothers personally setting up willing Stripe users and Airbnb founders visiting hosts. His argument concerns feedback and adoption at an early stage. These reports describe the founders' work through Graham's account. They cannot isolate the causal effect of personal recruiting. Coverage here is limited to the opening through the Airbnb recruiting example. [Do Things that Don't Scale](https://paulgraham.com/ds.html)"
+maturity: 2
+maturity_evidence: {"source_record": "- [How to Write Usefully](https://www.paulgraham.com/useful.html) — primary essay, checked excerpt.", "use_case": "He provides a demanding substance audit for short-form writing: a claim should be important, novel to its audience, correct and stated with justified strength.", "inspected_source": "**PG-S01, DIRECT.** In the opening and “Recruit” section of his July 2013 essay, Graham describes the Collison brothers personally setting up willing Stripe users and Airbnb founders visiting hosts. His argument concerns feedback and adoption at an early stage. These reports describe the founders' work through Graham's account. They cannot isolate the causal effect of personal recruiting. Coverage here is limited to the opening through the Airbnb recruiting example. [Do Things that Don't Scale](https://paulgraham.com/ds.html)", "worked_application": "**Synthetic calibration case.** Three trial users abandon an import wizard. Preserve a working import path and offer one accompanied setup. Distinguish an unclear permission step f", "limitation": "Outcome untested."}
+connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair clear reasoning with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by clear reasoning against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on clear reasoning."}]
 ---
 
 # Paul Graham
@@ -148,3 +157,11 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Social thread or post — Shaan Puri, Paul Graham, Katelyn Bourgoin, Jack Butcher — Is the idea useful, truthful, relevant, concise and visually clear?
 - Data-driven article — Edward Tufte, Hans Rosling, Morgan Housel, Paul Graham — Do evidence, interpretation and scope support the claim?
 - Schwartz vs. Graham — Match message to reader awareness; never weaken factual standards for a more effective hook. — Change the amount and order of context, not the truth of the claim.
+
+## Research extension — recruiting the first users
+
+**PG-S01, DIRECT.** In the opening and “Recruit” section of his July 2013 essay, Graham describes the Collison brothers personally setting up willing Stripe users and Airbnb founders visiting hosts. His argument concerns feedback and adoption at an early stage. These reports describe the founders' work through Graham's account. They cannot isolate the causal effect of personal recruiting. Coverage here is limited to the opening through the Airbnb recruiting example. [Do Things that Don't Scale](https://paulgraham.com/ds.html)
+
+**PG-M01, original adaptation.** When a team proposes automating acquisition, observe one willing user reach the first useful result with a founder present. Record consent, each intervention, the friction it removed and what the user subsequently did alone. If the founder supplies the product's essential value indefinitely, model that labor before interpreting the session as demand for software.
+
+**Synthetic calibration case.** Three trial users abandon an import wizard. Preserve a working import path and offer one accompanied setup. Distinguish an unclear permission step from an input format the software cannot read. A general funnel critique would prioritize abandonment rates. The Graham lens asks which obstacle the founder can personally remove today to learn what deserves engineering tomorrow. Recheck the next unaided attempt. A customer declining access ends the experiment. Outcome untested.

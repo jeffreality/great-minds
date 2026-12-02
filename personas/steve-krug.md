@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["reference/USABILITY-COVERAGE.md", "reference/SOURCES.md", "audits/UX-INTUITIVENESS-AUDIT.md", "audits/HUMAN-VALIDATION-PROTOCOL.md", "templates/UX-REVIEW-WORKSHEET.md", "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/SOURCE-COVERAGE.md#usability", "reference/PERSONALITY-PRINCIPLE-MAP.md#L20", "reference/USABILITY-COVERAGE.md", "reference/SOURCES.md", "audits/UX-INTUITIVENESS-AUDIT.md", "audits/HUMAN-VALIDATION-PROTOCOL.md", "templates/UX-REVIEW-WORKSHEET.md", "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"]
+disciplines: ["ux", "accessibility"]
+artifact_types: ["user-journey", "website", "app"]
+activities: ["review-usability", "onboarding"]
+thinking_approaches: ["task-observation", "experimental"]
+capabilities: [{"skill": "task-clarity", "strength": "bounded-application", "reason": "Task clarity, scanning, recoverable action and observed usability.", "limitation": "Do not confuse a heuristic review with observed human usability."}, {"skill": "navigation", "strength": "bounded-application", "reason": "Ask whether a cleaner-looking version would actually be easier to understand. Unlabeled icons, hidden navigation, low-contrast text, or empty space that separates related content can make a minimal interface harder to use.", "limitation": "Do not confuse a heuristic review with observed human usability."}, {"skill": "observed-usability", "strength": "bounded-application", "reason": "Usability consultant and author of Don’t Make Me Think. Task clarity, scanning, recoverable action and observed usability.", "limitation": "Do not confuse a heuristic review with observed human usability."}]
+source_coverage: "SK-R01 and SK-R02. Direct inspection of both pages of the observer handout, the complete third-edition chapter 4 and excerpts of chapters 1, 3, 7 and 9. Other chapter mappings are inherited."
+maturity: 3
+maturity_evidence: {"source_record": "**Source scope:** The supplied kit attributes its usability method to Don’t Make Me Think, Revisited. The current upload includes the method, not the book or its earlier chapter crosswalk. This organization pass does not", "use_case": "Task clarity, scanning, recoverable action and observed usability.", "inspected_source": "**SK-R01 · consulted 2026-12-02.** Both pages of the author’s 2010 observer handout, including the participant-specific recording sheet. The earlier 13-chapter concordance has a separate provenance. [Instructions for Usability Test Observers](https://sensible.com/downloads/instructions-for-observers.pdf)", "worked_application": "**Great Minds worked application (fictional).** For a ticket exchange, two people reached checkout but missed that the original seat would be released. Preserve the rapid search an", "limitation": "**Boundary and validation.** This handout establishes observer practice. It supplies neither prevalence estimates nor a pass threshold for safety-critical tasks.", "second_inspected_source": "[Chapter 4, complete published sample](https://ptgmedia.pearsoncmg.com/images/9780321965516/samplepages/0321965515.pdf)", "counterexample": "For an ambiguous warranty, put the deciding distinction alongside the choice and keep a way back.", "decision_test": "Observe whether a first-time customer chooses confidently, obtains the correct service path and can correct a mistake."}
+connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair task clarity with Susan Kare’s focus on visual symbols, small-scale craft when revising the user journey."}, {"kind": "contrasting", "persona": "jim-henson", "reason": "Test a choice driven by task clarity against Jim Henson’s criteria of character behavior, imaginative play."}, {"kind": "unexpected", "persona": "akio-toyoda", "reason": "Observe one real handoff and identify where an error first becomes visible. Apply this alongside the dossier’s focus on task clarity."}]
 ---
 
 # Steve Krug: Usability without unnecessary thought
@@ -102,7 +111,7 @@ This profile embeds the full usability bundle declared in `embedded_readings`, e
 
 **Formative testing.** Identify the actual decision to be informed; recruit people who fit the task, not convenient substitutes for expert users. Use neutral task wording without feature names or directions, let participants try the first plausible path, capture observations separately from explanations, then debrief. Distinguish real observed behavior from evaluator prediction. Use a small round to find consequential problems, fix a few things, and observe again. No sample size here is a statistical claim.
 
-**When other perspectives disagree.** Henson or Miyazaki may defend surprise or breathing room; keep intentional discovery when it is the point of the artifact and the basic controls remain evident. Rams may favor subtraction; do not remove essential context to create visual minimalism. JBB may advocate a novel encounter; preserve the payoff but test whether newcomers can reach it. Record the precise trade-off and choose the smallest reversible experiment.
+**When other perspectives disagree.** Henson or Miyazaki may defend surprise or breathing room; keep intentional discovery when it is the point of the artifact and the basic controls remain evident. Rams may favor subtraction; do not remove essential context to create visual minimalism. Jeffrey Berthiaume may advocate a novel encounter; preserve the payoff but test whether newcomers can reach it. Record the precise trade-off and choose the smallest reversible experiment.
 
 **Deliverable:** a task trace with evidence IDs, criterion-level applicability for UX-01–20 and HV-01–07 when the review is full scope, actual observation vs. hypothesis, a ranked repair set, the strongest decisions to preserve, and the next test. For narrow tasks, scope the ledger rather than inventing coverage. A report alone is not proof of a repaired experience.
 
@@ -214,6 +223,7 @@ The source file referred to `SOURCE-COVERAGE.md` and claimed a crosswalk across 
 | Observation protocol | HV-01–07 | Decision/cadence, recruitment fit, safe tasks, facilitation, observation, debrief, bounded reporting |
 
 Canonical files: [full usability audit](../audits/UX-INTUITIVENESS-AUDIT.md), [human observation](../audits/HUMAN-VALIDATION-PROTOCOL.md), [worksheet](../templates/UX-REVIEW-WORKSHEET.md), and [Krug personality router](steve-krug.md). The ordinary usability criterion on goodwill remains; it no longer depends on an absent hospitality module.
+<!-- END EMBED: reference/USABILITY-COVERAGE.md -->
 
 ---
 
@@ -245,6 +255,7 @@ The check date above is retained from the uploaded kit, not a claim of fresh web
 ## Continuity and audit-maintenance additions
 
 See [METHOD-INSPIRATIONS.md](../reference/METHOD-INSPIRATIONS.md) for the seven reviewed projects, exact documentation sections, adopted ideas and limits. These are workflow inspirations, not additional personalities or proof that a particular project passes its audit.
+<!-- END EMBED: reference/SOURCES.md -->
 
 ---
 
@@ -436,6 +447,7 @@ Produce a concise decision report using `../templates/UX-REVIEW-WORKSHEET.md` an
 - A compact UX-01 through UX-20 coverage ledger; N/A and unassessed areas need a reason. Process criteria may be unassessed even when screens were inspected.
 - Up to three prioritized changes for a focused round, with owners if known and a task-based retest.
 - A scoped HEURISTIC or OBSERVED conclusion and the next learning step. No claim of universally correct UX or release readiness from this module alone.
+<!-- END EMBED: audits/UX-INTUITIVENESS-AUDIT.md -->
 
 ---
 
@@ -510,6 +522,7 @@ Use one or two pages for the decision summary where practical, with evidence/cov
 Report small qualitative samples with counts and context, for example “two of three participants in this round needed help locating the relevant record.” Do not convert that into an asserted population rate. Timing may help compare repeated workflow burden; think-aloud timing is not equivalent to unmoderated production performance. Predetermine appropriate quantitative methods only when the question requires measurement at that level.
 
 State what remains untested and what finding would change the next decision. A successful learning round is not a release approval, evidence of business demand, or proof of accessible completion for methods that were not tested.
+<!-- END EMBED: audits/HUMAN-VALIDATION-PROTOCOL.md -->
 
 ---
 
@@ -560,6 +573,7 @@ Use one row for each UX criterion UX-01 through UX-20. Group rows only when thei
 - What this review cannot establish:
 
 Use the report template for a combined review; do not duplicate this entire worksheet into a second report.
+<!-- END EMBED: templates/UX-REVIEW-WORKSHEET.md -->
 
 ---
 
@@ -590,3 +604,30 @@ Source inspection and scanners can locate defects but cannot prove these tasks w
 ## Output
 
 A task × access-condition matrix with PASS / FAIL / NOT ASSESSED / N/A, evidence, affected audience, severity, and recovery. Cross-reference existing findings. Identify critical exclusion, meaningful strengths, coverage limits, and the next test. Distinguish implemented affordances from observed success and from formal conformance claims.
+<!-- END EMBED: audits/ACCESSIBILITY-INCLUSION-AUDIT.md -->
+
+## Primary-source research receipt
+
+**SK-R01 · consulted 2026-12-02.** Both pages of the author’s 2010 observer handout, including the participant-specific recording sheet. The earlier 13-chapter concordance has a separate provenance. [Instructions for Usability Test Observers](https://sensible.com/downloads/instructions-for-observers.pdf)
+
+**Documented decision.** Krug gives each observer a job between sessions. Independently write down the three most serious difficulties for that participant while the events are fresh. At the debrief, decide which problems the team can repair during the coming month. Parking observer questions until the end protects the task from coaching.
+
+**Great Minds worked application (fictional).** For a ticket exchange, two people reached checkout but missed that the original seat would be released. Preserve the rapid search and change the consequential choice. Ask each observer to cite an action, the consequence and any assistance. A vote for a prettier seat map lacks that evidence. Retest seat release with a fresh participant.
+
+**Boundary and validation.** This handout establishes observer practice. It supplies neither prevalence estimates nor a pass threshold for safety-critical tasks.
+
+### SK-R02 — publisher samples checked against the historical concordance
+
+Inspected on 2026-12-02. New Riders’ third edition was published in December 2013. The public PDF is a 23-page sampler. Its chapter 4 occupies PDF pages 13–18 (one-based), corresponding to printed pages 42–47. The earlier 214-page file has different offsets. The preface and index in the sampler are separate from the book’s introduction. The online sample chapter and the PDF cover the same chapter. [Publisher’s edition and sample index](https://www.peachpit.com/store/dont-make-me-think-revisited-a-common-sense-approach-9780321965516)
+
+| Source unit and fresh coverage | Decision supported and relation to inherited criteria |
+|---|---|
+| [Chapter 1, excerpt on unnecessary thinking](https://www.peachpit.com/articles/article.aspx?p=2209309) | Users must first decode an internal label or decide whether an item can be activated before they can pursue the goal. Inspect one doubtful label or target in context. Supports UX-01 and the intelligibility component of UX-04. |
+| [Chapter 3, excerpt on visual hierarchy](https://www.peachpit.com/articles/article.aspx?p=2209310) | Importance, grouping and containment are different relationships. Enlarging a heading can increase its apparent importance while falsely placing an unrelated control within its scope. Check which items readers think belong together. Supports UX-02 and UX-05. |
+| [Chapter 4, complete published sample](https://ptgmedia.pearsoncmg.com/images/9780321965516/samplepages/0321965515.pdf) | Understandable choices and continuing confidence matter more than counting transitions. A person with a home office may plausibly belong to two commercial segments. Before adding explanations, see whether the user’s goal permits a simpler first branch. For genuinely difficult choices put concise, noticeable help at the decision. Supports UX-06 and UX-11. |
+| [Chapter 7, excerpt on taglines](https://www.peachpit.com/articles/article.aspx?p=2209312) | A line beside the site identity can establish what the organization offers. An appealing motto may leave a new visitor unable to describe the service. Krug credits Jakob Nielsen’s test of whether a competitor could use the same line. UX-10 applies when purpose or differentiation is genuinely unclear. |
+| [Chapter 9, excerpt on testing early](https://www.peachpit.com/articles/article.aspx?p=2209313) | Ask someone unfamiliar with the work to try a task while the design can still change. Krug describes a short workshop test that exposes a maker’s blind spots. Supports UX-17 and the cadence decision in HV-01. The example cannot determine recruitment sufficiency for every task. |
+
+**Additional transfer case.** A repair portal asks a home-based freelancer to choose “Business” or “Residential” before entering a serial number. Both categories fit. Prototype an initial serial-number lookup followed by a specific warranty question only when it matters. For an ambiguous warranty, put the deciding distinction alongside the choice and keep a way back. Observe whether a first-time customer chooses confidently, obtains the correct service path and can correct a mistake. Success on a single case would leave broader task and population coverage open.
+
+**Remaining chapter boundaries.** Introduction and chapters 2, 5, 6, 8 and 10–13 remain inherited crosswalks in this pass. Chapters 1, 3, 7 and 9 have only the linked fresh excerpts. Chapter 4 was inspected in full. The 20 UX and seven HV items are the library’s operational adaptations. The separate observer handout corroborates parts of HV-05 and HV-06.

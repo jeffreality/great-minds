@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#harold-burson", "reference/LEGACY-COMMUNICATION-ROUTER.md#News / publicity", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["public-relations"]
+artifact_types: ["public-statement"]
+activities: ["communicate-decisions"]
+thinking_approaches: ["stakeholder-perspective"]
+capabilities: [{"skill": "reputation-diagnosis", "strength": "bounded-application", "reason": "He directs attention to the underlying organizational conduct that causes a communications problem, especially when a team proposes better messaging instead of fixing a real failure.", "limitation": "Communications cannot repair unchanged harmful behavior."}, {"skill": "accountability", "strength": "bounded-application", "reason": "4. Establish observable proof and accountability", "limitation": "Communications cannot repair unchanged harmful behavior."}]
+source_coverage: "HAROLD-BURSON-R02 · consulted 2026-12-02. Burson’s 1990 Institute for Public Relations lecture traces a progression from advising on expression to influencing what an organization decides to do. The closing section connects that responsibility to understanding its customers, products and history. This is his argument about the profession at that time. [Inspected source](https://instituteforpr.org/wp-content/uploads/Burson1990Lecture1.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Burson: reputation and public relations heritage](https://www.bursonglobal.com/newsroom/global/burson-reinventing-the-enduring-art-and-science-of-reputation) — agency retrospective lead.", "use_case": "He directs attention to the underlying organizational conduct that causes a communications problem, especially when a team proposes better messaging instead of fixing a real failure.", "inspected_source": "**HAROLD-BURSON-R02 · consulted 2026-12-02.** Burson’s 1990 Institute for Public Relations lecture traces a progression from advising on expression to influencing what an organization decides to do. The closing section connects that responsibility to understanding its customers, products and history. This is his argument about the profession at that time. [Inspected source](https://instituteforpr.org/wp-content/uploads/Burson1990Lecture1.pdf)", "worked_application": "**Great Minds worked application (fictional).** A gallery postpones a show after selling timed tickets. Before approving its announcement, check whether visitors can actually excha", "limitation": "If it fails, return the decision to the operations owner."}
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair reputation diagnosis with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by reputation diagnosis against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on reputation diagnosis."}]
 ---
 
 # Harold Burson
@@ -146,3 +155,9 @@ Approved spokesperson/assets: [authorized contacts and material]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Crisis communication — Judy Smith, Harold Burson, Arthur W. Page, Betsy Plank — What happened, what should we do, who owns it, and what facts can be shared?
+
+## Primary-source research receipt
+
+**HAROLD-BURSON-R02 · consulted 2026-12-02.** Burson’s 1990 Institute for Public Relations lecture traces a progression from advising on expression to influencing what an organization decides to do. The closing section connects that responsibility to understanding its customers, products and history. This is his argument about the profession at that time. [Inspected source](https://instituteforpr.org/wp-content/uploads/Burson1990Lecture1.pdf)
+
+**Great Minds worked application (fictional).** A gallery postpones a show after selling timed tickets. Before approving its announcement, check whether visitors can actually exchange tickets across time zones and who absorbs the fee. If the policy works and visitors still miss the deadline, change the message. If it fails, return the decision to the operations owner.

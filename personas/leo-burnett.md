@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#leo-burnett", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["advertising"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts", "naming"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "inherent-product-drama", "strength": "bounded-application", "reason": "He asks whether a campaign's hook emerges from something naturally interesting about the product and the people who use it.", "limitation": "A character must strengthen product recognition."}, {"skill": "character", "strength": "bounded-application", "reason": "Advertising creative and founder of the agency bearing his name, associated with memorable character-led campaigns and the idea of finding the inherent drama in a product.", "limitation": "A character must strengthen product recognition."}]
+source_coverage: "LB-R01 · consulted 2026-12-02. Agency’s reproduction of the 1967 farewell speech, passages on loose ends and the relationship of words to pictures. [When to Take My Name off the Door](https://leoburnett.az/thinking/when-to-take-my-name-off-the-door/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Advertising Hall of Fame: Leo Burnett](https://advertisinghalloffame.org/inductee/leo-burnett/) — professional biography and work lead.", "use_case": "He asks whether a campaign's hook emerges from something naturally interesting about the product and the people who use it.", "inspected_source": "**LB-R01 · consulted 2026-12-02.** Agency’s reproduction of the 1967 farewell speech, passages on loose ends and the relationship of words to pictures. [When to Take My Name off the Door](https://leoburnett.az/thinking/when-to-take-my-name-off-the-door/)", "worked_application": "**Great Minds worked application (fictional).** A poster shows a spotless reusable cup beneath a claim about a take-back program. Walk to the depicted venue and check the return po", "limitation": "**Counterexample and test.** A beautifully matched image and sentence still need operational evidence. Keep the simpler factual sign if the more dramatic treatment implie"}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair inherent product drama with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by inherent product drama against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on inherent product drama."}]
 ---
 
 # Leo Burnett
@@ -147,3 +156,13 @@ Desired response: [appropriate next action]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Advertisement / campaign concept — David Ogilvy, Bill Bernbach, Leo Burnett, Dave Trott — Does the idea reveal a product truth, earn notice, communicate, and persuade?
+
+## Primary-source research receipt
+
+**LB-R01 · consulted 2026-12-02.** Agency’s reproduction of the 1967 farewell speech, passages on loose ends and the relationship of words to pictures. [When to Take My Name off the Door](https://leoburnett.az/thinking/when-to-take-my-name-off-the-door/)
+
+**Documented decision.** Burnett gives employees observable grounds for questioning the agency’s continued use of his name. His craft standard includes the combined effect of copy and image and conscientious follow-through.
+
+**Great Minds worked application (fictional).** A poster shows a spotless reusable cup beneath a claim about a take-back program. Walk to the depicted venue and check the return point. Revise the copy and photograph together so a customer can recognize how the promise is honored.
+
+**Counterexample and test.** A beautifully matched image and sentence still need operational evidence. Keep the simpler factual sign if the more dramatic treatment implies service the venue cannot provide.

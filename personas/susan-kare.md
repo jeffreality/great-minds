@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["techniques/PURPOSEFUL-DELIGHT.md", "techniques/CRAFT-FINISH-GATE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["techniques/PURPOSEFUL-DELIGHT.md", "techniques/CRAFT-FINISH-GATE.md"]
+disciplines: ["design", "ux", "delight", "accessibility", "brand", "whimsy"]
+artifact_types: ["design-prototype", "icon", "app"]
+activities: ["critique-design"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "visual-symbols", "strength": "bounded-application", "reason": "Create symbols that communicate their job and remain recognizable under tight visual constraints.", "limitation": "Decorative icons that are only understandable after reading a manual."}]
+source_coverage: "SKA-R01 · consulted 2026-12-02. Susan Kare interviewed by Alex Soojung-Kim Pang, September 8, 2000. Sections “Metaphors,” “Designing Icons” and “User testing.” Kare credits Bill Atkinson’s lasso form and describes refining it. [Stanford Macintosh oral history](https://web.stanford.edu/dept/SUL/sites/mac/primary/interviews/kare/trans.html)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://web.stanford.edu/dept/SUL/sites/mac/primary/interviews/kare/index.html) — Stanford oral-history introduction and MoMA icon collection consulted; full interview not reread.", "use_case": "Create symbols that communicate their job and remain recognizable under tight visual constraints.", "inspected_source": "**SKA-R01 · consulted 2026-12-02.** Susan Kare interviewed by Alex Soojung-Kim Pang, September 8, 2000. Sections “Metaphors,” “Designing Icons” and “User testing.” Kare credits Bill Atkinson’s lasso form and describes refining it. [Stanford Macintosh oral history](https://web.stanford.edu/dept/SUL/sites/mac/primary/interviews/kare/trans.html)", "worked_application": "**Great Minds worked application (fictional).** A map editor uses a pin-shaped cursor to drop a meeting point. Show two candidates at production size. Ask first what each does, the", "limitation": "No placement test has been run."}
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair visual symbols with Richard Feynman’s focus on mechanisms, predictions when revising the design prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by visual symbols against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on visual symbols."}]
 ---
 
 # Susan Kare
@@ -91,6 +100,7 @@ Source inspiration: [The Agency, Whimsy Injector](https://github.com/msitarzewsk
 5. Observe task completion, repeated-use annoyance, unprompted delight/recall and accessibility. Record real observations; no invented engagement percentages, default gamification, streaks or retention requirements.
 
 Deliverable: moment, intended emotional/functional benefit, proposed variants, accessibility and performance constraints, validation and removal criterion.
+<!-- END EMBED: techniques/PURPOSEFUL-DELIGHT.md -->
 
 ---
 
@@ -101,3 +111,12 @@ Deliverable: moment, intended emotional/functional benefit, proposed variants, a
 # Craft finish gate
 
 Inspired by The Agency's finish-oriented specialists and [Impeccable](https://github.com/pbakaus/impeccable). Original local protocol: choose Rams, Ive, Kare, Carson, Lefebure, Rolfe or Hegarty to contribute the named analytical lenses. Inspect the actual artifact at representative sizes, in multiple states and in the intended medium. Check authored visual hierarchy, spacing, typography, density, consistency, affordance, copy, responsive/adaptive behavior, accessibility and errors. Separate intentional expressive choices from accidental inconsistency; do not prescribe one trendy aesthetic. Identify two protected strengths, if evidenced, and the smallest high-impact correction. Compare against the project brief and actual product, not an imagined universal style. Use existing DESIGN-CRAFT, UX and accessibility methods for formal criteria. Do not declare production ready from screenshots.
+<!-- END EMBED: techniques/CRAFT-FINISH-GATE.md -->
+
+## Primary-source research receipt
+
+**SKA-R01 · consulted 2026-12-02.** Susan Kare interviewed by Alex Soojung-Kim Pang, September 8, 2000. Sections “Metaphors,” “Designing Icons” and “User testing.” Kare credits Bill Atkinson’s lasso form and describes refining it. [Stanford Macintosh oral history](https://web.stanford.edu/dept/SUL/sites/mac/primary/interviews/kare/trans.html)
+
+**Documented decision.** Kare describes comparing several fill-tool metaphors, including a roller and a pouring can. She checked shapes enlarged and at actual size. A cursor must also be easy to aim at its active pixel. Recognizing an object, remembering an action after one explanation and hitting the intended location are different achievements.
+
+**Great Minds worked application (fictional).** A map editor uses a pin-shaped cursor to drop a meeting point. Show two candidates at production size. Ask first what each does, then ask the person to place a pin exactly on a junction. If users name the pin but aim with its head, move or reveal the active point and repeat. Preserve a familiar shape if the error comes from targeting. Accessibility and platform conventions require separate local checks. No placement test has been run.

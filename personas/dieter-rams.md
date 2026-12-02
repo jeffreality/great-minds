@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["techniques/CRAFT-FINISH-GATE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L21", "techniques/CRAFT-FINISH-GATE.md"]
+disciplines: ["design", "ux", "product"]
+artifact_types: ["design-prototype"]
+activities: ["critique-design"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "purposeful-design", "strength": "bounded-application", "reason": "Purpose, legibility, durability and restraint without forcing a uniform aesthetic.", "limitation": "Apply simplicity to the intended purpose, not as a style mandate."}, {"skill": "restraint", "strength": "bounded-application", "reason": "Industrial designer known for work at Braun and Vitsœ and the ten principles of good design. Purpose, legibility, durability and restraint without forcing a uniform aesthetic.", "limitation": "Apply simplicity to the intended purpose, not as a style mandate."}, {"skill": "durability", "strength": "bounded-application", "reason": "Industrial designer known for work at Braun and Vitsœ and the ten principles of good design. Purpose, legibility, durability and restraint without forcing a uniform aesthetic.", "limitation": "Apply simplicity to the intended purpose, not as a style mandate."}]
+source_coverage: "DR-R01 · consulted 2026-12-02. Vitsœ’s published Rams principles, especially understandable structure, unobtrusiveness, honesty and the object captions. Vitsœ credits Jürgen Greubel alongside Rams on the MPZ 21 and Dietrich Lubs for the ET 66. [Good design](https://www.vitsoe.com/us/about/good-design)"
+maturity: 2
+maturity_evidence: {"source_record": "The principle sequence below follows [Vitsœ's account](https://www.vitsoe.com/us/about/good-design). The tests, evidence rules, and software translations are this kit's own method.", "use_case": "Purpose, legibility, durability and restraint without forcing a uniform aesthetic.", "inspected_source": "**DR-R01 · consulted 2026-12-02.** Vitsœ’s published Rams principles, especially understandable structure, unobtrusiveness, honesty and the object captions. Vitsœ credits Jürgen Greubel alongside Rams on the MPZ 21 and Dietrich Lubs for the ET 66. [Good design](https://www.vitsoe.com/us/about/good-design)", "worked_application": "**Great Minds worked application (fictional).** A thermostat dial has a smooth face and one unlabeled light. Compare a small marker showing the setpoint and a distinct indicator fo", "limitation": "The proposed device is fictional."}
+connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair purposeful design with Susan Kare’s focus on visual symbols, small-scale craft when revising the design prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by purposeful design against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on purposeful design."}]
 ---
 
 # Dieter Rams: Purposeful, durable design
@@ -125,3 +134,12 @@ Profile and canonical method: [DIETER-RAMS.md](dieter-rams.md). DR-01–DR-10 id
 # Craft finish gate
 
 Inspired by The Agency's finish-oriented specialists and [Impeccable](https://github.com/pbakaus/impeccable). Original local protocol: choose Rams, Ive, Kare, Carson, Lefebure, Rolfe or Hegarty to contribute the named analytical lenses. Inspect the actual artifact at representative sizes, in multiple states and in the intended medium. Check authored visual hierarchy, spacing, typography, density, consistency, affordance, copy, responsive/adaptive behavior, accessibility and errors. Separate intentional expressive choices from accidental inconsistency; do not prescribe one trendy aesthetic. Identify two protected strengths, if evidenced, and the smallest high-impact correction. Compare against the project brief and actual product, not an imagined universal style. Use existing DESIGN-CRAFT, UX and accessibility methods for formal criteria. Do not declare production ready from screenshots.
+<!-- END EMBED: techniques/CRAFT-FINISH-GATE.md -->
+
+## Primary-source research receipt
+
+**DR-R01 · consulted 2026-12-02.** Vitsœ’s published Rams principles, especially understandable structure, unobtrusiveness, honesty and the object captions. Vitsœ credits Jürgen Greubel alongside Rams on the MPZ 21 and Dietrich Lubs for the ET 66. [Good design](https://www.vitsoe.com/us/about/good-design)
+
+**Documented decision.** Product form should show how an object works, while giving people room to use it for their own purpose. Decorative restraint is only one possible result. Rams links careful detailing to respect for everyday use, and limits the promises appearance makes about capability.
+
+**Great Minds worked application (fictional).** A thermostat dial has a smooth face and one unlabeled light. Compare a small marker showing the setpoint and a distinct indicator for heating. If residents can set it but cannot tell whether it is actively heating, removing another mark makes the structure harder to understand. Test the two judgments separately. The proposed device is fictional.

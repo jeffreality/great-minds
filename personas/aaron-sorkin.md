@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#aaron-sorkin", "reference/LEGACY-COMMUNICATION-ROUTER.md#Story"]
+disciplines: ["storytelling"]
+artifact_types: ["story", "chart"]
+activities: ["shape-narrative", "onboarding"]
+thinking_approaches: ["narrative-reasoning"]
+capabilities: [{"skill": "dramatic-structure", "strength": "bounded-application", "reason": "He offers a way to diagnose polished product stories in which nothing consequential happens or no one wants anything specific.", "limitation": "Not every workflow needs manufactured conflict."}, {"skill": "intention", "strength": "bounded-application", "reason": "Playwright and screenwriter associated with The West Wing, The Social Network and A Few Good Men. His teaching on screenwriting discusses the dramatic relationship between intention and obstacle.", "limitation": "Not every workflow needs manufactured conflict."}, {"skill": "conflict", "strength": "bounded-application", "reason": "Make reversals change available choices; avoid artificial conflict whose outcome is predetermined.", "limitation": "Not every workflow needs manufactured conflict."}]
+source_coverage: "AARON-SORKIN-R02 · consulted 2026-12-02. In the public opening of the screenwriting lesson, Sorkin uses his own habit of writing lively dialogue to explain why a character needs a pressing want and a substantial obstacle. The preview covers the opening exercise. [Inspected source](https://www.masterclass.com/classes/aaron-sorkin-teaches-screenwriting/chapters/intention-obstacle-11ba8c15-7856-490d-85bb-eb0601e02c55)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Aaron Sorkin teaches screenwriting: intention and obstacle](https://www.masterclass.com/classes/aaron-sorkin-teaches-screenwriting/chapters/intention-obstacle-11ba8c15-7856-490d-85bb-eb0601e02c55) — author teaching le", "use_case": "He offers a way to diagnose polished product stories in which nothing consequential happens or no one wants anything specific.", "inspected_source": "**AARON-SORKIN-R02 · consulted 2026-12-02.** In the public opening of the screenwriting lesson, Sorkin uses his own habit of writing lively dialogue to explain why a character needs a pressing want and a substantial obstacle. The preview covers the opening exercise. [Inspected source](https://www.masterclass.com/classes/aaron-sorkin-teaches-screenwriting/chapters/intention-obstacle-11ba8c15-7856-490d-85bb-eb0601e02c55)", "worked_application": "**Great Minds worked application (fictional).** Two volunteers banter over a rehearsal booking. Give one a train to catch and the other a lighting cue they cannot sign off early. R", "limitation": "Keep a pause that reveals their friendship even if it advances neither task."}
+connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair dramatic structure with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by dramatic structure against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on dramatic structure."}]
 ---
 
 # Aaron Sorkin
@@ -139,3 +148,9 @@ Clues: [details the audience can interpret]
 Payoff: [what actually changed]
 Implication: [why it matters, within the evidence]
 ```
+
+## Primary-source research receipt
+
+**AARON-SORKIN-R02 · consulted 2026-12-02.** In the public opening of the screenwriting lesson, Sorkin uses his own habit of writing lively dialogue to explain why a character needs a pressing want and a substantial obstacle. The preview covers the opening exercise. [Inspected source](https://www.masterclass.com/classes/aaron-sorkin-teaches-screenwriting/chapters/intention-obstacle-11ba8c15-7856-490d-85bb-eb0601e02c55)
+
+**Great Minds worked application (fictional).** Two volunteers banter over a rehearsal booking. Give one a train to catch and the other a lighting cue they cannot sign off early. Read each exchange aloud and mark where it changes what someone can do next. Keep a pause that reveals their friendship even if it advances neither task.

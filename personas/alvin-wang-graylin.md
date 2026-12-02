@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L07", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["spatial-computing", "innovation", "xr"]
+artifact_types: ["experience-prototype", "presentation", "prototype"]
+activities: ["prototype-interactions", "prototyping"]
+thinking_approaches: ["experiential-design", "speculative"]
+capabilities: [{"skill": "human-benefit", "strength": "bounded-application", "reason": "Human consequences and credible paths from emerging technology to useful experience.", "limitation": "Separate forecasts from demonstrated capability."}]
+source_coverage: "ALVIN-WANG-GRAYLIN-R02 · consulted 2026-12-02. In AWE’s Hall of Fame Q&A, Graylin separately identifies comfort, content availability, the difficulty of changing habits and the problem of persuading creators to serve a small device audience. These are a practitioner’s observed barriers and judgments. [Inspected source](https://www.awexr.com/blog/966-xr-hall-of-fame-q-a-with-alvin-wang-graylin)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Human consequences and credible paths from emerging technology to useful experience.", "inspected_source": "**ALVIN-WANG-GRAYLIN-R02 · consulted 2026-12-02.** In AWE’s Hall of Fame Q&A, Graylin separately identifies comfort, content availability, the difficulty of changing habits and the problem of persuading creators to serve a small device audience. These are a practitioner’s observed barriers and judgments. [Inspected source](https://www.awexr.com/blog/966-xr-hall-of-fame-q-a-with-alvin-wang-graylin)", "worked_application": "**Great Minds worked application (fictional).** For an XR gallery, try one completed exhibit with glasses wearers before commissioning ten rooms. Record why visitors stop, and whet", "limitation": "It cannot establish supply of new work or long-term demand."}
+connections: [{"kind": "complementary", "persona": "brenda-laurel", "reason": "Pair human benefit with Brenda Laurel’s focus on agency, enacted experience when revising the experience prototype."}, {"kind": "contrasting", "persona": "don-norman", "reason": "Test a choice driven by human benefit against Don Norman’s criteria of perceived actions, conventions."}, {"kind": "unexpected", "persona": "es-devlin", "reason": "Stage the sequence at human scale and inspect what the audience can perceive at each transition. Apply this alongside the dossier’s focus on human benefit."}]
 ---
 
 # Alvin Wang Graylin: Human value and credible technological futures
@@ -231,3 +240,10 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**ALVIN-WANG-GRAYLIN-R02 · consulted 2026-12-02.** In AWE’s Hall of Fame Q&A, Graylin separately identifies comfort, content availability, the difficulty of changing habits and the problem of persuading creators to serve a small device audience. These are a practitioner’s observed barriers and judgments. [Inspected source](https://www.awexr.com/blog/966-xr-hall-of-fame-q-a-with-alvin-wang-graylin)
+
+**Great Minds worked application (fictional).** For an XR gallery, try one completed exhibit with glasses wearers before commissioning ten rooms. Record why visitors stop, and whether someone who completed it would seek a second exhibit. A brief tryout can expose discomfort. It cannot establish supply of new work or long-term demand.

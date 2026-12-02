@@ -14,7 +14,18 @@
     "activation",
     "thinking_signature",
     "source_paths",
-    "required_readings"
+    "required_readings",
+    "embedded_readings",
+    "embedded_sources",
+    "disciplines",
+    "artifact_types",
+    "activities",
+    "thinking_approaches",
+    "maturity",
+    "maturity_evidence",
+    "source_coverage",
+    "capabilities",
+    "connections"
   ],
   "properties": {
     "schema_version": {
@@ -74,10 +85,66 @@
         "allergies",
         "counterweight",
         "assessment_status"
-      ]
+      ],
+      "properties": {
+        "status": {
+          "type": "string",
+          "minLength": 1
+        },
+        "archetypal_roles": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "work_strengths": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "lexicon": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "allergies": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "counterweight": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assessment_status": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
     },
     "source_paths": {
-      "type": "array"
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
     },
     "required_readings": {
       "type": "array",
@@ -96,8 +163,162 @@
     "embedded_sources": {
       "type": "array",
       "items": {
-        "type": "string"
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "edition": {
+      "type": "string",
+      "minLength": 1
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "disciplines": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "artifact_types": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "activities": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "thinking_approaches": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "maturity": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "maturity_evidence": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
       }
+    },
+    "source_coverage": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capabilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "skill",
+          "strength",
+          "reason",
+          "limitation"
+        ],
+        "properties": {
+          "skill": {
+            "type": "string",
+            "minLength": 1
+          },
+          "strength": {
+            "enum": [
+              "editorial-fit",
+              "bounded-application",
+              "calibrated"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "limitation": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "kind",
+          "persona",
+          "reason"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "complementary",
+              "contrasting",
+              "unexpected"
+            ]
+          },
+          "persona": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "uniqueItems": true
+    },
+    "namespace": {
+      "const": "great-minds"
+    },
+    "qualified_id": {
+      "type": "string",
+      "pattern": "^great-minds/[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "legacy_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
     }
-  }
+  },
+  "additionalProperties": false
 }

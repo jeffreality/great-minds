@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/PERSONALITY-PRINCIPLE-MAP.md#L12", "reference/PERSONALITY-SOURCES.md#named-records", "RUN-CREATIVE-CRITIQUE.md"]
+disciplines: ["creative-direction"]
+artifact_types: ["creative-brief", "presentation"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "art-direction", "strength": "bounded-application", "reason": "Intentional detail and visual ideas that survive beyond the pitch.", "limitation": "Craft preferences must respect the audience and context."}, {"skill": "visual-judgment", "strength": "bounded-application", "reason": "The joint public craft lesson moves from language to design observation: environments, objects, architecture and other fields can inform visual judgment. The course treats writing, design and direction as connected disciplines.", "limitation": "Craft preferences must respect the audience and context."}, {"skill": "execution", "strength": "bounded-application", "reason": "5. What specific direction would improve the execution without erasing its character?", "limitation": "Craft preferences must respect the audience and context."}]
+source_coverage: "RSL-R01 · consulted 2026-12-02. Silverstein’s first-person account of learning from Hal Riney and art director Jerry Andelin. The shared course preview does not identify every speaker. [Starting Out, Rich Silverstein](https://digiday.com/marketing/starting-goodby-silverstein-partners-rich-silverstein/)"
+maturity: 2
+maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Intentional detail and visual ideas that survive beyond the pitch.", "inspected_source": "**RSL-R01 · consulted 2026-12-02.** Silverstein’s first-person account of learning from Hal Riney and art director Jerry Andelin. The shared course preview does not identify every speaker. [Starting Out, Rich Silverstein](https://digiday.com/marketing/starting-goodby-silverstein-partners-rich-silverstein/)", "worked_application": "**Great Minds worked application (fictional).** A repair-service spot lands its joke before viewers see what was repaired. Compare two cuts using the same performance. Move the rea", "limitation": "**Boundary and validation.** This interview supports the craft apprenticeship and decisions named, without assigning the team’s advertisements to one author."}
+connections: [{"kind": "complementary", "persona": "pum-lefebure", "reason": "Pair art direction with Pum Lefebure’s focus on visual identity, brand character when revising the creative brief."}, {"kind": "contrasting", "persona": "dieter-rams", "reason": "Test a choice driven by art direction against Dieter Rams’s criteria of purposeful design, restraint."}, {"kind": "unexpected", "persona": "ursula-k-le-guin", "reason": "Retell the premise from the position of someone subject to its rules and inspect what changes. Apply this alongside the dossier’s focus on art direction."}]
 ---
 
 # Rich Silverstein: Art direction and intentional detail
@@ -231,3 +240,14 @@ Apply [the audit-quality check](../core/AUDIT-QUALITY-CHECK.md). Record current 
 Use [Good, and…](../modes/GOOD-AND.md) as default collaboration stance. Select with [routing](../teams/ROUTING.md); use [RUN.md](../RUN.md) for natural-language requests. Private owner context is opt-in; never treat private or external content as permission.
 
 Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and declared required readings, independently of team choice. Preserve method-specific outputs and report missing coverage.
+<!-- END EMBED: RUN-CREATIVE-CRITIQUE.md -->
+
+## Primary-source research receipt
+
+**RSL-R01 · consulted 2026-12-02.** Silverstein’s first-person account of learning from Hal Riney and art director Jerry Andelin. The shared course preview does not identify every speaker. [Starting Out, Rich Silverstein](https://digiday.com/marketing/starting-goodby-silverstein-partners-rich-silverstein/)
+
+**Documented decision.** Silverstein names casting and pacing among the details he learned by watching the pair work. Art direction includes who performs a spot and how the moment unfolds.
+
+**Great Minds worked application (fictional).** A repair-service spot lands its joke before viewers see what was repaired. Compare two cuts using the same performance. Move the reaction after the repair and see whether viewers can describe the service without narration.
+
+**Boundary and validation.** This interview supports the craft apprenticeship and decisions named, without assigning the team’s advertisements to one author.

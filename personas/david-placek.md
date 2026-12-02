@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["workflows/NAMING-PLAYBOOK.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["workflows/NAMING-PLAYBOOK.md"]
+disciplines: ["naming"]
+artifact_types: ["naming-brief"]
+activities: ["screen-names", "naming"]
+thinking_approaches: ["language-analysis"]
+capabilities: [{"skill": "linguistic-association", "strength": "bounded-application", "reason": "Differentiation, linguistic associations and strategic naming exploration.", "limitation": "Test comprehension and relevance; do not equate preference or preliminary search with clearance."}, {"skill": "sound", "strength": "bounded-application", "reason": "4. Inspect sound, stress, spelling, ambiguity and associations in the intended languages. Use actual speakers for unfamiliar contexts; avoid presenting intuition as cross-cultural evidence.", "limitation": "Test comprehension and relevance; do not equate preference or preliminary search with clearance."}]
+source_coverage: "DP-R01 · consulted 2026-12-02. David Placek’s answers on company and product naming hierarchies. The company’s five-step naming article carries Kennedy Placek’s byline and is institutional corroboration for David’s dossier. [David Placek in conversation with TBPN](https://www.lexiconbranding.com/live-on-tbpn-naming-strategy-chatgpts-bad-habits-rebrand-pitfalls/)"
+maturity: 2
+maturity_evidence: {"source_record": "- https://www.lexiconbranding.com/brand-naming-process/ — consulted for firm process and examples.", "use_case": "Differentiation, linguistic associations and strategic naming exploration.", "inspected_source": "**DP-R01 · consulted 2026-12-02.** David Placek’s answers on company and product naming hierarchies. The company’s five-step naming article carries Kennedy Placek’s byline and is institutional corroboration for David’s dossier. [David Placek in conversation with TBPN](https://www.lexiconbranding.com/live-on-tbpn-naming-strategy-chatgpts-bad-habits-rebrand-pitfalls/)", "worked_application": "**Great Minds worked application (fictional).** A fictional fieldwork suite names its editor after a bird, its storage after a mountain and its team account after a color. Give a b", "limitation": "This checks comprehension, leaving availability and trademark clearance to qualified review."}
+connections: [{"kind": "complementary", "persona": "david-aaker", "reason": "Pair linguistic association with David Aaker’s focus on brand architecture, associations when revising the naming brief."}, {"kind": "contrasting", "persona": "jenni-romaniuk", "reason": "Test a choice driven by linguistic association against Jenni Romaniuk’s criteria of brand recognition, distinctive assets."}, {"kind": "unexpected", "persona": "susan-kare", "reason": "Sketch a recognizable symbol for the idea and ask a newcomer to identify it without a caption. Apply this alongside the dossier’s focus on linguistic association."}]
 ---
 
 # David Placek — naming for strategic separation
@@ -83,7 +92,7 @@ Document the creative brief, competing territory, rationale, naming and descript
 
 # Naming review playbook
 
-Draft addendum for the existing `_audit` kit. No original files have been altered. Names in the package are examples, not cleared trademarks.
+Use the current product brief and a shortlist of candidate names. Names in the package are examples, not cleared trademarks.
 
 ## Routing
 Use Watkins (memorability and human appeal), Placek (strategic separation), and Meyerson (process and clearance). Optionally add Dunford (positioning) and Romaniuk (distinctive brand assets) from the existing communication library. Apply the common audit contract: these are bounded methods, not independent humans, votes, or simulated endorsements.
@@ -121,3 +130,12 @@ Use Watkins (memorability and human appeal), Placek (strategic separation), and 
 3. A founder wants the most votes among friends: distinguish preference from target-audience recall and understanding.
 4. A product claim is already delivered by existing open source projects: hold branding until a meaningful contribution is shown.
 5. A course outline confirms only a topic: no attribution of detailed unseen teaching.
+<!-- END EMBED: workflows/NAMING-PLAYBOOK.md -->
+
+## Primary-source research receipt
+
+**DP-R01 · consulted 2026-12-02.** David Placek’s answers on company and product naming hierarchies. The company’s five-step naming article carries Kennedy Placek’s byline and is institutional corroboration for David’s dossier. [David Placek in conversation with TBPN](https://www.lexiconbranding.com/live-on-tbpn-naming-strategy-chatgpts-bad-habits-rebrand-pitfalls/)
+
+**Documented decision.** David describes how individually plausible subproduct names can make a portfolio appear incoherent to the people who must choose among them. Ask what common language customers can learn about the company and its products. Keep individual attribution separate from the firm’s collaborative naming projects.
+
+**Great Minds worked application (fictional).** A fictional fieldwork suite names its editor after a bird, its storage after a mountain and its team account after a color. Give a buyer a renewal message with all three names. Can they tell the product, account and included module apart? Preserve any established customer vocabulary, test one stable family descriptor and reassess whether an unfamiliar buyer can make the same distinctions. This checks comprehension, leaving availability and trademark clearance to qualified review.

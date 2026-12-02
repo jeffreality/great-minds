@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#gary-halbert", "reference/LEGACY-COMMUNICATION-ROUTER.md#Conversion copy"]
+disciplines: ["copywriting"]
+artifact_types: ["sales-copy"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "demand", "strength": "bounded-application", "reason": "He challenges a project to establish real motivated demand before optimizing copy, layout or clever persuasion.", "limitation": "Reject exploitative targeting or fabricated urgency."}, {"skill": "audience-selection", "strength": "bounded-application", "reason": "Direct-response copywriter and author of The Gary Halbert Letter and The Boron Letters, known for audience selection, offers and sales letters.", "limitation": "Reject exploitative targeting or fabricated urgency."}]
+source_coverage: "GARY-HALBERT-R02 · consulted 2026-12-02. Halbert’s letter develops its hungry-crowd example into a sampling problem. A genuinely random test drawn from recent high-value repeat buyers can still mislead when a larger mailing draws on a different population. Read the recency discussion and the continuation example. [Inspected source](https://www.thegaryhalbertletter.com/newsletters/direct_marketing_to_a_starving_crowd.htm)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Direct Marketing to a Starving Crowd](https://www.thegaryhalbertletter.com/newsletters/direct_marketing_to_a_starving_crowd.htm) — primary newsletter lead.", "use_case": "He challenges a project to establish real motivated demand before optimizing copy, layout or clever persuasion.", "inspected_source": "**GARY-HALBERT-R02 · consulted 2026-12-02.** Halbert’s letter develops its hungry-crowd example into a sampling problem. A genuinely random test drawn from recent high-value repeat buyers can still mislead when a larger mailing draws on a different population. Read the recency discussion and the continuation example. [Inspected source](https://www.thegaryhalbertletter.com/newsletters/direct_marketing_to_a_starving_crowd.htm)", "worked_application": "**Great Minds worked application (fictional).** A concert series gets strong replies from its most recent season-ticket holders. Before projecting to the whole list, compare result", "limitation": "Cost the groups separately."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair demand with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by demand against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on demand."}]
 ---
 
 # Gary Halbert
@@ -139,3 +148,9 @@ Proof: [proportionate to claim]
 Objections: [real concerns + useful answers]
 CTA, terms and next state: [clear decision]
 ```
+
+## Primary-source research receipt
+
+**GARY-HALBERT-R02 · consulted 2026-12-02.** Halbert’s letter develops its hungry-crowd example into a sampling problem. A genuinely random test drawn from recent high-value repeat buyers can still mislead when a larger mailing draws on a different population. Read the recency discussion and the continuation example. [Inspected source](https://www.thegaryhalbertletter.com/newsletters/direct_marketing_to_a_starving_crowd.htm)
+
+**Great Minds worked application (fictional).** A concert series gets strong replies from its most recent season-ticket holders. Before projecting to the whole list, compare results by recency and prior attendance using people who chose to receive the offer. An accurate forecast for loyal subscribers can still be unusable for a first-time audience. Cost the groups separately.

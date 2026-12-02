@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#philip-kotler", "reference/LEGACY-COMMUNICATION-ROUTER.md#Positioning"]
+disciplines: ["marketing"]
+artifact_types: ["marketing-plan"]
+activities: ["position-offers"]
+thinking_approaches: ["market-framing"]
+capabilities: [{"skill": "segmentation", "strength": "bounded-application", "reason": "He catches inconsistent strategy: a strong creative idea attached to the wrong price, channel, target or product experience.", "limitation": "Use diagnosis rather than mechanically completing a framework."}]
+source_coverage: "PK-R01 · consulted 2026-12-02. Opening of Kotler’s autobiographical excerpt on the 1971 paper coauthored with Sidney Levy. The original full article was outside this inspection. [Welcome to the Age of Demarketing](https://www.marketingjournal.org/welcome-to-the-age-of-demarketing-an-excerpt-from-philip-kotlers-autobiography-philip-kotler/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Marketing Management](https://www.pearson.com/en-us/schools/subject-catalog/p/marketing-management/P200000015427) — textbook publisher lead.", "use_case": "He catches inconsistent strategy: a strong creative idea attached to the wrong price, channel, target or product experience.", "inspected_source": "**PK-R01 · consulted 2026-12-02.** Opening of Kotler’s autobiographical excerpt on the 1971 paper coauthored with Sidney Levy. The original full article was outside this inspection. [Welcome to the Age of Demarketing](https://www.marketingjournal.org/welcome-to-the-age-of-demarketing-an-excerpt-from-philip-kotlers-autobiography-philip-kotler/)", "worked_application": "**Great Minds worked application (fictional).** A museum sells out Saturday morning while Wednesday is nearly empty. Test a message about an open weekday session before buying more", "limitation": "**Counterexample and test.** A weekday incentive cannot help people who work then. Review who can use the alternative before treating a lower peak as a better outcome."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair segmentation with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by segmentation against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on segmentation."}]
 ---
 
 # Philip Kotler
@@ -136,3 +145,13 @@ Customer consequence: [valuable outcome]
 Market frame: [understandable category/context]
 Proof and remaining uncertainty: [source/test]
 ```
+
+## Primary-source research receipt
+
+**PK-R01 · consulted 2026-12-02.** Opening of Kotler’s autobiographical excerpt on the 1971 paper coauthored with Sidney Levy. The original full article was outside this inspection. [Welcome to the Age of Demarketing](https://www.marketingjournal.org/welcome-to-the-age-of-demarketing-an-excerpt-from-philip-kotlers-autobiography-philip-kotler/)
+
+**Documented decision.** Kotler credits Levy in describing how shortages can make discouraging or redirecting demand a legitimate marketing task. A marketing objective therefore needs a desired direction and a defined public.
+
+**Great Minds worked application (fictional).** A museum sells out Saturday morning while Wednesday is nearly empty. Test a message about an open weekday session before buying more general advertising. Measure accessible bookings, crowding and whether visitors can still choose their preferred time.
+
+**Counterexample and test.** A weekday incentive cannot help people who work then. Review who can use the alternative before treating a lower peak as a better outcome.

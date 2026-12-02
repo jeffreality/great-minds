@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: ["techniques/PURPOSEFUL-DELIGHT.md"]
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["techniques/PURPOSEFUL-DELIGHT.md"]
+disciplines: ["games", "delight", "education", "community", "innovation"]
+artifact_types: ["interactive-prototype"]
+activities: ["prototype-interactions"]
+thinking_approaches: ["playful-exploration"]
+capabilities: [{"skill": "meaningful-goals", "strength": "bounded-application", "reason": "Give play a useful purpose: manageable challenges, meaningful progress and voluntary participation.", "limitation": "Reward systems that distract from learning, exploit compulsion or measure activity instead of benefit."}]
+source_coverage: "JM-R01 · consulted 2026-12-02. McGonigal’s account of the World Without Oil player entry screen and regional indicators. [Conference talk transcript](https://www.newyorker.com/video/watch/saving-the-world-through-game-design)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Primary or institutional source](https://www.iftf.org/people/jane-mcgonigal/) — Institution bio and TED profile reviewed; no clinical or commercial effectiveness claim.", "use_case": "Give play a useful purpose: manageable challenges, meaningful progress and voluntary participation.", "inspected_source": "**JM-R01 · consulted 2026-12-02.** McGonigal’s account of the World Without Oil player entry screen and regional indicators. [Conference talk transcript](https://www.newyorker.com/video/watch/saving-the-world-through-game-design)", "worked_application": "**Great Minds worked application (fictional).** Prototype a fictional transit disruption for two neighborhoods with different routes. Give each group its local timetable and ask th", "limitation": "**Counterexample and test.** A single aggregate score could conceal who lacks alternatives. Compare the reasons each group gives and label every scenario measure as hypot"}
+connections: [{"kind": "complementary", "persona": "brenda-laurel", "reason": "Pair meaningful goals with Brenda Laurel’s focus on agency, enacted experience when revising the interactive prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by meaningful goals against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "jono-bacon", "reason": "Walk through a newcomer’s first contribution. Find where the invitation lacks a workable next action. Apply this alongside the dossier’s focus on meaningful goals."}]
 ---
 
 # Jane McGonigal
@@ -91,3 +100,14 @@ Source inspiration: [The Agency, Whimsy Injector](https://github.com/msitarzewsk
 5. Observe task completion, repeated-use annoyance, unprompted delight/recall and accessibility. Record real observations; no invented engagement percentages, default gamification, streaks or retention requirements.
 
 Deliverable: moment, intended emotional/functional benefit, proposed variants, accessibility and performance constraints, validation and removal criterion.
+<!-- END EMBED: techniques/PURPOSEFUL-DELIGHT.md -->
+
+## Primary-source research receipt
+
+**JM-R01 · consulted 2026-12-02.** McGonigal’s account of the World Without Oil player entry screen and regional indicators. [Conference talk transcript](https://www.newyorker.com/video/watch/saving-the-world-through-game-design)
+
+**Documented decision.** The team situated players inside a shared hypothetical shortage by tying fuel availability, price and other conditions to a region. The same event created different starting conditions.
+
+**Great Minds worked application (fictional).** Prototype a fictional transit disruption for two neighborhoods with different routes. Give each group its local timetable and ask them to decide which appointments they would reschedule. Bring their decisions into the shared discussion.
+
+**Counterexample and test.** A single aggregate score could conceal who lacks alternatives. Compare the reasons each group gives and label every scenario measure as hypothetical.

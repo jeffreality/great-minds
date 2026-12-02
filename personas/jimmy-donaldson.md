@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#jimmy-donaldson", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video"]
+disciplines: ["video"]
+artifact_types: ["video", "presentation"]
+activities: ["shape-narrative"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "video-packaging", "strength": "bounded-application", "reason": "The lens is useful for checking alignment between title, thumbnail, opening promise, ongoing progress and delivered payoff, without requiring spectacle or expensive production.", "limitation": "Do not trade truth, dignity or clarity for retention."}, {"skill": "retention", "strength": "bounded-application", "reason": "Video creator Jimmy Donaldson and the collaborative production team behind the MrBeast channel, known for large-scale challenges, clear premises and extensive attention to video packaging and retention.", "limitation": "Do not trade truth, dignity or clarity for retention."}]
+source_coverage: "JD-R01 · consulted 2026-12-02. Transcript passage on revisiting earlier videos and noticing improvements, January 2026. [WIRED Autocomplete interview](https://www.wired.com/video/watch/google-autocomplete-interviews-mrbeast-answers-the-webs-most-searched-questions)"
+maturity: 2
+maturity_evidence: {"source_record": "- [WIRED: MrBeast answers the web's most searched questions](https://www.wired.com/video/watch/google-autocomplete-interviews-mrbeast-answers-the-webs-most-searched-questions) — interview lead.", "use_case": "The lens is useful for checking alignment between title, thumbnail, opening promise, ongoing progress and delivered payoff, without requiring spectacle or expensive production.", "inspected_source": "**JD-R01 · consulted 2026-12-02.** Transcript passage on revisiting earlier videos and noticing improvements, January 2026. [WIRED Autocomplete interview](https://www.wired.com/video/watch/google-autocomplete-interviews-mrbeast-answers-the-webs-most-searched-questions)", "worked_application": "**Great Minds worked application (fictional).** Rewatch a previous demonstration and mark the second at which the viewer learns the challenge. Compare an earlier reveal against the", "limitation": "**Counterexample and test.** A deliberate pause can make an outcome legible. Ask viewers to explain the reveal before shortening it again. The interview supplies no unive"}
+connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair video packaging with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by video packaging against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on video packaging."}]
 ---
 
 # Jimmy Donaldson
@@ -138,3 +147,13 @@ Beats: [question, progress, obstacle, reveal]
 Script: [narration / visual / source for each beat]
 Ending: [delivered payoff and limits]
 ```
+
+## Primary-source research receipt
+
+**JD-R01 · consulted 2026-12-02.** Transcript passage on revisiting earlier videos and noticing improvements, January 2026. [WIRED Autocomplete interview](https://www.wired.com/video/watch/google-autocomplete-interviews-mrbeast-answers-the-webs-most-searched-questions)
+
+**Documented decision.** Donaldson treats perceived flaws in earlier edits as evidence that his judgment is evolving. Pacing and editing are among the dimensions he revisits.
+
+**Great Minds worked application (fictional).** Rewatch a previous demonstration and mark the second at which the viewer learns the challenge. Compare an earlier reveal against the original while preserving what makes the outcome uncertain.
+
+**Counterexample and test.** A deliberate pause can make an outcome legible. Ask viewers to explain the reveal before shortening it again. The interview supplies no universal timing target.

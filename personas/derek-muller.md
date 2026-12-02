@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#derek-muller", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["video"]
+artifact_types: ["video"]
+activities: ["shape-narrative", "explaining"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "misconceptions", "strength": "bounded-application", "reason": "He helps identify the wrong mental model people are likely to bring to an invention, and how a demonstration can replace it with a more accurate understanding.", "limitation": "A surprise must clarify rather than merely confuse."}]
+source_coverage: "DEREK-MULLER-R02 · consulted 2026-12-02. The published abstract compares exposition, extra exposition, explicit refutation and dialogue in a mechanics lesson. The study reports greater conceptual gains from the latter two treatments. The work has multiple authors and a bounded instructional context. [Inspected source](https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2007.00248.x/full)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Muller, Bewes, Sharma & Reimann: Saying the wrong thing (2008)](https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2007.00248.x/full) — peer-reviewed study, checked abstract.", "use_case": "He helps identify the wrong mental model people are likely to bring to an invention, and how a demonstration can replace it with a more accurate understanding.", "inspected_source": "**DEREK-MULLER-R02 · consulted 2026-12-02.** The published abstract compares exposition, extra exposition, explicit refutation and dialogue in a mechanics lesson. The study reports greater conceptual gains from the latter two treatments. The work has multiple authors and a bounded instructional context. [Inspected source](https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2007.00248.x/full)", "worked_application": "**Great Minds worked application (fictional).** Ask learners to predict how long a rolling cart will keep moving, record the explanation, then compare two lessons matched for lengt", "limitation": "If learners repeat the correction but cannot explain the new case, distinguish recall from a changed model."}
+connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair misconceptions with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by misconceptions against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on misconceptions."}]
 ---
 
 # Derek Muller
@@ -146,3 +155,9 @@ Ending: [delivered payoff and limits]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - Technical explainer — Richard Feynman, Grant Sanderson, Derek Muller, Richard Mayer — Can a person build a correct mental model and apply it?
+
+## Primary-source research receipt
+
+**DEREK-MULLER-R02 · consulted 2026-12-02.** The published abstract compares exposition, extra exposition, explicit refutation and dialogue in a mechanics lesson. The study reports greater conceptual gains from the latter two treatments. The work has multiple authors and a bounded instructional context. [Inspected source](https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2007.00248.x/full)
+
+**Great Minds worked application (fictional).** Ask learners to predict how long a rolling cart will keep moving, record the explanation, then compare two lessons matched for length. Test transfer on a different cart and surface. If learners repeat the correction but cannot explain the new case, distinguish recall from a changed model.

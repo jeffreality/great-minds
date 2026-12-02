@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#casey-neistat", "reference/LEGACY-COMMUNICATION-ROUTER.md#Video", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["video"]
+artifact_types: ["video", "prototype"]
+activities: ["shape-narrative", "prototyping"]
+thinking_approaches: ["visual-reasoning"]
+capabilities: [{"skill": "project-narrative", "strength": "bounded-application", "reason": "He helps turn footage from a project, experiment or day into a coherent personal story driven by an objective rather than a montage of activities.", "limitation": "Do not manufacture struggle to tell a story."}]
+source_coverage: "CASEY-NEISTAT-R02 · consulted 2026-12-02. In designboom’s 2015 interview, Neistat describes starting with an idea, capturing the experience as it unfolds and shaping the edit around what actually happened. This covers his account of a personal filmmaking practice. [Inspected source](https://www.designboom.com/art/design-indaba-interview-filmmaker-casey-neistat-02-26-2015/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Filmmaking and storytelling class](https://studio.com/classes/casey-neistat/filmmaking-storytelling) — practitioner teaching lead.", "use_case": "He helps turn footage from a project, experiment or day into a coherent personal story driven by an objective rather than a montage of activities.", "inspected_source": "**CASEY-NEISTAT-R02 · consulted 2026-12-02.** In designboom’s 2015 interview, Neistat describes starting with an idea, capturing the experience as it unfolds and shaping the edit around what actually happened. This covers his account of a personal filmmaking practice. [Inspected source](https://www.designboom.com/art/design-indaba-interview-filmmaker-casey-neistat-02-26-2015/)", "worked_application": "**Great Minds worked application (fictional).** A film about an all-night bakery begins with a plan to show a rush at dawn. A delivery delay shifts the night’s action to improvisin", "limitation": "A commissioned equipment tutorial may still require planned coverage."}
+connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair project narrative with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by project narrative against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on project narrative."}]
 ---
 
 # Casey Neistat
@@ -146,3 +155,9 @@ Ending: [delivered payoff and limits]
 These are original panel suggestions, not claims of actual collaboration. Re-evaluate objective and evidence; retain the distinctive person-specific reasoning.
 
 - YouTube video packaging / pacing — MrBeast team, Ryan Trahan, Casey Neistat, Mark Rober — Does the premise earn attention and does the video fulfill it?
+
+## Primary-source research receipt
+
+**CASEY-NEISTAT-R02 · consulted 2026-12-02.** In designboom’s 2015 interview, Neistat describes starting with an idea, capturing the experience as it unfolds and shaping the edit around what actually happened. This covers his account of a personal filmmaking practice. [Inspected source](https://www.designboom.com/art/design-indaba-interview-filmmaker-casey-neistat-02-26-2015/)
+
+**Great Minds worked application (fictional).** A film about an all-night bakery begins with a plan to show a rush at dawn. A delivery delay shifts the night’s action to improvising a smaller bake. Cut a second version around the observed decision and check it with the people pictured. A commissioned equipment tutorial may still require planned coverage.

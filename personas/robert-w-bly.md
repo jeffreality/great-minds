@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#robert-w-bly", "reference/LEGACY-COMMUNICATION-ROUTER.md#Conversion copy"]
+disciplines: ["copywriting"]
+artifact_types: ["sales-copy"]
+activities: ["revise-copy"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "technical-translation", "strength": "bounded-application", "reason": "He helps turn technical product facts into clear buyer consequences, credible detail and a specific response path, especially for engineering-heavy products.", "limitation": "Technical accuracy must survive simplification."}]
+source_coverage: "RWB-R01 · consulted 2026-12-02. Opening excerpt on judging advertising and the distinction between entertainment and a selling purpose. Bly credits Judith Charles for the opening definition. [The Copywriter’s Handbook, publisher excerpt](https://us.macmillan.com/books/9781250238016/thecopywritershandbook/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [The Copywriter's Handbook](https://us.macmillan.com/books/9781250238016/thecopywritershandbook/) — publisher book lead.", "use_case": "He helps turn technical product facts into clear buyer consequences, credible detail and a specific response path, especially for engineering-heavy products.", "inspected_source": "**RWB-R01 · consulted 2026-12-02.** Opening excerpt on judging advertising and the distinction between entertainment and a selling purpose. Bly credits Judith Charles for the opening definition. [The Copywriter’s Handbook, publisher excerpt](https://us.macmillan.com/books/9781250238016/thecopywritershandbook/)", "worked_application": "**Great Minds worked application (fictional).** A frame store’s funny poster is recalled by everyone in a mock review, but no one can say it offers same-week framing. Retain the st", "limitation": "**Boundary and validation.** This is a direct-response lens. A campaign with a different stated objective needs its own criterion."}
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair technical translation with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by technical translation against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on technical translation."}]
 ---
 
 # Robert W. Bly
@@ -139,3 +148,13 @@ Proof: [proportionate to claim]
 Objections: [real concerns + useful answers]
 CTA, terms and next state: [clear decision]
 ```
+
+## Primary-source research receipt
+
+**RWB-R01 · consulted 2026-12-02.** Opening excerpt on judging advertising and the distinction between entertainment and a selling purpose. Bly credits Judith Charles for the opening definition. [The Copywriter’s Handbook, publisher excerpt](https://us.macmillan.com/books/9781250238016/thecopywritershandbook/)
+
+**Documented decision.** Bly asks what an advertisement must cause a prospective buyer to understand or do. Audience amusement and professional awards measure other outcomes. A joke can still serve the sale if it connects the offer to the need.
+
+**Great Minds worked application (fictional).** A frame store’s funny poster is recalled by everyone in a mock review, but no one can say it offers same-week framing. Retain the strongest joke and show the service deadline where the payoff lands. Check accurate offer recall and qualified inquiries separately.
+
+**Boundary and validation.** This is a direct-response lens. A campaign with a different stated objective needs its own criterion.

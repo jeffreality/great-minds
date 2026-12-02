@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#susan-credle", "reference/LEGACY-COMMUNICATION-ROUTER.md#Advertising concept", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["advertising"]
+artifact_types: ["campaign"]
+activities: ["develop-concepts"]
+thinking_approaches: ["creative-reframing"]
+capabilities: [{"skill": "campaign-systems", "strength": "bounded-application", "reason": "She helps design campaign ideas that remain recognizable and worth revisiting across many executions, rather than requiring a new creative premise for every release.", "limitation": "Continuity must not turn into repetitive execution."}]
+source_coverage: "SCR-R01 · consulted 2026-12-02. Credle’s responses about creative leadership and building M&M’s characters. She credits Charlie Miesmer’s lesson on individual motivation. [AAF Hall of Fame interview with Susan Credle](https://www.aaf.org/Public/Public/Events/Advertising-Hall-of-Fame/Inductee-Interviews/AHOF_Interview_Susan_Fowler_Credle.aspx)"
+maturity: 2
+maturity_evidence: {"source_record": "- [AAF Advertising Hall of Fame interview](https://www.aaf.org/Public/Public/Events/Advertising-Hall-of-Fame/Inductee-Interviews/AHOF_Interview_Susan_Fowler_Credle.aspx) — primary interview, checked excerpt.", "use_case": "She helps design campaign ideas that remain recognizable and worth revisiting across many executions, rather than requiring a new creative premise for every release.", "inspected_source": "**SCR-R01 · consulted 2026-12-02.** Credle’s responses about creative leadership and building M&M’s characters. She credits Charlie Miesmer’s lesson on individual motivation. [AAF Hall of Fame interview with Susan Credle](https://www.aaf.org/Public/Public/Events/Advertising-Hall-of-Fame/Inductee-Interviews/AHOF_Interview_Susan_Fowler_Credle.aspx)", "worked_application": "**Great Minds worked application (fictional).** A local market wants three mascots. Write two unrelated situations in which each character’s choices remain recognizable before comm", "limitation": "**Boundary and validation.** This was a collaborative campaign. The account supports how Credle saw the opportunity and team structure."}
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair campaign systems with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by campaign systems against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on campaign systems."}]
 ---
 
 # Susan Credle
@@ -149,3 +158,13 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 - Ongoing series / campaign platform — Susan Credle, John Hegarty, Jenni Romaniuk, Howard Gossage — Can the idea continue without becoming repetitive or disconnected?
 - Story-world participation / releases — Taylor Swift, Walt Disney, Susan Credle, Hayao Miyazaki — Can people enjoy the basic experience and discover more voluntarily?
 - Swift/Credle vs. Bacon/Sivers — Continuing motifs and community participation can deepen interest; unnecessary features and forced engagement can impose costs. — Preserve opt-out and standalone value. Add participation only where it serves real needs.
+
+## Primary-source research receipt
+
+**SCR-R01 · consulted 2026-12-02.** Credle’s responses about creative leadership and building M&M’s characters. She credits Charlie Miesmer’s lesson on individual motivation. [AAF Hall of Fame interview with Susan Credle](https://www.aaf.org/Public/Public/Events/Advertising-Hall-of-Fame/Inductee-Interviews/AHOF_Interview_Susan_Fowler_Credle.aspx)
+
+**Documented decision.** Credle recalls organizing the M&M’s character work like a writers’ room. A cast with persistent relationships could support forms of entertainment beyond a single commercial. The format follows the recurring creative problem.
+
+**Great Minds worked application (fictional).** A local market wants three mascots. Write two unrelated situations in which each character’s choices remain recognizable before commissioning costumes. Check whether a viewer can connect the ensemble to the market. A character who contributes only a catchphrase is a weak basis for a recurring role.
+
+**Boundary and validation.** This was a collaborative campaign. The account supports how Credle saw the opportunity and team structure.

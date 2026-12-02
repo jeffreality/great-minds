@@ -17,6 +17,15 @@ required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
 embedded_sources: ["reference/COMMUNICATION-SOURCES.md#taylor-swift", "reference/LEGACY-COMMUNICATION-ROUTER.md#Community", "reference/LEGACY-COMMUNICATION-ROUTER.md#relevant-rows"]
+disciplines: ["community", "delight", "brand"]
+artifact_types: ["community-program"]
+activities: ["build-participation"]
+thinking_approaches: ["audience-perspective"]
+capabilities: [{"skill": "shared-motifs", "strength": "bounded-application", "reason": "She helps design releases and creative worlds in which recurring details invite voluntary discovery, interpretation and shared excitement without requiring an insider to understand the basic offering.", "limitation": "Avoid requiring obsessive engagement to receive value."}, {"skill": "discovery", "strength": "bounded-application", "reason": "3. Establish a fair path to discovery without blocking basic use", "limitation": "Avoid requiring obsessive engagement to receive value."}]
+source_coverage: "TS-R01 · consulted 2026-12-02. Entertainment Weekly’s 2019 interview companion. Inspected Swift’s quoted explanation and the article’s examples of clothing, color and interviews. The full video was not reviewed. [Taylor Swift on album Easter eggs](https://ew.com/music/2019/05/09/taylor-swift-secrets-album-easter-eggs/)"
+maturity: 2
+maturity_evidence: {"source_record": "- [Entertainment Weekly: Taylor Swift discusses Easter eggs](https://ew.com/music/2019/05/09/taylor-swift-secrets-album-easter-eggs/) — first-person interview lead.", "use_case": "She helps design releases and creative worlds in which recurring details invite voluntary discovery, interpretation and shared excitement without requiring an insider to understand the basic offering.", "inspected_source": "**TS-R01 · consulted 2026-12-02.** Entertainment Weekly’s 2019 interview companion. Inspected Swift’s quoted explanation and the article’s examples of clothing, color and interviews. The full video was not reviewed. [Taylor Swift on album Easter eggs](https://ew.com/music/2019/05/09/taylor-swift-secrets-album-easter-eggs/)", "worked_application": "**Great Minds worked application (fictional).** For an episodic audio drama, repeat a small bell motif before the character who owns it returns. Keep the uninitiated listener’s sce", "limitation": "Ask listeners to identify the connection and preserve unprompted alternative readings."}
+connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair shared motifs with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by shared motifs against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on shared motifs."}]
 ---
 
 # Taylor Swift
@@ -148,3 +157,11 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 - Story-world participation / releases — Taylor Swift, Walt Disney, Susan Credle, Hayao Miyazaki — Can people enjoy the basic experience and discover more voluntarily?
 - Swift/Credle vs. Bacon/Sivers — Continuing motifs and community participation can deepen interest; unnecessary features and forced engagement can impose costs. — Preserve opt-out and standalone value. Add participation only where it serves real needs.
+
+## Primary-source research receipt
+
+**TS-R01 · consulted 2026-12-02.** Entertainment Weekly’s 2019 interview companion. Inspected Swift’s quoted explanation and the article’s examples of clothing, color and interviews. The full video was not reviewed. [Taylor Swift on album Easter eggs](https://ew.com/music/2019/05/09/taylor-swift-secrets-album-easter-eggs/)
+
+**Documented decision.** Swift explicitly describes using hints to communicate. The article ties visual cues and earlier references to subsequent releases. These examples establish intentional clues in particular works and offer no warrant for interpreting every fan theory as planned.
+
+**Great Minds worked application (fictional).** For an episodic audio drama, repeat a small bell motif before the character who owns it returns. Keep the uninitiated listener’s scene intelligible, then let an attentive listener verify the connection at the reveal. If the clue carries an essential schedule change or content warning, publish that information plainly as well. Ask listeners to identify the connection and preserve unprompted alternative readings.

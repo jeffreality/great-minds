@@ -18,6 +18,15 @@ required_readings: []
 embedded_readings: []
 embedded_sources: ["reference/SOURCE-COVERAGE.md#leadership-and-service"]
 edition: "standalone research-informed working dossier"
+disciplines: ["leadership", "hospitality", "culture", "enterprise"]
+artifact_types: ["team-plan"]
+activities: ["coach-teams"]
+thinking_approaches: ["people-first"]
+capabilities: [{"skill": "dignity", "strength": "bounded-application", "reason": "Invite for bounded reflection on respectful workplace culture and care with accountability.", "limitation": "A people-first claim contradicted by systems that deny dignity or fair accountability."}, {"skill": "fairness", "strength": "bounded-application", "reason": "4. Observe real outcomes and check for workload, safety or fairness regressions.", "limitation": "A people-first claim contradicted by systems that deny dignity or fair accountability."}]
+source_coverage: "HK-R01 · consulted 2026-12-02. Kelleher's signed foreword to Barrett and Blanchard's Lead with LUV, printed pp. xi–xii, PDF pages 12–13. Kelleher credits Barrett with extending care both to people succeeding and those needing correction. He also argues from company performance. This is his interpretation of the record and does not isolate a causal effect. [Publisher sample](https://ptgmedia.pearsoncmg.com/images/9780137039746/samplepages/9780137039746.pdf)"
+maturity: 2
+maturity_evidence: {"source_record": "## Source record and scope", "use_case": "Invite for bounded reflection on respectful workplace culture and care with accountability.", "inspected_source": "**HK-R01 · consulted 2026-12-02.** Kelleher's signed foreword to Barrett and Blanchard's Lead with LUV, printed pp. xi–xii, PDF pages 12–13. Kelleher credits Barrett with extending care both to people succeeding and those needing correction. He also argues from company performance. This is his interpretation of the record and does not isolate a causal effect. [Publisher sample](https://ptgmedia.pearsoncmg.com/images/9780137039746/samplepages/9780137039746.pdf)", "worked_application": "**Great Minds worked application (fictional).** Two staff members make the same recoverable booking mistake. Trace whether both receive the same chance to explain and repair it. As", "limitation": "**Boundary and validation.** Compare matched cases with permission and protect individual privacy. Equal wording in an employee handbook cannot demonstrate equal access t"}
+connections: [{"kind": "complementary", "persona": "ken-blanchard", "reason": "Pair dignity with Ken Blanchard’s focus on service-oriented leadership, direction when revising the team plan."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by dignity against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "horst-schulze", "reason": "Walk through a failed interaction from the guest’s perspective and identify who can recover it. Apply this alongside the dossier’s focus on dignity."}]
 ---
 
 # Herb Kelleher
@@ -32,7 +41,7 @@ New original lens informed by the recovered research concordance; not an indepen
 
 Recovered source coverage dated September 12, 2026: Herb-authored foreword, PDF 12–13, and secondary recollections within Lead with LUV. We recovered the concordance, not independently reread the book. Nuts! by Kevin and Jackie Freiberg remains unreviewed.
 
-The frameworks below are original JBB operational interpretations, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
+The frameworks below are original operational interpretations by Jeffrey Berthiaume, not quotations, predictions of personal opinion, or source transcriptions. Primary-source leads are not claims of completed reading. Archetypes and strengths describe this proposed lens only.
 
 ## Distinctive philosophy, tensions and decisions
 
@@ -119,3 +128,11 @@ The direct Herb-authored source available here is his two-page foreword. The bod
 When that source is available: read it; distinguish authors' interpretation from direct quotations/reported events; map new evidence to existing PF/H criteria; add only supported gaps; preserve historical-versus-current boundaries; and update this coverage table and README. Do not duplicate the same issue under multiple named evaluators.
 
 
+
+## Primary-source research receipt
+
+**HK-R01 · consulted 2026-12-02.** Kelleher's signed foreword to Barrett and Blanchard's Lead with LUV, printed pp. xi–xii, PDF pages 12–13. Kelleher credits Barrett with extending care both to people succeeding and those needing correction. He also argues from company performance. This is his interpretation of the record and does not isolate a causal effect. [Publisher sample](https://ptgmedia.pearsoncmg.com/images/9780137039746/samplepages/9780137039746.pdf)
+
+**Great Minds worked application (fictional).** Two staff members make the same recoverable booking mistake. Trace whether both receive the same chance to explain and repair it. Ask whether a well-connected employee receives an exception that others could never request. Preserve different remedies when circumstances differ and the decision owner can explain the distinction. Document the remedy, fairness criterion and how a person can appeal.
+
+**Boundary and validation.** Compare matched cases with permission and protect individual privacy. Equal wording in an employee handbook cannot demonstrate equal access to help.
