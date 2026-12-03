@@ -66,4 +66,31 @@ class GreatMinds(unittest.TestCase):
         self.assertIn('BEGIN personas/richard-feynman.md', packet)
         self.assertEqual(packet.count('<!-- BEGIN personas/'), 3)
 
+    def test_cross_disciplinary_rosters(self):
+        cases = {
+            'worldmakers': 'Taylor Swift',
+            'impossible-made-real': 'Ron Popeil',
+            'beautifully-simple': 'Susan Kare',
+            'delightfully-human': 'Derek Sivers',
+            'intellectual-honesty': 'Edward Tufte',
+            'art-of-anticipation': 'Hayao Miyazaki',
+            'quiet-excellence': 'Susan Kare',
+            'question-everything': 'John Hegarty',
+        }
+        for team_id, name in cases.items():
+            with self.subTest(team=team_id):
+                match = gm.route(team_id.replace('-', ' '))[0]
+                team = match['team']
+                self.assertEqual(team['id'], team_id)
+                self.assertEqual(len(match['panel']), 3)
+                selected = gm.select(team_id, brief=name)[1]
+                self.assertEqual(selected[0]['name'], name)
+                self.assertEqual(len(selected), 3)
+                manual = list(team['roster'])[:5]
+                packet = gm.packet(team_id, include=','.join(manual))
+                self.assertEqual(packet.count('<!-- BEGIN personas/'), len(manual))
+                for persona in manual:
+                    path = f'personas/{persona}.md'
+                    self.assertIn(f'<!-- BEGIN {path} -->\n\n' + (gm.ROOT / path).read_text(), packet)
+
 if __name__=='__main__':unittest.main()

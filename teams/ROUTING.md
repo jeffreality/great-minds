@@ -19,7 +19,14 @@ Infer the actual request, medium, goal, intended audience, stage, explicit panel
 | Learning, games and mastery | Sal Khan, Richard Mayer, Shigeru Miyamoto, Jane McGonigal, Fred Rogers | UX-INTUITIVENESS-AUDIT, HUMAN-VALIDATION-PROTOCOL, ACCESSIBILITY-INCLUSION-AUDIT |
 | Invention, XR and speculative experiences | Alvin Wang Graylin, Brenda Laurel, Neal Stephenson, Carl Sagan | EXECUTION-FEASIBILITY-AUDIT, UX-INTUITIVENESS-AUDIT, VALIDATION-EVIDENCE-AUDIT |
 | Entertainment ecosystems, shared worlds and immersive performance | Lee Soo-man, Walt Disney, Brenda Laurel, Timnit Gebru | EXECUTION-FEASIBILITY-AUDIT, CREATIVE-MARKET-FIT-AUDIT, LEGAL-IP-RISK-AUDIT, VALIDATION-EVIDENCE-AUDIT |
-| Worldmakers · alternative models and explorable worlds | Grant Morrison, Leonardo da Vinci, Ursula K. Le Guin, Neal Stephenson | DESIGN-CRAFT-AUDIT, VALIDATION-EVIDENCE-AUDIT, EXECUTION-FEASIBILITY-AUDIT |
+| Worldmakers | Grant Morrison, Ursula K. Le Guin, Neal Stephenson | Coherent worlds and alternate conceptual rules |
+| The Impossible Made Real | Steve Jobs, Leonardo da Vinci, Mark Rober | Small representative tests of speculative capabilities |
+| Beautifully Simple | Steve Krug, Dieter Rams, Edward Tufte | Less work to understand and act |
+| Delightfully Human | Fred Rogers, Colleen Barrett, Horst Schulze | Dignity, care and service recovery |
+| Intellectual Honesty | Carl Sagan, Richard Feynman, Cassie Kozyrkov | Evidence, rival explanations and decision thresholds |
+| The Art of Anticipation | Andrew Stanton, Steven Spielberg, Nancy Duarte | Information release and earned payoff |
+| Quiet Excellence | Dieter Rams, Jony Ive, Hayao Miyazaki | Materials, transitions and felt craft |
+| Question Everything | Grant Morrison, Albert Einstein, Rory Sutherland | Competing frameworks and missing categories |
 | Data visualization and analytical explanation | Edward Tufte, Hans Rosling, Grant Sanderson, Cassie Kozyrkov | VALIDATION-EVIDENCE-AUDIT, ACCESSIBILITY-INCLUSION-AUDIT |
 | Community and participation | Jono Bacon, Kevin Kelly, Taylor Swift, Douglas Atkin | MARKETING-SEGMENT-AUDIT, VALIDATION-EVIDENCE-AUDIT |
 | Hospitality and service recovery | Colleen Barrett, Horst Schulze, Derek Sivers, Don Norman | ENTERPRISE-OPERATIONS-AUDIT, UX-INTUITIVENESS-AUDIT, ACCESSIBILITY-INCLUSION-AUDIT |
@@ -53,3 +60,17 @@ The technical-architecture panel brings Tim Cook and Andrew Ng to questions abou
 Choose [Childlike Wonder](../workflows/PLAYBOOKS.md#childlike-wonder) when the decision concerns what someone might notice about a familiar thing, want to explore or feel moved to show another person. The existing delight panel fits a brief about playful expression or the craft of a delightful detail. The learning panel fits a demonstrated learning objective. For Childlike Wonder, ask what the person can discover and why it would matter even if they receive no reward.
 
 The permanent roster is Carl Sagan, Fred Rogers, Jim Henson, Hayao Miyazaki, Shigeru Miyamoto and Richard Feynman. With no brief, Sagan, Rogers and Shigeru Miyamoto cover perspective, freedom to participate and discovery through action. Supply the assignment with `packet --team childlike-wonder --brief "..."` or choose the active members in the visual catalog. Select a perspective when it changes a concrete decision; the review packet carries the full dossiers of the active panel.
+
+
+## Qualities across disciplines
+
+The eight panels above use the same permanent-roster and contextual-selection model as Childlike Wonder. Start with three active perspectives and adjust the panel to the live decision. The `--brief` flag matches roster members to the task. To use up to five named members, pass their IDs with `--include` or select them in the offline catalog.
+
+- **Worldmakers** asks what coherent world the artifact opens. **Entertainment Ecosystems** asks who produces, distributes and sustains its experiences.
+- **The Impossible Made Real** tests if a speculative capability can be demonstrated. Use the pitching panel when the capability is established and the challenge is communicating it.
+- **Beautifully Simple** addresses comprehension and capability. **Quiet Excellence** addresses how a workable interaction feels in use.
+- **Delightfully Human** protects dignity and care during help, strain or recovery. **Childlike Wonder** makes room for discovery.
+- **Intellectual Honesty** tests the support for a claim within a framework. **Question Everything** tests the framework itself.
+- **The Art of Anticipation** tests exactly when someone can discover a meaningful clue or payoff. Use the storytelling panel for broader narrative structure.
+
+Each panel links to a [playbook](../workflows/PLAYBOOKS.md) with concrete test cases. A brief that fits a narrower existing team can still use it.

@@ -435,7 +435,8 @@
   },
   {
     "id": "worldmakers",
-    "purpose": "Alternative models for speculative interactions and worlds people can explore",
+    "purpose": "Worldmakers",
+    "description": "Explore how a product, story or service could become a coherent world people can enter and contribute to.",
     "keywords": [
       "worldmakers",
       "conceptual inversion",
@@ -444,11 +445,27 @@
       "speculative worldbuilding",
       "alternative conceptual model",
       "world logic",
-      "explorable metaphor"
+      "explorable metaphor",
+      "coherent world",
+      "interconnected narrative"
     ],
+    "skills": [
+      "conceptual-modeling",
+      "world-building",
+      "systems-thinking"
+    ],
+    "roster": {
+      "grant-morrison": "Conceptual inversion and alternate rules. Give a familiar event a second model and test what the reveal makes possible.",
+      "lee-soo-man": "Interconnected releases and shared world rules. Give each medium an independent payoff and define contribution rights.",
+      "walt-disney": "Physical and spatial environments. Test arrival, orientation, emotional payoff, return and operations that keep the world coherent.",
+      "neal-stephenson": "System consequences and plausible mechanisms. Follow a speculative rule into incentives, misuse, maintenance and unintended outcomes.",
+      "taylor-swift": "Recurring motifs, authorial identity and callbacks. Reward return without making a newcomer decode the archive.",
+      "leonardo-da-vinci": "Observation, drawing and implementation. Make the imagined rule inspectable at the scale of an object, material or mechanism.",
+      "jim-henson": "Character behavior and playful embodiment. Let a gaze, gesture or reaction show a rule before someone explains it.",
+      "ursula-k-le-guin": "Ordinary lives and narrative power. Find whose work sustains a world, who gets to act and who remains invisible."
+    },
     "personas": [
       "grant-morrison",
-      "leonardo-da-vinci",
       "ursula-k-le-guin",
       "neal-stephenson"
     ],
@@ -461,12 +478,7 @@
       "techniques/PROTECT-AND-EXTEND.md",
       "techniques/EVIDENCE-AND-DISSENT.md"
     ],
-    "workflow": "workflows/PLAYBOOKS.md#worldmakers",
-    "skills": [
-      "conceptual-modeling",
-      "world-building",
-      "systems-thinking"
-    ]
+    "workflow": "workflows/PLAYBOOKS.md#worldmakers"
   },
   {
     "id": "data",
@@ -960,5 +972,268 @@
       "techniques/PROTECT-AND-EXTEND.md"
     ],
     "workflow": "workflows/PLAYBOOKS.md#childlike-wonder"
+  },
+  {
+    "id": "impossible-made-real",
+    "purpose": "The Impossible Made Real",
+    "description": "Make a speculative capability understandable through a small, credible experiment and reveal the work it would take to deliver.",
+    "keywords": [
+      "impossible made real",
+      "make it real",
+      "testable demonstration",
+      "speculative prototype",
+      "smallest experiment",
+      "prototype a future experience",
+      "make technology believable"
+    ],
+    "skills": [
+      "mechanisms",
+      "conceptual-modeling"
+    ],
+    "roster": {
+      "steve-jobs": "Integrated demonstration. Show the end-to-end task, remove incidental seams and reveal any real dependency.",
+      "neal-stephenson": "Speculative mechanisms and second-order consequences. Follow who runs and pays for the rules at scale.",
+      "mark-rober": "Visible experimental proof. Offer a surprising outcome someone can predict, reproduce and separate from staging.",
+      "brenda-laurel": "Enacted agency. Ask what action the participant can take that actually changes the situation.",
+      "alvin-wang-graylin": "Spatial computing and adoption. A particular experience must justify device, comfort and deployment costs.",
+      "leonardo-da-vinci": "Observation, sketches and feasibility. Expose moving parts, material limits and a mechanism to isolate.",
+      "elon-musk": "Requirements, throughput and engineering economics. Trace bottlenecks while retaining quality, workforce and safety constraints.",
+      "ron-popeil": "Comprehensible product demonstration. Show a tolerated problem in ordinary use and let another person repeat the payoff."
+    },
+    "personas": [
+      "steve-jobs",
+      "leonardo-da-vinci",
+      "mark-rober"
+    ],
+    "methods": [
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/ADOPT-BEFORE-BUILD.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#the-impossible-made-real"
+  },
+  {
+    "id": "beautifully-simple",
+    "purpose": "Beautifully Simple",
+    "description": "Reduce the work required to understand and act while retaining capability, meaning, expression and information integrity.",
+    "keywords": [
+      "beautifully simple",
+      "simplify without losing",
+      "information integrity",
+      "unnecessary complexity",
+      "progressive disclosure",
+      "simpler experience"
+    ],
+    "roster": {
+      "dieter-rams": "Useful hierarchy and product restraint. Remove detail that competes with a supported use while protecting durable capability.",
+      "steve-krug": "Unaided comprehension and recovery. Watch where a first-time user hesitates or chooses the wrong path.",
+      "jony-ive": "Integrated form and function. Reduce accidental seams between actions and preserve strong material and interaction cues.",
+      "susan-kare": "Legible visual vocabulary. Test symbol recognition at actual size, in context and without color alone.",
+      "edward-tufte": "Data integrity and rich comparisons. Keep meaningful resolution, uncertainty, denominators and evidence near the decision."
+    },
+    "personas": [
+      "steve-krug",
+      "dieter-rams",
+      "edward-tufte"
+    ],
+    "methods": [
+      "audits/UX-INTUITIVENESS-AUDIT.md",
+      "audits/DESIGN-CRAFT-AUDIT.md",
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/PROTECT-AND-EXTEND.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#beautifully-simple"
+  },
+  {
+    "id": "delightfully-human",
+    "purpose": "Delightfully Human",
+    "description": "Protect dignity, warmth and practical care when someone is confused, tired, disappointed or unfamiliar with the rules.",
+    "keywords": [
+      "delightfully human",
+      "dignified assistance",
+      "emotional safety",
+      "humane recovery",
+      "genuine hospitality",
+      "tired confused customer",
+      "disappointed guest"
+    ],
+    "skills": [
+      "emotional-safety",
+      "respectful-attention"
+    ],
+    "roster": {
+      "fred-rogers": "Dignity, emotional safety and control of attention. Make it possible to decline, ask or stop without repercussion.",
+      "colleen-barrett": "Frontline authority and service recovery. Check what a worker can actually promise, repair and escalate.",
+      "jim-henson": "Readable, playful character. Offer a warm response that does not hide a consequence or prescribe a feeling.",
+      "derek-sivers": "Customer agency and direct personal communication. Remove institutional friction from an honest, human exchange.",
+      "horst-schulze": "Anticipation, accountable handoffs and hospitality standards. Make caring service repeatable under ordinary staffing."
+    },
+    "personas": [
+      "fred-rogers",
+      "colleen-barrett",
+      "horst-schulze"
+    ],
+    "methods": [
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md",
+      "audits/HUMAN-VALIDATION-PROTOCOL.md",
+      "audits/ENTERPRISE-OPERATIONS-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/PROTECT-AND-EXTEND.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#delightfully-human"
+  },
+  {
+    "id": "intellectual-honesty",
+    "purpose": "Intellectual Honesty",
+    "description": "Check which claims the evidence warrants, identify alternatives and specify what observation would change a consequential conclusion.",
+    "keywords": [
+      "intellectual honesty",
+      "unsupported certainty",
+      "competing explanations",
+      "falsifiable evidence",
+      "misleading evidence",
+      "uncertainty in evidence"
+    ],
+    "skills": [
+      "scientific-skepticism",
+      "counterexamples"
+    ],
+    "roster": {
+      "carl-sagan": "Scientific skepticism and scale. Protect an imaginative hypothesis while demanding a discriminating observation.",
+      "richard-feynman": "Predict a visible consequence and check experimental controls. Name what would reveal self-deception.",
+      "charlie-munger": "Incentives, base rates and disconfirming cases. Examine who benefits when one explanation wins.",
+      "cassie-kozyrkov": "Decision thresholds, missing labels and representativeness. Connect evidence quality to what should change.",
+      "edward-tufte": "Graphical evidence and honest comparisons. Inspect denominators, intervals, hidden variation and visually implied causes."
+    },
+    "personas": [
+      "carl-sagan",
+      "richard-feynman",
+      "cassie-kozyrkov"
+    ],
+    "methods": [
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#intellectual-honesty"
+  },
+  {
+    "id": "art-of-anticipation",
+    "purpose": "The Art of Anticipation",
+    "description": "Shape information release so a question, expectation or surprise earns its payoff while people keep control of their time.",
+    "keywords": [
+      "art of anticipation",
+      "information release",
+      "suspense and payoff",
+      "emotional pacing",
+      "meaningful surprise",
+      "reveal pacing",
+      "anticipation and payoff"
+    ],
+    "roster": {
+      "andrew-stanton": "Narrative promise and earned payoff. Give people a clue they can combine and return to it with a meaningful consequence.",
+      "steven-spielberg": "Audience attention and visual staging. Decide what viewers can see, know and fear in each beat.",
+      "hayao-miyazaki": "Atmosphere, silence and lived transitions. Let a small detail become salient without artificial suspense.",
+      "nancy-duarte": "Presentation contrast and audience change. Make the stakes and promised shift intelligible before the reveal.",
+      "taylor-swift": "Foreshadowing, recurring motifs and return. Give attentive participants a richer reading and a newcomer a complete encounter."
+    },
+    "personas": [
+      "andrew-stanton",
+      "steven-spielberg",
+      "nancy-duarte"
+    ],
+    "methods": [
+      "audits/DESIGN-CRAFT-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/PURPOSEFUL-DELIGHT.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#the-art-of-anticipation"
+  },
+  {
+    "id": "quiet-excellence",
+    "purpose": "Quiet Excellence",
+    "description": "Improve the craft and felt quality of an experience through proportion, material, timing, atmosphere and consistency.",
+    "keywords": [
+      "quiet excellence",
+      "felt quality",
+      "material craft",
+      "timing and atmosphere",
+      "subtle craftsmanship",
+      "quiet quality",
+      "proportion and restraint"
+    ],
+    "roster": {
+      "dieter-rams": "Proportion, durability and honest construction. Inspect seams and use over time to locate quality.",
+      "jony-ive": "Material, tactile transitions and fit. Minimize little distractions that break continuity during use.",
+      "susan-kare": "Precise visual marks and expressive economy. Test small-scale reading and tone without losing personality.",
+      "hayao-miyazaki": "Motion, atmosphere and incidental detail. Observe where waiting, texture and subtle rhythm lend life to an encounter."
+    },
+    "personas": [
+      "dieter-rams",
+      "jony-ive",
+      "hayao-miyazaki"
+    ],
+    "methods": [
+      "audits/DESIGN-CRAFT-AUDIT.md",
+      "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/PROTECT-AND-EXTEND.md",
+      "techniques/CRAFT-FINISH-GATE.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#quiet-excellence"
+  },
+  {
+    "id": "question-everything",
+    "purpose": "Question Everything",
+    "description": "Expose the categories and reference frames that determine which problems and solutions a team can see.",
+    "keywords": [
+      "question everything",
+      "question the framework",
+      "missing category",
+      "different reference frame",
+      "inverted assumptions",
+      "competing conceptual models",
+      "challenge the premise"
+    ],
+    "skills": [
+      "conceptual-modeling",
+      "counterexamples"
+    ],
+    "roster": {
+      "richard-feynman": "Re-express a premise using a concrete mechanism. Make the model yield a surprising prediction.",
+      "carl-sagan": "Change scale and entertain alternatives. Look for a boundary beyond which the causal account stops working.",
+      "rory-sutherland": "Behavioral and contextual value. Challenge what a metric treats as rational or equivalent.",
+      "charlie-munger": "Invert the goal and compare incentives. Find hidden loss, selection and feedback in the frame.",
+      "john-hegarty": "Creative originality and convention. Identify which rules of a category are optional and test a concrete visual alternative.",
+      "grant-morrison": "Invent the missing category. Stage an alternative set of rules whose implications can be experienced.",
+      "albert-einstein": "Change observer or invariant in a thought experiment. Write down where two models predict different outcomes."
+    },
+    "personas": [
+      "grant-morrison",
+      "albert-einstein",
+      "rory-sutherland"
+    ],
+    "methods": [
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/COMPETITIVE-POSITION-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#question-everything"
   }
 ]
