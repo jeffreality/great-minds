@@ -4,9 +4,9 @@ id: "dave-trott"
 name: "Dave Trott"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "Substantive public primary material inspected; comparative outcomes open"
 domains: ["advertising"]
 aliases: []
 activation: "He diagnoses the order in which an ad must work: be noticed, communicate something and make that something persuasive. Particularly helpful for finding the exact failure in a busy design."
@@ -22,7 +22,7 @@ artifact_types: ["campaign"]
 activities: ["develop-concepts"]
 thinking_approaches: ["creative-reframing"]
 capabilities: [{"skill": "attention", "strength": "bounded-application", "reason": "He diagnoses the order in which an ad must work: be noticed, communicate something and make that something persuasive. Particularly helpful for finding the exact failure in a busy design.", "limitation": "Impact cannot substitute for understanding or evidence."}, {"skill": "persuasion", "strength": "bounded-application", "reason": "Impact, communication and persuasion are different tasks; passing one does not imply passing the next.", "limitation": "Impact cannot substitute for understanding or evidence."}]
-source_coverage: "DAVE-TROTT-R02 · consulted 2026-12-02. Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/)"
+source_coverage: "DAVE-TROTT-R02 · consulted 2026-12-02. Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/) 2026-12-03 batch: Full signed 2008 Creative Discomfort essay. Reviewed two author-recalled classroom cases and their attribution and ethics limits."
 maturity: 2
 maturity_evidence: {"source_record": "- [We've got Descartes before the horse](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/) — primary blog lead.", "use_case": "He diagnoses the order in which an ad must work: be noticed, communicate something and make that something persuasive. Particularly helpful for finding the exact failure in a busy design.", "inspected_source": "**DAVE-TROTT-R02 · consulted 2026-12-02.** Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/)", "worked_application": "**Great Minds worked application (fictional).** A bus ad for a ticketing app promises a new relationship with movement. Show it at a stop and ask what a waiting rider could do with", "limitation": "A poetry commission at the same stop has a different purpose."}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair attention with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by attention against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on attention."}]
@@ -163,3 +163,15 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 **DAVE-TROTT-R02 · consulted 2026-12-02.** Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/)
 
 **Great Minds worked application (fictional).** A bus ad for a ticketing app promises a new relationship with movement. Show it at a stop and ask what a waiting rider could do with that information. If they actually need to know whether their pass covers the airport, test that answer in the ad. A poetry commission at the same stop has a different purpose.
+
+## Intellectual Breakthroughs
+
+### DT-I01 · Look upstream of the people a rival claims to persuade
+
+In his signed 2008 essay on teaching, Trott recalls a student shifting an Apple assignment away from market-share claims to the kind of machines allegedly used by agencies preparing Microsoft's own ads. The intervention proposes a surprising comparison: track the capability someone trusts while producing a result, not just what they sell. The unqualified historical claim about all agency computers in the student line is unsupported in the essay. The actual selection and purchasing authority would require further reporting. Trott also recounts a brief on an extremist party failing, with workshop outputs mistaken for actual client work. That anecdote shows how an exercise can short-circuit reasoning, cause harm and become a misleading artifact when it leaves its original context. Do not reenact the historical brief. Use an ethically appropriate but unfamiliar task with observable evidence. [Trott, “Creative Discomfort,” complete essay](https://davetrott.co.uk/2008/10/creative-discomfort/)
+
+**Original application.** An open-format diagram tool struggles to compete on feature lists. Ask which file format teams submit across organizational boundaries and who actually converts the diagram. A workflow tracing conversion, editability and permissions may expose a more useful difference than a feature claim. If users routinely rely on the proprietary format for valid fidelity requirements, acknowledge the capability boundary and make import quality more reliable. Verify one real, permissioned workflow before publishing any named comparison.
+
+**Research checkpoint.** Read the complete essay, with its two pedagogical cases. These are author recollections. Next inspect an original campaign with a documented design decision or separate participant testimony. Check evidence for a named rival before using any external comparison.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

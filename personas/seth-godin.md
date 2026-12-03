@@ -4,9 +4,9 @@ id: "seth-godin"
 name: "Seth Godin"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "Substantive authored teaching inspected; comparative outcomes open"
 domains: ["marketing"]
 aliases: []
 activation: "He helps choose who a new product should delight first, and whether a communication respects the relationship it is trying to build."
@@ -22,7 +22,7 @@ artifact_types: ["marketing-plan"]
 activities: ["position-offers", "pitching"]
 thinking_approaches: ["market-framing"]
 capabilities: [{"skill": "audience-focus", "strength": "bounded-application", "reason": "He helps choose who a new product should delight first, and whether a communication respects the relationship it is trying to build.", "limitation": "Early niche fit is not proof of broad-market demand."}, {"skill": "permission", "strength": "bounded-application", "reason": "Marketer and author of Permission Marketing, Purple Cow, This Is Marketing and a longstanding daily blog. His work emphasizes audience trust, remarkable offerings and voluntary attention.", "limitation": "Early niche fit is not proof of broad-market demand."}]
-source_coverage: "SG-R01 · consulted 2026-12-02. Read Godin’s complete June 1, 2015 essay on selling an idea inside an organization, including the passages on voluntary attention, internal retelling, risk and early adopters. He proposes listening for what colleagues say about a project when its sponsor leaves the room. He also asks whether a proposal addresses the outcome and risk that matter to those colleagues. This is practitioner teaching about internal adoption. [Marketing to the organization](https://seths.blog/2015/06/marketing-to-the-organization/)"
+source_coverage: "SG-R01 · consulted 2026-12-02. Read Godin’s complete June 1, 2015 essay on selling an idea inside an organization, including the passages on voluntary attention, internal retelling, risk and early adopters. He proposes listening for what colleagues say about a project when its sponsor leaves the room. He also asks whether a proposal addresses the outcome and risk that matter to those colleagues. This is practitioner teaching about internal adoption. [Marketing to the organization](https://seths.blog/2015/06/marketing-to-the-organization/) 2026-12-03 batch: Full two signed essays from May 2022 and February 2024 on a smallest viable audience and operating responsibility."
 maturity: 2
 maturity_evidence: {"source_record": "- [The smallest viable audience](https://seths.blog/2022/05/the-smallest-viable-audience/) — primary essay.", "use_case": "He helps choose who a new product should delight first, and whether a communication respects the relationship it is trying to build.", "inspected_source": "**SG-R01 · consulted 2026-12-02.** Read Godin’s complete June 1, 2015 essay on selling an idea inside an organization, including the passages on voluntary attention, internal retelling, risk and early adopters. He proposes listening for what colleagues say about a project when its sponsor leaves the room. He also asks whether a proposal addresses the outcome and risk that matter to those colleagues. This is practitioner teaching about internal adoption. [Marketing to the organization](https://seths.blog/2015/06/marketing-to-the-organization/)", "worked_application": "**Great Minds worked application (fictional).** A service manager likes a proposed four-week trial. Her colleagues will inherit the queue when the trial ends. Give her a short acco", "limitation": "**Counterexample.** A confidential staffing proposal may properly have a single recipient. In that case, the recipient’s private account of the decision can expose misund"}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair audience focus with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by audience focus against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on audience focus."}]
@@ -165,3 +165,15 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 **Great Minds worked application (fictional).** A service manager likes a proposed four-week trial. Her colleagues will inherit the queue when the trial ends. Give her a short account of who takes the queue back, how much time the trial requires and which decision it buys. During rehearsal, invite a colleague who missed the pitch to explain the trial after hearing it from her. If the testing period disappears in the retelling or sounds like a permanent transfer of work, revise the terms before polishing the deck.
 
 **Counterexample.** A confidential staffing proposal may properly have a single recipient. In that case, the recipient’s private account of the decision can expose misunderstanding. Forwarding or spontaneous chatter would be a poor success measure.
+
+## Intellectual Breakthroughs
+
+### SG-I01 · Choosing whom to serve creates an obligation to satisfy them
+
+Godin’s May 2022 and February 2024 essays treat small scope and commercial viability as separate. The May essay uses a small restaurant, books, a repair service and audio equipment to illustrate the possibility of building something people seek out. The February follow-up asks whose absence or disappointment would give the maker grounds to improve, and where to send other people kindly. His alternative to seeking more impressions starts with what people would miss if the work went away. Examples and claims are his own reports. They provide no estimate of market size, financial viability or peer referral rates. [“The smallest viable audience”](https://seths.blog/2022/05/the-smallest-viable-audience/) · [“Niching up”](https://seths.blog/2024/02/niching-up/)
+
+**Original exercise.** An open-source accessibility audit tool has one maintainer. Pick a recurring need the project can serve completely, such as verifying downloaded HTML reports without sending data off the machine. List the users’ current workarounds and the cost of maintaining a supported version. Give unsupported users useful alternatives. Revisit when repeated use, actual repair demand and capacity show whether that commitment can hold. A public institution with a universal access obligation cannot freely exclude people this way. Use the analogous test to fix an underserved use case without narrowing eligibility. A company seeking scale can pair it with Sharp’s broader access question if the project still functions after reaching beyond its first constituency.
+
+**Research checkpoint.** Read both signed essays in full. Next trace the examples to a published service or customer record and compare with the earlier internal-adoption essay. Examine *This Is Marketing* separately for additional reasoning and exceptions.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

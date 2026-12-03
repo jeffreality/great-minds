@@ -4,9 +4,9 @@ id: "bill-bernbach"
 name: "Bill Bernbach"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "Substantive public primary material inspected; comparative outcomes open"
 domains: ["advertising"]
 aliases: []
 activation: "He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically."
@@ -22,10 +22,10 @@ artifact_types: ["campaign"]
 activities: ["develop-concepts"]
 thinking_approaches: ["creative-reframing"]
 capabilities: [{"skill": "creative-reframing", "strength": "bounded-application", "reason": "He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically.", "limitation": "Novelty without comprehension is not success."}]
-source_coverage: "BILL-BERNBACH-R02 · consulted 2026-12-02. The reproduced agency letter warns that readable layouts and familiar techniques can satisfy review criteria while overlooking persuasion. The text was inspected in a secondary-hosted transcription, without comparison to an archival original. [Inspected source](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/)"
+source_coverage: "BILL-BERNBACH-R02 · consulted 2026-12-02. The reproduced agency letter warns that readable layouts and familiar techniques can satisfy review criteria while overlooking persuasion. The text was inspected in a secondary-hosted transcription, without comparison to an archival original. [Inspected source](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/) 2026-12-03 batch: Visually inspected DDB Volkswagen Think Small reproduction with collaborator credit and a worked transfer. Original insertion and individual decisions remain open."
 maturity: 2
 maturity_evidence: {"source_record": "- [Bernbach letters and advertising philosophy](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/) — archived commentary/primary-text lead.", "use_case": "He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically.", "inspected_source": "**BILL-BERNBACH-R02 · consulted 2026-12-02.** The reproduced agency letter warns that readable layouts and familiar techniques can satisfy review criteria while overlooking persuasion. The text was inspected in a secondary-hosted transcription, without comparison to an archival original. [Inspected source](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/)", "worked_application": "**Great Minds worked application (fictional).** Two posters for a night bus both pass the type and contrast checks. Cover their logos and ask a rider what each one gives them a rea", "limitation": "Keep the access requirements through that revision."}
-connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair creative reframing with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by creative reframing against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on creative reframing."}]
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair creative reframing with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by creative reframing against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on creative reframing."}, {"kind": "contrasting", "persona": "david-ogilvy", "reason": "Use Bernbach to change how the claim feels and Ogilvy to verify what the underlying product can honestly promise."}]
 ---
 
 # Bill Bernbach
@@ -164,3 +164,15 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 **BILL-BERNBACH-R02 · consulted 2026-12-02.** The reproduced agency letter warns that readable layouts and familiar techniques can satisfy review criteria while overlooking persuasion. The text was inspected in a secondary-hosted transcription, without comparison to an archival original. [Inspected source](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/)
 
 **Great Minds worked application (fictional).** Two posters for a night bus both pass the type and contrast checks. Cover their logos and ask a rider what each one gives them a reason to do. If the answer is the same for both and neither explains why this route matters, revise the idea. Keep the access requirements through that revision.
+
+## Intellectual Breakthroughs
+
+### BB-I01 · Let the form demonstrate the claim
+
+A product ad often enlarges the product to signal its importance. An archived Volkswagen *Think Small* print execution reduces the car to a small figure well above the bottom copy, leaving most of the field unused. The eye meets an apparently misplaced small object before encountering the imperative headline. The bottom’s three short columns move from dry observations about familiarity to upkeep, fuel, parking and ownership claims. The ad builds practical reasons around a characteristic another campaign might hide. The copy and arrangement work on different parts of the argument. The image invites a change of valuation. The paragraphs offer reasons to reconsider the value. The campaign is credited to DDB, art director Helmut Krone and writer Julian Koenig. The specific edition reproduced may differ from the original insertion. The artifact establishes neither Bernbach’s own layout decisions nor the truth or sales effect of each claim. [Campaign reproduction and contributor record](https://peoplesgdarchive.org/item/16761/think-small-advertising-campaign)
+
+**Original application.** A tiny desktop backup tool competes with suites full of panels. Show one actual one-line recovery confirmation occupying the position where an ad for the suite would show a giant dashboard. Underneath, demonstrate the time, human action and type of outage that this tool can recover from. Give at least one situation where the larger suite is useful. Compare two different truthful treatments with the same information. Ask a reader to recall the advantage, describe the practical reason for it and name the product after a delay. A visually arresting form that obscures what the tool can recover should yield to the evidenced treatment. Pair Ogilvy’s claim investigation with this art/copy experiment. The juxtaposition is Great Minds’ application.
+
+**Research checkpoint.** Inspected the complete ad image at readable size including headline, body, logo and composition. The same evidence neither verifies the origin of the reproduced agency letter nor resolves its date/addressee. Seek a dated insertion or unique archive identifier, an original of the letter, and credit for changes between print versions.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

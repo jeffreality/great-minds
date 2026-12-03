@@ -4,9 +4,9 @@ id: "rory-sutherland"
 name: "Rory Sutherland"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "Substantive authored teaching inspected; comparative outcomes open"
 domains: ["marketing"]
 aliases: []
 activation: "He helps find cases where changing context, uncertainty, ritual or perceived control can create a more useful experience than adding engineering complexity."
@@ -22,10 +22,10 @@ artifact_types: ["marketing-plan"]
 activities: ["position-offers"]
 thinking_approaches: ["market-framing"]
 capabilities: [{"skill": "reframing", "strength": "bounded-application", "reason": "He helps find cases where changing context, uncertainty, ritual or perceived control can create a more useful experience than adding engineering complexity.", "limitation": "Do not mistake clever anecdotes for causal evidence."}]
-source_coverage: "RSU-R01 · consulted 2026-12-02. Ben Lillie’s follow-up interview, answer discussing which part of a rail journey travelers value. The original talk page provided descriptive material. [TED interview with Rory Sutherland](https://blog.ted.com/listen-to-creative-people-qa-with-rory-sutherland/amp/)"
+source_coverage: "RSU-R01 · consulted 2026-12-02. Ben Lillie’s follow-up interview, answer discussing which part of a rail journey travelers value. The original talk page provided descriptive material. [TED interview with Rory Sutherland](https://blog.ted.com/listen-to-creative-people-qa-with-rory-sutherland/amp/) 2026-12-03 batch: Complete signed editorial in 2023 Ogilvy annual, PDF p. 4. Its examples generate hypotheses; later case contributions remain separate."
 maturity: 2
 maturity_evidence: {"source_record": "- [Perspective is everything](https://www.ted.com/talks/rory_sutherland_perspective_is_everything?view=transcript) — primary talk.", "use_case": "He helps find cases where changing context, uncertainty, ritual or perceived control can create a more useful experience than adding engineering complexity.", "inspected_source": "**RSU-R01 · consulted 2026-12-02.** Ben Lillie’s follow-up interview, answer discussing which part of a rail journey travelers value. The original talk page provided descriptive material. [TED interview with Rory Sutherland](https://blog.ted.com/listen-to-creative-people-qa-with-rory-sutherland/amp/)", "worked_application": "**Great Minds worked application (fictional).** For a repair appointment, compare an earlier arrival with an accurate arrival window. Ask which uncertainty actually forces someone", "limitation": "**Boundary and validation.** His rail example proposes a rival explanation. It cannot establish local riders’ preferences or justify concealing material delays."}
-connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair reframing with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by reframing against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on reframing."}]
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair reframing with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by reframing against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on reframing."}, {"kind": "complementary", "persona": "cassie-kozyrkov", "reason": "Treat the behavioural analogy as a hypothesis, identify a decision it could change and collect evidence that distinguishes it from rival explanations."}]
 ---
 
 # Rory Sutherland
@@ -157,3 +157,15 @@ Proof and remaining uncertainty: [source/test]
 **Great Minds worked application (fictional).** For a repair appointment, compare an earlier arrival with an accurate arrival window. Ask which uncertainty actually forces someone to stay home. Measure total time lost and perceived control, and keep urgent repairs on an explicit priority path.
 
 **Boundary and validation.** His rail example proposes a rival explanation. It cannot establish local riders’ preferences or justify concealing material delays.
+
+## Intellectual Breakthroughs
+
+### RS-I01 · A theory can justify trying a change without proving why it works
+
+In his signed editorial for Ogilvy Consulting’s 2023 *Behavioral Science Annual*, Sutherland recalls declining a stylish converted telephone exchange after seeing a child’s drawing disrupt its visual effect. He uses the contrast to question designs that only work when real life conforms to a single tidy assumption. His last paragraph distinguishes applying a well-supported behavioural theory from gaining permission to test something a prevailing model would dismiss. For Great Minds, the two are different claims. A theory can help generate a candidate experiment. Both the outcome and the proposed mechanism still need evidence. The office case studies later in the Annual have separate authors and do not automatically corroborate his analogy. [Ogilvy Consulting, “The View from Rory,” PDF p. 4, printed pp. 6–7](https://www.ogilvy.com/sites/g/files/dhpsjz106/files/pdfdocuments/Ogilvy_The%20Behavioral%20Science%20Annual%202023.pdf#page=4)
+
+**Original application.** When people abandon an internal training portal, compare a smaller time requirement, a resumable last step and a visible low-stakes rehearsal. All three could reduce abandonment, for different reasons. Log the friction directly, examine whether people subsequently use the skill and separate reassurance from actual elapsed time. Where the existing portal loses work or excludes users, fix that independently. A story about loss aversion or uncertainty cannot excuse a broken service.
+
+**Research checkpoint.** Read the complete signed introductory essay. Subsequent case reports remain open. Start at the first separately authored case on PDF p. 6 and separate team claims, measurement and mechanism.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

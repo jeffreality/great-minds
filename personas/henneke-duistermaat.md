@@ -4,9 +4,9 @@ id: "henneke-duistermaat"
 name: "Henneke Duistermaat"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "Substantive public primary material inspected; comparative outcomes open"
 domains: ["copywriting"]
 aliases: []
 activation: "She is useful for removing abstract AI-like marketing language and making a product's consequence understandable and human."
@@ -22,7 +22,7 @@ artifact_types: ["sales-copy"]
 activities: ["revise-copy"]
 thinking_approaches: ["audience-perspective"]
 capabilities: [{"skill": "plain-language", "strength": "bounded-application", "reason": "She is useful for removing abstract AI-like marketing language and making a product's consequence understandable and human.", "limitation": "Do not remove necessary precision for friendliness."}]
-source_coverage: "HD-R01 · consulted 2026-12-02. Read Duistermaat’s author-published article from the bicycle-shop opening through the closing advice about learning what buyers want. In the oven example she follows a specification through successive consequences. In the later bicycle example she presents a separate editorial choice. The same component can help a rider obtain a desired experience or avoid an unwelcome one. She proposes asking readers or comparing copy to decide which matters to them. The examples illustrate a writing technique. [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/)"
+source_coverage: "HD-R01 · consulted 2026-12-02. Read Duistermaat’s author-published article from the bicycle-shop opening through the closing advice about learning what buyers want. In the oven example she follows a specification through successive consequences. In the later bicycle example she presents a separate editorial choice. The same component can help a rider obtain a desired experience or avoid an unwelcome one. She proposes asking readers or comparing copy to decide which matters to them. The examples illustrate a writing technique. [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/) 2026-12-03 batch: Full signed writing simplification lesson through closing guidance, excluding comments. Read three examples and developed an original sequencing test."
 maturity: 2
 maturity_evidence: {"source_record": "- [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/) — practitioner teaching lead.", "use_case": "She is useful for removing abstract AI-like marketing language and making a product's consequence understandable and human.", "inspected_source": "**HD-R01 · consulted 2026-12-02.** Read Duistermaat’s author-published article from the bicycle-shop opening through the closing advice about learning what buyers want. In the oven example she follows a specification through successive consequences. In the later bicycle example she presents a separate editorial choice. The same component can help a rider obtain a desired experience or avoid an unwelcome one. She proposes asking readers or comparing copy to decide which matters to them. The examples illustrate a writing technique. [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/)", "worked_application": "**Great Minds worked application (fictional).** A rehearsal recorder saves a take as soon as recording stops. The same behavior could support “Listen while the last run is fresh” o", "limitation": "**Counterexample and falsifier.** A technician buying for a studio might need the sample format first to determine compatibility. If benefit-led variants conceal that dec"}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair plain language with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by plain language against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on plain language."}]
@@ -156,3 +156,15 @@ CTA, terms and next state: [clear decision]
 **Great Minds worked application (fictional).** A rehearsal recorder saves a take as soon as recording stops. The same behavior could support “Listen while the last run is fresh” or “Keep your take when you leave for the stage.” First verify that the take really survives closing the app. Then ask musicians about the last time they needed the recording at rehearsal. Compare which version helps them identify the moment they would use it and what they expect to happen.
 
 **Counterexample and falsifier.** A technician buying for a studio might need the sample format first to determine compatibility. If benefit-led variants conceal that decision, keep the technical fact prominent. If the app loses an unsynced take on exit, withdraw the second promise regardless of preference.
+
+## Intellectual Breakthroughs
+
+### HD-I01 · Sentences are a test of the reasoning sequence
+
+Duistermaat’s signed simplification lesson uses an email-bounce help text, a lawyer’s commentary and a worked revision of a professional description. She separates the explanation into claims, observes the order in which concepts need to be known, and cuts material that restates existing claims. She leaves detailed sentences where logical relationships require them. Short sentences and one-sentence paragraphs are a drafting test for hidden steps. After the logic is visible, cadence and grouping can serve reading. The examples support an observable edit process. They contain no controlled comparison of reader comprehension. [Duistermaat, “How to Simplify and Fortify Your Writing,” examples and closing guidance](https://www.enchantingmarketing.com/how-to-simplify-writing/)
+
+**Original exercise.** An app store listing explains that an offline timing feature survives network loss but cannot play sounds when the operating system silences it. Write each individual cause, trigger, outcome and boundary on a separate line. Ask which mistaken behavior would be most costly. Place the most relevant limit beside the promise, and group the lines again as a sensible short passage. Read the result aloud, then ask a new user what happens in airplane mode and what happens in silent mode. If short sentences separate a safety qualification from its claim, combine them. Wiebe’s complementary lens identifies which concern belongs high on the page based on real customer evidence. Duistermaat’s test checks whether readers can reconstruct the causal sequence.
+
+**Research checkpoint.** Read the full authored article through the closing recommendation, excluding the comment thread. Resume with the first linked recommendation under “Recommended reading on simplifying your writing” and then compare the revision against a reader performing a real task.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

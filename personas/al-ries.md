@@ -4,9 +4,9 @@ id: "al-ries"
 name: "Al Ries"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "Primary coauthored positioning excerpts and a separately attributed antecedent"
 domains: ["marketing"]
 aliases: []
 activation: "He asks whether an audience can form a clear, durable mental association for an offering in a crowded landscape."
@@ -22,10 +22,10 @@ artifact_types: ["marketing-plan"]
 activities: ["position-offers"]
 thinking_approaches: ["market-framing"]
 capabilities: [{"skill": "category-positioning", "strength": "bounded-application", "reason": "He asks whether an audience can form a clear, durable mental association for an offering in a crowded landscape.", "limitation": "Test whether simplified positioning actually matches buying contexts."}, {"skill": "focus", "strength": "bounded-application", "reason": "Positioning strategist and author, coauthor with Jack Trout of Positioning: The Battle for Your Mind and later books on branding and focus.", "limitation": "Test whether simplified positioning actually matches buying contexts."}]
-source_coverage: "AL-RIES-R02 · consulted 2026-12-02. The Ries site’s retrospective describes a proposed differentiating concept that prospects could readily accept, credits Jack Trout with suggesting the term position, and identifies the subsequent jointly authored series. This is an institutional history of the idea. [Inspected source](https://www.alries.com/positioning)"
+source_coverage: "Selected substantive sections of the Ries–Trout 1972 reprints and the full agency-reproduced June 1969 Trout article. Campaign causation and other author sources remain open."
 maturity: 2
 maturity_evidence: {"source_record": "- [Positioning resources](https://www.alries.com/positioning) — strategy resource lead.", "use_case": "He asks whether an audience can form a clear, durable mental association for an offering in a crowded landscape.", "inspected_source": "**AL-RIES-R02 · consulted 2026-12-02.** The Ries site’s retrospective describes a proposed differentiating concept that prospects could readily accept, credits Jack Trout with suggesting the term position, and identifies the subsequent jointly authored series. This is an institutional history of the idea. [Inspected source](https://www.alries.com/positioning)", "worked_application": "**Great Minds worked application (fictional).** Try positioning a night bakery around its closing time. Ask a late-shift worker what business they already associate with that momen", "limitation": "If nobody needs late service, a free association alone cannot sustain the offer."}
-connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair category positioning with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by category positioning against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on category positioning."}]
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair category positioning with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by category positioning against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on category positioning."}, {"kind": "complementary", "persona": "jenni-romaniuk", "reason": "Test whether a name helps buyers retrieve the right source and occasion before assuming a line extension inherits useful mental availability."}]
 ---
 
 # Al Ries
@@ -153,3 +153,23 @@ Proof and remaining uncertainty: [source/test]
 **AL-RIES-R02 · consulted 2026-12-02.** The Ries site’s retrospective describes a proposed differentiating concept that prospects could readily accept, credits Jack Trout with suggesting the term position, and identifies the subsequent jointly authored series. This is an institutional history of the idea. [Inspected source](https://www.alries.com/positioning)
 
 **Great Minds worked application (fictional).** Try positioning a night bakery around its closing time. Ask a late-shift worker what business they already associate with that moment and where they would go tonight. If another bakery owns that association, find a demonstrable difference. If nobody needs late service, a free association alone cannot sustain the offer.
+
+## Intellectual Breakthroughs
+
+### AR-I01 · A familiar name can be a constraint on a genuinely new offer
+
+**Source.** Ries and Jack Trout, 1972 *Advertising Age* series, coauthored. The public reprint’s “Line Extension Can Be A Trap, Too,” “Free Ride Can Be Costly,” and “You Can’t Appeal to Everyone” sections discuss Protein 21/29’s growing assortment and Alka-Seltzer Plus as a possible diversion of demand. In the leadership and challenger sections, they describe how a name occupies a position relative to a task or category, and use Scott's paper-product family and the Avis–Hertz comparison. The cases and claimed movements are their illustrative accounts. These excerpts do not establish that extension caused the reported change or that subsidiary brands seldom work. [Author-site reprint](https://www.alries.com/positioning-articles)
+
+**Conventional assumption and alternate model.** A well-known parent name gives a new product a shortcut to recognition. The alternative adds a second question: what does someone already use the name to *retrieve*? A name can aid recognition while making the buying occasion harder to place. Decide whether the new offer reinforces the same promise, adds an independently remembered choice, or produces confusion across both. A first-order cost saving from shared advertising is an input to this decision. A loss of correct association or cannibalized demand can reverse it.
+
+**Worked example.** A trusted team-calendar brand adds an offline personal timer. Compare parent-only naming, an endorsed sub-brand and a separate name. Present the same functional description and price. Ask prospective users later which tool they believe works offline, what they would have used instead and how they would find it. Track whether the timer brings new use or moves existing calendar use. A bundled feature that customers already expect a calendar to include could benefit from continuity. Use Romaniuk to measure source attribution and buying cues, and Dunford to check realistic alternatives. A clever name alone cannot resolve a misfit.
+
+### AR-I02 · Leadership and challenger claims solve different problems
+
+In “One Strategy for Leader” and “Another Strategy for Non-Leaders,” Ries and Trout argue that a leader can educate the category in public while privately preparing for meaningful competitive change. A challenger can gain a specific comparative meaning by acknowledging the incumbent. Avis and IBM are cases argued from a particular commercial era. The authors’ recognition hierarchy is a heuristic. An audience may consider several categories at once or shift when a real constraint changes. Aggressive terms about dislodging buyers cannot substitute for a useful opportunity or a truthful comparison. [Coauthored reprint](https://www.alries.com/positioning-articles)
+
+**Worked example.** An open-source build tool faces an incumbent with many plugins. Ask whether prospects are looking to replace their full ecosystem or run a reproducible build in a disconnected lab. If actual buyers value the latter, demonstrate compatibility with incumbent configuration and the offline guarantee. If the dominant issue is simply a broken installer, fix it before declaring a new category. Use versioned release facts and name limitations.
+
+**Attribution checkpoint.** Trout's June 1969 *Industrial Marketing* article has a single byline. Its comparative framing, Eastern and Goodrich examples, reported Business Week sample, and four closing recommendations are Trout’s evidence. The reported subscriber sample and matching strategy do not establish the causal effect of names. Similar ideas appear in the joint 1972 reprint. Do not assign Trout’s 1969 examples or the partnership’s joint claims exclusively to Ries. [1969 authorized agency reproduction](https://innismaggiore.com/jack-trout-original-positioning-article-industrial-marketing-1969)
+
+**Coverage and resumption.** Read Trout’s 1969 article body through the four-part conclusion. Examined selected parts of the 1972 series on the IBM context, line extension, the leader–challenger contrast and names. Compare the remaining sections in order beginning at “A Tale of Two Ads,” then match the publisher text to original printed advertisements, dated distribution and competing explanations. Jack Trout is an identified candidate. Further independent sources on Trout’s own disagreements, cases and methods would justify a separate lens. There is no observed campaign calibration in this pass.

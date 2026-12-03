@@ -4,9 +4,9 @@ id: "peter-cohan"
 name: "Peter Cohan"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing checked excerpt; not independently re-verified in this migration"
+status: "substantive direct teaching or interview inspected; comparative outcomes open"
 domains: ["pitching", "demo", "product"]
 aliases: []
 activation: "He is one of the most practical reviewers for software demos: uncover the customer's actual problem, then show the desired outcome before making them watch every setup step."
@@ -22,10 +22,10 @@ artifact_types: ["pitch", "presentation"]
 activities: ["demonstrate-value", "onboarding", "pitching"]
 thinking_approaches: ["audience-perspective"]
 capabilities: [{"skill": "outcome-first-demos", "strength": "bounded-application", "reason": "He is one of the most practical reviewers for software demos: uncover the customer's actual problem, then show the desired outcome before making them watch every setup step.", "limitation": "Do not conceal prerequisites that matter to the buyer."}]
-source_coverage: "PC-R01 · consulted 2026-12-02. Cohan’s June 23, 2025 article, sections defining an Illustration and the completed-invoice example. [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-doing-the-last-thing-first/)"
+source_coverage: "PC-R01 · consulted 2026-12-02. Cohan’s June 23, 2025 article, sections defining an Illustration and the completed-invoice example. [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-doing-the-last-thing-first/) 2026-12-03 batch: Full June 2025 illustration article including three demonstrations of an invoice and workflow, buyer-led discovery, libraries and live versus static shows. Numeric examples are illustrative."
 maturity: 2
 maturity_evidence: {"source_record": "- [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-article-doing-the-last-thing-first/) — practitioner article, checked excerpt.", "use_case": "He is one of the most practical reviewers for software demos: uncover the customer's actual problem, then show the desired outcome before making them watch every setup step.", "inspected_source": "**PC-R01 · consulted 2026-12-02.** Cohan’s June 23, 2025 article, sections defining an Illustration and the completed-invoice example. [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-doing-the-last-thing-first/)", "worked_application": "**Great Minds worked application (fictional).** A demo of a captioning tool begins with a finished caption file. What the producer cares about is whether a changed timecode can be", "limitation": "Actual comparison requires the former workflow and representative files."}
-connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair outcome-first demos with Richard Feynman’s focus on mechanisms, predictions when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by outcome-first demos against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on outcome-first demos."}]
+connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair outcome-first demos with Richard Feynman’s focus on mechanisms, predictions when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by outcome-first demos against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on outcome-first demos."}, {"kind": "complementary", "persona": "april-dunford", "reason": "Frame the buying situation and real alternative with Dunford, then use Cohan to choose the output that would let that buyer recognize the difference."}]
 ---
 
 # Peter Cohan
@@ -167,3 +167,17 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 **Documented decision.** Begin with an output the prospect recognizes as the reason the workflow exists. An improved process can produce a document that looks exactly like its predecessor. In that case the demonstration must make the important difference in how it is produced or tracked observable.
 
 **Great Minds worked application (fictional).** A demo of a captioning tool begins with a finished caption file. What the producer cares about is whether a changed timecode can be corrected before delivery. Show the finished artifact, change one cue and inspect the resulting export with the producer. A scripted click-through cannot establish a labor saving. Actual comparison requires the former workflow and representative files.
+
+## Intellectual Breakthroughs
+
+### PC-I01 · Begin with the buyer’s next usable object
+
+A feature-led demo assumes the interesting part is the product operating. Cohan’s June 2025 article compares showing a familiar completed invoice, a genuinely improved invoice, and the workflow that generates both. An unchanged document can be the best opening when the decision concerns whether an old costly operation can be performed with less work. An enhanced document becomes better evidence when the decision concerns an outcome people previously could not obtain. A process map should take precedence when process control itself is the decision. The article’s numerical improvements are illustrations. The output on a screen does not establish the savings, zero-error claims or accessibility and retention generalizations in the teaching example. [Cohan, “What’s an Illustration?” through “One Two Three!”](https://greatdemo.com/illustrations-doing-the-last-thing-first/)
+
+**Original method.** Ask the stakeholder to show the object they handle in the old process, with permission and safe sample data. Write the first meaningful action they can take after the new object exists. Capture three demo candidates: the same artifact with a better production path, one changed artifact and the workflow behind it. Open with the smallest evidence that answers this person's decision. Label screens as live, captured or simulated. Distinguish a metric goal from something a pilot has measured. Keep a repeatable case library organized by role and situation. A stored case needs current discovery before reuse. [Same article, “It Begins with Discovery,” “Build a Library” and “Live vs Static”](https://greatdemo.com/illustrations-doing-the-last-thing-first/)
+
+**Worked comparison.** A new media archiver extracts rights information from imported recordings. Start with the blocking decision a curator makes when licensing is ambiguous. Show the curator's current cue sheet, then one fixture where a result can cite a timecode and where an unresolved range visibly stays unresolved. A risk owner may need the trace and ability to override before seeing a pretty result. A public explanation might simply show the finished sheet. Ask people to name the next action and recognize a condition under which it would be blocked. Pair with The Impossible Made Real if the demo also needs a smallest reliable engineering proof, and Intellectual Honesty if inference may be mistaken for fact.
+
+**Research checkpoint.** Read Cohan's full accessible June 2025 written article, including the invoice variants, reverse demo, Monday Morning, libraries, live/static choice and delivery sections. The examples are authored teaching cases. Next inspect *Doing Discovery* pp. 80 and 225 and a named implementation with both buyer and vendor accounts.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

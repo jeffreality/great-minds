@@ -4,9 +4,9 @@ id: "margit-wennmachers"
 name: "Margit Wennmachers"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "Multiple interview and discussion excerpts with attribution limits"
 domains: ["public-relations"]
 aliases: []
 activation: "She helps link a company's technical achievement to a larger change in the world while keeping the company's actual contribution intelligible."
@@ -22,10 +22,10 @@ artifact_types: ["public-statement", "prototype"]
 activities: ["communicate-decisions", "prototyping"]
 thinking_approaches: ["stakeholder-perspective", "speculative"]
 capabilities: [{"skill": "technology-narratives", "strength": "bounded-application", "reason": "She helps link a company's technical achievement to a larger change in the world while keeping the company's actual contribution intelligible.", "limitation": "Keep the actual product contribution bounded."}, {"skill": "context", "strength": "bounded-application", "reason": "Rather than saying 'AI transforms every job,' identify one role, a real workflow that is changing and what the prototype can demonstrably do. Use the broader trend as context, not as proof that the product wins.", "limitation": "Keep the actual product contribution bounded."}]
-source_coverage: "MW-R01 · consulted 2026-12-02. Wennmachers’s transcript exchanges on discovering stories, choosing a teller, and identifying the facts an outlet would need. [How to Manage a PR Agency](https://a16z.com/podcast/a16z-podcast-how-to-manage-a-pr-agency/)"
+source_coverage: "MW-R01 · consulted 2026-12-02. Wennmachers’s transcript exchanges on discovering stories, choosing a teller, and identifying the facts an outlet would need. [How to Manage a PR Agency](https://a16z.com/podcast/a16z-podcast-how-to-manage-a-pr-agency/) 2026-12-03 batch: November 2025 a16z discussion, host material and selected machine-transcript passages at 19:27–22:09, 28:01–30:00 and 37:16–37:51. Full recording and outcomes unverified."
 maturity: 2
 maturity_evidence: {"source_record": "- [Brand Building, Ideas, and People (a16z podcast)](https://a16z.com/podcast/a16z-podcast-brand-building-ideas-and-people/) — practitioner discussion lead.", "use_case": "She helps link a company's technical achievement to a larger change in the world while keeping the company's actual contribution intelligible.", "inspected_source": "**MW-R01 · consulted 2026-12-02.** Wennmachers’s transcript exchanges on discovering stories, choosing a teller, and identifying the facts an outlet would need. [How to Manage a PR Agency](https://a16z.com/podcast/a16z-podcast-how-to-manage-a-pr-agency/)", "worked_application": "**Great Minds worked application (fictional).** A transport startup claims its routing system saved a depot time. Give a journalist the dispatcher, comparable shifts and exceptions", "limitation": "**Counterexample and test.** A reporter may reach a different conclusion. The revision succeeds when the story can be checked independently and sources can discuss what t"}
-connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair technology narratives with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by technology narratives against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on technology narratives."}]
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair technology narratives with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by technology narratives against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on technology narratives."}, {"kind": "complementary", "persona": "brooke-hammerling", "reason": "Use Wennmachers to identify who should understand the service and Hammerling to determine whether an independent reporter can verify the story."}]
 ---
 
 # Margit Wennmachers
@@ -165,3 +165,15 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 **Great Minds worked application (fictional).** A transport startup claims its routing system saved a depot time. Give a journalist the dispatcher, comparable shifts and exceptions. Make it possible to discover whether a new loading schedule better explains the result.
 
 **Counterexample and test.** A reporter may reach a different conclusion. The revision succeeds when the story can be checked independently and sources can discuss what the headline leaves out.
+
+## Intellectual Breakthroughs
+
+### MW-I01 · The people deciding which service matters can differ from its funders
+
+The November 2025 *a16z Show* discussion with Marc Andreessen, Ben Horowitz and Margit Wennmachers recounts a deliberate choice to make the firm's work legible to entrepreneurs rather than centering the press program on limited partners. Their shared recollection distinguishes an organized service platform from presenting a firm as the biography of a single partner. It also describes earned and directly published pieces as different ways to distribute an original point of view. The retrospective is institutionally hosted and has multiple speakers. Assign shared decisions to the participants collectively where turn attribution is uncertain. Claims about market influence and successful recruiting are recollections in a branded production. [Official episode](https://a16z.com/podcast/the-secret-marketing-strategy-that-built-a16z-from-zero-to-legendary-vc-firm/) · [Caption-derived transcript and chapter labels](https://pod.wave.co/podcast/a16z-podcast/the-secret-marketing-strategy-that-built-a16z-from-zero-to-legendary-vc-firm)
+
+**Application.** A new enterprise developer tool has a procurement buyer and a migration operator. The announcement should let the operator see a platform promise: name who can reproduce a migration, who handles a schema objection, and what support an ordinary team can count on. Use an actual technical demonstration and an educational case rather than giving every spokesperson the same slogan. Give the funder a separately accountable decision about cost and maintenance. If the service is delivered by a single specialist, be explicit about that constraint instead of implying broad capacity. The evidence is whether operators can identify and get the promised support.
+
+**Research checkpoint.** Reviewed the host’s episode material and selected underlying transcript material on entrepreneur focus and the early firm’s distribution strategy. Selected caption passages include 19:27–22:09 (specific writers, founding publicity and entrepreneur readership), 28:01–30:00 (origins and distribution of a later essay), and 37:16–37:51 (choosing practitioner, idea and medium together). Confirm against the audio before using verbatim wording or attribution. The associated *Crisis Communications 101*, *Brand Building Ideas… and People*, *How to Manage a PR Agency* and *Winning Founders & Influencing Everyone* are distinct next units on the author page. Neither full audio nor all author entries were studied. [Author page](https://a16z.com/author/margit-wennmachers/)
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

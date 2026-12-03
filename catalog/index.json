@@ -202,7 +202,7 @@
         "mental associations",
         "focus"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Primary coauthored positioning excerpts and a separately attributed antecedent",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -247,10 +247,15 @@
           "kind": "unexpected",
           "persona": "brenda-laurel",
           "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on category positioning."
+        },
+        {
+          "kind": "complementary",
+          "persona": "jenni-romaniuk",
+          "reason": "Test whether a name helps buyers retrieve the right source and occasion before assuming a line extension inherits useful mental availability."
         }
       ],
       "maturity": 2,
-      "source_coverage": "AL-RIES-R02 · consulted 2026-12-02. The Ries site’s retrospective describes a proposed differentiating concept that prospects could readily accept, credits Jack Trout with suggesting the term position, and identifies the subsequent jointly authored series. This is an institutional history of the idea. [Inspected source](https://www.alries.com/positioning)",
+      "source_coverage": "Selected substantive sections of the Ries–Trout 1972 reprints and the full agency-reproduced June 1969 Trout article. Campaign causation and other author sources remain open.",
       "maturity_evidence": {
         "source_record": "- [Positioning resources](https://www.alries.com/positioning) — strategy resource lead.",
         "use_case": "He asks whether an audience can form a clear, durable mental association for an offering in a crowded landscape.",
@@ -259,8 +264,8 @@
         "limitation": "If nobody needs late service, a free association alone cannot sustain the offer."
       },
       "maturity_label": "Developed",
-      "word_count": 1542,
-      "sha256": "705130aa04adb6fdd682ffd8d2bfdd77b07a268e5e0bd36293a45681f7f5b64f"
+      "word_count": 2187,
+      "sha256": "b97f7d687dda09baca9d52d4ef8bebe27a3abdecb3221c548b9c065f6d184bda"
     },
     {
       "id": "albert-einstein",
@@ -1123,18 +1128,21 @@
           "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on positioning."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "APRIL-DUNFORD-R02 · consulted 2026-12-02. Dunford’s article opens with calls to buyers of a struggling database. A customer who used it on salespeople’s laptops revealed a comparison the original positioning had missed. The case records her retrospective experience. [Inspected source](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning)",
+      "maturity": 3,
+      "source_coverage": "APRIL-DUNFORD-R02a–R06 · consulted 2026-12-03. Dunford’s primary essays cover actual buyer alternatives, category assumptions, and customer versus investor decisions. Her conference transcript supplies named cases for sales setup and a bounded rollout test. R07 is a season index.",
       "maturity_evidence": {
         "source_record": "- [A Quickstart Guide to Positioning](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning) — primary essay, checked excerpt.",
         "use_case": "Essential for products whose capabilities are interesting but hard to categorize. She offers a method to choose the context in which the value becomes clear.",
         "inspected_source": "**APRIL-DUNFORD-R02 · consulted 2026-12-02.** Dunford’s article opens with calls to buyers of a struggling database. A customer who used it on salespeople’s laptops revealed a comparison the original positioning had missed. The case records her retrospective experience. [Inspected source](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning)",
         "worked_application": "**Great Minds worked application (fictional).** A labeling app is sold as a desktop publishing tool. One buyer uses it to mark produce at a market stall. Find out what that stall u",
-        "limitation": "One anecdote is a thin basis for relaunching a category."
+        "limitation": "One anecdote is a thin basis for relaunching a category.",
+        "second_inspected_source": "Product Positioning Exercise article text, opening database/BI account, critique of the fill-in statement, five exercise steps, implementation, documentation, and iteration.",
+        "counterexample": "A challenger loses most deals to buyers extending an incumbent contract.",
+        "decision_test": "Separate **mentioned**, **evaluated** and **chosen**."
       },
-      "maturity_label": "Developed",
-      "word_count": 2641,
-      "sha256": "31bcaa5f92e275bfc592e80f53fc1939a8755c4d6755144795045df209c17d63"
+      "maturity_label": "Deep",
+      "word_count": 4393,
+      "sha256": "9ab5d7a971df36106033a9ceac2e831e9cee745b6bf6a321c107c34a6045954d"
     },
     {
       "id": "arthur-w-page",
@@ -1157,7 +1165,7 @@
         "stakeholder listening",
         "conduct"
       ],
-      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "status": "Complete reading of the 38 archived HTML texts. Supplementary graphics, attachments, independent outcomes and observed calibration remain open.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -1202,20 +1210,31 @@
           "kind": "unexpected",
           "persona": "cathy-oneil",
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on trust."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "edward-bernays",
+          "reason": "Compare effects of channels and influence with whether the underlying public promise is supported by management and actual service."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "ARTHUR-W-PAGE-R02 · consulted 2026-12-02. In the archived speech passage on rules and courtesy, Page links staff understanding of a policy’s reason with their ability to explain it to customers, then argues for discretion where routines cannot cover an event. The later Page Principles are a society compilation. [Inspected source](https://pagecenter.psu.edu/assets/uploads/documents/page_speech_archive.pdf)",
+      "maturity": 4,
+      "source_coverage": "All 38 Penn State Page Center HTML speech texts read in archive order. The research receipt tracks referenced figures, attachments and independent checks. Resume supplementary review at speech 6, figure 1.",
       "maturity_evidence": {
         "source_record": "- [Page Principles](https://page.org/who-we-are/page-principles/) — official retrospective principles, checked excerpt.",
         "use_case": "He supplies a conduct-first audit: communications should be a truthful expression of how the organization actually operates, not a substitute for responsible action.",
         "inspected_source": "**ARTHUR-W-PAGE-R02 · consulted 2026-12-02.** In the archived speech passage on rules and courtesy, Page links staff understanding of a policy’s reason with their ability to explain it to customers, then argues for discretion where routines cannot cover an event. The later Page Principles are a society compilation. [Inspected source](https://pagecenter.psu.edu/assets/uploads/documents/page_speech_archive.pdf)",
         "worked_application": "**Great Minds worked application (fictional).** A library patron asks why the last bookable study slot ends early. Ask the clerk to explain the operational reason and what exceptio",
-        "limitation": "A real staffing limit still applies."
+        "limitation": "A real staffing limit still applies.",
+        "second_inspected_source": "Page distinguishes the Bell System’s overall reputation from experiences such as an unintelligible bill or a midnight callback about an already canceled call.",
+        "counterexample": "If the existing bill already describes the charge accurately and representative users can predict it, keep that part of the bill.",
+        "decision_test": "Take one public claim to a recent unselected service encounter.",
+        "source_crosswalk": "| 1–6 | AWP-P01–P03, AWP-M01, AWP-E01–E02.",
+        "systematic_coverage": "Every text version was read in archive order from April 1927 to November 1955.",
+        "documented_gaps": "Graphic materials, referenced attachments, longer underlying versions of the published excerpts and independent outcome records remain open."
       },
-      "maturity_label": "Developed",
-      "word_count": 1808,
-      "sha256": "b292da961803d7c51b716e04fc39f6aa2a6dd72c5d25f38d264fa12f5f431af8"
+      "maturity_label": "Comprehensive",
+      "word_count": 5208,
+      "sha256": "19a7caefa5495edfd0a0835ad0bd9bd028e48a301ce5e8b07345f2b5b02f9c24"
     },
     {
       "id": "barbara-minto",
@@ -1421,7 +1440,7 @@
         "trust",
         "consistency"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Direct short interview, opening exchange of full oral history and contemporary 1982 lecture coverage.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -1462,18 +1481,21 @@
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on professional ethics."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "BETSY-PLANK-R02 · consulted 2026-12-02. On printed page 25 of The Professional Bond, the commission quotes Plank’s July 22, 2006 fax to Dean Kruckeberg. She questions what reciting an ethics code achieves if students plagiarize or faculty overlook it. The inspected passage is her attributed statement within a collective report. [Inspected source](https://www.commissionpred.org/wp-content/uploads/2018/03/report2-full.pdf)",
+      "maturity": 3,
+      "source_coverage": "Full 2001 Plank Center clip in English captions. Penn State oral history read 0:00–4:22. Entire contemporary report on 1982 lecture read. Resume at oral history 4:22 or IPRA Review 7(2), p. 35.",
       "maturity_evidence": {
         "source_record": "- [Commission on Public Relations Education ethics resources](https://www.commissionpred.org/the-professional-bond/ethics/) — professional education context lead.",
         "use_case": "She helps audit whether communicators' daily conduct, professional standards and treatment of stakeholders match the values they proclaim.",
         "inspected_source": "**BETSY-PLANK-R02 · consulted 2026-12-02.** On printed page 25 of The Professional Bond, the commission quotes Plank’s July 22, 2006 fax to Dean Kruckeberg. She questions what reciting an ethics code achieves if students plagiarize or faculty overlook it. The inspected passage is her attributed statement within a collective report. [Inspected source](https://www.commissionpred.org/wp-content/uploads/2018/03/report2-full.pdf)",
         "worked_application": "**Great Minds worked application (fictional).** Give a communications class a convincing but unattributed draft for an actual assignment. Check whether students locate the source,",
-        "limitation": "A properly credited common fact should not be penalized merely to force a finding."
+        "limitation": "A properly credited common fact should not be penalized merely to force a finding.",
+        "second_inspected_source": "Plank treats communication as a means of equipping people to make informed choices in civic life, work and markets, including a choice to refuse or protest.",
+        "counterexample": "Keep the fast acknowledgement mechanism and measure which families were reached.",
+        "decision_test": "Test whether participants can explain how to disagree or request review."
       },
-      "maturity_label": "Developed",
-      "word_count": 1649,
-      "sha256": "050217cb0851ce37dfa83643c0dc2ea36b58ab802819549f5868cf8b2724c7fe"
+      "maturity_label": "Deep",
+      "word_count": 2139,
+      "sha256": "801ede3c922db9b49b436cbe38a1f1312233142ab70a717b6c099cfe61ccf2b5"
     },
     {
       "id": "bill-bernbach",
@@ -1496,7 +1518,7 @@
         "human truth",
         "integrated expression"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Substantive public primary material inspected; comparative outcomes open",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -1535,10 +1557,15 @@
           "kind": "unexpected",
           "persona": "jim-henson",
           "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on creative reframing."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "david-ogilvy",
+          "reason": "Use Bernbach to change how the claim feels and Ogilvy to verify what the underlying product can honestly promise."
         }
       ],
       "maturity": 2,
-      "source_coverage": "BILL-BERNBACH-R02 · consulted 2026-12-02. The reproduced agency letter warns that readable layouts and familiar techniques can satisfy review criteria while overlooking persuasion. The text was inspected in a secondary-hosted transcription, without comparison to an archival original. [Inspected source](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/)",
+      "source_coverage": "BILL-BERNBACH-R02 · consulted 2026-12-02. The reproduced agency letter warns that readable layouts and familiar techniques can satisfy review criteria while overlooking persuasion. The text was inspected in a secondary-hosted transcription, without comparison to an archival original. [Inspected source](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/) 2026-12-03 batch: Visually inspected DDB Volkswagen Think Small reproduction with collaborator credit and a worked transfer. Original insertion and individual decisions remain open.",
       "maturity_evidence": {
         "source_record": "- [Bernbach letters and advertising philosophy](https://bhatnaturally.com/2008/05/14/defining-moments-in-advertising-bernbach-and-his-letters/) — archived commentary/primary-text lead.",
         "use_case": "He helps turn a relevant product truth into an unexpected, coherent creative idea instead of following advertising conventions mechanically.",
@@ -1547,8 +1574,8 @@
         "limitation": "Keep the access requirements through that revision."
       },
       "maturity_label": "Developed",
-      "word_count": 1621,
-      "sha256": "a846908fed64583da7e8a7320efee79f971404c40d01262223763379ef2403b8"
+      "word_count": 2005,
+      "sha256": "1bd366d57729a351c1dbab48be92ae56f17a17a68908c03702787b5a993b8795"
     },
     {
       "id": "billy-mays",
@@ -1825,7 +1852,7 @@
         "media relevance",
         "audience fit"
       ],
-      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "status": "Direct interview with substantive case and counterexample",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -1865,10 +1892,15 @@
           "kind": "unexpected",
           "persona": "cathy-oneil",
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on plain explanation."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "lulu-cheng-meservey",
+          "reason": "Compare earned coverage under independent editorial evaluation with an original founder-controlled account. Test which unresolved claim requires independent evidence."
         }
       ],
       "maturity": 2,
-      "source_coverage": "BROOKE-HAMMERLING-R02 · consulted 2026-12-02. In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/)",
+      "source_coverage": "BROOKE-HAMMERLING-R02 · consulted 2026-12-02. In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/) 2026-12-03 batch: January 2020 TechCrunch Q&A on coverage, rules of engagement, staffing and timing, with independent campaign outcomes open.",
       "maturity_evidence": {
         "source_record": "- [Why Most Startups Don't 'Get' Press](https://review.firstround.com/why-most-startups-dont-get-press/) — first-person interview, checked excerpt.",
         "use_case": "She catches the classic problem of an ambitious founder describing a mission without explaining what the product actually does or why someone outside the company should care.",
@@ -1877,8 +1909,8 @@
         "limitation": "If the editor can answer but still asks why the change matters now, the next evidence needed is a newsworthy development rather than another rewrite."
       },
       "maturity_label": "Developed",
-      "word_count": 1687,
-      "sha256": "913e746e5815bfcb2761f367b0136398c83ac05cf0c7a58bc448092155aaa07a"
+      "word_count": 2209,
+      "sha256": "610df1fce33dc696a4653fda53dd8e893882b7714d0c251b495053b7d2fe6cc1"
     },
     {
       "id": "byron-sharp",
@@ -1953,18 +1985,21 @@
           "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on market evidence."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "BYRON-SHARP-R02 · consulted 2026-12-02. Sharp’s essay on reasons to avoid a purchase distinguishes entry into the small set people consider from evaluation within that set. A feature can also discourage buyers. This is the author’s explanatory argument rather than a project-specific sales estimate. [Inspected source](https://marketingscience.info/news-and-insights/reasons-not-to-buy)",
+      "maturity": 3,
+      "source_coverage": "BYRON-SHARP-R03–R05 · consulted 2026-12-03. Full signed availability foreword, selected methods and results of the 2007 coauthored empirical study of perceived differentiation, and full B2B Double Jeopardy report by Romaniuk, Dawes and Faghidno.",
       "maturity_evidence": {
         "source_record": "- [Ehrenberg-Bass Institute: Reasons not to buy](https://marketingscience.info/news-and-insights/reasons-not-to-buy) — institute research explanation lead.",
         "use_case": "A useful counterweight when a strategy assumes passionate fans or deep differentiation are sufficient for growth.",
         "inspected_source": "**BYRON-SHARP-R02 · consulted 2026-12-02.** Sharp’s essay on reasons to avoid a purchase distinguishes entry into the small set people consider from evaluation within that set. A feature can also discourage buyers. This is the author’s explanatory argument rather than a project-specific sales estimate. [Inspected source](https://marketingscience.info/news-and-insights/reasons-not-to-buy)",
         "worked_application": "**Great Minds worked application (fictional).** For an attractive reusable bottle, watch someone look for a bottle that fits a cycle cage before showing the product. Then check act",
-        "limitation": "A premium buyer carrying it by hand poses a different test."
+        "limitation": "A premium buyer carrying it by hand poses a different test.",
+        "second_inspected_source": "Complete single-page signed foreword, assets and their role, product and price, competitive copying, and the McGraw-Hill illustration.",
+        "counterexample": "A tiny launch with complex onboarding can benefit from intensive contact with its first viable implementers.",
+        "decision_test": "Record people who fail each step and the actual barrier."
       },
-      "maturity_label": "Developed",
-      "word_count": 1698,
-      "sha256": "0bab8c15d3e141445125cb6da01485c22f5de593684e44332240538fe39eebde"
+      "maturity_label": "Deep",
+      "word_count": 2817,
+      "sha256": "b695e69318711b956700b07ad88b2f0fc619593e72876d3442f4f2f3e5b5801c"
     },
     {
       "id": "carl-sagan",
@@ -2572,7 +2607,7 @@
         "response measurement",
         "hypotheses"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Historical primary-source reading and bounded editorial applications",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -2619,18 +2654,21 @@
           "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on controlled tests."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "CLAUDE-HOPKINS-R02 · consulted 2026-12-02. Hopkins’s chapter on test campaigns lists several ways a trial order can disappoint the advertiser, including acquisition cost and a lack of repeat purchases. He directs the question to actual buyers rather than colleagues’ enthusiasm. [Inspected source](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns)",
+      "maturity": 3,
+      "source_coverage": "1923 LOC scan, complete chapters 1–3, 7, 11 and 15–16; 1927 LOC first edition, selected memoir pages 77–83. Original campaigns and other chapters remain open.",
       "maturity_evidence": {
         "source_record": "- [Scientific Advertising: Test Campaigns](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns) — historical text reproduction lead.",
         "use_case": "He requires evidence that a message produces the desired behavior, and supplies a practical way to compare advertising hypotheses rather than relying on taste alone.",
         "inspected_source": "**CLAUDE-HOPKINS-R02 · consulted 2026-12-02.** Hopkins’s chapter on test campaigns lists several ways a trial order can disappoint the advertiser, including acquisition cost and a lack of repeat purchases. He directs the question to actual buyers rather than colleagues’ enthusiasm. [Inspected source](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns)",
         "worked_application": "**Great Minds worked application (fictional).** A refill brand offers the first pouch at cost. Track what the offer costs to fulfill and whether households order again when the pou",
-        "limitation": "If trial orders surge but repeat contribution cannot cover the offer, revise the economics before expanding."
+        "limitation": "If trial orders surge but repeat contribution cannot cover the offer, revise the economics before expanding.",
+        "second_inspected_source": "The 1927 first-edition Harper volume",
+        "counterexample": "a display can divert sales to a participating dealer without raising total sales",
+        "decision_test": "Track from exposure through meaningful initial use and independent repeat use"
       },
-      "maturity_label": "Developed",
-      "word_count": 1643,
-      "sha256": "661ac3968a6e8fe23d3fb52dbdb40a05b4664ad20b497388c52cc16ba49657db"
+      "maturity_label": "Deep",
+      "word_count": 2702,
+      "sha256": "bd0999a680e1420f83bf154ce3fd2a29c6f8d8ad3c29e50a6374556ff130961e"
     },
     {
       "id": "cleo-abram",
@@ -2895,7 +2933,7 @@
         "media events",
         "concrete proof"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Company history inspected through the back matter, with selected contemporary reporting and public records checked.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -2936,18 +2974,24 @@
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on public demonstrations."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "DANIEL-J-EDELMAN-R02 · consulted 2026-12-02. The firm-hosted history Edelman and the Rise of Public Relations reports a speech to staff in which Edelman linked creative work with keeping up with events and listening. The inspected excerpt is quoted in a commissioned historical account. The original speech was unavailable for independent comparison. [Inspected source](https://www.edelman.com/sites/g/files/aatuss191/files/2025-02/Edelman-and-the-Rise-of-Public-Relations.pdf)",
+      "maturity": 4,
+      "source_coverage": "Wisner’s complete accessible prose through the thirteen chapters and back matter. Contemporary trade and public records and a first-person Richard Edelman interview checked. Image-only source material and additional independent evidence remain open.",
       "maturity_evidence": {
         "source_record": "- [Edelman at 65](https://www.edelman.com/newsroom/richard-edelmans-6am-blog/edelman-at-65) — firm historical retrospective lead.",
         "use_case": "He demonstrates the value of making a story tangible enough for others to observe, photograph, test or report rather than relying on an announcement alone.",
         "inspected_source": "**DANIEL-J-EDELMAN-R02 · consulted 2026-12-02.** The firm-hosted history Edelman and the Rise of Public Relations reports a speech to staff in which Edelman linked creative work with keeping up with events and listening. The inspected excerpt is quoted in a commissioned historical account. The original speech was unavailable for independent comparison. [Inspected source](https://www.edelman.com/sites/g/files/aatuss191/files/2025-02/Edelman-and-the-Rise-of-Public-Relations.pdf)",
         "worked_application": "**Great Minds worked application (fictional).** A touring exhibition offers identical local media pitches in three ports. Have someone at each port identify a current issue and a p",
-        "limitation": "If local contacts cannot identify that connection, skip the invented local angle."
+        "limitation": "If local contacts cannot identify that connection, skip the invented local angle.",
+        "second_inspected_source": "A contemporary trade report corroborates the arrest, the local reporting dispute and different media incentives.",
+        "counterexample": "If the show attracts a crowd that cannot use the product, remove the spend justified by adoption until a test with actual buyers supports it.",
+        "decision_test": "Ask whether the product or public-interest question can still be reported if the planned photograph or endorsement falls through.",
+        "source_crosswalk": "The research receipt maps each of the thirteen chapters and the back matter to a locator, evidence class and disposition.",
+        "systematic_coverage": "The accessible prose of every chapter, the epilogue and the publication’s back matter was read in order.",
+        "documented_gaps": "The book’s commissioned perspective, image-only material and independent outcome measurements remain bounded."
       },
-      "maturity_label": "Developed",
-      "word_count": 1616,
-      "sha256": "7f2cc13aa60f09ccee037309b4ac8cbbc32a5fea92cda7b236a6505ff735f1c2"
+      "maturity_label": "Comprehensive",
+      "word_count": 3381,
+      "sha256": "98844c80446b8f4a210846c80420923e4f34704bed1451865ad829a2bcc311bd"
     },
     {
       "id": "dave-trott",
@@ -2970,7 +3014,7 @@
         "comprehension",
         "persuasion"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Substantive public primary material inspected; comparative outcomes open",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -3018,7 +3062,7 @@
         }
       ],
       "maturity": 2,
-      "source_coverage": "DAVE-TROTT-R02 · consulted 2026-12-02. Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/)",
+      "source_coverage": "DAVE-TROTT-R02 · consulted 2026-12-02. Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/) 2026-12-03 batch: Full signed 2008 Creative Discomfort essay. Reviewed two author-recalled classroom cases and their attribution and ethics limits.",
       "maturity_evidence": {
         "source_record": "- [We've got Descartes before the horse](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/) — primary blog lead.",
         "use_case": "He diagnoses the order in which an ad must work: be noticed, communicate something and make that something persuasive. Particularly helpful for finding the exact failure in a busy design.",
@@ -3027,8 +3071,8 @@
         "limitation": "A poetry commission at the same stop has a different purpose."
       },
       "maturity_label": "Developed",
-      "word_count": 1672,
-      "sha256": "ed98090a9b846939ba48884cbfb1ac2304b2eafeb24f39f57121594625d109a2"
+      "word_count": 1965,
+      "sha256": "d5b7921c31c19562d1c997a89549856c0c21308866f0d9c9881133065fbd7f0b"
     },
     {
       "id": "david-aaker",
@@ -3217,7 +3261,7 @@
         "headlines",
         "product proof"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "direct teaching passages and campaign facsimiles inspected",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -3263,20 +3307,31 @@
           "kind": "unexpected",
           "persona": "jim-henson",
           "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on research."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "bill-bernbach",
+          "reason": "Compare product research and a persuasive proof point with Bernbach’s demand for a genuinely different creative treatment. Test the claim separately from the form."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "DAVID-OGILVY-R02 · consulted 2026-12-02. The book’s campaign-preparation passage describes interviewing engineers and reading product literature before selecting a claim. Ogilvy recounts historical sales figures, which this reading does not isolate from other influences. [Inspected source](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1)",
+      "maturity": 4,
+      "source_coverage": "DOG-S01–S05 · Confessions read in order from foreword through index, with two missing Southbank 2004 scan pages bridged by the 1963 Atheneum edition. Selected Ogilvy on Advertising passages, original campaign facsimiles and a Wells Lawrence peer account also inspected 2026-12-03.",
       "maturity_evidence": {
         "source_record": "- [Ogilvy on Advertising](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1) — book excerpt/resource lead.",
         "use_case": "He disciplines creative work around interesting product truth, a substantial benefit and specific evidence rather than decorative or generic copy.",
         "inspected_source": "**DAVID-OGILVY-R02 · consulted 2026-12-02.** The book’s campaign-preparation passage describes interviewing engineers and reading product literature before selecting a claim. Ogilvy recounts historical sales figures, which this reading does not isolate from other influences. [Inspected source](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1)",
         "worked_application": "**Great Minds worked application (fictional).** An agency proposes describing a new bicycle hub as effortless. Let a mechanic demonstrate one maintenance operation and establish th",
-        "limitation": "If a special tool is required, name it before promising convenience."
+        "limitation": "If a special tool is required, name it before promising convenience.",
+        "second_inspected_source": "The archival Rolls-Royce Silver Cloud execution (DOG-S02)",
+        "counterexample": "If a rival could publish the headline unchanged and honestly, investigate whether the audience needs comparative superiority or simply enough confidence to choose.",
+        "decision_test": "Ask a fresh viewer to name the maker, what they expect, when it applies and what evidence would change their mind.",
+        "source_crosswalk": "### Confessions source-to-principle crosswalk",
+        "systematic_coverage": "The declared systematic scope is *Confessions of an Advertising Man* in the Southbank 2004 edition, with the chapter II gap read in the Atheneum edition.",
+        "documented_gaps": "Exact Southbank wording on those two pages remains unverified."
       },
-      "maturity_label": "Developed",
-      "word_count": 1603,
-      "sha256": "6195b1505cb4a5e10e6cf35fce31925ba4fd17aad594f35caebd2ea2570b98e1"
+      "maturity_label": "Comprehensive",
+      "word_count": 5344,
+      "sha256": "a68d871debcf828993ac05a083bdc1800cacf8b620eb99d25c75a29f4434af40"
     },
     {
       "id": "david-placek",
@@ -3975,7 +4030,7 @@
         "group interpretation",
         "public meaning"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Direct reading of Crystallizing Public Opinion through Part I, chapter I.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -4017,7 +4072,7 @@
         }
       ],
       "maturity": 2,
-      "source_coverage": "EDWARD-BERNAYS-R02 · consulted 2026-12-02. In Crystallizing Public Opinion, the hypothetical hotel anniversary committee illustrates how visible associates could confer prestige. Bernays presents the case as a proposed construction. It documents his persuasive reasoning and supplies no observed public response. [Inspected source](https://www.virtualibrary.org/book/61364/html)",
+      "source_coverage": "Read title/copyright, 1934 preface, 1923 foreword, contents and Part I, chapter I of Crystallizing Public Opinion. Resume at Part I, chapter II, p. 34. Independent records for Bernays’s selected cases remain open.",
       "maturity_evidence": {
         "source_record": "- [Crystallizing Public Opinion](https://www.gutenberg.org/cache/epub/61364/pg61364-images.html) — primary historical text lead.",
         "use_case": "Useful as a critical historical lens for understanding how ideas spread via institutions, social groups and influential interpreters, and how such methods can be misused.",
@@ -4026,8 +4081,8 @@
         "limitation": "A documented loan of an object justifies crediting the lender."
       },
       "maturity_label": "Developed",
-      "word_count": 1589,
-      "sha256": "99697d4294a9248d431267c8b4422770a21d4512494868425e8de01519caed10"
+      "word_count": 2101,
+      "sha256": "0d1128276a2a08df8198be8183ecbdddb0e8b219cb99def521b1278713ef996c"
     },
     {
       "id": "edward-tufte",
@@ -4915,7 +4970,7 @@
         "adoption barriers",
         "whole-product planning"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Substantive authored teaching inspected; comparative outcomes open",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -4957,10 +5012,15 @@
           "kind": "unexpected",
           "persona": "brenda-laurel",
           "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on market entry."
+        },
+        {
+          "kind": "complementary",
+          "persona": "seth-godin",
+          "reason": "Use Godin to test which audience could sustain a focused service. Use Moore to find what must be supplied before a new constituency can finish the job."
         }
       ],
       "maturity": 2,
-      "source_coverage": "GEOFFREY-MOORE-R02 · consulted 2026-12-02. Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm)",
+      "source_coverage": "GEOFFREY-MOORE-R02 · consulted 2026-12-02. Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm) 2026-12-03 batch: Selected thoughtbot transcript exchanges: whole product, distinct operating models, pricing and Stockholm. Host stories credited separately.",
       "maturity_evidence": {
         "source_record": "- [Crossing the Chasm](https://geoffreyamoore.com/book/crossing-the-chasm) — author book lead.",
         "use_case": "He tests whether an innovation has a credible path from intrigued enthusiasts to pragmatic customers who need reliability, references and a complete solution.",
@@ -4969,8 +5029,8 @@
         "limitation": "A commissioning partner might instead value the opportunity to design that procedure."
       },
       "maturity_label": "Developed",
-      "word_count": 1644,
-      "sha256": "a3db5d55b93c70f64bf12a7af61cd38cb5e76113fd31510b5186762a00e716c3"
+      "word_count": 2069,
+      "sha256": "3bf8d19c61d569dbe072a36468b3a6c1afbb4f0a75459d3321071f15c5029e61"
     },
     {
       "id": "grant-morrison",
@@ -5417,7 +5477,7 @@
         "behavior change",
         "accountability"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Direct essay, Museum document scans and the complete captioned relay reminiscence.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -5464,18 +5524,21 @@
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on reputation diagnosis."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "HAROLD-BURSON-R02 · consulted 2026-12-02. Burson’s 1990 Institute for Public Relations lecture traces a progression from advising on expression to influencing what an organization decides to do. The closing section connects that responsibility to understanding its customers, products and history. This is his argument about the profession at that time. [Inspected source](https://instituteforpr.org/wp-content/uploads/Burson1990Lecture1.pdf)",
+      "maturity": 3,
+      "source_coverage": "Read the complete 2010 COMtalk essay and captioned 1:09 Museum relay clip. Inspected the first 1945 letter leaf and two-page 1953 formation release. Resume at the letter’s second leaf or the May 1984 USA Today archives.",
       "maturity_evidence": {
         "source_record": "- [Burson: reputation and public relations heritage](https://www.bursonglobal.com/newsroom/global/burson-reinventing-the-enduring-art-and-science-of-reputation) — agency retrospective lead.",
         "use_case": "He directs attention to the underlying organizational conduct that causes a communications problem, especially when a team proposes better messaging instead of fixing a real failure.",
         "inspected_source": "**HAROLD-BURSON-R02 · consulted 2026-12-02.** Burson’s 1990 Institute for Public Relations lecture traces a progression from advising on expression to influencing what an organization decides to do. The closing section connects that responsibility to understanding its customers, products and history. This is his argument about the profession at that time. [Inspected source](https://instituteforpr.org/wp-content/uploads/Burson1990Lecture1.pdf)",
         "worked_application": "**Great Minds worked application (fictional).** A gallery postpones a show after selling timed tickets. Before approving its announcement, check whether visitors can actually excha",
-        "limitation": "If it fails, return the decision to the operations owner."
+        "limitation": "If it fails, return the decision to the operations owner.",
+        "second_inspected_source": "Burson distinguishes changing an existing view, strengthening a view already held and forming a view on an issue people have yet to consider.",
+        "counterexample": "If eligible riders already trust the service but miss the pickup confirmation, preserve the service explanation and fix delivery of the confirmation.",
+        "decision_test": "Check whether repeat failures actually declined after the correction."
       },
-      "maturity_label": "Developed",
-      "word_count": 1625,
-      "sha256": "229a5dd70c583af739ca2c4348143430545b6097f72be4b20b09d1c83ab66c77"
+      "maturity_label": "Deep",
+      "word_count": 2492,
+      "sha256": "a0ed8c3a6e191f3bfd4a40f934a29601f3108041c3a74a8573c90cf934d60aa1"
     },
     {
       "id": "hayao-miyazaki",
@@ -5587,7 +5650,7 @@
         "reader consequences",
         "editing"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Substantive public primary material inspected; comparative outcomes open",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -5629,7 +5692,7 @@
         }
       ],
       "maturity": 2,
-      "source_coverage": "HD-R01 · consulted 2026-12-02. Read Duistermaat’s author-published article from the bicycle-shop opening through the closing advice about learning what buyers want. In the oven example she follows a specification through successive consequences. In the later bicycle example she presents a separate editorial choice. The same component can help a rider obtain a desired experience or avoid an unwelcome one. She proposes asking readers or comparing copy to decide which matters to them. The examples illustrate a writing technique. [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/)",
+      "source_coverage": "HD-R01 · consulted 2026-12-02. Read Duistermaat’s author-published article from the bicycle-shop opening through the closing advice about learning what buyers want. In the oven example she follows a specification through successive consequences. In the later bicycle example she presents a separate editorial choice. The same component can help a rider obtain a desired experience or avoid an unwelcome one. She proposes asking readers or comparing copy to decide which matters to them. The examples illustrate a writing technique. [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/) 2026-12-03 batch: Full signed writing simplification lesson through closing guidance, excluding comments. Read three examples and developed an original sequencing test.",
       "maturity_evidence": {
         "source_record": "- [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/) — practitioner teaching lead.",
         "use_case": "She is useful for removing abstract AI-like marketing language and making a product's consequence understandable and human.",
@@ -5638,8 +5701,8 @@
         "limitation": "**Counterexample and falsifier.** A technician buying for a studio might need the sample format first to determine compatibility. If benefit-led variants conceal that dec"
       },
       "maturity_label": "Developed",
-      "word_count": 1682,
-      "sha256": "7e1e924e19810f1e010daf0065dafd8cabe81ef9d5c716e6fabb82cd61d13ec1"
+      "word_count": 1982,
+      "sha256": "5ecab7173cedfd633adfca96f1f3927b1d1b241a4116e170db28af8347a10b28"
     },
     {
       "id": "herb-kelleher",
@@ -6004,7 +6067,7 @@
         "disclosure",
         "public relevance"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Direct study of a published IRT campaign artifact and the inherited reproduction of Lee’s declaration.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -6045,18 +6108,21 @@
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on timely facts."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "IL-R01 · consulted 2026-12-02. Textbook preview reproducing Lee’s declaration as published by Sherman Morse. The original circular was outside this inspection. [Reproduced declaration](https://api.pageplace.de/preview/DT0400.9781292321769_A42820255/preview-9781292321769_A42820255.pdf#page=39)",
+      "maturity": 3,
+      "source_coverage": "Museum’s November 1923 Subway Sun sheet visually inspected. Princeton confirms Lee’s role in the series. Resume at the 1919 Coal for Your Service poster and independently locate the original 1906 circular.",
       "maturity_evidence": {
         "source_record": "- [Museum of Public Relations timeline](https://www.prmuseum.org/pr-timeline) — historical resource lead.",
         "use_case": "He provides a starting lens for timely factual information that can be independently checked, while highlighting why claims of transparency need actual verification.",
         "inspected_source": "**IL-R01 · consulted 2026-12-02.** Textbook preview reproducing Lee’s declaration as published by Sherman Morse. The original circular was outside this inspection. [Reproduced declaration](https://api.pageplace.de/preview/DT0400.9781292321769_A42820255/preview-9781292321769_A42820255.pdf#page=39)",
         "worked_application": "**Great Minds worked application (fictional).** A transit operator announces that a line reopened. Attach the operator’s identity, service logs, the affected stops and a contact ab",
-        "limitation": "**Counterexample and test.** Some logs include passenger details. Offer a checkable redacted record. Ask an independent editor which claims can actually be verified."
+        "limitation": "**Counterexample and test.** Some logs include passenger details. Offer a checkable redacted record. Ask an independent editor which claims can actually be verified.",
+        "second_inspected_source": "Visually inspected the entire single-sheet",
+        "counterexample": "If a closed gate further slowed entry, add gate status and the response plan.",
+        "decision_test": "Ask which claims a rider can verify, which results the operator controls, and which observations a reporter can check against the operator’s explanation."
       },
-      "maturity_label": "Developed",
-      "word_count": 1515,
-      "sha256": "6f8c81be4e66ddd67bdaa634bd1bade2eceb97fd31875639ab6fe1b7ee354ea9"
+      "maturity_label": "Deep",
+      "word_count": 1957,
+      "sha256": "86eccdae8371230f0f0ec5e36f98f84c3436ebec21435e7e04f00f106d387f8d"
     },
     {
       "id": "jack-butcher",
@@ -6367,20 +6433,31 @@
           "kind": "unexpected",
           "persona": "brenda-laurel",
           "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on brand recognition."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "john-hegarty",
+          "reason": "Measure which assets preserve correct attribution while a treatment challenges an entrenched category convention."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "JR-R01 · consulted 2026-12-02. Romaniuk’s signed Ehrenberg-Bass Institute article, passage on fame, uniqueness and the four asset-grid quadrants. [Brands of Distinction](https://marketingscience.info/news-and-insights/brands-of-distinction)",
+      "maturity": 4,
+      "source_coverage": "JR-R01a–R04 · consulted 2026-12-03. Signed asset article, full B2B category entry points report, scoped coauthored differentiation research, and the full B2B Double Jeopardy report with Dawes and Faghidno.",
       "maturity_evidence": {
         "source_record": "- [Brands of distinction](https://marketingscience.info/news-and-insights/brands-of-distinction) — institute research explanation lead.",
         "use_case": "She separates aesthetically pleasing brand elements from assets that actually help people identify the product across contexts.",
         "inspected_source": "**JR-R01 · consulted 2026-12-02.** Romaniuk’s signed Ehrenberg-Bass Institute article, passage on fame, uniqueness and the four asset-grid quadrants. [Brands of Distinction](https://marketingscience.info/news-and-insights/brands-of-distinction)",
         "worked_application": "**Great Minds worked application (fictional).** A delivery company plans to replace a striped crate with a leaf. Test the stripe and the leaf independently with the brand name hidd",
-        "limitation": "Results remain unmeasured."
+        "limitation": "Results remain unmeasured.",
+        "second_inspected_source": "PDF pages count the cover as page 1 and match the report’s folios.",
+        "counterexample": "A newly designed snowflake tests as likeable, but respondents attach it to a leading competitor.",
+        "decision_test": "Inspect the observed-minus-expected count alongside the raw level.",
+        "source_crosswalk": "Roadmap and prompts pp. 15–20, prioritization and tables pp. 21–27, building p. 28 and measurement pp. 29–30 support P03–P04.",
+        "systematic_coverage": "The sequential CEP report coverage extends from foreword and context to field evidence, implementation, measurement and references.",
+        "documented_gaps": "Full readings of *Better Brand Health* and *Building Distinctive Brand Assets* remain pending."
       },
-      "maturity_label": "Developed",
-      "word_count": 1595,
-      "sha256": "28304c036c270067d513fc42774a83b657641c1eecb7a46b77b161b0ab9d1a25"
+      "maturity_label": "Comprehensive",
+      "word_count": 3076,
+      "sha256": "fbd102fdf7a4c95a53d86b83dba4188a71ca3bf5b91808d9f44a42ea13f96efa"
     },
     {
       "id": "jensen-huang",
@@ -6722,20 +6799,28 @@
           "kind": "unexpected",
           "persona": "ira-glass",
           "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on customer research."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "mary-wells-lawrence",
+          "reason": "Use customer evidence to distinguish a copy-order problem from a broken touchpoint that requires changes to the operating service."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "JW-R01 · consulted 2026-12-02. Wiebe’s tutorial transcript, especially the validation and experimentation segment beginning 07:30 and the later side-by-side writing demonstration. [The three-part conversion copywriting process](https://copyhackers.com/3-part-conversion-copywriting-process-for-newbies/)",
+      "maturity": 3,
+      "source_coverage": "JW-R02–R05 · consulted 2026-12-03. Wiebe’s full written guide covers review mining and the Beachway and Flow cases. Three teaching transcripts cover research synthesis, moderated reactions and performance comparison. JW-R06 is a bounded tutorial index.",
       "maturity_evidence": {
         "source_record": "- [The 3-part conversion copywriting process for newbies](https://copyhackers.com/3-part-conversion-copywriting-process-for-newbies/) — primary tutorial transcript, checked excerpt.",
         "use_case": "She makes customer language, objections and proof traceable through the actual writing workflow, particularly useful for landing pages, store copy and activation flows.",
         "inspected_source": "**JW-R01 · consulted 2026-12-02.** Wiebe’s tutorial transcript, especially the validation and experimentation segment beginning 07:30 and the later side-by-side writing demonstration. [The three-part conversion copywriting process](https://copyhackers.com/3-part-conversion-copywriting-process-for-newbies/)",
         "worked_application": "**Great Minds worked application (fictional).** A studio-booking page promises flexibility. Potential customers asking whether they can reschedule before rehearsal are describing a",
-        "limitation": "Any change in booking behavior needs separate evidence."
+        "limitation": "Any change in booking behavior needs separate evidence.",
+        "second_inspected_source": "Full article text, preparation questions, Beachway and Flow cases, selecting adjacent review sources, Workday illustration and the demonstration introduction.",
+        "counterexample": "A purchase approver’s objection to audit liability gets pasted into the hero for staff who discovered the product while trying to confirm an overnight handoff.",
+        "decision_test": "Identify the primary action and downstream qualification measure before seeing results, and record exposure and denominators."
       },
-      "maturity_label": "Developed",
-      "word_count": 2621,
-      "sha256": "452ebbcbaa02fffc076808a35b1e39caf38dffbab6ebbc988efc8a06c3c66419"
+      "maturity_label": "Deep",
+      "word_count": 4257,
+      "sha256": "a9b4a4731b70bba95da46ebd9ccd6496372ba55c16a0e581baf88eab4ba3aa4f"
     },
     {
       "id": "john-caples",
@@ -6839,7 +6924,7 @@
         "creative constraints",
         "differentiation"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "substantive direct teaching or interview inspected; comparative outcomes open",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L17",
@@ -6886,10 +6971,15 @@
           "kind": "unexpected",
           "persona": "jim-henson",
           "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on questioning conventions."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "jenni-romaniuk",
+          "reason": "Use Hegarty to break a category convention and Romaniuk to test whether the new execution remains correctly attributable."
         }
       ],
       "maturity": 2,
-      "source_coverage": "JHGT-R01 · consulted 2026-12-02. The Guardian’s June 2011 interview, the exchange about mass exposure and social discussion. [John Hegarty on television and advertising](https://www.theguardian.com/media/2011/jun/13/interview-john-hegarty-bbh)",
+      "source_coverage": "JHGT-R01 · consulted 2026-12-02. The Guardian’s June 2011 interview, the exchange about mass exposure and social discussion. [John Hegarty on television and advertising](https://www.theguardian.com/media/2011/jun/13/interview-john-hegarty-bbh) 2026-12-03 batch: Full 2026 D&AD Q&A on constraints and Flat Eric, compared to the Levi company historian’s campaign account. Film and outcome evidence open.",
       "maturity_evidence": {
         "source_record": "- [Hegarty on Advertising](https://www.thamesandhudson.com/products/hegarty-on-advertising) — author book lead.",
         "use_case": "He challenges the brief itself and helps teams find a simpler, more distinctive concept instead of optimizing a predictable execution.",
@@ -6898,8 +6988,8 @@
         "limitation": "This test supplies no automatic case for buying television time."
       },
       "maturity_label": "Developed",
-      "word_count": 3757,
-      "sha256": "2752058f39c955e8253046d94fa941e68465a7370c25e8ce574d3c1d5b96b739"
+      "word_count": 4274,
+      "sha256": "51230aa15cd7eea976aaa6070e9dda4c0d31a6c1b10ecb56bfb166687daab9c0"
     },
     {
       "id": "johnny-harris",
@@ -7260,7 +7350,7 @@
         "responsibility",
         "fact discipline"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Direct interview excerpt and bounded institutional speaker fragments",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -7305,10 +7395,15 @@
           "kind": "unexpected",
           "persona": "cathy-oneil",
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on crisis communication."
+        },
+        {
+          "kind": "complementary",
+          "persona": "harold-burson",
+          "reason": "Use Smith’s response discipline once facts change and Burson’s counsel to ask which action leadership should change before it speaks."
         }
       ],
       "maturity": 2,
-      "source_coverage": "JS-R01 · consulted 2026-12-02. Host’s attributed written account of Smith’s comments on rapidly evolving crises involving leaders. The complete video and her clients’ records were outside this inspection. [McChrystal Group conversation summary](https://www.mcchrystalgroup.com/judy-smith) JSM-R02 · consulted 2026-12-02. In the closing exchanges, Smith discusses mapping a thoughtful response to a misstep and maintaining steadiness for people in crisis. This is direct interview evidence distinct from the host summary above. [ELLE interview on crisis management](https://www.elle.com/uk/life-and-culture/culture/a35448861/judy-smith-interview/)",
+      "source_coverage": "JS-R01 · consulted 2026-12-02. Host’s attributed written account of Smith’s comments on rapidly evolving crises involving leaders. The complete video and her clients’ records were outside this inspection. [McChrystal Group conversation summary](https://www.mcchrystalgroup.com/judy-smith) JSM-R02 · consulted 2026-12-02. In the closing exchanges, Smith discusses mapping a thoughtful response to a misstep and maintaining steadiness for people in crisis. This is direct interview evidence distinct from the host summary above. [ELLE interview on crisis management](https://www.elle.com/uk/life-and-culture/culture/a35448861/judy-smith-interview/) 2026-12-03 batch: National Press Foundation video index and attributed event fragments only. Full recording and organizational response evidence remain open.",
       "maturity_evidence": {
         "source_record": "- [Judy Smith biography](https://www.mcchrystalgroup.com/judy-smith) — practitioner biography/interview lead.",
         "use_case": "She gives us a structured way to review response plans when the audience needs timely facts, an accountable owner and useful action rather than defensive language.",
@@ -7317,8 +7412,8 @@
         "limitation": "**Counterexample and test.** A premature cause can direct the wrong remedy. Before publication, ask the team to identify the basis for each factual assertion and whether"
       },
       "maturity_label": "Developed",
-      "word_count": 1823,
-      "sha256": "6f61c3b42da9c0a3ae344f6da0dbe1f5804f8b1a345076a64add5b992538fee9"
+      "word_count": 2132,
+      "sha256": "5546e1bdc0445b0bacecd70cfc7f3f2a499af435f401ecf0b2716c89eac7a28d"
     },
     {
       "id": "julia-child",
@@ -8260,7 +8355,7 @@
         "direct communication",
         "conviction"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Complete signed public manifesto and worked transfer",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -8311,10 +8406,15 @@
           "kind": "unexpected",
           "persona": "cathy-oneil",
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on founder narrative."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "brooke-hammerling",
+          "reason": "Compare ownership of the original announcement with Hammerling’s deliberately independent evaluation. They can run in sequence when claims require scrutiny."
         }
       ],
       "maturity": 2,
-      "source_coverage": "LCM-R01 · consulted 2026-12-02. Rostra’s public thesis, opening passages on founders as communicators. This is the firm’s stated position. [Rostra founding thesis](https://rostra.co/)",
+      "source_coverage": "LCM-R01 · consulted 2026-12-02. Rostra’s public thesis, opening passages on founders as communicators. This is the firm’s stated position. [Rostra founding thesis](https://rostra.co/) 2026-12-03 batch: Go Direct manifesto sections I–IV, with original production and reception data open.",
       "maturity_evidence": {
         "source_record": "- [Rostra](https://rostra.co/) — firm/practitioner resource lead.",
         "use_case": "She helps build a clear founder narrative in which the creator can explain the project personally and respond to an audience without generic corporate boilerplate.",
@@ -8323,8 +8423,8 @@
         "limitation": "**Counterexample and test.** The founder may lack knowledge of working conditions in the factory. Route that question to the people who observed the process and test whet"
       },
       "maturity_label": "Developed",
-      "word_count": 1615,
-      "sha256": "3a83533c7a72c2ed4dfc5303a74d2e3872651e17b8e5215f5795532aacf36f1b"
+      "word_count": 1992,
+      "sha256": "aa7b88d1d5ccaa999c690283eeba77b206c7caf993d02018c7d69fa4c59d4952"
     },
     {
       "id": "malcolm-gladwell",
@@ -8425,7 +8525,7 @@
         "public relevance",
         "context"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Multiple interview and discussion excerpts with attribution limits",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -8473,10 +8573,15 @@
           "kind": "unexpected",
           "persona": "cathy-oneil",
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on technology narratives."
+        },
+        {
+          "kind": "complementary",
+          "persona": "brooke-hammerling",
+          "reason": "Use Wennmachers to identify who should understand the service and Hammerling to determine whether an independent reporter can verify the story."
         }
       ],
       "maturity": 2,
-      "source_coverage": "MW-R01 · consulted 2026-12-02. Wennmachers’s transcript exchanges on discovering stories, choosing a teller, and identifying the facts an outlet would need. [How to Manage a PR Agency](https://a16z.com/podcast/a16z-podcast-how-to-manage-a-pr-agency/)",
+      "source_coverage": "MW-R01 · consulted 2026-12-02. Wennmachers’s transcript exchanges on discovering stories, choosing a teller, and identifying the facts an outlet would need. [How to Manage a PR Agency](https://a16z.com/podcast/a16z-podcast-how-to-manage-a-pr-agency/) 2026-12-03 batch: November 2025 a16z discussion, host material and selected machine-transcript passages at 19:27–22:09, 28:01–30:00 and 37:16–37:51. Full recording and outcomes unverified.",
       "maturity_evidence": {
         "source_record": "- [Brand Building, Ideas, and People (a16z podcast)](https://a16z.com/podcast/a16z-podcast-brand-building-ideas-and-people/) — practitioner discussion lead.",
         "use_case": "She helps link a company's technical achievement to a larger change in the world while keeping the company's actual contribution intelligible.",
@@ -8485,8 +8590,8 @@
         "limitation": "**Counterexample and test.** A reporter may reach a different conclusion. The revision succeeds when the story can be checked independently and sources can discuss what t"
       },
       "maturity_label": "Developed",
-      "word_count": 1651,
-      "sha256": "5045c150803f23b47bf28356118d8bbd3d48cca0bb65fcbbe8d0b7a1edf9bb8d"
+      "word_count": 2035,
+      "sha256": "e1ff8fe60ac035e60e35093c9e9716af7a2eebb2a281adab6bb517fa0b1c268f"
     },
     {
       "id": "mark-ritson",
@@ -8754,7 +8859,7 @@
         "coordinated touchpoints",
         "experience"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "primary memoir passages and campaign artifacts inspected",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -8799,20 +8904,28 @@
           "kind": "unexpected",
           "persona": "jim-henson",
           "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on brand theater."
+        },
+        {
+          "kind": "complementary",
+          "persona": "fred-rogers",
+          "reason": "Evaluate whether environmental changes serve a person who is tired, uncertain or unfamiliar with the service."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "MWL-R01 · consulted 2026-12-02. Braniff segment of the archived interview, in which Wells Lawrence recounts visiting terminals and noticing the color of the category. [Fresh Air archive interview](https://freshairarchive.org/segments/advertising-great-mary-wells-lawrence)",
+      "maturity": 3,
+      "source_coverage": "MWL-S01–S04 · Knopf 2002 memoir read from opening to close across accessible body text, three campaign artifacts visually reviewed, and public campaign and museum records inspected 2026-12-03. See the checkpoint for missing pages and illustrations.",
       "maturity_evidence": {
         "source_record": "- [A Big Life in Advertising](https://www.simonandschuster.com/books/A-Big-Life-In-Advertising/Mary-Lawrence/9780743245869) — memoir publisher lead.",
         "use_case": "She expands the audit beyond individual ads to ask whether an idea comes alive in the product, service, environment and behavior people actually encounter.",
         "inspected_source": "**MWL-R01 · consulted 2026-12-02.** Braniff segment of the archived interview, in which Wells Lawrence recounts visiting terminals and noticing the color of the category. [Fresh Air archive interview](https://freshairarchive.org/segments/advertising-great-mary-wells-lawrence)",
         "worked_application": "**Great Minds worked application (fictional).** Before refreshing a regional theater, visit three neighboring venues during entrance, interval and exit. Identify one repeated visua",
-        "limitation": "**Counterexample and test.** Category conventions can aid wayfinding. Have first-time visitors locate their seats under ordinary lighting before extending a distinctive t"
+        "limitation": "**Counterexample and test.** Category conventions can aid wayfinding. Have first-time visitors locate their seats under ordinary lighting before extending a distinctive t",
+        "second_inspected_source": "SFO Museum uniform and archive photograph",
+        "counterexample": "Category conventions can aid wayfinding.",
+        "decision_test": "Compare audience explanation, completion and recovery, plus the staff’s time and ability to repeat the interaction."
       },
-      "maturity_label": "Developed",
-      "word_count": 1547,
-      "sha256": "6f0c33350d0475910ce165aa9393d44f7f8ed1c82891b0dfe9399440987c309c"
+      "maturity_label": "Deep",
+      "word_count": 4335,
+      "sha256": "b4b3d411475d0168a4192036bf783bdccd7d15d9ea6f7a22437ed862cba040a9"
     },
     {
       "id": "matthew-dicks",
@@ -9765,7 +9878,7 @@
         "customer context",
         "selective explanation"
       ],
-      "status": "existing checked excerpt; not independently re-verified in this migration",
+      "status": "substantive direct teaching or interview inspected; comparative outcomes open",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -9809,10 +9922,15 @@
           "kind": "unexpected",
           "persona": "julia-child",
           "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on outcome-first demos."
+        },
+        {
+          "kind": "complementary",
+          "persona": "april-dunford",
+          "reason": "Frame the buying situation and real alternative with Dunford, then use Cohan to choose the output that would let that buyer recognize the difference."
         }
       ],
       "maturity": 2,
-      "source_coverage": "PC-R01 · consulted 2026-12-02. Cohan’s June 23, 2025 article, sections defining an Illustration and the completed-invoice example. [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-doing-the-last-thing-first/)",
+      "source_coverage": "PC-R01 · consulted 2026-12-02. Cohan’s June 23, 2025 article, sections defining an Illustration and the completed-invoice example. [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-doing-the-last-thing-first/) 2026-12-03 batch: Full June 2025 illustration article including three demonstrations of an invoice and workflow, buyer-led discovery, libraries and live versus static shows. Numeric examples are illustrative.",
       "maturity_evidence": {
         "source_record": "- [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-article-doing-the-last-thing-first/) — practitioner article, checked excerpt.",
         "use_case": "He is one of the most practical reviewers for software demos: uncover the customer's actual problem, then show the desired outcome before making them watch every setup step.",
@@ -9821,8 +9939,8 @@
         "limitation": "Actual comparison requires the former workflow and representative files."
       },
       "maturity_label": "Developed",
-      "word_count": 1743,
-      "sha256": "c507fd304d912f8e16da3bcc14917a8d5393e60a1fa021c4552b089c5f8533de"
+      "word_count": 2210,
+      "sha256": "fa4df05d33755caa2a1ee251a14c1b91e95604c78dd210ed0733a3f8dec84c4a"
     },
     {
       "id": "philip-kotler",
@@ -10770,7 +10888,7 @@
         "behavioral context",
         "perception"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Substantive authored teaching inspected; comparative outcomes open",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -10809,10 +10927,15 @@
           "kind": "unexpected",
           "persona": "brenda-laurel",
           "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on reframing."
+        },
+        {
+          "kind": "complementary",
+          "persona": "cassie-kozyrkov",
+          "reason": "Treat the behavioural analogy as a hypothesis, identify a decision it could change and collect evidence that distinguishes it from rival explanations."
         }
       ],
       "maturity": 2,
-      "source_coverage": "RSU-R01 · consulted 2026-12-02. Ben Lillie’s follow-up interview, answer discussing which part of a rail journey travelers value. The original talk page provided descriptive material. [TED interview with Rory Sutherland](https://blog.ted.com/listen-to-creative-people-qa-with-rory-sutherland/amp/)",
+      "source_coverage": "RSU-R01 · consulted 2026-12-02. Ben Lillie’s follow-up interview, answer discussing which part of a rail journey travelers value. The original talk page provided descriptive material. [TED interview with Rory Sutherland](https://blog.ted.com/listen-to-creative-people-qa-with-rory-sutherland/amp/) 2026-12-03 batch: Complete signed editorial in 2023 Ogilvy annual, PDF p. 4. Its examples generate hypotheses; later case contributions remain separate.",
       "maturity_evidence": {
         "source_record": "- [Perspective is everything](https://www.ted.com/talks/rory_sutherland_perspective_is_everything?view=transcript) — primary talk.",
         "use_case": "He helps find cases where changing context, uncertainty, ritual or perceived control can create a more useful experience than adding engineering complexity.",
@@ -10821,8 +10944,8 @@
         "limitation": "**Boundary and validation.** His rail example proposes a rival explanation. It cannot establish local riders’ preferences or justify concealing material delays."
       },
       "maturity_label": "Developed",
-      "word_count": 1524,
-      "sha256": "934804f27f6f766c09d883ffb2bbfbe9944b558e01b5fcce3c7abbafd588680b"
+      "word_count": 1818,
+      "sha256": "2ea6f43f2b09e6041db304d389c18857b82d779135cc3d5f9fa9c5199d658135"
     },
     {
       "id": "ryan-reynolds",
@@ -11266,7 +11389,7 @@
         "meaningful promises",
         "permission"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Substantive authored teaching inspected; comparative outcomes open",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -11315,7 +11438,7 @@
         }
       ],
       "maturity": 2,
-      "source_coverage": "SG-R01 · consulted 2026-12-02. Read Godin’s complete June 1, 2015 essay on selling an idea inside an organization, including the passages on voluntary attention, internal retelling, risk and early adopters. He proposes listening for what colleagues say about a project when its sponsor leaves the room. He also asks whether a proposal addresses the outcome and risk that matter to those colleagues. This is practitioner teaching about internal adoption. [Marketing to the organization](https://seths.blog/2015/06/marketing-to-the-organization/)",
+      "source_coverage": "SG-R01 · consulted 2026-12-02. Read Godin’s complete June 1, 2015 essay on selling an idea inside an organization, including the passages on voluntary attention, internal retelling, risk and early adopters. He proposes listening for what colleagues say about a project when its sponsor leaves the room. He also asks whether a proposal addresses the outcome and risk that matter to those colleagues. This is practitioner teaching about internal adoption. [Marketing to the organization](https://seths.blog/2015/06/marketing-to-the-organization/) 2026-12-03 batch: Full two signed essays from May 2022 and February 2024 on a smallest viable audience and operating responsibility.",
       "maturity_evidence": {
         "source_record": "- [The smallest viable audience](https://seths.blog/2022/05/the-smallest-viable-audience/) — primary essay.",
         "use_case": "He helps choose who a new product should delight first, and whether a communication respects the relationship it is trying to build.",
@@ -11324,8 +11447,8 @@
         "limitation": "**Counterexample.** A confidential staffing proposal may properly have a single recipient. In that case, the recipient’s private account of the decision can expose misund"
       },
       "maturity_label": "Developed",
-      "word_count": 1866,
-      "sha256": "306c3661d4079cdee33bd89ee9ecc057a1adc9fd9d7ccbd98e988bcbefe52aa9"
+      "word_count": 2158,
+      "sha256": "9a8803559a10aed1ff0f3b7c45ccf83e1adab5ccbd285f7c995417434e5f74f8"
     },
     {
       "id": "shaan-puri",

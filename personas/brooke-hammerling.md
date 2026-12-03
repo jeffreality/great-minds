@@ -4,9 +4,9 @@ id: "brooke-hammerling"
 name: "Brooke Hammerling"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing checked excerpt; not independently re-verified in this migration"
+status: "Direct interview with substantive case and counterexample"
 domains: ["public-relations"]
 aliases: []
 activation: "She catches the classic problem of an ambitious founder describing a mission without explaining what the product actually does or why someone outside the company should care."
@@ -22,10 +22,10 @@ artifact_types: ["public-statement"]
 activities: ["communicate-decisions", "explaining"]
 thinking_approaches: ["stakeholder-perspective"]
 capabilities: [{"skill": "plain-explanation", "strength": "bounded-application", "reason": "She catches the classic problem of an ambitious founder describing a mission without explaining what the product actually does or why someone outside the company should care.", "limitation": "A reportable story needs verifiable facts."}]
-source_coverage: "BROOKE-HAMMERLING-R02 · consulted 2026-12-02. In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/)"
+source_coverage: "BROOKE-HAMMERLING-R02 · consulted 2026-12-02. In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/) 2026-12-03 batch: January 2020 TechCrunch Q&A on coverage, rules of engagement, staffing and timing, with independent campaign outcomes open."
 maturity: 2
 maturity_evidence: {"source_record": "- [Why Most Startups Don't 'Get' Press](https://review.firstround.com/why-most-startups-dont-get-press/) — first-person interview, checked excerpt.", "use_case": "She catches the classic problem of an ambitious founder describing a mission without explaining what the product actually does or why someone outside the company should care.", "inspected_source": "**BROOKE-HAMMERLING-R02 · consulted 2026-12-02.** In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/)", "worked_application": "**Great Minds worked application (fictional).** Have a founder describe one completed customer task in a sentence. Hand it to an editor unfamiliar with the category and ask what th", "limitation": "If the editor can answer but still asks why the change matters now, the next evidence needed is a newsworthy development rather than another rewrite."}
-connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair plain explanation with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by plain explanation against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on plain explanation."}]
+connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair plain explanation with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by plain explanation against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on plain explanation."}, {"kind": "contrasting", "persona": "lulu-cheng-meservey", "reason": "Compare earned coverage under independent editorial evaluation with an original founder-controlled account. Test which unresolved claim requires independent evidence."}]
 ---
 
 # Brooke Hammerling
@@ -160,3 +160,21 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 **BROOKE-HAMMERLING-R02 · consulted 2026-12-02.** In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/)
 
 **Great Minds worked application (fictional).** Have a founder describe one completed customer task in a sentence. Hand it to an editor unfamiliar with the category and ask what the product actually does. If the editor can answer but still asks why the change matters now, the next evidence needed is a newsworthy development rather than another rewrite.
+
+## Intellectual Breakthroughs
+
+### BH-I01 · An independent intermediary has its own job
+
+In the January 2020 TechCrunch interview, Hammerling distinguishes correcting a promotion’s factual error from complaining about independent evaluation. She discusses a case where an organization gave a publicist inaccurate information, the fact that writers may lack control of the headline, and the value of handling company, market and competitor context openly. In her practice account, the journalist’s job and the founder’s job have distinct success criteria. The product team is responsible for being accurate and useful. The reporter may discover and emphasize a weakness the company would omit. The overlap earns attention. Agreements about exclusive access, timing and attribution shape the relationship. They cannot ensure coverage. [Hammerling’s interview, questions on bad coverage, rules of engagement and staffing](https://techcrunch.com/2020/01/15/brooke-hammerling-on-how-early-stage-companies-should-think-about-pr/)
+
+**Application.** An established software project wants a favorable story about its new diagnosis tool. Offer a repeatable experiment, what a failed test looks like, an explanation of who funds the work, and access to an accountable engineer subject to their agreement. List alternative approaches accurately. If a story says a numerical claim incorrectly, send the original measurement and a concise correction. If the story merely calls the workflow cumbersome, inspect the residual burden and use the team’s channel to publish the next fix. Do not promise a correction of opinion or demand a headline change from someone who cannot make it.
+
+### BH-I02 · Delay the announcement when the team lacks continuing evidence
+
+Hammerling discusses delaying a substantial PR engagement for an unknown, early team whose limited budget would better serve the product. She treats stories between announcements as separate work, asks whether an advisor can challenge a founder, and warns that turnover can undermine the working relationship. The practical contrast is between renting momentary attention and earning a beat reporter's sustained interest through a stream of relevant, verifiable things. A launch with novel obligations or sensitive scrutiny can justify early specialist advice. The cited rates and publicity outcomes are period context, not planning figures or promises. [Same interview, staffing and agency criteria](https://techcrunch.com/2020/01/15/brooke-hammerling-on-how-early-stage-companies-should-think-about-pr/)
+
+**Method.** Draft the company’s owned launch note and an independent reader’s question list. Attach an optional timed briefing, corroboration, coverage preferences and a factual correction path. If there is no material difference beyond a financing total or rebrand, lead with the owned release and keep product work moving. If a different community faces genuinely different stakes, build evidence that serves that community. An ordinary first-party release with a clear change log may be enough for a small open-source tool. This is an editorial calibration, with no outreach or press results.
+
+**Research checkpoint.** Inspected the substantive TechCrunch 2020 Q&A on founder and advisor roles, bad coverage, pitching norms, hiring and retention. The interview combines direct testimony and reported background. Resume at independently documented release outcomes and collaborator accounts. The source is not the complete practice archive.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

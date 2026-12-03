@@ -4,9 +4,9 @@ id: "john-hegarty"
 name: "John Hegarty"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "substantive direct teaching or interview inspected; comparative outcomes open"
 domains: ["advertising", "naming", "creative-direction"]
 aliases: []
 activation: "He challenges the brief itself and helps teams find a simpler, more distinctive concept instead of optimizing a predictable execution."
@@ -22,10 +22,10 @@ artifact_types: ["campaign"]
 activities: ["develop-concepts"]
 thinking_approaches: ["creative-reframing"]
 capabilities: [{"skill": "questioning-conventions", "strength": "bounded-application", "reason": "He challenges the brief itself and helps teams find a simpler, more distinctive concept instead of optimizing a predictable execution.", "limitation": "Difference must serve the actual problem."}, {"skill": "differentiation", "strength": "bounded-application", "reason": "Positioning, constrained launches, campaign concepts and brand differentiation.", "limitation": "Difference must serve the actual problem."}]
-source_coverage: "JHGT-R01 · consulted 2026-12-02. The Guardian’s June 2011 interview, the exchange about mass exposure and social discussion. [John Hegarty on television and advertising](https://www.theguardian.com/media/2011/jun/13/interview-john-hegarty-bbh)"
+source_coverage: "JHGT-R01 · consulted 2026-12-02. The Guardian’s June 2011 interview, the exchange about mass exposure and social discussion. [John Hegarty on television and advertising](https://www.theguardian.com/media/2011/jun/13/interview-john-hegarty-bbh) 2026-12-03 batch: Full 2026 D&AD Q&A on constraints and Flat Eric, compared to the Levi company historian’s campaign account. Film and outcome evidence open."
 maturity: 2
 maturity_evidence: {"source_record": "- [Hegarty on Advertising](https://www.thamesandhudson.com/products/hegarty-on-advertising) — author book lead.", "use_case": "He challenges the brief itself and helps teams find a simpler, more distinctive concept instead of optimizing a predictable execution.", "inspected_source": "**JHGT-R01 · consulted 2026-12-02.** The Guardian’s June 2011 interview, the exchange about mass exposure and social discussion. [John Hegarty on television and advertising](https://www.theguardian.com/media/2011/jun/13/interview-john-hegarty-bbh)", "worked_application": "**Great Minds worked application (fictional).** For a repair festival, replace a calendar of generic social posts with one public repair whose surprising result people can describe", "limitation": "This test supplies no automatic case for buying television time."}
-connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair questioning conventions with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by questioning conventions against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on questioning conventions."}]
+connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair questioning conventions with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by questioning conventions against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on questioning conventions."}, {"kind": "contrasting", "persona": "jenni-romaniuk", "reason": "Use Hegarty to break a category convention and Romaniuk to test whether the new execution remains correctly attributable."}]
 ---
 
 # John Hegarty
@@ -358,3 +358,17 @@ Apply [persona depth](../core/PROFILE-DEPTH.md): load selected full profiles and
 **Documented decision.** Hegarty challenges a channel plan that assumes people will talk simply because a campaign has a social presence. He describes BBH’s ambition to make a striking public advertisement give people something specific to share. His television examples reflect the audiences of that period.
 
 **Great Minds worked application (fictional).** For a repair festival, replace a calendar of generic social posts with one public repair whose surprising result people can describe. Ask a viewer what they would tell a friend and what service the event offers. A retellable stunt remembered without its purpose needs a stronger connection. This test supplies no automatic case for buying television time.
+
+## Intellectual Breakthroughs
+
+### JH-I01 · Tighten the objective and reopen the possible form
+
+A conventional brief treats constraints as a set of permitted formats. In his 2026 D&AD interview, Hegarty distinguishes constraints such as time, budget and medium from a client implicitly specifying the answer. He recalls deciding to replace the solitary Levi’s hero with a relationship, drawing a link to Kerouac and using a puppet as one half of the pair. He describes returning to the client repeatedly to make the unfamiliar treatment understandable. This tells us what Hegarty says he and the agency wanted to change, and how the unfamiliar idea met resistance. It leaves individual detail and performance to other evidence. Levi Strauss & Co.’s historian credits director and musician Quentin Dupieux (Mr. Oizo), art director Tony Davidson, BBH and The Jim Henson Company. The company recalls the soundtrack’s popularity and also says the clothes receded behind the puppet and music. That creates a genuine attribution question. Music sales and entertainment attention do not establish clothing sales or delayed brand recognition. [D&AD Q&A, “Have you ever been in a scenario…” through closing exchange](https://www.dandad.org/work/annual-2026/voices/sir-john-hegarty-on-the-creative-merits-of-constraints) · [Levi Strauss & Co. retrospective, “The Rise of Flat Eric” and “The Soundtrack of an Icon”](https://www.levistrauss.com/2024/12/15/how-a-levis-puppet-became-an-instant-star-25-years-ago/)
+
+**Original method.** State the behavior or belief a campaign should change. List the recurring role, scene or premise that makes every treatment in the category interchangeable. Keep physical, accessibility, legal and production constraints fixed. Ask which apparent format requirement simply preserves the recurring premise. Write rival treatments that change one relationship at a time. Preserve at least one source cue and give the client the intended audience inference before the treatment. When someone objects, determine whether they found a threat to the objective or were surprised by the treatment itself.
+
+**Worked comparison.** A local grocery-delivery service is always illustrated by an app and a relieved recipient. Try a small scene where two neighbors coordinate deliveries to a shared pickup point, with the recurring bag and logotype retained. Invite two responses after a delay. Ask what happened and who made it possible. If viewers remember the neighbors but think a rival organized the pickup, use Romaniuk’s attribution test to decide where to reinforce the cue. If users already recognize the service and mainly need the pickup deadline, choose a direct announcement. The contrast is a division of creative work. Hegarty challenges the mental scene a campaign inherits. Romaniuk diagnoses whether recognition survives changing that scene.
+
+**Research checkpoint.** Read the full accessible D&AD question-and-answer body and the full Levi historian's written account. Campaign footage and market records remain open. Resume at the embedded Levi film and log the product and asset cues shot by shot, then compare to credited campaign records. Recollection and company history are distinct perspectives with a shared stake in the result.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

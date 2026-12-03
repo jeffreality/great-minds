@@ -4,9 +4,9 @@ id: "geoffrey-moore"
 name: "Geoffrey Moore"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "Substantive authored teaching inspected; comparative outcomes open"
 domains: ["marketing"]
 aliases: []
 activation: "He tests whether an innovation has a credible path from intrigued enthusiasts to pragmatic customers who need reliability, references and a complete solution."
@@ -22,10 +22,10 @@ artifact_types: ["marketing-plan", "presentation", "prototype"]
 activities: ["position-offers", "prototyping"]
 thinking_approaches: ["market-framing"]
 capabilities: [{"skill": "market-entry", "strength": "bounded-application", "reason": "He tests whether an innovation has a credible path from intrigued enthusiasts to pragmatic customers who need reliability, references and a complete solution.", "limitation": "Avoid imposing the adoption model where the market behaves differently."}]
-source_coverage: "GEOFFREY-MOORE-R02 · consulted 2026-12-02. Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm)"
+source_coverage: "GEOFFREY-MOORE-R02 · consulted 2026-12-02. Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm) 2026-12-03 batch: Selected thoughtbot transcript exchanges: whole product, distinct operating models, pricing and Stockholm. Host stories credited separately."
 maturity: 2
 maturity_evidence: {"source_record": "- [Crossing the Chasm](https://geoffreyamoore.com/book/crossing-the-chasm) — author book lead.", "use_case": "He tests whether an innovation has a credible path from intrigued enthusiasts to pragmatic customers who need reliability, references and a complete solution.", "inspected_source": "**GEOFFREY-MOORE-R02 · consulted 2026-12-02.** Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm)", "worked_application": "**Great Minds worked application (fictional).** A regional theatre considering new ticketing software asks for an opening-night reference. A stadium testimonial leaves its voluntee", "limitation": "A commissioning partner might instead value the opportunity to design that procedure."}
-connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair market entry with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by market entry against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on market entry."}]
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair market entry with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by market entry against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on market entry."}, {"kind": "complementary", "persona": "seth-godin", "reason": "Use Godin to test which audience could sustain a focused service. Use Moore to find what must be supplied before a new constituency can finish the job."}]
 ---
 
 # Geoffrey Moore
@@ -162,3 +162,17 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 **GEOFFREY-MOORE-R02 · consulted 2026-12-02.** Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm)
 
 **Great Minds worked application (fictional).** A regional theatre considering new ticketing software asks for an opening-night reference. A stadium testimonial leaves its volunteer training question unanswered. Run a comparable box-office rehearsal and let the volunteers describe the failure procedure. A commissioning partner might instead value the opportunity to design that procedure.
+
+## Intellectual Breakthroughs
+
+### GM-I01 · A product can work while the customer’s job still fails
+
+In thoughtbot's interview transcript, Moore describes customers with a painful current problem who may accept a new package if the seller commits to solve the whole challenge. Early technical partners supply missing competence and tolerate unfinished edges. An operational buyer needs installer, workflow, integration, responsibility and support in a usable combination. Host Chad Pytel, speaking about his own business, describes smaller customers who wanted to co-create and other customers who expected project management. Moore then distinguishes two viable operating models and explicitly entertains remaining small. Pytel’s Stockholm recollection distinguishes initial customers already waiting from a repeatable channel to buyers who had never heard of the firm. That outcome comes from Pytel, not independently verified market data or a case Moore ran. [Giant Robots episode 248 publisher transcript, “pragmatists in pain,” “two ways” and Stockholm exchanges](https://thoughtbot.com/podcast-transcripts/geoffrey-moore-crossing-the-chasm)
+
+**Original method.** List all completed activities in a pilot and mark who supplied each one. Count the tasks prospect staff would be unable or unwilling to repeat. Turn the dependency into a deliverable, a named partner responsibility or an explicit supported-use boundary. Cost the support and adoption path under the intended operating model. Keep a smaller co-creation service if it pays its way and users continue to want that relationship. Use Dunford to isolate actual alternatives and Godin to ask what specific group could sustainably support the offering. Moore’s question is what the vendor must supply after the buyer says yes.
+
+**Worked comparison.** An offline analytics tool delights researchers rebuilding an environment by hand. A municipal office requires import checks, reproducible upgrades and accountable restoration. Run a handoff with no author present, from a fresh machine through failure and recovery. If the office needs a package the team cannot maintain, preserve the researcher offer. If a standalone successful task and support path are repeatable, add them to what the municipal customer actually buys.
+
+**Research checkpoint.** Read the selected transcript sequence on the whole product, scaling choices, price hypotheses and geographical replication through Stockholm. These are practitioner and host accounts. Resume with Moore's response immediately after the exchange about Austin, New York and Raleigh. The rest of the interview and the book remain open.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
