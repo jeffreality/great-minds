@@ -33,10 +33,17 @@
       <aside id="builder" tabindex="-1" aria-labelledby="builder-title">
         <h2 id="builder-title">Your team</h2>
         <label for="preset">Start with a suggested team</label><select id="preset"><option value="">Build your own</option></select>
+        <p id="team-description" hidden></p>
+        <label for="brief">Review question <small>(optional)</small></label><textarea id="brief" rows="2" placeholder="What decision should this team help make?"></textarea>
+        <div id="pool" hidden>
+          <h3>Available perspectives</h3>
+          <p id="pool-help"></p>
+          <button id="rematch">Match panel again</button>
+          <ul id="pool-list"></ul>
+        </div>
         <div id="workflow"></div><a class="playbooks" href="../workflows/PLAYBOOKS.md">Browse task workflows</a>
         <h3 id="roster-title">Included · 0 of 5</h3><ul id="included"></ul>
         <details id="excluded-box"><summary id="excluded-title">Excluded · 0</summary><ul id="excluded"></ul></details>
-        <label for="brief">Review question <small>(optional)</small></label><textarea id="brief" rows="2" placeholder="What decision should this team help make?"></textarea>
         <div class="actions"><button id="copy" class="primary" disabled>Copy review prompt</button><button id="export" disabled>Export team JSON</button></div>
         <textarea id="manual-copy" aria-label="Review prompt for manual copying" rows="6" readonly hidden></textarea>
         <p id="feedback" role="status"></p>

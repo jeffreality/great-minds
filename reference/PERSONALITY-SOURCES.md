@@ -179,3 +179,5 @@ Public lesson previews were read as text where available. No paid class, complet
 ## Question-level traceability
 
 The [principle map](PERSONALITY-PRINCIPLE-MAP.md) links each imported personality's five questions to the bounded foundation, inherited locator, or explicitly original adaptation. It also maps the full Krug criteria and Rams sequence. It preserves coverage-only and secondary-source limits; it does not claim new source access. Use [source ingestion](../core/SOURCE-INGESTION.md) for new material and corrections.
+
+The [Carl Sagan](../personas/carl-sagan.md) and [Fred Rogers](../personas/fred-rogers.md) dossiers carry their own primary-source registers, with item-level access and attribution. Use those registers for the current research pass.

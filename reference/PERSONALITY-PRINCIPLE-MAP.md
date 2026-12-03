@@ -213,3 +213,5 @@ Profile and canonical method: [DIETER-RAMS.md](../personas/dieter-rams.md). DR-0
 ## Maintaining the map
 
 Preserve IDs when wording changes; add a new ID or an explicit replacement record when meaning changes. If a question moves, repair its mapping in the same edit. A withdrawn source affects its dependent foundations; original diagnostic questions may remain useful but must lose unsupported attribution. No research-candidate entry is promoted by this map.
+
+For newer source-to-decision mappings, consult the original operating questions and their source crosswalks in the [Sagan](../personas/carl-sagan.md) and [Rogers](../personas/fred-rogers.md) dossiers.

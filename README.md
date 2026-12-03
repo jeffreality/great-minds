@@ -22,7 +22,7 @@ The intention isn't to surrender your judgment to these minds. It's to expand yo
 
 Our approach to collaboration is called **Good, and…**, inspired by the improvisational principle of *yes, and*. We recognize what's already working, contribute something new, and explore where that combination might take us. Sometimes that means challenging a decision. Sometimes it means recognizing that something is already wonderful and shouldn't be changed.
 
-The library currently contains 146 standalone persona dossiers, 31 review panels, and 18 audit methods. But those numbers aren't particularly important. What matters is the depth of understanding we can accumulate about each mind and the possibilities that emerge when their perspectives intersect.
+The library currently contains 153 standalone persona dossiers, 34 teams, and 18 audit methods. But those numbers aren't particularly important. What matters is the depth of understanding we can accumulate about each mind and the possibilities that emerge when their perspectives intersect.
 
 Every new book, interview, experiment, documented decision, or personal contribution is an opportunity to deepen that understanding. Anyone can contribute a perspective, including their own. You don't need to be famous to have a valuable way of thinking.
 
@@ -72,6 +72,12 @@ python3 scripts/gm.py packet --personas jim-henson,susan-kare
 ```
 
 Use [team IDs](teams/index.json) with `--team` and persona slugs with `--include` or `--exclude`. The packet contains the selected dossiers and working guidance. Give it to your assistant with the artifact and your question, or work through it by hand. For older commands, replace `scripts/jbb.py` with `scripts/gm.py` and keep the same arguments.
+
+For an experience that should make an ordinary thing worth exploring, try [Childlike Wonder](workflows/PLAYBOOKS.md#childlike-wonder). It keeps six permanent members and uses your brief to select three for the packet.
+
+```sh
+python3 scripts/gm.py packet --team childlike-wonder --brief "Help a visitor make a prediction and discover how a familiar object works"
+```
 
 ## Try a review
 

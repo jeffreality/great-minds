@@ -16,8 +16,8 @@ Infer the actual request, medium, goal, intended audience, stage, explicit panel
 | Conversion copy and public listing | Eugene Schwartz, Joanna Wiebe, John Caples, Henneke Duistermaat | MARKETING-SEGMENT-AUDIT, VALIDATION-EVIDENCE-AUDIT |
 | Short social writing and sharing | Shaan Puri, Katelyn Bourgoin, Jack Butcher, Paul Graham | MARKETING-SEGMENT-AUDIT, VALIDATION-EVIDENCE-AUDIT |
 | Public relations and reputation | Brooke Hammerling, Margit Wennmachers, Arthur W. Page, Daniel J. Edelman | VALIDATION-EVIDENCE-AUDIT, LEGAL-IP-RISK-AUDIT |
-| Learning, games and mastery | Sal Khan, Richard Mayer, Shigeru Miyamoto, Jane McGonigal | UX-INTUITIVENESS-AUDIT, HUMAN-VALIDATION-PROTOCOL, ACCESSIBILITY-INCLUSION-AUDIT |
-| Invention, XR and speculative experiences | Alvin Wang Graylin, Brenda Laurel, Neal Stephenson | EXECUTION-FEASIBILITY-AUDIT, UX-INTUITIVENESS-AUDIT, VALIDATION-EVIDENCE-AUDIT |
+| Learning, games and mastery | Sal Khan, Richard Mayer, Shigeru Miyamoto, Jane McGonigal, Fred Rogers | UX-INTUITIVENESS-AUDIT, HUMAN-VALIDATION-PROTOCOL, ACCESSIBILITY-INCLUSION-AUDIT |
+| Invention, XR and speculative experiences | Alvin Wang Graylin, Brenda Laurel, Neal Stephenson, Carl Sagan | EXECUTION-FEASIBILITY-AUDIT, UX-INTUITIVENESS-AUDIT, VALIDATION-EVIDENCE-AUDIT |
 | Entertainment ecosystems, shared worlds and immersive performance | Lee Soo-man, Walt Disney, Brenda Laurel, Timnit Gebru | EXECUTION-FEASIBILITY-AUDIT, CREATIVE-MARKET-FIT-AUDIT, LEGAL-IP-RISK-AUDIT, VALIDATION-EVIDENCE-AUDIT |
 | Worldmakers · alternative models and explorable worlds | Grant Morrison, Leonardo da Vinci, Ursula K. Le Guin, Neal Stephenson | DESIGN-CRAFT-AUDIT, VALIDATION-EVIDENCE-AUDIT, EXECUTION-FEASIBILITY-AUDIT |
 | Data visualization and analytical explanation | Edward Tufte, Hans Rosling, Grant Sanderson, Cassie Kozyrkov | VALIDATION-EVIDENCE-AUDIT, ACCESSIBILITY-INCLUSION-AUDIT |
@@ -47,3 +47,9 @@ Additional communication combinations and templates remain in [the inherited rou
 All original 24 teams remain. Use `teams/index.json` for exact method lists and stable IDs. Narrow by actual purpose; no obligation to invite every suggested lens.
 
 The technical-architecture panel brings Tim Cook and Andrew Ng to questions about replay, failure recovery and representative test workloads. Each panel in the index points to a task workflow with its own decision, deliverable and validation procedure. Adjust the suggested team for the actual brief.
+
+## Childlike Wonder
+
+Choose [Childlike Wonder](../workflows/PLAYBOOKS.md#childlike-wonder) when the decision concerns what someone might notice about a familiar thing, want to explore or feel moved to show another person. The existing delight panel fits a brief about playful expression or the craft of a delightful detail. The learning panel fits a demonstrated learning objective. For Childlike Wonder, ask what the person can discover and why it would matter even if they receive no reward.
+
+The permanent roster is Carl Sagan, Fred Rogers, Jim Henson, Hayao Miyazaki, Shigeru Miyamoto and Richard Feynman. With no brief, Sagan, Rogers and Shigeru Miyamoto cover perspective, freedom to participate and discovery through action. Supply the assignment with `packet --team childlike-wonder --brief "..."` or choose the active members in the visual catalog. Select a perspective when it changes a concrete decision; the review packet carries the full dossiers of the active panel.

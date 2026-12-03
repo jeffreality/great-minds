@@ -118,6 +118,23 @@ def search(query, **filters):
     return sorted(out, key=lambda row: (-row['score'], row['name'].casefold()))
 
 
+def ranked_panel(team, query, people):
+    roster = team.get('roster', {})
+    priority = dict.fromkeys([*team['personas'], *roster])
+    terms = set(normalized(query).split()) - STOP
+    candidates = []
+    for pid in priority:
+        p = people[pid]
+        score, reasons = score_profile(query, p)
+        focus_hits = sorted(terms.intersection(normalized(roster.get(pid, '')).split()))
+        if focus_hits:
+            score += 5 * len(focus_hits)
+            reasons.append('team focus (' + ', '.join(focus_hits) + ')')
+        candidates.append(dict(id=pid, score=score, matched=reasons, reason=p['activation'],
+                               limitation=p['capabilities'][0]['limitation']))
+    return sorted(candidates, key=lambda candidate: -candidate['score'])
+
+
 def route(query):
     q = ' ' + normalized(query) + ' '
     found = []
@@ -125,32 +142,34 @@ def route(query):
     exact = next((p for p in people.values() if query.strip().casefold() in
                   {alias.casefold() for alias in identities(p) if alias}), None)
     for team in teams():
-        hits = [k for k in team['keywords'] if ' ' + normalized(k) + ' ' in q]
-        candidates = []
-        for pid in team['personas']:
-            p = people[pid]
-            score, reasons = score_profile(query, p)
-            candidates.append(dict(id=pid, score=score, matched=reasons, reason=p['activation'],
-                                   limitation=p['capabilities'][0]['limitation']))
-        # Keep the panel author's priority when the task supplies no differentiating terms.
-        candidates.sort(key=lambda p: -p['score'])
+        phrases = {}
+        for phrase in team['keywords'] + team.get('skills', []):
+            phrases.setdefault(normalized(phrase), phrase)
+        hits = [label for phrase, label in phrases.items() if ' ' + phrase + ' ' in q]
+        candidates = ranked_panel(team, query, people)[:len(team['personas'])]
         best = people[candidates[0]['id']]
         query_words = set(normalized(query).split()) - STOP
         exact_facet = normalized(query) in {normalized(v) for v in best['work_strengths'] +
             best['artifact_types'] + best['activities'] + best['thinking_approaches'] + best['domains']}
         direct_terms = set(normalized(' '.join(best['work_strengths'] + best['artifact_types'] +
             best['activities'] + best['domains'])).split())
-        named_panel = exact and exact['id'] in team['personas']
-        if hits or named_panel or exact_facet or len(query_words & direct_terms) >= 2:
+        focus_match = any(len(query_words.intersection(normalized(focus).split())) >= 2
+                          for focus in team.get('roster', {}).values())
+        roster = list(team.get('roster', team['personas']))
+        named_panel = exact and exact['id'] in roster
+        if hits or named_panel or exact_facet or focus_match or len(query_words & direct_terms) >= 2:
             top = people[candidates[0]['id']]
             score = sum(len(normalized(k).split())**2 for k in hits)
             if named_panel:
-                score += 100 - team['personas'].index(exact['id'])
+                score += 100 - roster.index(exact['id'])
                 hits.append(exact['name'])
-            found.append(dict(team=team, score=score,
-                              matched=hits, panel=candidates,
-                              connections=[c for c in top['connections'] if c['persona'] not in team['personas']]))
-    if exact and not any(exact['id'] in r['team']['personas'] for r in found):
+            active_ids = {p['id'] for p in candidates}
+            result = dict(team=team, score=score, matched=hits, panel=candidates,
+                          connections=[c for c in top['connections'] if c['persona'] not in active_ids])
+            if 'roster' in team:
+                result['packet_args'] = ['--team', team['id'], '--brief', query]
+            found.append(result)
+    if exact and not any(exact['id'] in r['team'].get('roster', r['team']['personas']) for r in found):
         found.append(dict(team={'id': None, 'purpose':'Requested individual lens', 'personas':[exact['id']]},
                           score=100, matched=[exact['name']], packet_args=['--personas', exact['id']],
                           panel=[dict(id=exact['id'],score=100,matched=['exact identity'],
@@ -159,7 +178,7 @@ def route(query):
     return sorted(found, key=lambda row: (-row['score'], -row['panel'][0]['score'], row['team']['id'] or ''))
 
 
-def select(team=None, include='', exclude='', personas=''):
+def select(team=None, include='', exclude='', personas='', brief=''):
     if bool(team) == bool(personas):
         raise ValueError('specify one team or a comma-separated set of personas')
     t = next((x for x in teams() if x['id'] == team), None) if team else {
@@ -172,7 +191,12 @@ def select(team=None, include='', exclude='', personas=''):
     additions, exclusions = ids(include) + ids(personas), ids(exclude)
     if set(additions) & set(exclusions):
         raise ValueError('same persona explicitly included and excluded')
-    selected = [p for p in dict.fromkeys(additions + t['personas']) if p not in exclusions]
+    defaults = t['personas']
+    if 'roster' in t:
+        defaults = [p['id'] for p in ranked_panel(t, brief, people)]
+    selected = [p for p in dict.fromkeys(additions + defaults) if p not in exclusions]
+    if 'roster' in t:
+        selected = selected[:max(len(t['personas']), len(set(additions)))]
     if not selected or len(selected) > 5:
         raise ValueError('select one to five personas')
     return t, [people[pid] for pid in selected]
@@ -214,8 +238,8 @@ def workflow_section(reference):
     return '## ' + matches[0].rstrip() + '\n'
 
 
-def packet(team=None, include='', exclude='', personas=''):
-    t, selected = select(team, include, exclude, personas)
+def packet(team=None, include='', exclude='', personas='', brief=''):
+    t, selected = select(team, include, exclude, personas, brief)
     covered = set()
     paths = ['RUN.md','core/AUDIT-CONTRACT.md','core/AUDIT-CONTINUITY.md','core/AUDIT-QUALITY-CHECK.md',
              'core/PROFILE-DEPTH.md','modes/GOOD-AND.md','workflows/CONSTRUCTIVE-REVIEW.md','techniques/CONTEXT-INTEROP.md']
@@ -436,6 +460,17 @@ def generated():
         if (not SLUG.fullmatch(t['id']) or t['id'] in seen or not t['purpose'].strip() or
             set(t['personas']) - ids or not 1 <= len(t['personas']) <= 5 or len(set(t['personas'])) != len(t['personas'])):
             raise ValueError('bad team ' + t['id'])
+        if 'skills' in t:
+            skills = t['skills']
+            if (not isinstance(skills, list) or not skills or
+                any(skill not in taxonomy['skills'] for skill in skills) or len(set(skills)) != len(skills)):
+                raise ValueError('bad team skills: ' + t['id'])
+        if 'roster' in t:
+            roster = t['roster']
+            if (not isinstance(roster, dict) or len(roster) <= len(t['personas']) or
+                set(roster) - ids or set(t['personas']) - set(roster) or
+                any(not isinstance(focus, str) or not focus.strip() for focus in roster.values())):
+                raise ValueError('bad team roster: ' + t['id'])
         seen.add(t['id'])
         workflow_section(t['workflow'])
         for path in t['methods'] + t['techniques']:
@@ -592,6 +627,7 @@ def main():
     group.add_argument('--personas',default='')
     q.add_argument('--include',default='')
     q.add_argument('--exclude',default='')
+    q.add_argument('--brief', default='', help='rank a team roster for this task')
     cmds.add_parser('reindex')
     cmds.add_parser('validate')
     o = parser.parse_args()
@@ -603,7 +639,7 @@ def main():
         elif o.cmd == 'route':
             print(json.dumps(route(o.query),indent=2,ensure_ascii=False))
         elif o.cmd == 'packet':
-            print(packet(o.team,o.include,o.exclude,o.personas))
+            print(packet(o.team,o.include,o.exclude,o.personas,o.brief))
         elif o.cmd == 'reindex':
             print('Reindexed', reindex(), 'public dossiers.')
         else:

@@ -336,13 +336,16 @@
       "lesson",
       "game",
       "puzzle",
-      "quiz"
+      "quiz",
+      "emotional safety",
+      "respectful attention"
     ],
     "personas": [
       "sal-khan",
       "richard-mayer",
       "shigeru-miyamoto",
-      "jane-mcgonigal"
+      "jane-mcgonigal",
+      "fred-rogers"
     ],
     "methods": [
       "audits/UX-INTUITIVENESS-AUDIT.md",
@@ -367,12 +370,15 @@
       "spatial",
       "prototype",
       "immersive",
-      "vision pro"
+      "vision pro",
+      "scientific skepticism",
+      "speculative technology"
     ],
     "personas": [
       "alvin-wang-graylin",
       "brenda-laurel",
-      "neal-stephenson"
+      "neal-stephenson",
+      "carl-sagan"
     ],
     "methods": [
       "audits/EXECUTION-FEASIBILITY-AUDIT.md",
@@ -907,5 +913,52 @@
       "techniques/EVIDENCE-AND-DISSENT.md"
     ],
     "workflow": "workflows/PLAYBOOKS.md#technical-leadership-and-architecture-decisions"
+  },
+  {
+    "id": "childlike-wonder",
+    "purpose": "Childlike Wonder",
+    "description": "Rediscover the extraordinary within the ordinary. Help people notice something for themselves, explore it for its own sake and connect with someone through what they find.",
+    "keywords": [
+      "childlike wonder",
+      "everyday wonder",
+      "ordinary wonders",
+      "quiet discovery",
+      "intrinsic enjoyment",
+      "first discovery",
+      "extraordinary within the ordinary",
+      "extraordinary in the ordinary",
+      "spontaneous sharing",
+      "curiosity and imagination",
+      "discovery through play"
+    ],
+    "skills": [
+      "wonder",
+      "intellectual-curiosity",
+      "respectful-attention",
+      "character-behavior",
+      "observation",
+      "discovery",
+      "mechanisms"
+    ],
+    "roster": {
+      "carl-sagan": "Wonder, scientific perspective and intellectual curiosity. Change scale and test an unexpected connection against evidence.",
+      "fred-rogers": "Humanity, dignity, emotional safety and respectful attention. Let visitors decline an invitation or leave freely.",
+      "jim-henson": "Imagination, character and playful expression. Make a gesture, gaze or response readable.",
+      "hayao-miyazaki": "Atmosphere, observation, beauty and quiet discovery. Give a familiar place time to reveal a detail.",
+      "shigeru-miyamoto": "Exploration and enjoyable interaction. Let players discover a consequence through reversible play.",
+      "richard-feynman": "Curiosity, experimentation and the pleasure of understanding. Make a prediction about how a familiar object works and vary one thing."
+    },
+    "personas": [
+      "carl-sagan",
+      "fred-rogers",
+      "shigeru-miyamoto"
+    ],
+    "methods": [
+      "audits/HUMAN-VALIDATION-PROTOCOL.md"
+    ],
+    "techniques": [
+      "techniques/PROTECT-AND-EXTEND.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#childlike-wonder"
   }
 ]

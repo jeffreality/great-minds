@@ -25,6 +25,39 @@
   const words = value => String(value ?? "").normalize("NFKD").replace(/\p{M}/gu, "")
     .toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
   const pretty = value => String(value).replace(/[-_]+/g, " ");
+  const selectedTeam = () => data.teams.find(t => t.id === el("preset").value);
+  const roster = team => team.roster ? Object.keys(team.roster) : team.personas;
+  const stop = new Set("a an the to in of and or with by my our i for please help me this review is as on how can what should it decision decisions project".split(" "));
+  const queryTerms = query => [...new Set(query.split(" ").filter(t => t && !stop.has(t)))];
+  function matchingTerms(terms, text) {
+    const tokens = new Set(words(text).split(" "));
+    return terms.filter(term => tokens.has(term)).length;
+  }
+  function panelScore(query, terms, p, focus) {
+    const identity = [p.id, p.name, p.legacy_id, ...p.aliases].filter(Boolean);
+    const groups = [
+      [12, identity], [7, [...values(p,"skills"), ...p.work_strengths]],
+      [6, p.artifact_types], [6, p.activities], [5, p.disciplines],
+      [4, p.thinking_approaches], [2, [p.activation]], [5, [focus]]
+    ];
+    let score = [...identity, p.qualified_id, "JBB/" + p.id].some(name => words(name) === query) ? 100 : 0;
+    for (const [weight, entries] of groups) {
+      score += weight * matchingTerms(terms, entries.join(" "));
+    }
+    return score;
+  }
+  function matchPanel(team) {
+    included.clear();
+    if (!team) return;
+    const ids = [...new Set([...team.personas, ...roster(team)])].filter(id => byId.has(id) && !excluded.has(id));
+    if (team.roster) {
+      const query = words(el("brief").value.trim() || el("search").value);
+      const terms = queryTerms(query);
+      const scores = new Map(ids.map(id => [id, panelScore(query, terms, byId.get(id), team.roster[id])]));
+      ids.sort((a,b) => scores.get(b) - scores.get(a));
+    }
+    ids.slice(0, Math.min(team.personas.length,5)).forEach(id => included.add(id));
+  }
   function values(p, key) {
     if (key === "skills") return (p.capabilities || []).map(c => c.skill);
     if (key === "maturity") return [p.maturity_label].filter(Boolean);
@@ -169,16 +202,31 @@
     } else {
       included.delete(id); excluded.delete(id); set.add(id);
     }
-    const inCards = trigger && el("results").contains(trigger);
+    const source = [el("results"),el("pool-list")].find(area => area.contains(trigger));
     const anchor = trigger?.dataset.key;
     const nextFocus = el("suggestion").contains(trigger) ? el("next") : el("preset");
     renderResults(); renderTeam();
     const status = byId.get(id).name + (included.has(id) ? " included." : excluded.has(id) ? " excluded." : " cleared.");
     announce(status); el("inline-status").textContent = status;
-    const restored = inCards && anchor ? el("results").querySelector('[data-key="' + anchor + '"]') : nextFocus;
+    const restored = source && anchor ? source.querySelector('[data-key="' + anchor + '"]') : nextFocus;
     restored?.focus({preventScroll:true});
   }
   function renderTeam() {
+    const team = selectedTeam();
+    const list = el("pool-list");
+    list.replaceChildren();
+    el("pool").hidden = !team?.roster;
+    if (team?.roster) {
+      el("pool-help").textContent = "The panel starts with " + team.personas.length + " perspectives. Match it to your review question or catalog search, or choose members below.";
+      for (const id of roster(team)) {
+        const p = byId.get(id);
+        if (!p) continue;
+        const row = node("li"), actions = node("div",undefined,"actions");
+        actions.append(selectionButton(p,"include"),selectionButton(p,"exclude"));
+        row.append(docLink(p.path,p.name),node("div",team.roster[id],"category"),actions);
+        list.append(row);
+      }
+    }
     document.querySelector('label[for="preset"]').textContent = included.size ? "Replace with a suggested team" : "Start with a suggested team";
     el("roster-title").textContent = "Included · " + included.size + " of 5";
     el("nav-count").textContent = included.size;
@@ -218,7 +266,7 @@
     target.append(docLink(p.path,p.name),node("p",reason),node("p",p.activation),selectionButton(p,"include"));
   }
   function reviewPrompt() {
-    const team = data.teams.find(t => t.id === el("preset").value);
+    const team = selectedTeam();
     const lines = ["Use Great Minds to review " + (el("brief").value.trim() || "[artifact and decision]") + ".",
       "Read RUN.md and the full dossiers for this exact team:",
       ...[...included].map(id => "- " + byId.get(id).name + " (" + byId.get(id).path + ")")];
@@ -228,12 +276,12 @@
     return lines.join("\n");
   }
   function packetCommand() {
-    const team = data.teams.find(t => t.id === el("preset").value);
+    const team = selectedTeam();
     const command = ["python3", "scripts/gm.py", "packet"];
     if (!team) return [...command, "--personas", [...included].join(",")].join(" ");
     command.push("--team", team.id);
-    const added = [...included].filter(id => !team.personas.includes(id));
-    const omitted = team.personas.filter(id => !included.has(id));
+    const added = [...included].filter(id => team.roster || !team.personas.includes(id));
+    const omitted = roster(team).filter(id => !included.has(id));
     if (added.length) command.push("--include", added.join(","));
     if (omitted.length) command.push("--exclude", omitted.join(","));
     return command.join(" ");
@@ -243,11 +291,19 @@
     target.replaceChildren();
     const query = words(el("search").value);
     if (!query && !filters.size) return;
+    const terms = queryTerms(query);
     const shortlist = new Set(currentResults.slice(0,3).map(row => row.p.id));
     const teams = data.teams.map(team => {
-      const direct = team.keywords.filter(k => query && (" " + query + " ").includes(" " + words(k) + " ")).length;
-      const members = team.personas.filter(id => shortlist.has(id)).length;
-      return {team,score:direct*5+members};
+      const skills = team.skills || [];
+      const direct = [...new Set([...team.keywords,...skills].map(words))].filter(k => query && (" " + query + " ").includes(" " + k + " ")).length;
+      const matchedSkills = [...filters.values()].filter(({key,value}) => key === "skills" && skills.includes(value)).length;
+      const focusHits = Math.max(0,...Object.values(team.roster || {}).map(focus => matchingTerms(terms,focus)));
+      const members = roster(team).filter(id => shortlist.has(id)).length;
+      const exact = team.roster && roster(team).some(id => {
+        const p = byId.get(id);
+        return p && [p.id,p.name,p.qualified_id,...p.aliases].some(alias => words(alias) === query);
+      });
+      return {team,score:(direct+matchedSkills+(focusHits >= 2 ? focusHits : 0))*5+members+(exact ? 5 : 0)};
     }).filter(r => r.score).sort((a,b) => b.score-a.score || a.team.id.localeCompare(b.team.id));
     if (!teams.length) return;
     const list = node("details");
@@ -267,15 +323,19 @@
     const option = node("option",t.purpose);option.value=t.id;el("preset").append(option);
   }
   el("preset").addEventListener("change",() => {
-    const t = data.teams.find(t => t.id === el("preset").value);
-    included.clear();
-    if (t) for (const id of t.personas) if (byId.has(id) && !excluded.has(id)) included.add(id);
+    const t = selectedTeam();
+    matchPanel(t);
+    el("team-description").textContent = t?.description || "";
+    el("team-description").hidden = !t?.description;
     const area = el("workflow"); area.replaceChildren();
     if (t) {
       area.append(docLink(t.workflow, "Workflow · " + pretty(t.workflow.split("#")[1])), node("p","Relevant methods"));
       t.methods.forEach(path => area.append(docLink(path,pretty(path.split("/").pop().replace(".md","")).toLowerCase()),node("br")));
     }
     renderResults(); renderTeam(); announce("Team updated.");
+  });
+  el("rematch").addEventListener("click",() => {
+    matchPanel(selectedTeam()); renderResults(); renderTeam(); announce("Panel matched. " + included.size + " perspectives included.");
   });
   el("copy").addEventListener("click",async () => {
     const text = reviewPrompt();

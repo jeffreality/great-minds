@@ -48,3 +48,9 @@ The publisher sample for Lead with LUV allowed direct reinspection of the signed
 The [public source locator inventory](SOURCE-LOCATORS.md) records the separate HTTP availability check. The earlier Ogilvy preview and French Chef show links returned 404 to HEAD. Keep the original citations for provenance and prefer a verified replacement for any subsequent attribution.
 
 The alphabetical checkpoints retain unresolved documentary questions from the final pass. Consult the [A–H](REMAINING-A-H.md), [I–P](REMAINING-I-P.md) and [Q–Z](REMAINING-Q-Z.md) records for archival leads and attribution limits. The current [research queue](RESEARCH-BACKLOG.md) orders the next investigation for every person.
+
+## Sagan and Rogers research update
+
+The [Sagan dossier](../personas/carl-sagan.md) preserves the earlier profile and its source receipt. Its new crosswalk distinguishes the 22 chapters of the November 1994 manuscript from the published edition. The [Rogers dossier](../personas/fred-rogers.md) introduces a public profile under one ID with two broadcast-name aliases. It distinguishes Rogers's answers, collaborators' recollections, the Institute’s interpretation and production evidence. Both dossiers report their own reading scope and open questions.
+
+Seven identical fictional briefs were reviewed with an ordinary prompt and then through the two dossiers and their named neighbors. Each dossier records the decisions, the overlaps, what to preserve and what evidence would change the advice. A separate local catalog check exercised actual searches and keyboard-controlled pagination. The comparisons are editorial exercises. No audience outcomes were measured.

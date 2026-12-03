@@ -59,6 +59,60 @@ class Discovery(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'workflow section'):
             gm.workflow_section('workflows/PLAYBOOKS.md#absent')
 
+    def test_roster_brief_routing_and_manual_seats(self):
+        team = next(team.copy() for team in gm.teams() if team['id'] == 'technical-architecture')
+        alternates = ['jim-henson', 'steve-krug', 'susan-kare']
+        roster_ids = alternates + team['personas']
+        team['roster'] = dict.fromkeys(roster_ids, 'test focus')
+        team['roster']['jim-henson'] = 'a paper kite'
+        team['skills'] = ['art-direction', 'agency']
+        team['keywords'] = ['art direction']
+
+        def selected(**options):
+            return [p['id'] for p in gm.select(team['id'], **options)[1]]
+
+        with patch.object(gm, 'teams', return_value=[team]):
+            self.assertEqual(selected(), team['personas'])
+            self.assertEqual(selected(brief='unmatchedzzz'), team['personas'])
+            result, = gm.route('Jim Henson')
+            active = selected(brief='Jim Henson')
+            self.assertEqual(active, [p['id'] for p in result['panel']])
+            self.assertEqual(active[0], 'jim-henson')
+            self.assertEqual(len(active), 3)
+            self.assertEqual(result['packet_args'], ['--team', team['id'], '--brief', 'Jim Henson'])
+            packet = gm.packet(team['id'], brief='Jim Henson')
+            for pid in team['roster']:
+                self.assertEqual('BEGIN personas/' + pid + '.md' in packet, pid in active)
+            self.assertEqual(gm.route('art direction')[0]['score'], 4)
+            self.assertEqual(gm.route('agency')[0]['matched'], ['agency'])
+            lead = gm.route('a kite kite paper')[0]['panel'][0]
+            self.assertEqual(lead['id'], 'jim-henson')
+            self.assertIn('team focus (kite, paper)', lead['matched'])
+            person = next(p for p in gm.catalog() if p['id'] == lead['id'])
+            self.assertEqual(lead['score'], gm.score_profile('a kite kite paper', person)[0] + 10)
+            self.assertEqual(selected(include='steve-krug', exclude='jim-henson', brief='Jim Henson'),
+                             ['steve-krug'] + team['personas'][:2])
+            explicit = ['susan-kare', 'steve-krug']
+            other = [p for p in team['roster'] if p not in explicit]
+            self.assertEqual(selected(include=','.join(explicit), exclude=','.join(other)), explicit)
+            self.assertEqual(selected(include=','.join(roster_ids[:5])), roster_ids[:5])
+            with self.assertRaisesRegex(ValueError, 'one to five'):
+                selected(include=','.join(team['roster']))
+
+    def test_roster_and_team_skill_validation(self):
+        team = next(team for team in gm.teams() if team['id'] == 'technical-architecture')
+        roster = dict.fromkeys(team['personas'] + ['jim-henson'], 'seat focus')
+        with patch.object(gm, 'teams', return_value=[dict(team, roster=roster)]):
+            gm.generated()
+        for field, value in [('roster', list(roster)), ('roster', dict.fromkeys(team['personas'], 'focus')),
+                             ('roster', dict(roster, unknown='focus')), ('roster', dict(roster, **{'jim-henson':' '})),
+                             ('roster', dict.fromkeys(list(roster)[1:] + ['steve-jobs'], 'focus')),
+                             ('skills', ['invented-skill']), ('skills', ['agency', 'agency'])]:
+            invalid_team = dict(team, **{field: value})
+            with self.subTest(field=field, value=value), patch.object(gm, 'teams', return_value=[invalid_team]):
+                with self.assertRaisesRegex(ValueError, 'bad team ' + field):
+                    gm.generated()
+
     def test_embedded_edits_and_canonical_shortening_detected(self):
         f = gm.ROOT/'personas/jim-henson.md'
         m, body = gm.parse_profile(f.read_text())

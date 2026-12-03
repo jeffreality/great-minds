@@ -19,3 +19,19 @@ All public catalog entries originate in public-cleared dossier front matter. Val
 ## Open source work
 
 Each dossier has an individual follow-up in the [research queue](RESEARCH-BACKLOG.md). Krug’s complete third edition and the original Barrett source volume would permit the highest-value chapter-level reconciliation. The presentation workflow can be exercised with public sources today. Its [deck-ingestion assignment](../workflows/PRESENTATION.md) identifies what to inspect if the intended Keynote file becomes available. No slide or speaker-note coverage is claimed for that deck.
+
+## Sagan and Rogers integration check
+
+The updated public catalog contains 147 dossiers and 31 teams. Both Fred Rogers aliases resolve to the same full dossier. His learning-team packet includes the complete text. The innovation-team packet includes the complete Carl Sagan dossier. An ordered comparison against commit `d775df9` found all 127 lines of the inherited Sagan body in the new body. Existing coverage claims are identifiable as earlier records.
+
+Offline Chromium returned Fred Rogers first for both aliases and for respectful attention, and Carl Sagan first for scientific skepticism. Each card exposed its source coverage and local dossier link. The two suggested teams included the intended person. No HTTP request or page error occurred during these interactions. At 320 pixels wide, both expanded research cards fitted the viewport and the exported team contained the two requested IDs and their packet command. The 24 Python tests and catalog validation passed. Research maturity remains scoped to each dossier’s declared corpus; the seven desk comparisons do not establish results with children, viewers or learners.
+
+## Childlike Wonder integration check
+
+The 31st team was technical architecture. Adding Childlike Wonder brought the public catalog to 32 teams and 147 dossiers. All 27 regression tests passed. Two consecutive reindexes produced byte-identical discovery files. Every team packet included its default dossiers and assigned workflow.
+
+In offline Chromium, searching for “quiet atmosphere beauty,” “character gesture” and “experimentation prediction” surfaced Childlike Wonder and selected Hayao Miyazaki, Jim Henson and Richard Feynman respectively as the first member. The browser and CLI selected the same ordered panel for each brief. Exported five-member and manually edited two-member selections reproduced the displayed dossiers in order. The catalog fit a 320-pixel viewport. The six playbook cases are editorial exercises. Participant responses and effects on actual products remain untested.
+
+## Canonical consolidation
+
+The final catalog contains 153 dossiers and 34 teams. All 27 regression tests passed. Every team packet included its default dossiers in full and its assigned workflow. All dossier hashes, the generated roster and catalog, and the browser data agree with the source metadata and team definitions. The offline catalog found both Fred Rogers aliases and Carl Sagan, loaded the Childlike Wonder panel, and fit a 320-pixel viewport, with no network requests or page errors in the test. The earlier counts above record their respective research checkpoints.

@@ -1977,35 +1977,51 @@
         "explaining"
       ],
       "aliases": [],
-      "activation": "He offers a way to make technical or scientific possibilities emotionally meaningful while preserving the distinction between wonder, evidence and speculation.",
+      "activation": "Invite when a striking image, unexplained signal or speculative future asks an audience to infer more than it can observe. Build a fair rival test and connect the result to a human choice.",
       "archetypal_roles": [
         "Sage",
         "Magician"
       ],
       "work_strengths": [
-        "scientific perspective",
-        "human meaning",
-        "wonder"
+        "testing a cherished explanation",
+        "finding a positive control",
+        "changing the observer’s vantage",
+        "making a question worth pursuing"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Primary works and archive inspected 2026-12-02. Draft, published excerpt and catalog-only coverage are distinguished below.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
       "disciplines": [
-        "explaining"
+        "explaining",
+        "science",
+        "evidence",
+        "education",
+        "communication",
+        "ethics"
       ],
       "artifact_types": [
         "explanation",
         "presentation",
-        "prototype"
+        "prototype",
+        "evaluation-plan",
+        "public-statement",
+        "manuscript",
+        "video"
       ],
       "activities": [
         "teach-concepts",
-        "prototyping"
+        "prototyping",
+        "test-assumptions",
+        "shape-narrative",
+        "communicate-decisions"
       ],
       "thinking_approaches": [
         "explanation-design",
-        "speculative"
+        "speculative",
+        "experimental",
+        "perspective-taking",
+        "visual-reasoning"
       ],
       "capabilities": [
         {
@@ -2019,6 +2035,18 @@
           "strength": "bounded-application",
           "reason": "Treat extraordinary claims as requiring commensurate evidence; wonder is compatible with skepticism.",
           "limitation": "Keep evocative rhetoric distinct from factual claims."
+        },
+        {
+          "skill": "scientific-skepticism",
+          "strength": "bounded-application",
+          "reason": "Tests rival explanations with independent observations, controls and a stated condition for changing the verdict.",
+          "limitation": "An experiment may settle an empirical premise while leaving the ethical choice open."
+        },
+        {
+          "skill": "intellectual-curiosity",
+          "strength": "bounded-application",
+          "reason": "Turns a dismissed or naïve question into an observable comparison the audience can pursue.",
+          "limitation": "An interesting possibility can earn an investigation long before it earns belief."
         }
       ],
       "connections": [
@@ -2036,20 +2064,46 @@
           "kind": "unexpected",
           "persona": "shigeru-miyamoto",
           "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on scientific perspective."
+        },
+        {
+          "kind": "complementary",
+          "persona": "edward-tufte",
+          "reason": "Expose all trials and their reference conditions when an impressive observation drives a public claim."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "neal-stephenson",
+          "reason": "Follow the social consequences of an imagined capability after identifying which part of the premise still needs an empirical test."
+        },
+        {
+          "kind": "complementary",
+          "persona": "grant-sanderson",
+          "reason": "Let a learner predict how a visual model will change, then test whether its underlying assumption holds outside the model."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "fred-rogers",
+          "reason": "Keep a failed live demonstration when seeing an adult revise an expectation would teach more than an edited success."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "CARL-SAGAN-R02 · consulted 2026-12-02. The Planetary Society pairs the Voyager image’s physical context with Sagan’s published passage placing human lives and conflicts on its small visible point. The photograph and Sagan’s interpretation do different explanatory work. [Inspected source](https://www.planetary.org/worlds/pale-blue-dot)",
+      "maturity": 4,
+      "source_coverage": "Passages from every chapter of the 490-scan draft, published chapter 12, selected scenes from all 13 Cosmos episodes, planetary papers, book excerpts, interviews and production documents. R02–R21 distinguish close reads, sampled material and applications.",
       "maturity_evidence": {
         "source_record": "- [The Planetary Society: Pale Blue Dot](https://www.planetary.org/worlds/pale-blue-dot) — primary quotation/image context lead.",
         "use_case": "He offers a way to make technical or scientific possibilities emotionally meaningful while preserving the distinction between wonder, evidence and speculation.",
         "inspected_source": "**CARL-SAGAN-R02 · consulted 2026-12-02.** The Planetary Society pairs the Voyager image’s physical context with Sagan’s published passage placing human lives and conflicts on its small visible point. The photograph and Sagan’s interpretation do different explanatory work. [Inspected source](https://www.planetary.org/worlds/pale-blue-dot)",
         "worked_application": "**Great Minds worked application (fictional).** In a river exhibit, show the drainage basin and then locate the visitor’s town on it. Ask what upstream event could reach the town.",
-        "limitation": "If visitors leave impressed by scale but place the town on the wrong tributary, restore a labeled local inset."
+        "limitation": "If visitors leave impressed by scale but place the town on the wrong tributary, restore a labeled local inset.",
+        "second_inspected_source": "Galileo used a known inhabited planet as a positive control.",
+        "counterexample": "An accurate evacuation notice already tells a reader where to go. A cosmic preamble costs time.",
+        "decision_test": "If two explanations would produce the same result, design another observation before choosing between them.",
+        "source_crosswalk": "Draft chapter 11 occupies scans 245–268. Published chapter 12 supplies the separate printed reasoning-kit record.",
+        "systematic_coverage": "The digital sequence has 490 scans. All 22 draft chapters have a sampled passage and a scan-range entry below.",
+        "documented_gaps": "The draft lists references on scan 3, but scan 490 ends in chapter 22. The listed references are absent from this digital sequence."
       },
-      "maturity_label": "Developed",
-      "word_count": 1540,
-      "sha256": "4adc5d4e6c21f016d2e13c2205c343da934572396ba8446ea7cf4db5eaacbc5d"
+      "maturity_label": "Comprehensive",
+      "word_count": 10943,
+      "sha256": "8b8259c53a5fcff0ba4012a7484bf07b6e47b738986cad8297e6faa23a6b8f69"
     },
     {
       "id": "casey-neistat",
@@ -4530,6 +4584,153 @@
       "maturity_label": "Developed",
       "word_count": 4728,
       "sha256": "dad933294913c1d8f8b7fc27b19273c8a6b7d1655545000530281a3d09da3183"
+    },
+    {
+      "id": "fred-rogers",
+      "qualified_id": "great-minds/fred-rogers",
+      "name": "Fred Rogers",
+      "path": "personas/fred-rogers.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "education",
+        "communication",
+        "experience-design",
+        "ethics",
+        "storytelling",
+        "interaction"
+      ],
+      "aliases": [
+        "Mister Rogers",
+        "Mr. Rogers"
+      ],
+      "activation": "Invite when a product, lesson or institution controls the pace, the explanation, or the terms on which someone can belong.",
+      "archetypal_roles": [
+        "Caregiver",
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "making difficult things discussable",
+        "marking boundaries between reality and play",
+        "returning control of attention",
+        "showing the people behind a medium"
+      ],
+      "status": "Research-informed public dossier grounded in broadcast dialogue, production documents, testimony, talks, interviews and parent-facing writing.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "disciplines": [
+        "education",
+        "experience-design",
+        "communication",
+        "ethics",
+        "storytelling",
+        "interaction"
+      ],
+      "artifact_types": [
+        "app",
+        "video",
+        "explanation",
+        "public-statement",
+        "user-journey",
+        "experience-prototype"
+      ],
+      "activities": [
+        "critique-design",
+        "teach-concepts",
+        "shape-narrative",
+        "revise-copy",
+        "prototype-interactions",
+        "communicate-decisions"
+      ],
+      "thinking_approaches": [
+        "perspective-taking",
+        "people-first",
+        "playful-exploration",
+        "audience-perspective",
+        "experiential-design"
+      ],
+      "capabilities": [
+        {
+          "skill": "humane-technology",
+          "strength": "bounded-application",
+          "reason": "Connect a medium's schedule, authorship, exits and claims of reciprocity to the participant's control.",
+          "limitation": "Home-recording testimony concerned his own program. Digital-product applications require direct testing."
+        },
+        {
+          "skill": "emotional-safety",
+          "strength": "bounded-application",
+          "reason": "Make room for a difficult feeling while naming facts, adult responsibilities and practical options.",
+          "limitation": "Historical children's media cannot establish clinical safety or replace safeguarding expertise."
+        },
+        {
+          "skill": "respectful-attention",
+          "strength": "bounded-application",
+          "reason": "Design a real opportunity to notice, answer, decline or bring an activity away from the screen.",
+          "limitation": "Mandatory silence and forced slow pacing can also take control away."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "jim-henson",
+          "reason": "Henson supplies character performance craft. Rogers asks what a child can safely try in pretend and reliably carry back into reality."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "steve-krug",
+          "reason": "Krug identifies unnecessary work in a task. Rogers asks whether the time apparently saved belonged to the participant to think."
+        },
+        {
+          "kind": "complementary",
+          "persona": "timnit-gebru",
+          "reason": "Pair questions about simulated care and worker visibility with investigation of power, data and routes to redress."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "richard-mayer",
+          "reason": "Distinguish learning a process from the confidence to explore it, then test both."
+        },
+        {
+          "kind": "complementary",
+          "persona": "colleen-barrett",
+          "reason": "Check the authority to repair a loss before assuring a person who is waiting for help."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "shigeru-miyamoto",
+          "reason": "Pair a reversible learning mechanic with a way to refuse or end the game without disappointing a character."
+        },
+        {
+          "kind": "complementary",
+          "persona": "hayao-miyazaki",
+          "reason": "Leave space for an unresolved encounter while making the boundary between the imagined event and a real consequence clear."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "carl-sagan",
+          "reason": "Acknowledge what is still unknown when comforting someone who needs a trustworthy account of what will happen next."
+        }
+      ],
+      "maturity": 4,
+      "source_coverage": "Full audio of all nine published oral-history chapters processed in timed transcription blocks, with selected passages cross-checked against captions, two PBS episode caption records, scanned weekly guidance and editorial material, Senate and home-recording testimony, Dartmouth address, book excerpts, first-person interview and collaborator accounts. Complete books, undigitized production scripts and audience outcomes remain outside coverage.",
+      "maturity_evidence": {
+        "source_record": "FR-S01 records the origin and limits of the archive sample.",
+        "use_case": "Invite when a product, lesson or institution controls the pace, the explanation, or the terms on which someone can belong.",
+        "inspected_source": "FR-S04 records the child's question entering the Senate hearing.",
+        "worked_application": "FR-E01 · A drawing app for families.",
+        "limitation": "A child-development television practice cannot certify emotional safety or clinical efficacy.",
+        "second_inspected_source": "FR-S05 records the family's power to change the broadcast schedule.",
+        "counterexample": "A serious flood warning needs an immediate instruction.",
+        "decision_test": "Can a person stop now, return later, and retain both their work and their standing?",
+        "source_crosswalk": "The source crosswalk below links individual source units to decisions.",
+        "systematic_coverage": "The two broadcast records are mapped in program order.",
+        "documented_gaps": "The complete shooting scripts and the full text of the three books remain unexamined."
+      },
+      "maturity_label": "Comprehensive",
+      "word_count": 9172,
+      "sha256": "16720f315c1cf7b2dcbd7ad697f89a9e2547cb26e3fe8ca9d72126eecbc8b258"
     },
     {
       "id": "gary-bencivenga",

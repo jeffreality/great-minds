@@ -54,6 +54,9 @@ aside h3 {margin:.7rem 0 0;font-size:1.25rem}
 aside ul {list-style:none;padding:0;margin:.4rem 0}
 aside li {display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:.4rem}
 #excluded-box {margin:0 0 .75rem}
+#pool-list li {display:block;padding:.6rem 0}
+#pool-list .actions {margin:.2rem 0 0}
+#pool-help {font-size:.9rem;margin:.4rem 0}
 #unexpected {border-top:1px solid #999c8e;margin-top:.7rem}
 #feedback,#workflow,.empty {font-size:.9rem;color:var(--muted)}
 #feedback:empty,#workflow:empty {display:none}

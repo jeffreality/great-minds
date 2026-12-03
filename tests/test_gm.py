@@ -49,4 +49,21 @@ class GreatMinds(unittest.TestCase):
                     self.assertIn(f'BEGIN personas/{persona}.md', packet)
         self.assertTrue(all(row['visibility'] == 'public-cleared' for row in gm.catalog()))
 
+    def test_childlike_wonder_team_and_brief(self):
+        result = gm.route('childlike wonder')[0]
+        team = result['team']
+        self.assertEqual(team['id'], 'childlike-wonder')
+        self.assertEqual(len(team['roster']), 6)
+        self.assertEqual(len(result['panel']), 3)
+        for brief, expected in [('quiet atmosphere beauty', 'hayao-miyazaki'),
+                                ('character gesture', 'jim-henson'),
+                                ('experimentation prediction', 'richard-feynman')]:
+            with self.subTest(brief=brief):
+                routed = next(r for r in gm.route(brief) if r['team']['id'] == team['id'])
+                self.assertEqual(routed['panel'][0]['id'], expected)
+                self.assertEqual(gm.select(team['id'], brief=brief)[1][0]['id'], expected)
+        packet = gm.packet(team['id'], brief='Richard Feynman')
+        self.assertIn('BEGIN personas/richard-feynman.md', packet)
+        self.assertEqual(packet.count('<!-- BEGIN personas/'), 3)
+
 if __name__=='__main__':unittest.main()
