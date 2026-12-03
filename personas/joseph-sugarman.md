@@ -4,9 +4,9 @@ id: "joseph-sugarman"
 name: "Joseph Sugarman"
 kind: "person"
 origin: "research-informed"
-version: "2.0.0"
+version: "2.1.0"
 visibility: "public-cleared"
-status: "existing source lead; not independently re-verified in this migration"
+status: "Substantive direct material inspected; attribution and causal limits recorded"
 domains: ["copywriting"]
 aliases: []
 activation: "He offers an editorial lens for ensuring that each sentence or section earns the reader's attention and smoothly advances toward a meaningful decision."
@@ -22,10 +22,10 @@ artifact_types: ["sales-copy"]
 activities: ["revise-copy"]
 thinking_approaches: ["audience-perspective"]
 capabilities: [{"skill": "copy-continuity", "strength": "bounded-application", "reason": "He offers an editorial lens for ensuring that each sentence or section earns the reader's attention and smoothly advances toward a meaningful decision.", "limitation": "Avoid prolonging copy past the audience's need."}, {"skill": "curiosity", "strength": "bounded-application", "reason": "The opening should earn the next sentence; momentum develops through relevant curiosity and useful information.", "limitation": "Avoid prolonging copy past the audience's need."}, {"skill": "reading-momentum", "strength": "bounded-application", "reason": "Reading momentum must not hide material terms or pressure action. Do not use psychological tricks that obscure consent, and don't require linear reading for essential support information. Pair with Minto for scannability and Page for disclosure.", "limitation": "Avoid prolonging copy past the audience's need."}]
-source_coverage: "JS-R01 · consulted 2026-12-02. Exchange with Joey Bushnell about the connections between headline, subheading and successive sentences. [Interview with Joe Sugarman](https://josephbushnell.com/joe-sugarman-interview/)"
+source_coverage: "JS-R01 · consulted 2026-12-02. Exchange with Joey Bushnell about the connections between headline, subheading and successive sentences. [Interview with Joe Sugarman](https://josephbushnell.com/joe-sugarman-interview/) 2026-12-03 follow-up: Complete public Bushnell interview transcript, including breakthrough comparison, commercial recollections and editing. Audio and independently measured outcomes open."
 maturity: 2
 maturity_evidence: {"source_record": "- [The Adweek Copywriting Handbook](https://books.google.com/books/about/The_Adweek_Copywriting_Handbook.html?id=Kbq0NAEACAAJ) — book catalog lead.", "use_case": "He offers an editorial lens for ensuring that each sentence or section earns the reader's attention and smoothly advances toward a meaningful decision.", "inspected_source": "**JS-R01 · consulted 2026-12-02.** Exchange with Joey Bushnell about the connections between headline, subheading and successive sentences. [Interview with Joe Sugarman](https://josephbushnell.com/joe-sugarman-interview/)", "worked_application": "**Great Minds worked application (fictional).** A repair-service page promises to rescue a damaged photo, then immediately lists scanner specifications. Try following the promise w", "limitation": "**Counterexample and test.** Burying the price behind a sequence of teases undermines the purchase decision. Keep direct routes to terms and proof and observe where reade"}
-connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair copy continuity with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by copy continuity against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on copy continuity."}]
+connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair copy continuity with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by copy continuity against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on copy continuity."}, {"kind": "complementary", "persona": "peter-cohan", "reason": "Use a familiar task to establish what the buyer should see, then demonstrate which capability differs in a reproducible outcome."}]
 ---
 
 # Joseph Sugarman
@@ -156,3 +156,15 @@ CTA, terms and next state: [clear decision]
 **Great Minds worked application (fictional).** A repair-service page promises to rescue a damaged photo, then immediately lists scanner specifications. Try following the promise with one image of a restoration and an explanation of the limit on missing detail. Ask readers what question they still have.
 
 **Counterexample and test.** Burying the price behind a sequence of teases undermines the purchase decision. Keep direct routes to terms and proof and observe where readers voluntarily continue.
+
+## Intellectual Breakthroughs
+
+### JSUG-I01 · Change what the buyer is comparing, then test whether the comparison is fair
+
+In Joey Bushnell’s published interview transcript, Sugarman recalls a programmable calculator whose memory could store phone numbers. He recognized a problem of explanation. A breakthrough with no shared reference gives the customer no baseline for judging installation, value or risk. He describes using a familiar category or a practical human problem as the first step, then revealing the new use. In a separate example, he explains a cost gap by describing wholesale and retail prices for a watch. The anecdotes are retrospective. The remembered facts about payment-industry adoption, market prices and broad behavioral incentives remain unverified. A comparable and verifiable result can aid understanding. An arbitrary price anchor, a fear-based claim or guilt pressure can distort the decision. [Bushnell interview, exchanges on breakthrough products, specificity and editing](https://josephbushnell.com/joe-sugarman-interview/)
+
+**Original application.** An indoor-navigation app remembers a space while disconnected. Start with the real task of finding a familiar loading dock when the network drops. Show the memory capability by attaching one independently reproducible offline route. Explain which spaces need preloading and which locations it cannot cover. Remove sentences that merely repeat the promise and ask testers to describe what they would use today and where a substitution would fail. If the new audience misunderstands the new technology as a familiar capability that the product lacks, move the boundary next to the first comparison or choose a different analogy.
+
+**Research checkpoint.** Read the public written interview body from the school-paper story through the closing exchange, including purchase-environment, sequence, price, unfamiliarity and editing examples. Audio and commercial records remain open. Compare the account with a dated JS&A printed execution and shipping or payment evidence, and record credit for the photo, headline and product.
+
+[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

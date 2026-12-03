@@ -25,3 +25,25 @@
 | organize your voice-of-customer data | Collaborator lead | The demonstration is led by Nikki Elbaz. Verify division of contributions before attributing details. |
 
 **Resume this branch.** Start the *How to join the conversation* transcript at the first explanation of where to put the one-question survey and read through the live application at the top of the page. Then read the *How to present copy* transcript from the start of the client presentation through its worked example. Compare what the client can validate with what only a reader or experiment can establish. [Survey tutorial](https://copyhackers.com/join-the-conversation-customer/) · [Client presentation tutorial](https://copyhackers.com/present-copy-client/)
+
+## Expanded author corpus index
+
+**Further material inspected.** Full signed editorial prose in JW-R07, the headline and nearby button discussion with the reported Tim Grahl and Schedulicity cases, and full day-18 transcript in JW-R08, the customer-point-of-view rewrite. Neither provides a general causal result for interrogative or second-person copy. The reported Tim Grahl case gives variant rates but no test denominators, opt-out counts or separate manipulation of button text. R08 provides a before/after editorial demonstration without a field result. [Question article](https://copyhackers.com/2015/09/asking-questions/) · [Customer-centric transcript](https://copyhackers.com/optimize-your-business-online-training/customer-centric-copy/)
+
+**Newsletter scope.** All nine dated records visible in the inspected Money Words archive are below. The label “paid preview” reflects an individually opened post requiring subscriber access for the remaining body. Where the individual link failed, only the archive metadata is verified. Preview text supplies no new dossier principles. [Money Words archive](https://joannawiebe.substack.com/archive)
+
+| Date | Topic | Access |
+| --- | --- | --- |
+| 2025-03-11 | Word choice and spending confidence | Paid preview. |
+| 2025-02-24 | Retaining and changing brand language | Paid preview. |
+| 2025-02-17 | Brand copy and copywriter judgment | Paid preview. |
+| 2025-02-09 | Familiar phrases and unexpected word choices | Paid preview. |
+| 2024-01-02 | Phrasing personal opinions | Paid preview. |
+| 2023-08-01 | Negative prefixes | Paid preview. |
+| 2023-05-09 | Easy wording and syntax | Paid preview. |
+| 2023-04-26 | Word choices in health contexts | Archive lead. The individual page did not open. |
+| 2023-03-21 | Product naming | Paid preview. |
+
+**Tutorial sequence and duplicate handling.** The public full library and beginner/advanced portals can point to the same embedded lesson. A title, excerpt, clip and transcript for one live session form one source. R03–R05 retain the dated or publication-specific URLs above. Copyhackers lists a separate beginner sequence of button lessons covering requests for more clicks, removing friction, neutralizing anxiety, aligning headlines and buttons, and deemphasizing a secondary button. Their availability is at the index level only, and the embedded portal view varies between text retrievals. Cross-check direct transcript pages and presenter credits. R07 is a signed written article with overlapping subject matter. It is a separate work from the beginner button material. R08 is a standalone day-18 bootcamp lecture and does not share the library’s numbering. [Main public library](https://copyhackers.com/copywriting-tutorial/) · [Beginner portal](https://copyhackers.com/tutorial-tuesdays-beginner-copywriting/) · [Advanced portal](https://copyhackers.com/tutorial-tuesdays-advanced-copywriting/)
+
+**Resume.** After the research-to-message and client presentation transcripts above, use R07’s link to the prior headline and button tests credited to Wiebe and Jen Havice. Inspect the Schedulicity test design and its variants before transferring the headline–action hypothesis. If authorized full access to Money Words becomes available, start with the May 9, 2023 cognitive-fluency article immediately after its visible stock-name example, then check its referenced study’s population and outcome separately.

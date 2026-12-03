@@ -22,7 +22,7 @@ The intention isn't to surrender your judgment to these minds. It's to expand yo
 
 Our approach to collaboration is called **Good, and…**, inspired by the improvisational principle of *yes, and*. We recognize what's already working, contribute something new, and explore where that combination might take us. Sometimes that means challenging a decision. Sometimes it means recognizing that something is already wonderful and shouldn't be changed.
 
-The library currently contains 153 standalone persona dossiers, 41 teams, and 18 audit methods. But those numbers aren't particularly important. What matters is the depth of understanding we can accumulate about each mind and the possibilities that emerge when their perspectives intersect.
+The library currently contains 154 standalone persona dossiers, 41 teams, and 18 audit methods. But those numbers aren't particularly important. What matters is the depth of understanding we can accumulate about each mind and the possibilities that emerge when their perspectives intersect.
 
 Every new book, interview, experiment, documented decision, or personal contribution is an opportunity to deepen that understanding. Anyone can contribute a perspective, including their own. You don't need to be famous to have a valuable way of thinking.
 

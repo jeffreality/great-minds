@@ -1129,7 +1129,7 @@
         }
       ],
       "maturity": 3,
-      "source_coverage": "APRIL-DUNFORD-R02a–R06 · consulted 2026-12-03. Dunford’s primary essays cover actual buyer alternatives, category assumptions, and customer versus investor decisions. Her conference transcript supplies named cases for sales setup and a bounded rollout test. R07 is a season index.",
+      "source_coverage": "APRIL-DUNFORD-R02a–R11 · consulted 2026-12-03. Author essays and a conference transcript document buyer alternatives, positioning over time, value and objections, sales setup and pitch rollout. R07 is the official podcast index, with separate newsletter and website locators in the receipt. R12 adds the full machine transcript of episode 22 on diagnostics, execution, shared message evidence and when to keep positioning. Audio verification open.",
       "maturity_evidence": {
         "source_record": "- [A Quickstart Guide to Positioning](https://aprildunford.substack.com/p/a-quickstart-guide-to-positioning) — primary essay, checked excerpt.",
         "use_case": "Essential for products whose capabilities are interesting but hard to categorize. She offers a method to choose the context in which the value becomes clear.",
@@ -1141,8 +1141,8 @@
         "decision_test": "Separate **mentioned**, **evaluated** and **chosen**."
       },
       "maturity_label": "Deep",
-      "word_count": 4393,
-      "sha256": "9ab5d7a971df36106033a9ceac2e831e9cee745b6bf6a321c107c34a6045954d"
+      "word_count": 5451,
+      "sha256": "ade43bc5dcce0d68caa8223ff63bd40cc385e77aae7b7e72770741af33f2aeb4"
     },
     {
       "id": "arthur-w-page",
@@ -2654,8 +2654,8 @@
           "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on controlled tests."
         }
       ],
-      "maturity": 3,
-      "source_coverage": "1923 LOC scan, complete chapters 1–3, 7, 11 and 15–16; 1927 LOC first edition, selected memoir pages 77–83. Original campaigns and other chapters remain open.",
+      "maturity": 4,
+      "source_coverage": "All 21 chapter bodies of Scientific Advertising (1923), using LOC scan OCR and the Holloway reading edition. The 1927 LOC first-edition memoir remains scoped to selected printed pp. 77–83; original advertisements and campaign records remain open.",
       "maturity_evidence": {
         "source_record": "- [Scientific Advertising: Test Campaigns](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns) — historical text reproduction lead.",
         "use_case": "He requires evidence that a message produces the desired behavior, and supplies a practical way to compare advertising hypotheses rather than relying on taste alone.",
@@ -2664,11 +2664,14 @@
         "limitation": "If trial orders surge but repeat contribution cannot cover the offer, revise the economics before expanding.",
         "second_inspected_source": "The 1927 first-edition Harper volume",
         "counterexample": "a display can divert sales to a participating dealer without raising total sales",
-        "decision_test": "Track from exposure through meaningful initial use and independent repeat use"
+        "decision_test": "Track from exposure through meaningful initial use and independent repeat use",
+        "source_crosswalk": "First-encounter decision coverage, visuals compared with another use for the same space, color exceptions, and the cost and benefit-sharing of habit change.",
+        "systematic_coverage": "This is complete chapter coverage of the 1923 title across two formats.",
+        "documented_gaps": "Original campaign ads, unreported denominators and independent sales results remain open."
       },
-      "maturity_label": "Deep",
-      "word_count": 2702,
-      "sha256": "bd0999a680e1420f83bf154ce3fd2a29c6f8d8ad3c29e50a6374556ff130961e"
+      "maturity_label": "Comprehensive",
+      "word_count": 4073,
+      "sha256": "3e83821bce12940db30eb81338700d0a7038264696cb263c13faee10f75c5d5b"
     },
     {
       "id": "cleo-abram",
@@ -3315,7 +3318,7 @@
         }
       ],
       "maturity": 4,
-      "source_coverage": "DOG-S01–S05 · Confessions read in order from foreword through index, with two missing Southbank 2004 scan pages bridged by the 1963 Atheneum edition. Selected Ogilvy on Advertising passages, original campaign facsimiles and a Wells Lawrence peer account also inspected 2026-12-03.",
+      "source_coverage": "DOG-S01–S05 · Confessions read in order from foreword through index, with two missing Southbank 2004 scan pages bridged by the 1963 Atheneum edition. Ogilvy on Advertising read across all 20 chapters and the main end matter, with selected ad images and appendix entries inspected. Original campaign facsimiles and a Wells Lawrence peer account also inspected 2026-12-03.",
       "maturity_evidence": {
         "source_record": "- [Ogilvy on Advertising](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1) — book excerpt/resource lead.",
         "use_case": "He disciplines creative work around interesting product truth, a substantial benefit and specific evidence rather than decorative or generic copy.",
@@ -3330,8 +3333,8 @@
         "documented_gaps": "Exact Southbank wording on those two pages remains unverified."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 5344,
-      "sha256": "a68d871debcf828993ac05a083bdc1800cacf8b620eb99d25c75a29f4434af40"
+      "word_count": 5949,
+      "sha256": "f0e9a65336e7e5038747f1830cd9e071f37cc18cd29ed96ffa5b8b1bd02f22a4"
     },
     {
       "id": "david-placek",
@@ -4030,7 +4033,7 @@
         "group interpretation",
         "public meaning"
       ],
-      "status": "Direct reading of Crystallizing Public Opinion through Part I, chapter I.",
+      "status": "Direct reading of Crystallizing Public Opinion through Part II, chapter II, with a primary-source attribution cross-check.",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -4069,20 +4072,28 @@
           "kind": "unexpected",
           "persona": "cathy-oneil",
           "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on social influence."
+        },
+        {
+          "kind": "complementary",
+          "persona": "muriel-fox",
+          "reason": "Compare how a paid advocate represents an interested party with Fox’s documented disclosure, access to questioning and explicit route for collective requests."
         }
       ],
-      "maturity": 2,
-      "source_coverage": "Read title/copyright, 1934 preface, 1923 foreword, contents and Part I, chapter I of Crystallizing Public Opinion. Resume at Part I, chapter II, p. 34. Independent records for Bernays’s selected cases remain open.",
+      "maturity": 3,
+      "source_coverage": "Read the front matter, all of Part I and Part II, chapters I–II, through p. 76 of Crystallizing Public Opinion. Compared its quotation against Lippmann’s Public Opinion, pp. 248–249. Resume at Part II, chapter III, p. 77. Independent case records remain open.",
       "maturity_evidence": {
         "source_record": "- [Crystallizing Public Opinion](https://www.gutenberg.org/cache/epub/61364/pg61364-images.html) — primary historical text lead.",
         "use_case": "Useful as a critical historical lens for understanding how ideas spread via institutions, social groups and influential interpreters, and how such methods can be misused.",
         "inspected_source": "**EDWARD-BERNAYS-R02 · consulted 2026-12-02.** In Crystallizing Public Opinion, the hypothetical hotel anniversary committee illustrates how visible associates could confer prestige. Bernays presents the case as a proposed construction. It documents his persuasive reasoning and supplies no observed public response. [Inspected source](https://www.virtualibrary.org/book/61364/html)",
         "worked_application": "**Great Minds worked application (fictional).** A museum centenary lists famous patrons as evidence of community support. Ask each organization named what it actually contributed a",
-        "limitation": "A documented loan of an object justifies crediting the lender."
+        "limitation": "A documented loan of an object justifies crediting the lender.",
+        "second_inspected_source": "Lippmann’s printed pages 248–249 show that Bernays recasts the opening and shortens a later sentence in the passage he attributes to Lippmann.",
+        "counterexample": "If riders already understand the facts and object to a real service loss, preserve the explanation and send the service objection to the authorized decision-maker.",
+        "decision_test": "Give a reader the original record and ask them to explain what the organization requests, who gave permission to be named and how to challenge the claim."
       },
-      "maturity_label": "Developed",
-      "word_count": 2101,
-      "sha256": "0d1128276a2a08df8198be8183ecbdddb0e8b219cb99def521b1278713ef996c"
+      "maturity_label": "Deep",
+      "word_count": 2947,
+      "sha256": "df08c058c434a7756b9b9b00eef253f5267b1b51c2060749c1a78365ec29e787"
     },
     {
       "id": "edward-tufte",
@@ -4487,7 +4498,7 @@
         "desire",
         "market sophistication"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Substantive direct material inspected; attribution and causal limits recorded",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -4539,10 +4550,15 @@
           "kind": "unexpected",
           "persona": "ira-glass",
           "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on awareness."
+        },
+        {
+          "kind": "complementary",
+          "persona": "geoffrey-moore",
+          "reason": "Use the channel and offer test to detect whether the entire job can be completed after the first persuasion step."
         }
       ],
       "maturity": 2,
-      "source_coverage": "EUGENE-SCHWARTZ-R02 · consulted 2026-12-02. The authorized publisher’s page reproduces a first-person passage in which Schwartz describes directing existing desires toward products capable of satisfying them. The cited reading covers that passage, without a claim of full-book access or verification of the sales figures. [Inspected source](https://breakthroughadvertisingbook.com/ba-plus/)",
+      "source_coverage": "EUGENE-SCHWARTZ-R02 · consulted 2026-12-02. The authorized publisher’s page reproduces a first-person passage in which Schwartz describes directing existing desires toward products capable of satisfying them. The cited reading covers that passage, without a claim of full-book access or verification of the sales figures. [Inspected source](https://breakthroughadvertisingbook.com/ba-plus/) 2026-12-03 follow-up: Complete signed late-edition preface with retrospective revision on product, demand and access. Original chapters and results remain open.",
       "maturity_evidence": {
         "source_record": "- [Breakthrough Advertising](https://breakthroughadvertisingbook.com/) — book resource lead; verify terminology against the original text.",
         "use_case": "He helps match a headline and page to what the reader already knows and wants, rather than presenting the same message to a cold audience and an informed prospect.",
@@ -4551,8 +4567,8 @@
         "limitation": "A novel design can also introduce a use nobody had considered, so a weak response to one headline alone cannot disprove demand."
       },
       "maturity_label": "Developed",
-      "word_count": 1747,
-      "sha256": "6928373042dbaf76e8dbf9b5ea8a7c024a69b065a0c0a82e9640776e74f83556"
+      "word_count": 2089,
+      "sha256": "60d68697628b847969824f2f167f6dc88351ba95be60eec047b098b0ec6fbc8b"
     },
     {
       "id": "fei-fei-li",
@@ -5904,7 +5920,7 @@
         "creative invitations",
         "conversation"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Substantive direct material inspected; attribution and causal limits recorded",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -5951,10 +5967,15 @@
           "kind": "unexpected",
           "persona": "jim-henson",
           "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on participation."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "edward-bernays",
+          "reason": "Compare the named sponsor and direct voluntary participation with a persuasion mechanism whose true sponsor or route may not be obvious."
         }
       ],
       "maturity": 1,
-      "source_coverage": "HOWARD-LUCK-GOSSAGE-R02 · consulted 2026-12-02. The surviving 1966 Sierra Club Grand Canyon advertisements show addressed response forms with different requests for different recipients. This is direct evidence of the campaign artifact. The pages do not establish that Gossage alone wrote or designed those elements, or that the coupons independently changed the vote. [Inspected source](https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/0/4222/files/2023/04/Sierra-Club-Grand-Canyon-Advertisements-1966.pdf)",
+      "source_coverage": "HOWARD-LUCK-GOSSAGE-R02 · consulted 2026-12-02. The surviving 1966 Sierra Club Grand Canyon advertisements show addressed response forms with different requests for different recipients. This is direct evidence of the campaign artifact. The pages do not establish that Gossage alone wrote or designed those elements, or that the coupons independently changed the vote. [Inspected source](https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/0/4222/files/2023/04/Sierra-Club-Grand-Canyon-Advertisements-1966.pdf) 2026-12-03 follow-up: Full visual study of three Yale Sierra Club Grand Canyon ads, comparing addressed coupons, maps and single organizational reply. Bancroft materials open.",
       "maturity_evidence": {
         "source_record": "- [Communication Arts: Pioneers](https://www.commarts.com/favorites/pioneers) — historical craft archive lead.",
         "use_case": "He treats advertising as a possible conversation and invitation to participate, especially useful for launches and campaigns that can evolve from real audience responses.",
@@ -5962,8 +5983,8 @@
         "limitation": "If the decision belongs to a different body, rewrite the route to participation before treating reply counts as influence."
       },
       "maturity_label": "Foundation",
-      "word_count": 1603,
-      "sha256": "1d2f6ded035ead30c555436743979317dcc7d1740d447d2bc28c44b246a0f010"
+      "word_count": 2018,
+      "sha256": "daa57f56d9e9fbb24b973f4e90d213ba4736717442fc0353a3aab8e145e5d19e"
     },
     {
       "id": "ira-glass",
@@ -6109,7 +6130,7 @@
         }
       ],
       "maturity": 3,
-      "source_coverage": "Museum’s November 1923 Subway Sun sheet visually inspected. Princeton confirms Lee’s role in the series. Resume at the 1919 Coal for Your Service poster and independently locate the original 1906 circular.",
+      "source_coverage": "Museum’s November 1923 Subway Sun sheet visually inspected. Princeton confirms Lee’s role in the series. Resume at the 1919 Coal for Your Service poster and independently locate the original 1906 circular. Complete Lee portion of the January 1925 Editor & Publisher meeting report read as contemporaneous attributed speech excerpts. Full address not yet inspected.",
       "maturity_evidence": {
         "source_record": "- [Museum of Public Relations timeline](https://www.prmuseum.org/pr-timeline) — historical resource lead.",
         "use_case": "He provides a starting lens for timely factual information that can be independently checked, while highlighting why claims of transparency need actual verification.",
@@ -6121,8 +6142,8 @@
         "decision_test": "Ask which claims a rider can verify, which results the operator controls, and which observations a reporter can check against the operator’s explanation."
       },
       "maturity_label": "Deep",
-      "word_count": 1957,
-      "sha256": "86eccdae8371230f0f0ec5e36f98f84c3436ebec21435e7e04f00f106d387f8d"
+      "word_count": 2266,
+      "sha256": "2d35f6cd29f8150a9b35703da70f7047db3a66eaf83f25d0a58ed90a22cd9232"
     },
     {
       "id": "jack-butcher",
@@ -6807,7 +6828,7 @@
         }
       ],
       "maturity": 3,
-      "source_coverage": "JW-R02–R05 · consulted 2026-12-03. Wiebe’s full written guide covers review mining and the Beachway and Flow cases. Three teaching transcripts cover research synthesis, moderated reactions and performance comparison. JW-R06 is a bounded tutorial index.",
+      "source_coverage": "JW-R02–R05 and R07–R08 · consulted 2026-12-03. Public Wiebe articles and transcripts cover review mining, synthesis, moderated reactions, performance diagnosis, reader-focused revision, and headline–CTA alignment. Tutorial and newsletter index coverage is recorded separately.",
       "maturity_evidence": {
         "source_record": "- [The 3-part conversion copywriting process for newbies](https://copyhackers.com/3-part-conversion-copywriting-process-for-newbies/) — primary tutorial transcript, checked excerpt.",
         "use_case": "She makes customer language, objections and proof traceable through the actual writing workflow, particularly useful for landing pages, store copy and activation flows.",
@@ -6819,8 +6840,8 @@
         "decision_test": "Identify the primary action and downstream qualification measure before seeing results, and record exposure and denominators."
       },
       "maturity_label": "Deep",
-      "word_count": 4257,
-      "sha256": "a9b4a4731b70bba95da46ebd9ccd6496372ba55c16a0e581baf88eab4ba3aa4f"
+      "word_count": 4737,
+      "sha256": "71037ef9a588f6dd3478e01f789fe9bc32bf957ff7061aaaf2322a0617dea332"
     },
     {
       "id": "john-caples",
@@ -6887,7 +6908,7 @@
         }
       ],
       "maturity": 2,
-      "source_coverage": "JC-R01 · consulted 2026-12-02. December 1927 magazine scan, advertisement on PDF page 100. The Smithsonian’s John Caples Papers finding aid identifies his piano advertisement. The ad is a creative artifact rather than an audited performance report. [U.S. School of Music advertisement](https://s3.us-west-1.wasabisys.com/luminist/PU/GH_1927_12.pdf#page=100)",
+      "source_coverage": "JC-R01 · consulted 2026-12-02. December 1927 magazine scan, advertisement on PDF page 100. The Smithsonian’s John Caples Papers finding aid identifies his piano advertisement. The ad is a creative artifact rather than an audited performance report. [U.S. School of Music advertisement](https://s3.us-west-1.wasabisys.com/luminist/PU/GH_1927_12.pdf#page=100) 2026-12-03 finding-aid follow-up identifies Caples and BBDO primary trial records by box and folder. Results not yet inspected.",
       "maturity_evidence": {
         "source_record": "- [Tested Advertising Methods](https://books.google.com/books/about/Tested_Advertising_Methods.html?id=kB7ZAAAAMAAJ) — book catalog lead; verify edition and later edits.",
         "use_case": "He helps develop multiple substantive headline propositions and use response evidence to judge them, instead of choosing among superficial wording variations.",
@@ -6896,8 +6917,8 @@
         "limitation": "**Counterexample and test.** An invented success story presented as testimony would misrepresent the offer. Compare qualified trial requests and understanding of the comm"
       },
       "maturity_label": "Developed",
-      "word_count": 1677,
-      "sha256": "f39feb681465365abcfce0b32caac96dc212217f496381d9dc72fa0a05403645"
+      "word_count": 2006,
+      "sha256": "1c368231a464cbee2488f3640f498c3f4da40d5c8e66bf2bf083b6c12e299ab8"
     },
     {
       "id": "john-hegarty",
@@ -7263,7 +7284,7 @@
         "curiosity",
         "reading momentum"
       ],
-      "status": "existing source lead; not independently re-verified in this migration",
+      "status": "Substantive direct material inspected; attribution and causal limits recorded",
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
@@ -7314,10 +7335,15 @@
           "kind": "unexpected",
           "persona": "ira-glass",
           "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on copy continuity."
+        },
+        {
+          "kind": "complementary",
+          "persona": "peter-cohan",
+          "reason": "Use a familiar task to establish what the buyer should see, then demonstrate which capability differs in a reproducible outcome."
         }
       ],
       "maturity": 2,
-      "source_coverage": "JS-R01 · consulted 2026-12-02. Exchange with Joey Bushnell about the connections between headline, subheading and successive sentences. [Interview with Joe Sugarman](https://josephbushnell.com/joe-sugarman-interview/)",
+      "source_coverage": "JS-R01 · consulted 2026-12-02. Exchange with Joey Bushnell about the connections between headline, subheading and successive sentences. [Interview with Joe Sugarman](https://josephbushnell.com/joe-sugarman-interview/) 2026-12-03 follow-up: Complete public Bushnell interview transcript, including breakthrough comparison, commercial recollections and editing. Audio and independently measured outcomes open.",
       "maturity_evidence": {
         "source_record": "- [The Adweek Copywriting Handbook](https://books.google.com/books/about/The_Adweek_Copywriting_Handbook.html?id=Kbq0NAEACAAJ) — book catalog lead.",
         "use_case": "He offers an editorial lens for ensuring that each sentence or section earns the reader's attention and smoothly advances toward a meaningful decision.",
@@ -7326,8 +7352,8 @@
         "limitation": "**Counterexample and test.** Burying the price behind a sequence of teases undermines the purchase decision. Keep direct routes to terms and proof and observe where reade"
       },
       "maturity_label": "Developed",
-      "word_count": 1572,
-      "sha256": "2b14d3f3009bdcf9e41df6066e1fd99e0cf221229a974cb24b5dd163ffd83c81"
+      "word_count": 1918,
+      "sha256": "e34d0807996f0108c4eb5302f19a6617eedab685f5d80b471f278790a2560009"
     },
     {
       "id": "judy-smith",
@@ -9175,6 +9201,95 @@
       "maturity_label": "Developed",
       "word_count": 1577,
       "sha256": "c6b61321e43b501d9d7d3f0260784641d4345f222035e5999663b17cc2062ffe"
+    },
+    {
+      "id": "muriel-fox",
+      "qualified_id": "great-minds/muriel-fox",
+      "name": "Muriel Fox",
+      "path": "personas/muriel-fox.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "public-relations"
+      ],
+      "aliases": [],
+      "activation": "Use this lens when a coalition needs a public message, a way for people to participate and a specific request to someone with authority.",
+      "archetypal_roles": [
+        "Advocate",
+        "Connector"
+      ],
+      "work_strengths": [
+        "coalition communication",
+        "press outreach",
+        "specific institutional requests"
+      ],
+      "status": "Full Museum event captions and dated 1966 primary documents inspected. Bounded study of coalition communication.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "disciplines": [
+        "public-relations"
+      ],
+      "artifact_types": [
+        "public-statement",
+        "document",
+        "strategy-memo"
+      ],
+      "activities": [
+        "build-participation",
+        "communicate-decisions",
+        "shape-narrative"
+      ],
+      "thinking_approaches": [
+        "stakeholder-perspective",
+        "audience-perspective"
+      ],
+      "capabilities": [
+        {
+          "skill": "community-participation",
+          "strength": "bounded-application",
+          "reason": "Use this lens when a coalition needs a public message, a way for people to participate and a specific request to someone with authority.",
+          "limitation": "Check whether the people affected shape requests and can correct the public account."
+        },
+        {
+          "skill": "audience-selection",
+          "strength": "bounded-application",
+          "reason": "Fox’s case distinguishes reporter access, local participants and formal decision authority.",
+          "limitation": "An official’s acknowledgment establishes receipt and routing. Check the subsequent record for action."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "betsy-plank",
+          "reason": "Test whether members can participate, decline or challenge the coalition’s work."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "daniel-j-edelman",
+          "reason": "Edelman tests whether reporters can observe the claim. Fox asks which action each reader or institution can take after the claim is understood."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "cathy-oneil",
+          "reason": "Check whether aggregate measures conceal which people still carry the cost of a proposed change."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Complete automatic English captions of the 2024 Museum event. Read the 1966 press invitation, NOW statement and seven-page White House correspondence packet. Full launch release and original event audio remain open.",
+      "maturity_evidence": {
+        "source_record": "**MF-S01** · Museum of Public Relations, March 14, 2024.",
+        "use_case": "Use this lens when a coalition needs a public message, a way for people to participate and a specific request to someone with authority.",
+        "inspected_source": "Fox’s editor invitation names the organization, promises access to its officers for questions and discloses her personal role.",
+        "worked_application": "Give riders a direct route to submit an inaccessible stop and indicate how the coalition will use their reports.",
+        "limitation": "The letters establish routing and acknowledgment. They leave the ultimate decision and effects open.",
+        "second_inspected_source": "The November 11 letter asks the President to act on staffing, enforcement and federal-contractor policy.",
+        "counterexample": "Keep a technical briefing private when publication would disclose case details that participants have given in confidence.",
+        "decision_test": "Ask a reader to name the authorized decision-maker, the request and one action the reader can take."
+      },
+      "maturity_label": "Deep",
+      "word_count": 2123,
+      "sha256": "758d8c4f5d6509bacd338a2527029af8c441b62cae68cf52a3c96fa026eea0c7"
     },
     {
       "id": "nancy-duarte",
