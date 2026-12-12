@@ -22,7 +22,7 @@ The intention isn't to surrender your judgment to these minds. It's to expand yo
 
 Our approach to collaboration is called **Good, and…**, inspired by the improvisational principle of *yes, and*. We recognize what's already working, contribute something new, and explore where that combination might take us. Sometimes that means challenging a decision. Sometimes it means recognizing that something is already wonderful and shouldn't be changed.
 
-The library currently contains 154 standalone persona dossiers, 41 teams, and 18 audit methods. But those numbers aren't particularly important. What matters is the depth of understanding we can accumulate about each mind and the possibilities that emerge when their perspectives intersect.
+The library currently contains 155 standalone persona dossiers, 41 teams, and 18 audit methods. But those numbers aren't particularly important. What matters is the depth of understanding we can accumulate about each mind and the possibilities that emerge when their perspectives intersect.
 
 Every new book, interview, experiment, documented decision, or personal contribution is an opportunity to deepen that understanding. Anyone can contribute a perspective, including their own. You don't need to be famous to have a valuable way of thinking.
 
@@ -42,6 +42,8 @@ Give your assistant access to the Great Minds checkout and the material you want
 | Audit a project or release | [RUN-PROJECT-AUDIT.md](RUN-PROJECT-AUDIT.md) | Supply the project, revision or milestone, and the decision under review. The runner screens all [audit methods](core/AUDIT-MANIFEST.md), applies those relevant to the project, and records findings, coverage, and the limits of the evidence. A focused audit reports its partial scope. |
 | Run a formal creative critique | [RUN-CREATIVE-CRITIQUE.md](RUN-CREATIVE-CRITIQUE.md) | Supply the current artifact, brief, intended effect, and creative constraints. Expect specific strengths, craft issues, concrete alternatives, and comparisons that could resolve disagreements. Use it as the creative section of a broader audit when applicable. |
 | Add a persona or deepen an existing one | [RUN-ADD-PERSONA.md](RUN-ADD-PERSONA.md) | Supply the person or character, source materials, research scope, and intended edition. Expect a standalone dossier, source coverage, calibration cases, and a research receipt. |
+
+For feedback on an invention or a first encounter, try `python3 scripts/gm.py packet --personas JBB`. Jeffrey Berthiaume’s review questions connect the imagined experience to a working demonstration.
 
 For example, ask “Read `great-minds/RUN.md` and review the onboarding in this prototype. Focus on where a first-time user might hesitate, preserve what already works, and propose one usability test.”
 

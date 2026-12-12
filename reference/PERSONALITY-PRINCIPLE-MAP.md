@@ -215,3 +215,7 @@ Profile and canonical method: [DIETER-RAMS.md](../personas/dieter-rams.md). DR-0
 Preserve IDs when wording changes; add a new ID or an explicit replacement record when meaning changes. If a question moves, repair its mapping in the same edit. A withdrawn source affects its dependent foundations; original diagnostic questions may remain useful but must lose unsupported attribution. No research-candidate entry is promoted by this map.
 
 For newer source-to-decision mappings, consult the original operating questions and their source crosswalks in the [Sagan](../personas/carl-sagan.md) and [Rogers](../personas/fred-rogers.md) dossiers.
+
+## Jeffrey Berthiaume
+
+JBB-S01 informs JBB-Q1 through JBB-Q5 on discovery, interaction and craft. JBB-Q6 through JBB-Q10 extend those ideas into original tests of feasibility, demonstration, preservation and lasting effect.

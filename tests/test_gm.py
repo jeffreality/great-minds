@@ -14,6 +14,15 @@ class GreatMinds(unittest.TestCase):
             self.assertIn('steve-jobs', [row['id'] for row in selected])
         self.assertEqual(gm.packet('ux').splitlines()[0], '# Great Minds review packet')
 
+    def test_public_jeffrey_berthiaume(self):
+        slug = 'jeffrey-berthiaume'
+        dossier = (gm.ROOT / 'personas' / (slug + '.md')).read_text()
+        self.assertNotRegex(dossier, r'(?i)\bJB\b|@|://|mailto:|%40|\]\(|\.local\.md|gmail|message.id|\[.+?\]:')
+        for number in range(1, 11):
+            self.assertIn(f'JBB-Q{number}:', dossier)
+        for key in ['Jeffrey Berthiaume', 'JBB', slug, 'JBB/' + slug]:
+            self.assertIn(dossier.strip(), gm.packet(personas=key))
+
     def test_catalog(self): self.assertEqual(gm.validate(),[])
     def test_ux(self): self.assertEqual(gm.route('review the onboarding UX')[0]['team']['id'],'ux')
     def test_naming(self): self.assertEqual(gm.route('product naming and domain name')[0]['team']['id'],'naming')

@@ -171,7 +171,7 @@ Build an editorial thinking signature:
 - **Decision priorities:** the actual trade-offs and hierarchy of outcomes. Include what can outweigh the default.
 - **Activation:** when to invite this mind, desired output, artifact types, typical user requests, and when not to select it.
 - **Counterweights:** neighboring perspectives or empirical methods that balance it. State the specific tension rather than listing famous names at random.
-- **Assessment status:** unknown by default. Record documented, consented self-reported results only when appropriate to the edition. Do not guess MBTI, CliftonStrengths, Enneagram or clinical traits, reproduce proprietary assessments, or present an editorial mapping as test results. Open descriptive strengths are sufficient. Jeffrey Berthiaume’s approved private assessment data may remain in the private dossier subject to applicable rights and authorization.
+- **Assessment status:** unknown by default. Record documented, consented self-reported results only when appropriate to the edition. Do not guess MBTI, CliftonStrengths, Enneagram or clinical traits, reproduce proprietary assessments, or present an editorial mapping as test results. Open descriptive strengths are sufficient. Keep personal assessment records outside public dossiers.
 
 ## 9. Assemble the canonical Markdown file
 
@@ -315,7 +315,7 @@ python3 scripts/gm.py validate
 python3 -m unittest discover -s tests
 ```
 
-- Test search and packet generation for relevant teams using the actual current CLI (`--team`, `--include`, `--exclude` where supported). Confirm that the entire selected dossier, its applicable operational guidance and source-depth corrections are present. Never include private material in an unapproved packet. For use of Jeffrey Berthiaume’s full dossier, honor the internal/local opt-in and approved destination; public checkout excludes that profile unless explicitly cleared in the future.
+- Test search and packet generation for relevant teams using the actual current CLI (`--team`, `--include`, `--exclude` where supported). Confirm that the entire selected dossier, its applicable operational guidance and source-depth corrections are present. Never include private material in an unapproved packet. Jeffrey Berthiaume’s public dossier is self-contained. Keep correspondence, document links and personal identifiers out of it.
 - Check public export/privacy tests against actual content, not merely visibility labels. Don't assume the exporter filters every new private file. If a new visibility case is unsupported, do not publish or export it; report the need for a safe implementation.
 - No Git commit, push, public PR, external publication or changes to installed client skills unless explicitly authorized. Never publish raw source documents, protected records or an unapproved persona in the public repository.
 

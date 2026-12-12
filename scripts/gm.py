@@ -69,7 +69,7 @@ def normalized(value):
 
 
 def qualified_id(persona_id):
-    return 'great-minds/' + persona_id
+    return ('JBB/' if persona_id == 'jeffrey-berthiaume' else 'great-minds/') + persona_id
 
 
 def identities(person):
@@ -208,7 +208,7 @@ def public_path(path):
         any(part.startswith('.') for part in rel.parts) or
         (len(rel.parts) > 1 and rel.parts[0] not in PUBLIC_DIRS) or
         (len(rel.parts) == 1 and rel.suffix != '.md') or
-        rel.name.endswith('.local.md') or rel.as_posix() in ('personas/jeffrey-berthiaume.md', 'upstream/JEFFREY-PR-DRAFT.md')):
+        rel.name.endswith('.local.md') or rel.as_posix() == 'upstream/JEFFREY-PR-DRAFT.md'):
         raise ValueError('outside public edition: ' + path)
     f = ROOT / rel
     if f.resolve() != f or not f.is_file():
@@ -379,6 +379,8 @@ def row_for(file, path, schema, rules):
     check_schema(m, schema, path)
     if m['id'] != file.stem or m['visibility'] != 'public-cleared':
         raise ValueError('invalid identity or visibility')
+    if 'namespace' in m and m['namespace'] != qualified_id(m['id']).split('/')[0]:
+        raise ValueError('inconsistent namespace')
     if m.get('qualified_id', qualified_id(m['id'])) != qualified_id(m['id']):
         raise ValueError('inconsistent qualified ID')
     if PRIVATE_URL.search(data.decode('utf-8')) or PROTECTED_PATH.search(data.decode('utf-8')):
@@ -408,6 +410,7 @@ def row_for(file, path, schema, rules):
                 domains=m['domains'],aliases=m.get('aliases',[]),activation=m['activation'],
                 archetypal_roles=sig['archetypal_roles'],work_strengths=sig['work_strengths'],
                 status=m['status'],visibility=m['visibility'],origin=m['origin'],legacy_id=m.get('legacy_id'),
+                **({'processing': m['processing']} if 'processing' in m else {}),
                 **{key:m[key] for key in DISCOVERY}, maturity_label=rules['maturity_levels'][level],
                 word_count=len(data.decode('utf-8').split()),sha256=hashlib.sha256(data).hexdigest())
 
@@ -430,7 +433,7 @@ def generated():
     rows = []
     aliases = {}
     for file in sorted((ROOT/'personas').glob('*.md')):
-        if file.name in NON_PROFILES or file.name == 'jeffrey-berthiaume.md' or file.name.endswith('.local.md'):
+        if file.name in NON_PROFILES or file.name.endswith('.local.md'):
             continue
         path = file.relative_to(ROOT).as_posix()
         try:
@@ -531,7 +534,7 @@ def check_link(file, url):
     if rel.parts and (rel.parts[0] not in PUBLIC_DIRS | {'scripts','tests'} and
                       not (len(rel.parts) == 1 and (rel.suffix == '.md' or rel.name in {'LICENSE','.gitignore'}))):
         raise ValueError('outside public edition: ' + url)
-    if rel.name.endswith('.local.md') or any(part.startswith('.') and part != '.gitignore' for part in rel.parts) or rel.as_posix() in ('personas/jeffrey-berthiaume.md','upstream/JEFFREY-PR-DRAFT.md'):
+    if rel.name.endswith('.local.md') or any(part.startswith('.') and part != '.gitignore' for part in rel.parts) or rel.as_posix() == 'upstream/JEFFREY-PR-DRAFT.md':
         raise ValueError('protected link ' + url)
     if not dest.exists():
         raise ValueError('missing ' + url)
@@ -563,7 +566,7 @@ def tracked_local_files():
     if Path(git('rev-parse', '--show-toplevel').strip()).resolve() != ROOT:
         raise ValueError('unexpected Git root during local-file check')
     files = git('ls-files', '--cached', '-z', '--', 'private', 'migration', '_upstream',
-                '.codex-work', '.env', '.env.*', '*.local.md', 'personas/jeffrey-berthiaume.md',
+                '.codex-work', '.env', '.env.*', '*.local.md',
                 'upstream/JEFFREY-PR-DRAFT.md')
     return [p for p in files.split('\0') if p]
 
@@ -587,7 +590,7 @@ def validate():
             files.extend((ROOT/name).rglob('*.md'))
         for file in files:
             path = file.relative_to(ROOT).as_posix()
-            if file.name.endswith('.local.md') or path in ('personas/jeffrey-berthiaume.md','upstream/JEFFREY-PR-DRAFT.md'):
+            if file.name.endswith('.local.md') or path == 'upstream/JEFFREY-PR-DRAFT.md':
                 continue
             content = public_path(path).read_text(encoding='utf-8')
             if PRIVATE_URL.search(content):

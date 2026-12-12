@@ -57,6 +57,15 @@
     "version": {
       "type": "string"
     },
+    "processing": {
+      "type": "object",
+      "required": ["model", "attribution"],
+      "properties": {
+        "model": {"type": "string", "minLength": 1},
+        "attribution": {"enum": ["assumed", "verified"]}
+      },
+      "additionalProperties": false
+    },
     "visibility": {
       "enum": [
         "internal",
@@ -306,11 +315,11 @@
       "uniqueItems": true
     },
     "namespace": {
-      "const": "great-minds"
+      "enum": ["great-minds", "JBB"]
     },
     "qualified_id": {
       "type": "string",
-      "pattern": "^great-minds/[a-z0-9]+(?:-[a-z0-9]+)*$"
+      "pattern": "^(?:great-minds/[a-z0-9]+(?:-[a-z0-9]+)*|JBB/jeffrey-berthiaume)$"
     },
     "legacy_id": {
       "type": [

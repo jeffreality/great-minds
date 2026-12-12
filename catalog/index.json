@@ -6385,6 +6385,111 @@
       "sha256": "9d087aeeccb6eff4a6555b083ad00a0835b57905b1ad1426c14ae97a45d70139"
     },
     {
+      "id": "jeffrey-berthiaume",
+      "qualified_id": "JBB/jeffrey-berthiaume",
+      "name": "Jeffrey Berthiaume",
+      "path": "personas/jeffrey-berthiaume.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "innovation",
+        "creative-direction",
+        "ux",
+        "design",
+        "delight",
+        "spatial-computing",
+        "whimsy"
+      ],
+      "aliases": [
+        "JBB"
+      ],
+      "activation": "Invite for invention, interactive storytelling, spatial experiences, first encounters and product demonstrations.",
+      "archetypal_roles": [
+        "Magician",
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "imagined encounter",
+        "working proof",
+        "first useful moment",
+        "purposeful novelty",
+        "craft",
+        "human consequence"
+      ],
+      "status": "Active",
+      "visibility": "public-cleared",
+      "origin": "authorized",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "innovation",
+        "experience-design",
+        "creative-direction",
+        "product",
+        "spatial-computing"
+      ],
+      "artifact_types": [
+        "experience-prototype",
+        "interactive-prototype",
+        "app",
+        "pitch",
+        "creative-brief"
+      ],
+      "activities": [
+        "develop-concepts",
+        "prototype-interactions",
+        "demonstrate-value",
+        "critique-design"
+      ],
+      "thinking_approaches": [
+        "experiential-design",
+        "creative-reframing",
+        "perspective-taking"
+      ],
+      "capabilities": [
+        {
+          "skill": "creative-exploration",
+          "strength": "bounded-application",
+          "reason": "Turn a fictional premise into a physical or digital interaction.",
+          "limitation": "A compelling scenario still needs a feasibility test."
+        },
+        {
+          "skill": "product-demonstration",
+          "strength": "bounded-application",
+          "reason": "Let a first-time user enact the promise of a product.",
+          "limitation": "A staged reveal cannot establish repeat use."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "steve-krug",
+          "reason": "Check whether a newcomer understands how to begin."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "dieter-rams",
+          "reason": "Test whether each extra interaction earns its place."
+        }
+      ],
+      "maturity": 2,
+      "source_coverage": "Authorized synthesis of creative practice and two project concepts. The worked example is fictional.",
+      "maturity_evidence": {
+        "source_record": "## Source scope",
+        "use_case": "## When to invite",
+        "inspected_source": "JBB-S01 · Creative philosophy",
+        "worked_application": "## Worked application",
+        "limitation": "A concept description cannot establish that a device shipped or that visitors understood it."
+      },
+      "maturity_label": "Developed",
+      "word_count": 2510,
+      "sha256": "76fbd86e509a5da673eddada3c8be4182212ba44812e25df92dbe882c138c653"
+    },
+    {
       "id": "jenni-romaniuk",
       "qualified_id": "great-minds/jenni-romaniuk",
       "name": "Jenni Romaniuk",

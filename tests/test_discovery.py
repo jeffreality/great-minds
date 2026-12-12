@@ -158,10 +158,10 @@ class Discovery(unittest.TestCase):
 
     def test_protected_paths_even_when_they_do_not_exist(self):
         for path in ['../private','../private/missing.md','../.codex-work/token.md','../.git/config',
-                     '../personas/jeffrey-berthiaume.md','file:///home/test/record', '/home/test/file']:
+                     '../personas/example.local.md','file:///home/test/record', '/home/test/file']:
             with self.subTest(path=path), self.assertRaises(ValueError):
                 gm.check_link(gm.ROOT/'docs/index.html',path)
-        for path in ['../.gitignore','../LICENSE','../personas/ROSTER.md']:
+        for path in ['../.gitignore','../LICENSE','../personas/ROSTER.md','../personas/jeffrey-berthiaume.md']:
             gm.check_link(gm.ROOT/'docs/index.html',path)
 
     def test_unresolved_and_duplicate_maturity_evidence(self):
