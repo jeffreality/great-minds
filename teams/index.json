@@ -1235,5 +1235,107 @@
       "techniques/PROTECT-AND-EXTEND.md"
     ],
     "workflow": "workflows/PLAYBOOKS.md#question-everything"
+  },
+  {
+    "id": "rainmakers",
+    "purpose": "The Rainmakers",
+    "description": "Discover, develop and validate opportunities for disproportionate commercial returns from owned products and intellectual property.",
+    "keywords": [
+      "rainmakers",
+      "commercial opportunity",
+      "product proceeds",
+      "willingness to pay",
+      "commercial leverage",
+      "100-hour allocation"
+    ],
+    "roster": {
+      "warren-buffett": "Capital allocation, opportunity cost, sustainable unit economics and downside.",
+      "april-dunford": "Competitive alternatives, positioning, buyer fit and routes to qualified demand.",
+      "ron-popeil": "Product demonstration, direct-response offer, fulfilled promise and purchase friction.",
+      "paul-graham": "Bootstrapped software, narrow initial demand and repeatable founder distribution.",
+      "cassie-kozyrkov": "Decision thresholds, attribution, uncertainty and evidence that changes the allocation.",
+      "rory-sutherland": "Behavioral value, reference prices, context and competing explanations of choice.",
+      "david-ogilvy": "Product proof, research-driven advertising and response-oriented creative.",
+      "steve-jobs": "Make a differentiated product benefit visible in one representative demonstration.",
+      "estee-lauder": "Sampling, firsthand value, distribution and customer trust.",
+      "sara-blakely": "Find the smallest credible product or channel test before investing in scale.",
+      "charlie-munger": "Inversion, incentives, overlapping failure modes and opportunity cost.",
+      "seth-godin": "Smallest viable audience, permission and ideas audiences choose to share.",
+      "shaan-puri": "Distribution experiments, social framing and demand signals.",
+      "derek-sivers": "Lean operating design, customer trust and creative commercial opportunities."
+    },
+    "personas": [
+      "warren-buffett",
+      "april-dunford",
+      "ron-popeil",
+      "paul-graham",
+      "cassie-kozyrkov"
+    ],
+    "methods": [
+      "audits/BUSINESS-VIABILITY-AUDIT.md",
+      "audits/COMPETITIVE-POSITION-AUDIT.md",
+      "audits/MARKETING-SEGMENT-AUDIT.md",
+      "audits/CREATIVE-MARKET-FIT-AUDIT.md",
+      "audits/VALIDATION-EVIDENCE-AUDIT.md",
+      "audits/EXECUTION-FEASIBILITY-AUDIT.md"
+    ],
+    "techniques": [
+      "techniques/EVIDENCE-AND-DISSENT.md",
+      "techniques/PROTECT-AND-EXTEND.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#the-rainmakers"
+  },
+  {
+    "id": "visual-identity-masters",
+    "purpose": "Visual Identity Masters",
+    "description": "Create and refine logos, wordmarks and visual identity systems through direct comparison and application tests.",
+    "keywords": [
+      "visual identity masters",
+      "visual identity",
+      "logo",
+      "logo creation",
+      "logo design",
+      "logo critique",
+      "visual pleasure",
+      "typographic identity",
+      "wordmark",
+      "wordmark design",
+      "corporate identity",
+      "brand systems",
+      "brand system",
+      "visual beauty",
+      "small-scale symbolic design",
+      "symbol design",
+      "creative elevation",
+      "identity system"
+    ],
+    "personas": [
+      "paul-rand",
+      "saul-bass",
+      "sagi-haviv"
+    ],
+    "methods": [
+      "techniques/VISUAL-PLEASURE.md",
+      "workflows/VISUAL-IDENTITY-CREATION.md",
+      "workflows/VISUAL-DESIGN-TOOLS.md",
+      "reference/VISUAL-IDENTITY-GALLERY.md",
+      "RUN-CREATIVE-CRITIQUE.md"
+    ],
+    "techniques": [
+      "techniques/PROTECT-AND-EXTEND.md"
+    ],
+    "workflow": "workflows/PLAYBOOKS.md#visual-identity-creation",
+    "roster": {
+      "paul-rand": "logo creation, visual wit, constrained play, typography, letterform analogy, creative elevation",
+      "saul-bass": "logo creation, small-scale symbolic design, silhouette, iconic reduction, motion, gesture",
+      "milton-glaser": "visual beauty, humanity, illustration, ornament, expressive form, creative elevation",
+      "paula-scher": "typography, wordmark, type systems, brand systems, environmental graphics, creative elevation",
+      "ivan-chermayeff": "symbolic design, collage, visual metaphor, visual beauty, corporate identity, unexpected relationships",
+      "tom-geismar": "enduring corporate identity, durable abstract symbol, brand systems, implementation and rollout",
+      "sagi-haviv": "logo creation, logo design, small-scale symbolic design, client discovery and candidate selection",
+      "massimo-vignelli": "typography, grid, proportion, corporate identity, hierarchy, signage and print systems",
+      "susan-kare": "small-scale symbolic design, pixel constrained symbols, icons and interface",
+      "pum-lefebure": "visual beauty, humanity, brand systems, cultural character and art direction"
+    }
   }
 ]

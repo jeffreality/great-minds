@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: []
 activation: "He is useful when a single image can communicate a distinction more efficiently than a feature explanation or a long caption."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Sage"], "work_strengths": ["visual compression", "conceptual comparisons", "clarity"], "lexicon": ["visual compression", "conceptual comparisons", "clarity"], "allergies": ["A striking visual is not automatically an accurate model."], "counterweight": "A striking visual is not automatically an accurate model.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/05-jack-butcher.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/05-jack-butcher.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "JB-R01 · consulted 2026-12-02. Final interview exchange on de
 maturity: 2
 maturity_evidence: {"source_record": "- [Visualize Value](https://visualizevalue.com/) — primary work corpus.", "use_case": "He is useful when a single image can communicate a distinction more efficiently than a feature explanation or a long caption.", "inspected_source": "**JB-R01 · consulted 2026-12-02.** Final interview exchange on describing his style. [AOTM interview](https://aotm.gallery/jack-butchers-visual-eloquence-simplifying-complexity/)", "worked_application": "**Great Minds worked application (fictional).** A guide confuses the number of open reports with their severity. Keep the marks uniform and compare drawings that encode count alone", "limitation": "**Counterexample and test.** A tiny diagram can conceal units or an exception. Preserve the labeled table where decisions depend on exact values."}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair visual compression with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by visual compression against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on visual compression."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Jack Butcher

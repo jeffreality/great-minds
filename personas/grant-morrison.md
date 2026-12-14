@@ -25,6 +25,7 @@ connections: [{"kind":"complementary","persona":"leonardo-da-vinci","reason":"Mo
 maturity: 4
 maturity_evidence: {"source_record":"January 2012 Kindle edition","use_case":"Use this lens when a familiar brief keeps producing variations of the same idea.","inspected_source":"Morrison describes playing a specific Beatles track repeatedly and surrounding themself with recordings, images, clothing and a guitar.","worked_application":"Prototype a time-limited, consented handoff receipt.","limitation":"Vivid imagery and a convincing resemblance establish neither external contact nor increased creative quality.","second_inspected_source":"Yeowell starts with tangible artifacts and a small figure in position.","counterexample":"The chronological diff survives.","decision_test":"Observe whether somebody who misses all the references can still describe what they did and why they would do it again.","source_crosswalk":"P02, P14, P16–P17, P19.","systematic_coverage":"The source scope covers the complete prose of Meaney's companion, including its appended Morrison interview and notes.","documented_gaps":"Meaney's proposed identity of the two objects remains an interpretation to check against canon and scripts."}
 source_coverage: "Complete companion prose, including all 59 regular issues discussed, the closing essays, appended Morrison interview and 46 notes. Relevant reproduced images inspected. Conceptual revisit across the companion, 2026 creator interview, selected panels and documentary ranges. Full standalone issues and observed user calibration remain open."
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Grant Morrison
@@ -475,7 +476,7 @@ Pair the lens with a usability perspective when someone has to perform a task co
 
 ## 8. Source records and coverage
 
-[Research receipt](../research/GRANT-MORRISON-RESEARCH-RECEIPT.md)
+[Research receipt](../reference/evidence/GRANT-MORRISON-RESEARCH-RECEIPT.md)
 
 - **GMO-S01.** Patrick Meaney, *Our Sentence Is Up: Seeing Grant Morrison's The Invisibles*. Sequart Research & Literacy Organization, January 2012 Kindle edition, following the November 2011 revised first edition. Local access 2026-12-03. Use section titles, issue numbers and interview topics as locators. The book is critical interpretation. Its issue descriptions remain secondary evidence unless the panel or work is identified as directly examined.
 - **GMO-S02.** Meaney and crew interview with Morrison, recorded over multiple days in 2009 for *Grant Morrison: Talking with Gods*, excerpted inside GMO-S01. Retrospective direct testimony with possible memory limits. Direct for what Morrison says and describes. It shares the printed container and informant behind some of the critic's account.
@@ -582,7 +583,7 @@ Follow up with the complete primary scenes and direct collaborator accounts. The
 
 ## Observed synthetic comparison · 2026-12-03
 
-The response turned the already familiar queue number into a second encounter where the staff had the ability to revise the outcome. Its triage recommendation largely converged with the baseline. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../research/CIVICFIX-CALIBRATION.md)
+The response turned the already familiar queue number into a second encounter where the staff had the ability to revise the outcome. Its triage recommendation largely converged with the baseline. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../reference/evidence/CIVICFIX-CALIBRATION.md)
 
 ## Observed synthetic comparison · The electric street
 
@@ -592,4 +593,8 @@ Both kept the first pass, gave visitors the shopkeeper's role on return, and res
 
 A comparative prototype would give the initial walkthrough to everyone, alternate the two optional treatments, and ask unaided what actually happened, why the shopkeeper chose as they did, and what the engineers wanted. Keep the optional variant only if it improves understanding of both perspectives while maintaining use and comprehension of the first pass.
 
-[Two synthetic comparisons](../research/CIVICFIX-CALIBRATION.md)
+[Two synthetic comparisons](../reference/evidence/CIVICFIX-CALIBRATION.md)
+
+## Voice evidence and boundaries
+
+The labeled answers in the 2009 interview printed in Patrick Meaney’s Our Sentence Is Up support clarification, linked analogies and shifts between maker and reader. The interviewer, other speakers, editorial cues and surrounding criticism were excluded. Writing here adapts edited conversation, with no claim about authored narrative prose, actual tempo or unedited spontaneity.

@@ -2,6 +2,7 @@
 """Great Minds offline discovery and review packets."""
 import argparse
 import hashlib
+from functools import lru_cache
 import json
 import os
 import re
@@ -11,16 +12,18 @@ import sys
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import unquote
+import media_processing
+import persona_intake
 
 ROOT = Path(__file__).resolve().parents[1]
 FACETS = ('disciplines', 'artifact_types', 'activities', 'thinking_approaches')
 DISCOVERY = (*FACETS, 'capabilities', 'connections', 'maturity', 'source_coverage', 'maturity_evidence')
-NON_PROFILES = {'README.md', 'ROSTER.md', 'RESEARCH-BACKLOG.md'}
-PUBLIC_DIRS = {'audits', 'catalog', 'core', 'docs', 'modes', 'personas', 'research',
-               'profiles', 'reference', 'schemas', 'setup', 'teams', 'techniques', 'templates', 'upstream', 'workflows'}
+NON_PROFILES = {'README.md', 'ROSTER.md'}
+PUBLIC_DIRS = {'audits', 'catalog', 'core', 'docs', 'modes', 'personas', 'voices',
+               'reference', 'schemas', 'setup', 'teams', 'techniques', 'templates', 'upstream', 'workflows'}
 READING_DIRS = {'audits', 'core', 'reference', 'templates', 'workflows', 'techniques', 'modes'}
 PRIVATE_URL = re.compile(r'https?://(?:mail\.google\.com/mail/u/|docs\.google\.com/document/d/|chatgpt\.com/library\?file_id=)', re.I)
-PROTECTED_PATH = re.compile(r'(?<![\w/])(?:file://|/(?:Users|home)/|(?:\.\./)*(?:private|\.git|\.codex-work|migration|_upstream)/)', re.I)
+PROTECTED_PATH = re.compile(r'(?<![\w/])(?:file://|/(?:Users|home)/|(?:\.\./)*(?:private|\.git|\.codex-work|migration|_upstream|(?<!-)research|docs/qa)/)', re.I)
 LINK = re.compile(r'(\[[^\]\n]+\])\(([^\s()]+)\)')
 SLUG = re.compile(r'^[a-z0-9]+(?:-[a-z0-9]+)*$')
 STOP = set('a an the to in of and or with by my our i for please help me this review is as on how can what should it decision decisions project'.split())
@@ -69,12 +72,23 @@ def normalized(value):
 
 
 def qualified_id(persona_id):
-    return ('JBB/' if persona_id == 'jeffrey-berthiaume' else 'great-minds/') + persona_id
+    return 'great-minds/' + persona_id
+
+
+@lru_cache(maxsize=1)
+def legacy_namespaces():
+    prefixes = load('catalog/taxonomy.json').get('legacy_namespaces', [])
+    if not isinstance(prefixes, list) or any(not isinstance(p, str) or
+            not re.fullmatch('[A-Za-z0-9-]+', p) for p in prefixes):
+        raise ValueError('invalid historical namespace')
+    return tuple(prefixes)
 
 
 def identities(person):
     pid = person['id']
-    return [pid, qualified_id(pid), 'JBB/' + pid, person['name'], person.get('legacy_id'), *person['aliases']]
+    # Legacy qualified inputs remain valid for every slug. Never emit them as canonical IDs.
+    return [pid, qualified_id(pid), person['name'], person.get('legacy_id'), *person['aliases'],
+            *(prefix + '/' + pid for prefix in legacy_namespaces())]
 
 
 def resolve_persona(value, people):
@@ -202,13 +216,22 @@ def select(team=None, include='', exclude='', personas='', brief=''):
     return t, [people[pid] for pid in selected]
 
 
+def local_only(rel):
+    p = rel.as_posix().casefold()
+    return (p.endswith('.local.md') or p.startswith(('docs/qa/', 'research/')) or
+            p in {'docs/qa', 'research', 'review-packet.md'} or
+            (p.startswith('upstream/') and p.endswith('-pr-draft.md')) or
+            (p.startswith('voices/') and rel.as_posix() != 'voices/README.md' and
+             not re.fullmatch(r'voices/[a-z0-9]+(?:-[a-z0-9]+)*[.]md', rel.as_posix())))
+
+
 def public_path(path):
     rel = Path(path)
     if (rel.is_absolute() or not rel.parts or '..' in rel.parts or
         any(part.startswith('.') for part in rel.parts) or
         (len(rel.parts) > 1 and rel.parts[0] not in PUBLIC_DIRS) or
         (len(rel.parts) == 1 and rel.suffix != '.md') or
-        rel.name.endswith('.local.md') or rel.as_posix() == 'upstream/JEFFREY-PR-DRAFT.md'):
+        local_only(rel)):
         raise ValueError('outside public edition: ' + path)
     f = ROOT / rel
     if f.resolve() != f or not f.is_file():
@@ -218,8 +241,9 @@ def public_path(path):
 
 def reading_path(path):
     rel = Path(path)
-    if not rel.parts or (rel.parts[0] not in READING_DIRS and path not in
-                         {'RUN-CREATIVE-CRITIQUE.md', 'RUN-PROJECT-AUDIT.md'}):
+    runners = {'RUN-CREATIVE-CRITIQUE.md', 'RUN-PROJECT-AUDIT.md'}
+    if (not rel.parts or rel.parts[:2] == ('reference', 'evidence') or
+            (rel.parts[0] not in READING_DIRS and path not in runners)):
         raise ValueError('invalid required reading: ' + path)
     public_path(path)
     return path
@@ -238,7 +262,28 @@ def workflow_section(reference):
     return '## ' + matches[0].rstrip() + '\n'
 
 
-def packet(team=None, include='', exclude='', personas='', brief=''):
+def voice_record(pid, schema):
+    """Check public text guides against the matching dossier before indexing or use."""
+    path = 'voices/' + pid + '.md'
+    data = public_path(path).read_bytes()
+    text = data.decode('utf-8')
+    fields, body = parse_profile(text)
+    check_schema(fields, schema, path)
+    if fields['persona'] != pid or not body.strip():
+        raise ValueError('mismatched or empty voice guide: ' + path)
+    if PRIVATE_URL.search(text) or PROTECTED_PATH.search(text) or re.search(
+            r'(?i)(?:\.local\.md|https?://|mailto:|[\w.+-]+@[\w.-]+|\.(?:mp3|wav|m4a|mp4|mov)\b)', text):
+        raise ValueError('protected reference in voice guide: ' + path)
+    for match in LINK.finditer(body):
+        check_link(ROOT / path, match[2])
+    source = public_path('personas/' + pid + '.md').read_text(encoding='utf-8')
+    headings = re.findall(r'^#{1,6} (.+)$', source, re.M)
+    if any(headings.count(h) != 1 for h in fields['sections']):
+        raise ValueError('missing or ambiguous dossier section: ' + path)
+    return dict(path=path, sha256=hashlib.sha256(data).hexdigest()), text
+
+
+def packet(team=None, include='', exclude='', personas='', brief='', voice=None):
     t, selected = select(team, include, exclude, personas, brief)
     covered = set()
     paths = ['RUN.md','core/AUDIT-CONTRACT.md','core/AUDIT-CONTINUITY.md','core/AUDIT-QUALITY-CHECK.md',
@@ -256,23 +301,49 @@ def packet(team=None, include='', exclude='', personas='', brief=''):
         required.extend(m['required_readings'])
         covered.update(m['embedded_readings'])
     paths.extend(reading_path(p) for p in t['methods'] + t['techniques'] + required if p not in covered)
-    if team == 'naming':
+    if team == 'naming' and 'workflows/NAMING-PLAYBOOK.md' not in covered:
         paths.append('workflows/NAMING-PLAYBOOK.md')
     if team == 'launch':
         paths.extend(['RUN-PROJECT-AUDIT.md', 'core/AUDIT-MANIFEST.md'])
     header = ('# Great Minds review packet\n\nTeam: ' + t['purpose'] + '\nPanel: ' +
               ', '.join(p['name'] for p in selected) +
               '\n\nUse authorized current artifacts and project context. Read each selected dossier and embedded method. '
-              'Record missing evidence as NOT ASSESSED. This packet supplies guidance for a review.\n\n')
+              'Record missing evidence as NOT ASSESSED. Apply the selected workflow to the requested outcome.\n\n')
     sections = []
+    if voice is not None:
+        pid = resolve_persona(voice, {p['id']: p for p in selected})
+        row = next(p for p in selected if p['id'] == pid)
+        if 'voice' not in row:
+            raise ValueError('no public voice guide for ' + pid)
+        record, guide = voice_record(pid, load('schemas/voice.schema.json'))
+        if row['voice'] != record:
+            raise ValueError('stale voice guide: ' + pid)
+        header += ('Apply the requested guide to phrasing only. Keep the findings intact. '
+                   'Label any example as original writing. Never speak on behalf of a person.\n\n')
+        sections.append('<!-- BEGIN ' + record['path'] + ' -->\n\n' + guide +
+                        '\n<!-- END ' + record['path'] + ' -->')
     if team:
         reference = t['workflow']
         sections.append('<!-- BEGIN ' + reference + ' -->\n\n' + workflow_section(reference) +
                         '\n<!-- END ' + reference + ' -->')
+    # Standalone profiles carry full copies. Share identical methods within a panel.
+    embedded = {}
+    def share_method(match):
+        method = match[1]
+        first, original = embedded.setdefault(method, (path, match[0]))
+        if original != match[0]:
+            raise ValueError('conflicting embedded copies of ' + method)
+        if first == path:
+            return original
+        return f'> See the complete `{method}` above in `{first}`.'
+
     for path in dict.fromkeys(paths):
         content = public_path(path).read_text(encoding='utf-8')
-        if PRIVATE_URL.search(content) or (path.startswith('personas/') and PROTECTED_PATH.search(content)):
+        if PRIVATE_URL.search(content) or (path.startswith(('personas/', 'voices/')) and PROTECTED_PATH.search(content)):
             raise ValueError('protected source URL in ' + path)
+        if path.startswith('personas/'):
+            content = re.sub(r'^## Embedded working material: `([^`\n]+)`\n.*?^<!-- END EMBED: \1 -->$',
+                             share_method, content, flags=re.M | re.S)
         sections.append('<!-- BEGIN ' + path + ' -->\n\n' + content + '\n<!-- END ' + path + ' -->')
     return header + '\n\n'.join(sections)
 
@@ -399,6 +470,9 @@ def row_for(file, path, schema, rules):
     for c in m['capabilities']:
         if (c['strength'] == 'bounded-application' and level < 2) or (c['strength'] == 'calibrated' and level < 5):
             raise ValueError('unsupported capability strength')
+    for src in m['source_paths']:
+        if not src.startswith(('http://', 'https://')):
+            check_source_locator(src, m)
     for dep in m['required_readings']:
         reading_path(dep)
     for dep in m['embedded_sources']:
@@ -416,6 +490,7 @@ def row_for(file, path, schema, rules):
 
 
 def generated():
+    legacy_namespaces.cache_clear()
     rules = load('catalog/taxonomy.json')
     taxonomy = rules['taxonomy']
     if set(taxonomy) != {*FACETS, 'skills'} or any(not isinstance(v,list) or not v or
@@ -447,7 +522,15 @@ def generated():
             rows.append(row)
         except (ValueError, KeyError, TypeError, OSError) as exc:
             raise ValueError(path + ': ' + str(exc)) from exc
-    ids = {p['id'] for p in rows}
+    by_id = {p['id']: p for p in rows}
+    schema = load('schemas/voice.schema.json')
+    for file in sorted((ROOT/'voices').glob('*.md')):
+        if file.name == 'README.md' or local_only(file.relative_to(ROOT)):
+            continue
+        if file.stem not in by_id:
+            raise ValueError('voice without matching persona: ' + file.name)
+        by_id[file.stem]['voice'], _ = voice_record(file.stem, schema)
+    ids = set(by_id)
     for p in rows:
         targets = [c['persona'] for c in p['connections']]
         if set(targets) - ids or p['id'] in targets or len(targets) != len(set(targets)):
@@ -480,7 +563,8 @@ def generated():
             reading_path(path)
     rows.sort(key=lambda p:p['name'].casefold())
     idx = dict(schema_version=1,project='Great Minds',namespace='great-minds',personas=rows)
-    web = dict(personas=rows, teams=panels, taxonomy=taxonomy, maturity_levels=rules['maturity_levels'])
+    web = dict(personas=rows, teams=panels, taxonomy=taxonomy, maturity_levels=rules['maturity_levels'],
+               legacy_namespaces=legacy_namespaces())
     table = ['# Great Minds — permanent named roster', '',
              'Each entry links to the full dossier and its evidence. Maturity describes documented coverage.', '',
              '| Name | Domains | Thinking strengths | Maturity | When to invite |','|---|---|---|---|---|']
@@ -488,7 +572,7 @@ def generated():
         cells = ['[' + row['name'] + '](' + Path(row['path']).name + ')', ', '.join(row['domains']),
                  ', '.join(row['work_strengths']), row['maturity_label'], row['activation']]
         table.append('| ' + ' | '.join(c.replace('|', r'\|') for c in cells) + ' |')
-    table.extend(['','See the [research queue for these dossiers](../research/RESEARCH-BACKLOG.md) and the [candidate list](RESEARCH-BACKLOG.md).',''])
+    table.append('')
     return {'catalog/index.json':json.dumps(idx,ensure_ascii=False,indent=2)+'\n',
             'personas/ROSTER.md':'\n'.join(table),
             'docs/data.js':'window.GREAT_MINDS = '+json.dumps(web,ensure_ascii=False,separators=(',',':'))+';\n'}
@@ -534,7 +618,7 @@ def check_link(file, url):
     if rel.parts and (rel.parts[0] not in PUBLIC_DIRS | {'scripts','tests'} and
                       not (len(rel.parts) == 1 and (rel.suffix == '.md' or rel.name in {'LICENSE','.gitignore'}))):
         raise ValueError('outside public edition: ' + url)
-    if rel.name.endswith('.local.md') or any(part.startswith('.') and part != '.gitignore' for part in rel.parts) or rel.as_posix() == 'upstream/JEFFREY-PR-DRAFT.md':
+    if local_only(rel) or any(part.startswith('.') and part != '.gitignore' for part in rel.parts):
         raise ValueError('protected link ' + url)
     if not dest.exists():
         raise ValueError('missing ' + url)
@@ -566,9 +650,10 @@ def tracked_local_files():
     if Path(git('rev-parse', '--show-toplevel').strip()).resolve() != ROOT:
         raise ValueError('unexpected Git root during local-file check')
     files = git('ls-files', '--cached', '-z', '--', 'private', 'migration', '_upstream',
-                '.codex-work', '.env', '.env.*', '*.local.md',
-                'upstream/JEFFREY-PR-DRAFT.md')
-    return [p for p in files.split('\0') if p]
+                '.codex-work', '.env', '.env.*', 'artifacts')
+    paths = [p for p in files.split('\0') if p]
+    paths.extend(p for p in git('ls-files', '--cached', '-z').split('\0') if p and local_only(Path(p)))
+    return sorted(set(paths))
 
 
 def validate():
@@ -576,6 +661,8 @@ def validate():
     try:
         errors.extend('local-only file is tracked: ' + p for p in tracked_local_files())
         for asset in (ROOT/'docs').rglob('*'):
+            if local_only(asset.relative_to(ROOT)):
+                continue
             if asset.is_symlink():
                 errors.append('redirected browser asset: ' + asset.name)
             elif asset.suffix in {'.html', '.js', '.css', '.json'}:
@@ -590,7 +677,7 @@ def validate():
             files.extend((ROOT/name).rglob('*.md'))
         for file in files:
             path = file.relative_to(ROOT).as_posix()
-            if file.name.endswith('.local.md') or path == 'upstream/JEFFREY-PR-DRAFT.md':
+            if local_only(file.relative_to(ROOT)):
                 continue
             content = public_path(path).read_text(encoding='utf-8')
             if PRIVATE_URL.search(content):
@@ -613,27 +700,53 @@ def validate():
     return errors
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+def main(argv=None, *, prog=None, implicit_add=False):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    parser = argparse.ArgumentParser(prog=prog, description=__doc__,
+        epilog=('Start an intake with %(prog)s "Person Name" --context "Affiliation". '
+                'See %(prog)s add --help for intake flags and %(prog)s media --help for book imports.')
+               if implicit_add else None)
     cmds = parser.add_subparsers(dest='cmd', required=True)
-    cmds.add_parser('list')
-    q = cmds.add_parser('search')
+    cmds.add_parser('list', help='list public personas')
+    q = cmds.add_parser('search', help='find public personas')
     q.add_argument('query', nargs='?', default='')
     for flag, field in [('discipline','disciplines'),('skill','skills'),('artifact','artifact_types'),
                         ('activity','activities'),('approach','thinking_approaches')]:
         q.add_argument('--'+flag, dest=field)
     q.add_argument('--maturity', type=int, choices=range(6))
-    cmds.add_parser('route').add_argument('query')
-    q = cmds.add_parser('packet')
+    cmds.add_parser('route', help='match a brief to advisory panels').add_argument('query')
+    q = cmds.add_parser('packet', help='assemble dossiers and review methods')
     group = q.add_mutually_exclusive_group(required=True)
     group.add_argument('--team')
     group.add_argument('--personas',default='')
     q.add_argument('--include',default='')
     q.add_argument('--exclude',default='')
     q.add_argument('--brief', default='', help='rank a team roster for this task')
-    cmds.add_parser('reindex')
-    cmds.add_parser('validate')
-    o = parser.parse_args()
+    q.add_argument('--voice', help='add one selected persona’s optional writing guide')
+    q = cmds.add_parser('add', help='start or resume a private persona research intake')
+    q.add_argument('name', nargs='+', help='person to research')
+    q.add_argument('--context', default='', help='affiliation or other identity clue')
+    q.add_argument('--slug', help='stable ID for names that need explicit romanization or disambiguation')
+    q.add_argument('--offline', action='store_true', help='skip the online bibliography lookup')
+    q = cmds.add_parser('media', help='copy or download a research book into the private queue')
+    q.add_argument('slug')
+    source = q.add_mutually_exclusive_group(required=True)
+    source.add_argument('--file', type=Path)
+    source.add_argument('--url', help='direct HTTPS download link')
+    q.add_argument('--filename', help='destination filename, required for downloads')
+    media_processing.register(cmds)
+    cmds.add_parser('reindex', help='regenerate the public catalog and roster')
+    cmds.add_parser('validate', help='check catalog, packets and public links')
+    local_tool = ROOT / 'private/tools/cli.py'
+    if (implicit_add and local_tool.is_file() and local_tool.resolve() == local_tool):
+        cmds.add_parser('local', help='run tools installed in this checkout by its owner')
+        if argv and argv[0] == 'local':
+            return subprocess.call([sys.executable, '-B', str(local_tool), *argv[1:]])
+    if not argv and implicit_add:
+        argv = ['--help']
+    if implicit_add and argv[0] not in cmds.choices and not argv[0].startswith('-'):
+        argv.insert(0, 'add')
+    o = parser.parse_args(['--help' if arg == '-?' else arg for arg in argv])
     try:
         if o.cmd == 'list':
             print('\n'.join(x['id']+' — '+x['name'] for x in catalog()))
@@ -642,14 +755,37 @@ def main():
         elif o.cmd == 'route':
             print(json.dumps(route(o.query),indent=2,ensure_ascii=False))
         elif o.cmd == 'packet':
-            print(packet(o.team,o.include,o.exclude,o.personas,o.brief))
+            print(packet(o.team,o.include,o.exclude,o.personas,o.brief,voice=o.voice))
+        elif o.cmd == 'add':
+            name = ' '.join(' '.join(o.name).split())
+            if not name:
+                raise ValueError('provide the person’s name')
+            people = {p['id']: p for p in catalog()}
+            matches = [p for p in people.values() if name.casefold() in
+                       {alias.casefold() for alias in identities(p) if alias}]
+            if len(matches) > 1 or (matches and o.slug and o.slug != matches[0]['id']):
+                raise ValueError('name already resolves to an existing dossier; use its canonical ID')
+            person = matches[0] if matches else None
+            slug = person['id'] if person else o.slug or persona_intake.slug_for(name)
+            if not person and slug in people:
+                raise ValueError('slug already belongs to an existing persona; specify --slug')
+            existing = (ROOT/'personas'/f'{slug}.md').is_file()
+            record, created = persona_intake.intake(ROOT, person['name'] if person else name, slug,
+                ' '.join(o.context.split()), existing, o.offline)
+            print('Started' if created else 'Resume', record.relative_to(ROOT))
+            print('Continue the research in a browsing-capable assistant with RUN-ADD-PERSONA.md.')
+        elif o.cmd == 'media':
+            path = persona_intake.save_media(ROOT, o.slug, file=o.file, url=o.url, filename=o.filename)
+            print('Queued', path.relative_to(ROOT))
+        elif o.cmd == 'processing':
+            media_processing.run(ROOT, o)
         elif o.cmd == 'reindex':
             print('Reindexed', reindex(), 'public dossiers.')
         else:
             errors = validate()
             print('\n'.join(errors) if errors else f'PASS: {len(catalog())} public dossiers and {len(teams())} panels.')
             return int(bool(errors))
-    except (ValueError,OSError,KeyError,TypeError) as e:
+    except (ValueError,OSError,KeyError,TypeError,subprocess.CalledProcessError,media_processing.sqlite3.Error) as e:
         print(str(e),file=sys.stderr)
         return 2
     return 0

@@ -11,7 +11,8 @@ domains: ["spatial-computing", "innovation", "xr"]
 aliases: []
 activation: "Human consequences and credible paths from emerging technology to useful experience."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Sage"], "work_strengths": ["human benefit", "technology adoption", "feasible futures"], "lexicon": ["human benefit", "technology adoption", "feasible futures"], "allergies": ["Separate forecasts from demonstrated capability."], "counterweight": "Separate forecasts from demonstrated capability.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/ALVIN-WANG-GRAYLIN.md"]
+source_paths: []
+legacy_source_ids: ["personalities/ALVIN-WANG-GRAYLIN.md"]
 legacy_id: "L07"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "ALVIN-WANG-GRAYLIN-R02 · consulted 2026-12-02. In AWE’s Hal
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Human consequences and credible paths from emerging technology to useful experience.", "inspected_source": "**ALVIN-WANG-GRAYLIN-R02 · consulted 2026-12-02.** In AWE’s Hall of Fame Q&A, Graylin separately identifies comfort, content availability, the difficulty of changing habits and the problem of persuading creators to serve a small device audience. These are a practitioner’s observed barriers and judgments. [Inspected source](https://www.awexr.com/blog/966-xr-hall-of-fame-q-a-with-alvin-wang-graylin)", "worked_application": "**Great Minds worked application (fictional).** For an XR gallery, try one completed exhibit with glasses wearers before commissioning ten rooms. Record why visitors stop, and whet", "limitation": "It cannot establish supply of new work or long-term demand."}
 connections: [{"kind": "complementary", "persona": "brenda-laurel", "reason": "Pair human benefit with Brenda Laurel’s focus on agency, enacted experience when revising the experience prototype."}, {"kind": "contrasting", "persona": "don-norman", "reason": "Test a choice driven by human benefit against Don Norman’s criteria of perceived actions, conventions."}, {"kind": "unexpected", "persona": "es-devlin", "reason": "Stage the sequence at human scale and inspect what the audience can perceive at each transition. Apply this alongside the dossier’s focus on human benefit."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Alvin Wang Graylin: Human value and credible technological futures

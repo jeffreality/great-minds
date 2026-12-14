@@ -11,7 +11,8 @@ domains: ["explaining"]
 aliases: []
 activation: "He helps identify whether a compelling story rests on distorted categories, extreme anecdotes or outdated assumptions instead of actual distributions and trends."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Explorer"], "work_strengths": ["data distributions", "assumption testing", "visual comparisons"], "lexicon": ["data distributions", "assumption testing", "visual comparisons"], "allergies": ["Do not use selected evidence to imply false certainty."], "counterweight": "Do not use selected evidence to imply false certainty.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/09-explaining/06-hans-rosling.md"]
+source_paths: []
+legacy_source_ids: ["communication/09-explaining/06-hans-rosling.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "HR-R01 · consulted 2026-12-02. Gapminder’s first-party Fact
 maturity: 2
 maturity_evidence: {"source_record": "- [Gapminder: The Gap Instinct](https://www.gapminder.org/factfulness/gap/) — coauthored framework lead.", "use_case": "He helps identify whether a compelling story rests on distorted categories, extreme anecdotes or outdated assumptions instead of actual distributions and trends.", "inspected_source": "**HR-R01 · consulted 2026-12-02.** Gapminder’s first-party Factfulness material, section “Look for the Majority,” covers group averages, extremes and the observer’s vantage point. The public teaching page represents the collaborative work of Hans Rosling, Ola Rosling and Anna Rosling Rönnlund. [The Gap Instinct](https://www.gapminder.org/factfulness/gap/)", "worked_application": "**Great Minds worked application (fictional).** A slide contrasts a two-day wait in one city with a twenty-day wait in another. Obtain the denominators, date range and individual w", "limitation": "The dataset, viewer response and distribution remain to be observed."}
 connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair data distributions with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by data distributions against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on data distributions."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Hans Rosling

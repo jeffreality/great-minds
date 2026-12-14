@@ -11,7 +11,8 @@ domains: ["storytelling"]
 aliases: []
 activation: "His lens helps show extraordinary technology through recognizable human experience, attention and reaction rather than spectacle alone."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Magician"], "work_strengths": ["human viewpoint", "visual staging", "emotional stakes"], "lexicon": ["human viewpoint", "visual staging", "emotional stakes"], "allergies": ["Avoid spectacle that overwhelms a simple purpose."], "counterweight": "Avoid spectacle that overwhelms a simple purpose.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/01-storytelling/02-steven-spielberg.md"]
+source_paths: []
+legacy_source_ids: ["communication/01-storytelling/02-steven-spielberg.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "SSP-R01 · consulted 2026-12-02. Answers comparing planning on
 maturity: 2
 maturity_evidence: {"source_record": "- [DGA interview with Steven Spielberg](https://www.dga.org/craft/dgaq/issues/0604-winter-2006/dga-interview-steven-spielberg) — craft interview.", "use_case": "His lens helps show extraordinary technology through recognizable human experience, attention and reaction rather than spectacle alone.", "inspected_source": "**SSP-R01 · consulted 2026-12-02.** Answers comparing planning on Duel, Raiders of the Lost Ark and the opening of Saving Private Ryan. [Directors Guild interview with Steven Spielberg](https://www.dga.org/craft/dgaq/issues/0604-winter-2006/dga-interview-steven-spielberg)", "worked_application": "**Great Minds worked application (fictional).** For a chase across three adjoining museum rooms, map entrances, exits and sightlines before drawing dramatic angles. In an intimate", "limitation": "**Boundary and validation.** These are different productions. Schedule differences have more causes than the director’s choice of planning method."}
 connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair human viewpoint with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by human viewpoint against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on human viewpoint."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Steven Spielberg

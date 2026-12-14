@@ -10,6 +10,8 @@ The aim is to make good work better, not find fault for its own sake. Apply this
 
 **What next.** Deduplicate, prioritize, record dissent and explicit decisions, and specify acceptance evidence. Never treat an AI lens as a vote, endorsement or independent human observation. Default to advice and read-only inspection, not action. In create mode use the same philosophy prospectively; in challenge mode seek disconfirming evidence; in elevate mode preserve the existing good before exploring ambitious alternatives.
 
+In a [visual identity assignment](../workflows/VISUAL-IDENTITY-CREATION.md), protect an evidenced strength of the incumbent, then draw alternatives and compare them in equivalent conditions. Withhold candidates that need an explanation or a polished presentation to seem compelling.
+
 ## Choose the intention
 
 | Mode | What to do | Useful output |

@@ -11,7 +11,8 @@ domains: ["community"]
 aliases: []
 activation: "She helps ask whether a community creates meaningful recognition and belonging for participants without treating identity or vulnerability as a marketing resource."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Lover", "Creator"], "work_strengths": ["recognition", "belonging", "creative identity"], "lexicon": ["recognition", "belonging", "creative identity"], "allergies": ["Avoid treating all audience members as one identity."], "counterweight": "Avoid treating all audience members as one identity.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/07-lady-gaga.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/07-lady-gaga.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "LG-R01 · consulted 2026-12-02. Interview answer following the
 maturity: 2
 maturity_evidence: {"source_record": "- [Lady Gaga interview about Little Monsters](https://www.usmagazine.com/entertainment/news/gaga-the-us-interview-201186/) — first-person interview lead.", "use_case": "She helps ask whether a community creates meaningful recognition and belonging for participants without treating identity or vulnerability as a marketing resource.", "inspected_source": "**LG-R01 · consulted 2026-12-02.** Interview answer following the Saturday Night Live discussion, on keeping familiar elements while advancing the writing. [Us interview on Born This Way](https://www.usmagazine.com/entertainment/news/gaga-the-us-interview-201186/)", "worked_application": "**Great Minds worked application (fictional).** For a recurring audio series, keep the recognizable musical entrance while changing how two narrators trade perspectives. Have retur", "limitation": "**Counterexample and test.** Recognition can survive surface repetition while the story stagnates. Ask new listeners to follow the relationship without relying on previou"}
 connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair recognition with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by recognition against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on recognition."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Lady Gaga

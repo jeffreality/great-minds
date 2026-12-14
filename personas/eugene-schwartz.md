@@ -11,7 +11,8 @@ domains: ["copywriting"]
 aliases: []
 activation: "He helps match a headline and page to what the reader already knows and wants, rather than presenting the same message to a cold audience and an informed prospect."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Creator"], "work_strengths": ["awareness", "desire", "market sophistication"], "lexicon": ["awareness", "desire", "market sophistication"], "allergies": ["Never exploit insecurity or invent buyer motivation."], "counterweight": "Never exploit insecurity or invent buyer motivation.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/08-copywriting/01-eugene-schwartz.md"]
+source_paths: []
+legacy_source_ids: ["communication/08-copywriting/01-eugene-schwartz.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "EUGENE-SCHWARTZ-R02 · consulted 2026-12-02. The authorized pu
 maturity: 2
 maturity_evidence: {"source_record": "- [Breakthrough Advertising](https://breakthroughadvertisingbook.com/) — book resource lead; verify terminology against the original text.", "use_case": "He helps match a headline and page to what the reader already knows and wants, rather than presenting the same message to a cold audience and an informed prospect.", "inspected_source": "**EUGENE-SCHWARTZ-R02 · consulted 2026-12-02.** The authorized publisher’s page reproduces a first-person passage in which Schwartz describes directing existing desires toward products capable of satisfying them. The cited reading covers that passage, without a claim of full-book access or verification of the sales figures. [Inspected source](https://breakthroughadvertisingbook.com/ba-plus/)", "worked_application": "**Great Minds worked application (fictional).** A writer sells balcony planters to people who already grow herbs. Explore whether their recurring problem is wind, lack of space or", "limitation": "A novel design can also introduce a use nobody had considered, so a weak response to one headline alone cannot disprove demand."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair awareness with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by awareness against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on awareness."}, {"kind": "complementary", "persona": "geoffrey-moore", "reason": "Use the channel and offer test to detect whether the entire job can be completed after the first persuasion step."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Eugene Schwartz
@@ -172,4 +174,4 @@ In the later Boardroom-edition preface to *Breakthrough Advertising*, Schwartz e
 
 **Research checkpoint.** Read the complete signed preface and separated its authorial prose from the surrounding publisher testimonials. The earlier short excerpt is retained. Wait for a lawful full edition, then read the opening market-desire chapter and distinguish how its constraints differ from the later preface.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

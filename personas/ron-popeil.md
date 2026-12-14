@@ -11,7 +11,8 @@ domains: ["pitching", "product", "design", "marketing", "evidence"]
 aliases: []
 activation: "Invite when a familiar task, a prototype, or a live offer needs a representative action and result that buyers can see and repeat."
 thinking_signature: {"status": "Editorial mapping of the research lens", "archetypal_roles": ["Everyperson", "Magician"], "work_strengths": ["Find tolerated everyday problems", "Make product use and tangible demonstration reinforce each other", "Turn buyer questions into design and presentation tests", "Follow a retail promise through production and fulfillment"], "lexicon": ["ordinary task", "demonstration", "working model", "production model", "direct response", "gift", "order handoff"], "allergies": ["An observed effect that outruns its proof", "A conditional offer with no real condition", "A sale counted before fulfillment or use"], "counterweight": "Independent performance testing, representative units and honest terms. Consent and capacity constrain promotion.", "assessment_status": "Unknown"}
-source_paths: ["communication/07-pitching/02-ron-popeil.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/02-ron-popeil.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "Selected RPO-S01 preface, chapters 1–26 and back matter. RPO
 maturity: 3
 maturity_evidence: {"source_record": "- [CNN interview with Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00) — practitioner interview lead.", "use_case": "He helps make everyday usefulness visible through a repeatable task, a product performing it and an understandable offer.", "inspected_source": "**RPO-R01 · consulted 2026-12-02.** Closing 2004 interview, starting at Cooper’s question about thirty-second spots and infomercials. Inspected transcript only. [Anderson Cooper interviews Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00)", "worked_application": "**Great Minds worked application (fictional).** A compact folding rack is pitched in ten seconds through five rapid cuts. Hold one uninterrupted shot as a user opens it and loads t", "limitation": "**Boundary and validation.** The interview offers a demonstration rationale. Reported sales and presenter assurances do not verify any product specification.", "second_inspected_source": "The preferred embodiment uses clear polymer housings and describes a reversible drive that changes what happens to the dough.", "counterexample": "A clear viewing chamber can help an operator judge progress and still be a poor choice if wear or cleaning makes the result unreadable in ordinary use.", "decision_test": "Ask an operator to distinguish mixing, transfer and a jam on the release unit."}
 connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair practical demonstrations with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by practical demonstrations against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on practical demonstrations."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Ron Popeil
@@ -296,7 +298,7 @@ These are editorial fixtures. No model, participant or independent evaluator has
 
 ## Sources, limits and change history
 
-[Research receipt](../research/RON-POPEIL-RESEARCH-RECEIPT.md)
+[Research receipt](../reference/evidence/RON-POPEIL-RESEARCH-RECEIPT.md)
 
 - **RPO-S01 · DIRECT retrospective coauthored account.** Ron Popeil with Jefferson Graham, *The Salesman of the Century: Inventing, Marketing, and Selling on TV: How I Did It and How You Can Too!* Delacorte Press, November 1995, ISBN 0-385-31378-0. Consulted 2026-12-03. Locators use printed pages. OCR errors limit exact wording checks. Introduction in the form of a preface, samples from all chs. 1–26, title and imprint, acknowledgments, selected Resource Guide and Index passages. Chapter and page locators and remaining coverage gaps are recorded in the research receipt.
 - **RPO-R01 · INHERITED-UNVERIFIED in this pass.** The public dossier records checking closing CNN transcript on 2026-12-02 beginning at the question about thirty-second spots and infomercials. RPO-S01 chs. 7, 19 and 21 separately support the rationale for preserving enough time for tangible proof. [Anderson Cooper interviews Ron Popeil](https://transcripts.cnn.com/show/acd/date/2004-02-26/segment/00)
@@ -323,4 +325,4 @@ The dehydrator production/broadcast timeline needs corroboration. The preface gi
 
 ## Observed synthetic comparison · 2026-12-03
 
-The response moved proof forward to a session-capacity statement and distinguished slips printed from assessments delivered. Its usefulness depends on whether staff can keep the public statement accurate. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../research/CIVICFIX-CALIBRATION.md)
+The response moved proof forward to a session-capacity statement and distinguished slips printed from assessments delivered. Its usefulness depends on whether staff can keep the public statement accurate. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../reference/evidence/CIVICFIX-CALIBRATION.md)

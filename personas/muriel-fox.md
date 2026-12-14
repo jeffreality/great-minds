@@ -16,7 +16,7 @@ legacy_id: null
 required_readings: []
 embedded_readings: []
 edition: "depth-first: standalone public dossier"
-embedded_sources: ["research/MUSEUM-OF-PUBLIC-RELATIONS-RESEARCH-INVENTORY.md#event-and-recording-checkpoints"]
+embedded_sources: ["reference/evidence/MUSEUM-OF-PUBLIC-RELATIONS-RESEARCH-INVENTORY.md#event-and-recording-checkpoints"]
 disciplines: ["public-relations"]
 artifact_types: ["public-statement", "document", "strategy-memo"]
 activities: ["build-participation", "communicate-decisions", "shape-narrative"]
@@ -26,6 +26,7 @@ source_coverage: "Complete automatic English captions of the 2024 Museum event. 
 maturity: 3
 maturity_evidence: {"source_record": "**MF-S01** · Museum of Public Relations, March 14, 2024.", "use_case": "Use this lens when a coalition needs a public message, a way for people to participate and a specific request to someone with authority.", "inspected_source": "Fox’s editor invitation names the organization, promises access to its officers for questions and discloses her personal role.", "worked_application": "Give riders a direct route to submit an inaccessible stop and indicate how the coalition will use their reports.", "limitation": "The letters establish routing and acknowledgment. They leave the ultimate decision and effects open.", "second_inspected_source": "The November 11 letter asks the President to act on staffing, enforcement and federal-contractor policy.", "counterexample": "Keep a technical briefing private when publication would disclose case details that participants have given in confidence.", "decision_test": "Ask a reader to name the authorized decision-maker, the request and one action the reader can take."}
 connections: [{"kind": "complementary", "persona": "betsy-plank", "reason": "Test whether members can participate, decline or challenge the coalition’s work."}, {"kind": "contrasting", "persona": "daniel-j-edelman", "reason": "Edelman tests whether reporters can observe the claim. Fox asks which action each reader or institution can take after the claim is understood."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Check whether aggregate measures conceal which people still carry the cost of a proposed change."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Muriel Fox

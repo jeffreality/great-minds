@@ -11,7 +11,8 @@ domains: ["community", "delight", "brand"]
 aliases: []
 activation: "She helps design releases and creative worlds in which recurring details invite voluntary discovery, interpretation and shared excitement without requiring an insider to understand the basic offering."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Lover"], "work_strengths": ["shared motifs", "discovery", "fandom participation"], "lexicon": ["shared motifs", "discovery", "fandom participation"], "allergies": ["Avoid requiring obsessive engagement to receive value."], "counterweight": "Avoid requiring obsessive engagement to receive value.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/01-taylor-swift.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/01-taylor-swift.md"]
 legacy_id: "L08"
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "TS-R01 · consulted 2026-12-02. Entertainment Weekly’s 2019 
 maturity: 2
 maturity_evidence: {"source_record": "- [Entertainment Weekly: Taylor Swift discusses Easter eggs](https://ew.com/music/2019/05/09/taylor-swift-secrets-album-easter-eggs/) — first-person interview lead.", "use_case": "She helps design releases and creative worlds in which recurring details invite voluntary discovery, interpretation and shared excitement without requiring an insider to understand the basic offering.", "inspected_source": "**TS-R01 · consulted 2026-12-02.** Entertainment Weekly’s 2019 interview companion. Inspected Swift’s quoted explanation and the article’s examples of clothing, color and interviews. The full video was not reviewed. [Taylor Swift on album Easter eggs](https://ew.com/music/2019/05/09/taylor-swift-secrets-album-easter-eggs/)", "worked_application": "**Great Minds worked application (fictional).** For an episodic audio drama, repeat a small bell motif before the character who owns it returns. Keep the uninitiated listener’s sce", "limitation": "Ask listeners to identify the connection and preserve unprompted alternative readings."}
 connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair shared motifs with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by shared motifs against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on shared motifs."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Taylor Swift

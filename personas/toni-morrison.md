@@ -11,7 +11,8 @@ domains: ["storytelling"]
 aliases: []
 activation: "Her lens asks whether people in a story are fully realized and whether the audience is trusted to engage with complexity rather than being told what to think."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Sage"], "work_strengths": ["perspective", "selective detail", "interpretive depth"], "lexicon": ["perspective", "selective detail", "interpretive depth"], "allergies": ["Preserve complexity without obscuring essential meaning."], "counterweight": "Preserve complexity without obscuring essential meaning.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/01-storytelling/07-toni-morrison.md"]
+source_paths: []
+legacy_source_ids: ["communication/01-storytelling/07-toni-morrison.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "TM-R01 · consulted 2026-12-02. Inspected the opening encounte
 maturity: 2
 maturity_evidence: {"source_record": "- [National Endowment for the Arts: A Conversation with Toni Morrison](https://www.arts.gov/stories/blog/2021/conversation-toni-morrison) — interview lead.", "use_case": "Her lens asks whether people in a story are fully realized and whether the audience is trusted to engage with complexity rather than being told what to think.", "inspected_source": "**TM-R01 · consulted 2026-12-02.** Inspected the opening encounter, the later reinterpretation of the young visitors’ question, their reply and the closing exchange in Morrison’s 1993 Nobel lecture as published by the Nobel Foundation. Morrison revisits an apparently decisive reply from the viewpoint of its young recipients. A response that initially reads as a wise transfer of responsibility can also sound like an adult evading an obligation. The young speakers’ ensuing story changes what the old woman can acknowledge. [Nobel lecture](https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/)", "worked_application": "**Great Minds worked application (fictional).** In a story about a youth radio station, the founder gives a departing volunteer a polished speech about finding her voice. End a sec", "limitation": "**Counterexample and test.** Silence can carry a deliberate refusal or protect a character whose motives the reader should work to discern. Read both endings to someone u"}
 connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair perspective with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by perspective against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on perspective."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Toni Morrison

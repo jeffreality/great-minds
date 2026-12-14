@@ -11,7 +11,8 @@ domains: ["copywriting"]
 aliases: []
 activation: "He helps find where compelling-sounding copy fails because readers lack a credible reason to believe it, and how to put the strongest proof where it matters."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage"], "work_strengths": ["evidence", "claim support", "proof"], "lexicon": ["evidence", "claim support", "proof"], "allergies": ["No persuasive claim should outrun its evidence."], "counterweight": "No persuasive claim should outrun its evidence.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/08-copywriting/04-gary-bencivenga.md"]
+source_paths: []
+legacy_source_ids: ["communication/08-copywriting/04-gary-bencivenga.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "GARY-BENCIVENGA-R02 · consulted 2026-12-02. In the tenth Mark
 maturity: 2
 maturity_evidence: {"source_record": "- [Marketing Maxims archive, especially Maxim 10: Prioritize Your Proof!](https://marketingmaxims.com/maxims/list) — author index, checked excerpt.", "use_case": "He helps find where compelling-sounding copy fails because readers lack a credible reason to believe it, and how to put the strongest proof where it matters.", "inspected_source": "**GARY-BENCIVENGA-R02 · consulted 2026-12-02.** In the tenth Marketing Maxim, Bencivenga treats product demand and the buyer’s reason to believe a specific promise as separate concerns. His ranking of causes is a practitioner’s account. [Inspected source](https://marketingmaxims.com/maxims/ten)", "worked_application": "**Great Minds worked application (fictional).** A repair adhesive promises a clean joint on ceramic. Show the preparation and cured joint under the intended load. Ask a buyer which", "limitation": "Narrow the claim to the demonstrated conditions."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair evidence with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by evidence against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on evidence."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Gary Bencivenga

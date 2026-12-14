@@ -1,12 +1,6 @@
 # Project Audit Brief
 
-> Apply `../core/AUDIT-CONTRACT.md` and the selected profile first. Examples are conditional; missing evidence is not N/A. Required outputs apply only to relevant, assessed areas.
-
-Use this only when the repository does not already state these things clearly.
-
-the audit assistant should treat this document as **product intent and owner-supplied assumptions**, not as proof that implementation, demand, or economics match the intent.
-
-Blank fields may be inferred where evidence exists. Never invent certainty.
+Use the [audit contract](../core/AUDIT-CONTRACT.md). Complete only the fields that clarify the request or add to existing project information. Treat this brief as a statement of intent. Check implementation, demand and economics against the available evidence.
 
 ---
 
@@ -266,7 +260,8 @@ Use behavioral/business outcomes where possible.
 
 # Applicability and enterprise context
 
-**Profile:** GENERIC / PERSONAL-EXCELLENCE / SOUTHWEST-TEAM  
+**Review priorities (optional)** [What decision or part of the experience deserves particular attention?]
+
 **Audience/distribution:** public / internal / partner / research / other  
 **Milestone boundary:** prototype / supervised pilot / production / expansion / publication  
 **Sponsor / funding / service / support owners, if known:**  

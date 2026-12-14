@@ -7,5 +7,11 @@ private/
 migration/
 _upstream/
 artifacts/
-upstream/JEFFREY-PR-DRAFT.md
+upstream/*-PR-DRAFT.md
 *.local.md
+/research/
+/docs/qa/
+/voices/*
+!/voices/*.md
+/voices/*.local.md
+/review-packet.md

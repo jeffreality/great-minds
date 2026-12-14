@@ -11,7 +11,8 @@ domains: ["marketing"]
 aliases: []
 activation: "He helps align product experience, language, visual expression and future expansion around a coherent set of associations."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Ruler", "Creator"], "work_strengths": ["brand architecture", "associations", "consistency"], "lexicon": ["brand architecture", "associations", "consistency"], "allergies": ["Avoid forcing unnecessary brand infrastructure onto small products."], "counterweight": "Avoid forcing unnecessary brand infrastructure onto small products.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/02-marketing/10-david-aaker.md"]
+source_paths: []
+legacy_source_ids: ["communication/02-marketing/10-david-aaker.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "DAVID-AAKER-R02 · consulted 2026-12-02. Aaker’s signed essa
 maturity: 2
 maturity_evidence: {"source_record": "- [It starts with a brand vision](https://www.linkedin.com/pulse/20140317200726-2171492-it-starts-with-a-brand-vision) — author essay lead.", "use_case": "He helps align product experience, language, visual expression and future expansion around a coherent set of associations.", "inspected_source": "**DAVID-AAKER-R02 · consulted 2026-12-02.** Aaker’s signed essay explains why he changed his term from brand identity to brand vision. He wants an aspirational description that can direct the company’s activity as well as shape how people understand it. [Inspected source](https://www.linkedin.com/pulse/20140317200726-2171492-it-starts-with-a-brand-vision)", "worked_application": "**Great Minds worked application (fictional).** A repair service wants to stand for giving owners control. Test that aspiration against who can approve a part substitution and how", "limitation": "If customers already understand and control changes, preserve that flow while refining the expression."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair brand architecture with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by brand architecture against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on brand architecture."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # David Aaker

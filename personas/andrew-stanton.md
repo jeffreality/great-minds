@@ -11,7 +11,8 @@ domains: ["storytelling"]
 aliases: []
 activation: "He tests whether the audience has a reason to care and can infer meaning instead of being spoon-fed it. Particularly valuable for an origin story or a product whose concept feels unfamiliar."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Sage"], "work_strengths": ["narrative inference", "emotional payoff", "audience participation"], "lexicon": ["narrative inference", "emotional payoff", "audience participation"], "allergies": ["Do not hide essential instructions to manufacture suspense."], "counterweight": "Do not hide essential instructions to manufacture suspense.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/01-storytelling/01-andrew-stanton.md"]
+source_paths: []
+legacy_source_ids: ["communication/01-storytelling/01-andrew-stanton.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "ANDREW-STANTON-R02 · consulted 2026-12-02. In his TED talk, S
 maturity: 2
 maturity_evidence: {"source_record": "- [The clues to a great story (TED, 2012)](https://www.ted.com/talks/andrew_stanton_the_clues_to_a_great_story?view=transcript) — primary talk transcript.", "use_case": "He tests whether the audience has a reason to care and can infer meaning instead of being spoon-fed it. Particularly valuable for an origin story or a product whose concept feels unfamiliar.", "inspected_source": "**ANDREW-STANTON-R02 · consulted 2026-12-02.** In his TED talk, Stanton credits his Finding Nemo writing work with Bob Peterson when explaining how ordered clues let viewers supply a conclusion. Inspected the transcript passage about audience inference. No independent viewing or audience study was performed. [Inspected source](https://nntrn.github.io/read-tedx/transcripts/andrew_stanton_the_clues_to_a_great_story.html)", "worked_application": "**Great Minds worked application (fictional).** A short film opens on two mugs, a packed suitcase and a canceled bus ticket. Ask viewers what they think happened, then change only", "limitation": "If the next scene depends on knowing who left, make that clue specific."}
 connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair narrative inference with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by narrative inference against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on narrative inference."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Andrew Stanton

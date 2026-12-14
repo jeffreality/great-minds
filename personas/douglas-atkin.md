@@ -11,7 +11,8 @@ domains: ["community"]
 aliases: []
 activation: "He helps make participation progressive: give newcomers a reason to join, a small first step and opportunities for meaningful contribution without demanding premature commitment."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Ruler"], "work_strengths": ["participation pathways", "shared identity", "commitment"], "lexicon": ["participation pathways", "shared identity", "commitment"], "allergies": ["Avoid over-demanding group loyalty."], "counterweight": "Avoid over-demanding group loyalty.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/10-douglas-atkin.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/10-douglas-atkin.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "DA-R01 · consulted 2026-12-02. First-person exchange with Mic
 maturity: 2
 maturity_evidence: {"source_record": "- [CMX interview: Building movements through community action](https://www.cmxhub.com/blog/douglas-atkin-global-director-of-community-at-airbnb-on-building-movements-through-community-action) — practitioner discussion le", "use_case": "He helps make participation progressive: give newcomers a reason to join, a small first step and opportunities for meaningful contribution without demanding premature commitment.", "inspected_source": "**DA-R01 · consulted 2026-12-02.** First-person exchange with Michael Eisenberg, 38:58–42:33, on why guests and hosts joined and how hosts organized meetings. [Douglas Atkin interviewed on Invested](https://www.aleph.vc/content/douglas-atkin)", "worked_application": "**Great Minds worked application (fictional).** A tool library offers a discount for renewals. To test a claim of community, let members propose and organize one repair evening, an", "limitation": "Attendance counts by themselves cannot distinguish the motives."}
 connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair participation pathways with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by participation pathways against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on participation pathways."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Douglas Atkin

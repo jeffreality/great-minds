@@ -27,11 +27,12 @@ maturity_evidence: {"source_record": "The internal copyright page identifies the
 source_coverage: "Continuous introduction and chapters 1–2 prose with chapter 2 captions. Selected chapters 3–33 and coda. Inspected 16 biography reproductions and both faces of RCIN 919013. Continue at chapter 3, On His Own."
 capabilities: [{"skill": "observation", "strength": "bounded-application", "reason": "Pair a visually specific effect with the conditions under which it appears.", "limitation": "Historical examples and visual resemblance supply leads that require project-specific measurement."}, {"skill": "visual-models", "strength": "bounded-application", "reason": "Use alternative views to make a hypothesized mechanism inspectable.", "limitation": "A persuasive view does not certify the mechanism or satisfy formal validation."}]
 connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair visual hypotheses and cross-domain comparisons with a direct test of the causal claim."}, {"kind": "contrasting", "persona": "dieter-rams", "reason": "Use Rams to prioritize intelligibility and finished use when continued study or modeled subtlety threatens delivery."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Leonardo da Vinci
 
-[Research receipt](../research/LEONARDO-DA-VINCI-RESEARCH-RECEIPT.md)
+[Research receipt](../reference/evidence/LEONARDO-DA-VINCI-RESEARCH-RECEIPT.md)
 
 ## How to use this lens
 
@@ -288,4 +289,4 @@ Maturity 3 reflects the inspected source passage, distinct primary workshop or n
 
 ## Observed synthetic comparison · 2026-12-03
 
-The response controlled the test by using the same inert object with and without its tool. The staff-view recommendation mostly converged with the baseline. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../research/CIVICFIX-CALIBRATION.md)
+The response controlled the test by using the same inert object with and without its tool. The staff-view recommendation mostly converged with the baseline. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../reference/evidence/CIVICFIX-CALIBRATION.md)

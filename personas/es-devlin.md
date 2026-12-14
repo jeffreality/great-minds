@@ -11,7 +11,8 @@ domains: ["spatial-computing", "xr", "worldbuilding"]
 aliases: []
 activation: "Make an idea tangible in a spatial sequence and protect the intended audience experience."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Magician", "Creator"], "work_strengths": ["spatial storytelling", "light", "experiential sequence"], "lexicon": ["spatial storytelling", "light", "experiential sequence"], "allergies": ["Do not prioritize spectacle over physical access or task purpose."], "counterweight": "Do not prioritize spectacle over physical access or task purpose.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/ES-DEVLIN.md"]
+source_paths: []
+legacy_source_ids: ["personalities/ES-DEVLIN.md"]
 legacy_id: "L19"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "ES-DEVLIN-R02 · consulted 2026-12-02. In the public lesson tr
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Make an idea tangible in a spatial sequence and protect the intended audience experience.", "inspected_source": "**ES-DEVLIN-R02 · consulted 2026-12-02.** In the public lesson transcript, Devlin connects concentration on a small area of light with the listener’s attention while a story is told. The preview supports a limited staging principle. [Inspected source](https://www.masterclass.com/classes/es-devlin-teaches-turning-ideas-into-art/chapters/storytelling-with-light)", "worked_application": "**Great Minds worked application (fictional).** Light just the workbench during an audio account of a clock repair. Observe whether visitors look toward the mechanism when its soun", "limitation": "If darkness prevents a visitor from finding the caption control, restore that light and test the scene again."}
 connections: [{"kind": "complementary", "persona": "brenda-laurel", "reason": "Pair spatial storytelling with Brenda Laurel’s focus on agency, enacted experience when revising the experience prototype."}, {"kind": "contrasting", "persona": "don-norman", "reason": "Test a choice driven by spatial storytelling against Don Norman’s criteria of perceived actions, conventions."}, {"kind": "unexpected", "persona": "richard-feynman", "reason": "Ask for a mechanism and a prediction that would distinguish it from a plausible rival explanation. Apply this alongside the dossier’s focus on spatial storytelling."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Es Devlin: Ideas expressed through space, light and sequence

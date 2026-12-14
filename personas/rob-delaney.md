@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: []
 activation: "He helps evaluate whether a short social post or comic moment has a recognizable premise, a meaningful surprise and the discipline to end at the payoff."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Jester", "Creator"], "work_strengths": ["comic timing", "unexpected turns", "word economy"], "lexicon": ["comic timing", "unexpected turns", "word economy"], "allergies": ["Not every communication requires humor."], "counterweight": "Not every communication requires humor.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/08-rob-delaney.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/08-rob-delaney.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "RDE-R01 · consulted 2026-12-02. Answers to the questions abou
 maturity: 2
 maturity_evidence: {"source_record": "- [Rob Delaney Twitter interview](https://dailydot.com/rob-delaney-twitter-exclusive-interview) — practitioner interview lead.", "use_case": "He helps evaluate whether a short social post or comic moment has a recognizable premise, a meaningful surprise and the discipline to end at the payoff.", "inspected_source": "**RDE-R01 · consulted 2026-12-02.** Answers to the questions about how Twitter informed his writing and how much material crossed into stand-up. [Daily Dot interview with Rob Delaney](https://dailydot.com/rob-delaney-twitter-exclusive-interview)", "worked_application": "**Great Minds worked application (fictional).** For an audio festival, test a compact payoff first as a social post. Rebuild the live version around the sequence that makes the end", "limitation": "**Boundary and validation.** The account describes his process on the platform at that time. Likes cannot establish that a live audience followed the story."}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair comic timing with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by comic timing against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on comic timing."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Rob Delaney

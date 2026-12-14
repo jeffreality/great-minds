@@ -11,7 +11,8 @@ domains: ["advertising"]
 aliases: []
 activation: "She helps design campaign ideas that remain recognizable and worth revisiting across many executions, rather than requiring a new creative premise for every release."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Ruler"], "work_strengths": ["campaign systems", "recurring premises", "brand continuity"], "lexicon": ["campaign systems", "recurring premises", "brand continuity"], "allergies": ["Continuity must not turn into repetitive execution."], "counterweight": "Continuity must not turn into repetitive execution.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/04-advertising/10-susan-credle.md"]
+source_paths: []
+legacy_source_ids: ["communication/04-advertising/10-susan-credle.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "SCR-R01 · consulted 2026-12-02. Credle’s responses about cr
 maturity: 2
 maturity_evidence: {"source_record": "- [AAF Advertising Hall of Fame interview](https://www.aaf.org/Public/Public/Events/Advertising-Hall-of-Fame/Inductee-Interviews/AHOF_Interview_Susan_Fowler_Credle.aspx) — primary interview, checked excerpt.", "use_case": "She helps design campaign ideas that remain recognizable and worth revisiting across many executions, rather than requiring a new creative premise for every release.", "inspected_source": "**SCR-R01 · consulted 2026-12-02.** Credle’s responses about creative leadership and building M&M’s characters. She credits Charlie Miesmer’s lesson on individual motivation. [AAF Hall of Fame interview with Susan Credle](https://www.aaf.org/Public/Public/Events/Advertising-Hall-of-Fame/Inductee-Interviews/AHOF_Interview_Susan_Fowler_Credle.aspx)", "worked_application": "**Great Minds worked application (fictional).** A local market wants three mascots. Write two unrelated situations in which each character’s choices remain recognizable before comm", "limitation": "**Boundary and validation.** This was a collaborative campaign. The account supports how Credle saw the opportunity and team structure."}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair campaign systems with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by campaign systems against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on campaign systems."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Susan Credle

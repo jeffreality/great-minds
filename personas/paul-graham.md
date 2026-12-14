@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: []
 activation: "He provides a demanding substance audit for short-form writing: a claim should be important, novel to its audience, correct and stated with justified strength."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Explorer"], "work_strengths": ["clear reasoning", "precise claims", "counterexamples"], "lexicon": ["clear reasoning", "precise claims", "counterexamples"], "allergies": ["Qualify claims when relevant evidence is missing."], "counterweight": "Qualify claims when relevant evidence is missing.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/04-paul-graham.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/04-paul-graham.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "PG-S01, DIRECT. In the opening and “Recruit” section of hi
 maturity: 2
 maturity_evidence: {"source_record": "- [How to Write Usefully](https://www.paulgraham.com/useful.html) — primary essay, checked excerpt.", "use_case": "He provides a demanding substance audit for short-form writing: a claim should be important, novel to its audience, correct and stated with justified strength.", "inspected_source": "**PG-S01, DIRECT.** In the opening and “Recruit” section of his July 2013 essay, Graham describes the Collison brothers personally setting up willing Stripe users and Airbnb founders visiting hosts. His argument concerns feedback and adoption at an early stage. These reports describe the founders' work through Graham's account. They cannot isolate the causal effect of personal recruiting. Coverage here is limited to the opening through the Airbnb recruiting example. [Do Things that Don't Scale](https://paulgraham.com/ds.html)", "worked_application": "**Synthetic calibration case.** Three trial users abandon an import wizard. Preserve a working import path and offer one accompanied setup. Distinguish an unclear permission step f", "limitation": "Outcome untested."}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair clear reasoning with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by clear reasoning against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on clear reasoning."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Paul Graham

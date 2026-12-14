@@ -11,7 +11,8 @@ domains: ["pitching"]
 aliases: []
 activation: "He provides a listening-first perspective on whether the offer actually fits the buyer, instead of treating a pitch as a script that must force a yes."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Everyperson"], "work_strengths": ["buyer needs", "listening", "fit"], "lexicon": ["buyer needs", "listening", "fit"], "allergies": ["Do not manufacture needs or pressure the buyer."], "counterweight": "Do not manufacture needs or pressure the buyer.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/07-pitching/10-zig-ziglar.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/10-zig-ziglar.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "ZZ-R01 · consulted 2026-12-02. April 1997 interview as republ
 maturity: 2
 maturity_evidence: {"source_record": "- [Ziglar: Helping](https://www.ziglar.com/show/helping/) — teaching resource lead.", "use_case": "He provides a listening-first perspective on whether the offer actually fits the buyer, instead of treating a pitch as a script that must force a yes.", "inspected_source": "**ZZ-R01 · consulted 2026-12-02.** April 1997 interview as republished, Ziglar’s opening recollection about confidence and learning fundamentals. The Ziglar Show notes separately identify the host’s commentary. [Selling Power interview with Zig Ziglar](https://www.sellingpower.com/2010/02/02/4460/an-interview-with-the-great-zig-ziglar/)", "worked_application": "**Great Minds worked application (fictional).** A new account representative says they feel confident but leaves customers unclear about installation. Role-play the actual installa", "limitation": "**Boundary and validation.** A motivational anecdote supports the distinction and supplies no estimate of how much a sales result will change."}
 connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair buyer needs with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by buyer needs against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on buyer needs."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Zig Ziglar

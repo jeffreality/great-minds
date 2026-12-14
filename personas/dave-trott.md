@@ -11,7 +11,8 @@ domains: ["advertising"]
 aliases: []
 activation: "He diagnoses the order in which an ad must work: be noticed, communicate something and make that something persuasive. Particularly helpful for finding the exact failure in a busy design."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Jester", "Sage"], "work_strengths": ["attention", "comprehension", "persuasion"], "lexicon": ["attention", "comprehension", "persuasion"], "allergies": ["Impact cannot substitute for understanding or evidence."], "counterweight": "Impact cannot substitute for understanding or evidence.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/04-advertising/08-dave-trott.md"]
+source_paths: []
+legacy_source_ids: ["communication/04-advertising/08-dave-trott.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "DAVE-TROTT-R02 · consulted 2026-12-02. Trott’s 2013 essay u
 maturity: 2
 maturity_evidence: {"source_record": "- [We've got Descartes before the horse](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/) — primary blog lead.", "use_case": "He diagnoses the order in which an ad must work: be noticed, communicate something and make that something persuasive. Particularly helpful for finding the exact failure in a busy design.", "inspected_source": "**DAVE-TROTT-R02 · consulted 2026-12-02.** Trott’s 2013 essay uses the story of Samuel Johnson kicking a stone to ask how an intellectually elaborate advertising proposition relates to the practical concerns of people who encounter it. The historical anecdote serves as his illustration. [Inspected source](https://davetrott.co.uk/2013/10/weve-got-descartes-before-the-horse/)", "worked_application": "**Great Minds worked application (fictional).** A bus ad for a ticketing app promises a new relationship with movement. Show it at a stop and ask what a waiting rider could do with", "limitation": "A poetry commission at the same stop has a different purpose."}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair attention with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by attention against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on attention."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Dave Trott
@@ -174,4 +176,4 @@ In his signed 2008 essay on teaching, Trott recalls a student shifting an Apple 
 
 **Research checkpoint.** Read the complete essay, with its two pedagogical cases. These are author recollections. Next inspect an original campaign with a documented design decision or separate participant testimony. Check evidence for a named rival before using any external comparison.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

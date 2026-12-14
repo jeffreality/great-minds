@@ -11,7 +11,8 @@ domains: ["public-relations"]
 aliases: []
 activation: "She gives us a structured way to review response plans when the audience needs timely facts, an accountable owner and useful action rather than defensive language."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Ruler"], "work_strengths": ["crisis communication", "responsibility", "fact discipline"], "lexicon": ["crisis communication", "responsibility", "fact discipline"], "allergies": ["Do not minimize unresolved facts to protect reputation."], "counterweight": "Do not minimize unresolved facts to protect reputation.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/03-public-relations/06-judy-smith.md"]
+source_paths: []
+legacy_source_ids: ["communication/03-public-relations/06-judy-smith.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "JS-R01 · consulted 2026-12-02. Host’s attributed written ac
 maturity: 2
 maturity_evidence: {"source_record": "- [Judy Smith biography](https://www.mcchrystalgroup.com/judy-smith) — practitioner biography/interview lead.", "use_case": "She gives us a structured way to review response plans when the audience needs timely facts, an accountable owner and useful action rather than defensive language.", "inspected_source": "**JS-R01 · consulted 2026-12-02.** Host’s attributed written account of Smith’s comments on rapidly evolving crises involving leaders. The complete video and her clients’ records were outside this inspection. [McChrystal Group conversation summary](https://www.mcchrystalgroup.com/judy-smith)", "worked_application": "**Great Minds worked application (fictional).** A ticketing service double-books a venue. Acknowledge the confirmed duplicate reservations, name a resolution owner and set a time f", "limitation": "**Counterexample and test.** A premature cause can direct the wrong remedy. Before publication, ask the team to identify the basis for each factual assertion and whether"}
 connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair crisis communication with Richard Feynman’s focus on mechanisms, predictions when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by crisis communication against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on crisis communication."}, {"kind": "complementary", "persona": "harold-burson", "reason": "Use Smith’s response discipline once facts change and Burson’s counsel to ask which action leadership should change before it speaks."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Judy Smith
@@ -184,4 +186,4 @@ In the National Press Foundation’s indexed event, Judy Smith describes truthfu
 
 **Research checkpoint.** Inspected the institutional event notes and direct fragments attributed there to Smith. The linked extended transcript and media, Smith & Company’s crisis-response video, and a contemporaneous multi-party case remain priorities. Treat the latter’s landing page as a lead only. [Smith & Company media page](https://www.smithandcompany.com/judy-smith-on-responding-to-a-crisis/)
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

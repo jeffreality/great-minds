@@ -11,7 +11,8 @@ domains: ["naming"]
 aliases: []
 activation: "Systematic naming brief, screening and decision process."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Creator"], "work_strengths": ["naming brief", "systematic screening", "brand architecture"], "lexicon": ["naming brief", "systematic screening", "brand architecture"], "allergies": ["Test comprehension and relevance; do not equate preference or preliminary search with clearance."], "counterweight": "Test comprehension and relevance; do not equate preference or preliminary search with clearance.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/ROB-MEYERSON.md"]
+source_paths: []
+legacy_source_ids: ["personalities/ROB-MEYERSON.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: ["workflows/NAMING-PLAYBOOK.md"]
@@ -26,6 +27,7 @@ source_coverage: "RME-R01 · consulted 2026-12-02. Interview exchanges on the na
 maturity: 2
 maturity_evidence: {"source_record": "- https://www.heirloomagency.com/about-rob-meyerson — biography consulted.", "use_case": "Systematic naming brief, screening and decision process.", "inspected_source": "**RME-R01 · consulted 2026-12-02.** Interview exchanges on the naming brief, geographic use, preliminary screening and comparing finalists. The cited chapter preview ends after its opening. [Verbal Identity with Rob Meyerson](https://www.brandtuned.com/Verbal%20Identity%20with%20Rob%20Meyerson)", "worked_application": "**Great Minds worked application (fictional).** A studio proposes a coined company name for every membership tier. Write the tier’s job on the brief and compare a clear descriptor.", "limitation": "**Boundary and validation.** This interview supplies a naming workflow. Actual clearance requires appropriate professional review in the intended markets."}
 connections: [{"kind": "complementary", "persona": "david-aaker", "reason": "Pair naming brief with David Aaker’s focus on brand architecture, associations when revising the naming brief."}, {"kind": "contrasting", "persona": "jenni-romaniuk", "reason": "Test a choice driven by naming brief against Jenni Romaniuk’s criteria of brand recognition, distinctive assets."}, {"kind": "unexpected", "persona": "susan-kare", "reason": "Sketch a recognizable symbol for the idea and ask a newcomer to identify it without a caption. Apply this alongside the dossier’s focus on naming brief."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Rob Meyerson — rigorous brand naming and selection

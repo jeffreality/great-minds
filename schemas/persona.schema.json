@@ -146,6 +146,13 @@
         }
       }
     },
+    "legacy_source_ids": {
+      "description": "Identifiers from earlier imports, preserved for provenance. These are never opened as files.",
+      "type": "array",
+      "items": {"type": "string", "pattern": "^(?:communication|personalities)/[a-zA-Z0-9_/-]+[.]md$"},
+      "minItems": 1,
+      "uniqueItems": true
+    },
     "source_paths": {
       "type": "array",
       "items": {
@@ -315,11 +322,11 @@
       "uniqueItems": true
     },
     "namespace": {
-      "enum": ["great-minds", "JBB"]
+      "const": "great-minds"
     },
     "qualified_id": {
       "type": "string",
-      "pattern": "^(?:great-minds/[a-z0-9]+(?:-[a-z0-9]+)*|JBB/jeffrey-berthiaume)$"
+      "pattern": "^great-minds/[a-z0-9]+(?:-[a-z0-9]+)*$"
     },
     "legacy_id": {
       "type": [

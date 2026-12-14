@@ -28,6 +28,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -89,8 +93,8 @@
         "limitation": "Keep a pause that reveals their friendship even if it advances neither task."
       },
       "maturity_label": "Developed",
-      "word_count": 1597,
-      "sha256": "d1d4587f0be39f03dd85b56a977e313b0d5e8a09d48417f43568c19c5b2acfb8"
+      "word_count": 1606,
+      "sha256": "4ea088c6b35dfee0b5a05ecbe8778f56a71df144e13bad5a1e57d734964711de"
     },
     {
       "id": "akio-toyoda",
@@ -122,6 +126,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "operations",
         "quality",
@@ -178,8 +186,8 @@
         "limitation": "Observe other sites before estimating frequency or making a fleet-wide change."
       },
       "maturity_label": "Developed",
-      "word_count": 1134,
-      "sha256": "72133fa8940619a455591456b6272fe5c72e63a4df641c7cb7994f5237cbdde6"
+      "word_count": 1141,
+      "sha256": "fc2839833655c573a6dc5314a1b83e04f53fb9274a709cf358cfc5fd84b6977f"
     },
     {
       "id": "al-ries",
@@ -206,6 +214,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing"
       ],
@@ -264,8 +276,8 @@
         "limitation": "If nobody needs late service, a free association alone cannot sustain the offer."
       },
       "maturity_label": "Developed",
-      "word_count": 2187,
-      "sha256": "b97f7d687dda09baca9d52d4ef8bebe27a3abdecb3221c548b9c065f6d184bda"
+      "word_count": 2196,
+      "sha256": "f0fa968a25585a6bb901b22e9f11f823d102e402abf6eb251aade2decc0fd8e7"
     },
     {
       "id": "albert-einstein",
@@ -299,6 +311,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "science",
         "evidence",
@@ -366,8 +382,8 @@
         "decision_test": "Hold the shipment and clock convention fixed, then vary which event marks receipt."
       },
       "maturity_label": "Deep",
-      "word_count": 5006,
-      "sha256": "587023e227a25da128bd8ac9a61339f18230d046c1cc0ff5e5b333620c822743"
+      "word_count": 5012,
+      "sha256": "48db3de4685a85dc3d0b46d5ccbc7dad18efbfff047a5fb258b9ce92fee430fb"
     },
     {
       "id": "alexandra-watkins",
@@ -396,6 +412,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "naming"
       ],
@@ -456,8 +476,8 @@
         "limitation": "If people enjoy it but need the founder to spell it, test another spelling."
       },
       "maturity_label": "Developed",
-      "word_count": 1848,
-      "sha256": "5171be28d27e0969d60aca0f2c840327505c0547ee2ffbc37fae36529e74b35a"
+      "word_count": 1857,
+      "sha256": "980fc853f7c78f296f31ba7409f1af9d1ec085f679361a3c186e8ef631406c4b"
     },
     {
       "id": "ali-abdaal",
@@ -484,6 +504,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video"
       ],
@@ -537,8 +561,8 @@
         "limitation": "A commissioned course with an agreed audience already has a different brief."
       },
       "maturity_label": "Developed",
-      "word_count": 1583,
-      "sha256": "e881523a09cdeb326269f1171e0d84bb1fa2fd8936e2f4ea82903f97713c08de"
+      "word_count": 1592,
+      "sha256": "e8bfe977483e3a9a942f764d9f6377e767b19db831e3ae4c28597c7ad2b0d69d"
     },
     {
       "id": "alvin-wang-graylin",
@@ -569,6 +593,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L07",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "spatial-computing",
         "innovation",
@@ -622,8 +650,8 @@
         "limitation": "It cannot establish supply of new work or long-term demand."
       },
       "maturity_label": "Developed",
-      "word_count": 2874,
-      "sha256": "2051b98ab8ea1aba77f31d21bfd50931cd2f639df65075a6868e938966f5fea5"
+      "word_count": 2883,
+      "sha256": "5fc382b4de0c48ddfd59b304677ab8908256abf78b4d9054a6a83c5f472cec8e"
     },
     {
       "id": "amanda-palmer",
@@ -650,6 +678,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community"
       ],
@@ -699,8 +731,8 @@
         "limitation": "A mailing list or pledge total alone cannot establish a sustainable relationship."
       },
       "maturity_label": "Developed",
-      "word_count": 1616,
-      "sha256": "a20d3243f84cd6aaf8c4030f3bd2c7608237cd11bbb2fdcc12ead51d60b636db"
+      "word_count": 1625,
+      "sha256": "aa8023eccfc95b5b917cd5f7a785d55da4f73b7ab060c4d4b114a918e554dc73"
     },
     {
       "id": "amy-brown",
@@ -727,6 +759,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -774,8 +810,8 @@
         "limitation": "Reserve that approach for a conversational exchange where the factual answer stays unmistakable."
       },
       "maturity_label": "Developed",
-      "word_count": 1621,
-      "sha256": "e9634d70f40c7bd289db7386800e14d9c52e16c8ac0a99de15abe7be3e4c0338"
+      "word_count": 1630,
+      "sha256": "a59702e83df72593f14dc4c00a87cf10cafb773706b7491304b17a1c35ae06aa"
     },
     {
       "id": "andrew-ng",
@@ -808,6 +844,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "ai",
         "engineering",
@@ -881,8 +921,8 @@
         "documented_gaps": "Diagram artwork and the cited external papers were not independently reviewed."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 2075,
-      "sha256": "06f52aac0063a929f0b6b8796b23329b99384d20a7ccbd15c10639fb3f268de6"
+      "word_count": 2081,
+      "sha256": "351d9a54f999dd762b43b87584ccbc510c408b52f4fbaa284c6cf1410c43bd47"
     },
     {
       "id": "andrew-stanton",
@@ -909,6 +949,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -959,8 +1003,8 @@
         "limitation": "If the next scene depends on knowing who left, make that clue specific."
       },
       "maturity_label": "Developed",
-      "word_count": 1766,
-      "sha256": "603ed4bed4ffbf4bc76aca13ea3df830d9aec781c519978be43a43706574bdff"
+      "word_count": 1775,
+      "sha256": "2562d504d064517cf26c21f137a5baef730c8e0f140ccd5fece69fd87da92b63"
     },
     {
       "id": "anthony-sullivan",
@@ -987,6 +1031,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "pitching"
       ],
@@ -1043,8 +1091,8 @@
         "limitation": "Rehearsal can help the presenter keep to time while the claim still needs ordinary-use evidence."
       },
       "maturity_label": "Developed",
-      "word_count": 1623,
-      "sha256": "800fd61f0aa8d65e57ab75a9d485dfe096e7b224c021b0e079d7f348a34d197a"
+      "word_count": 1632,
+      "sha256": "7ab5bd1e740bdc0a72c575e94f1255584d53925ead45972b99be853816307b87"
     },
     {
       "id": "april-dunford",
@@ -1075,6 +1123,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing",
         "positioning",
@@ -1141,8 +1193,8 @@
         "decision_test": "Separate **mentioned**, **evaluated** and **chosen**."
       },
       "maturity_label": "Deep",
-      "word_count": 5451,
-      "sha256": "ade43bc5dcce0d68caa8223ff63bd40cc385e77aae7b7e72770741af33f2aeb4"
+      "word_count": 5460,
+      "sha256": "d5fc0b911a94d3729e288ae24f5d1e575f06ffef30f0c2fcdeecb6ad04b29b9b"
     },
     {
       "id": "arthur-w-page",
@@ -1169,6 +1221,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -1233,8 +1289,8 @@
         "documented_gaps": "Graphic materials, referenced attachments, longer underlying versions of the published excerpts and independent outcome records remain open."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 5208,
-      "sha256": "19a7caefa5495edfd0a0835ad0bd9bd028e48a301ce5e8b07345f2b5b02f9c24"
+      "word_count": 5217,
+      "sha256": "6fbe9826b52a10bc55d063b6e237c140e590510eb1128f2900cd882f9e7dcd0f"
     },
     {
       "id": "barbara-minto",
@@ -1262,6 +1318,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining",
         "leadership"
@@ -1312,8 +1372,8 @@
         "limitation": "Testing whether a reader recalls the headline cannot repair an unsupported inference."
       },
       "maturity_label": "Developed",
-      "word_count": 1650,
-      "sha256": "a9dce002f1333010667d87cd39ab3ebfbd12b49d33b9c2c2d41a5b8f2a79b2d1"
+      "word_count": 1659,
+      "sha256": "d742233031d59888e20fb83e88d59c17b44a44fb8c8eb25722ecdc9c20638a85"
     },
     {
       "id": "benjamin-franklin",
@@ -1345,6 +1405,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "innovation",
         "community",
@@ -1416,8 +1480,8 @@
         "decision_test": "Verify separately who may choose terms, who administers the program, where resources come from and who can publish evidence of a failure."
       },
       "maturity_label": "Deep",
-      "word_count": 4445,
-      "sha256": "9f732f811b5bce798e6fe37fb7caa1fa81377ad6544bb0185300ac8ca66d5504"
+      "word_count": 4451,
+      "sha256": "0ee71ade11051fefb9a064d6452bdf1cb648011fd8029e40c7eb82b8564067b4"
     },
     {
       "id": "betsy-plank",
@@ -1444,6 +1508,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -1494,8 +1562,8 @@
         "decision_test": "Test whether participants can explain how to disagree or request review."
       },
       "maturity_label": "Deep",
-      "word_count": 2139,
-      "sha256": "801ede3c922db9b49b436cbe38a1f1312233142ab70a717b6c099cfe61ccf2b5"
+      "word_count": 2148,
+      "sha256": "f5a6bb30039221646ad73a5a478044bd68294caaafaafa524f4ee3280d6ff754"
     },
     {
       "id": "bill-bernbach",
@@ -1522,6 +1590,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising"
       ],
@@ -1574,8 +1646,8 @@
         "limitation": "Keep the access requirements through that revision."
       },
       "maturity_label": "Developed",
-      "word_count": 2005,
-      "sha256": "1bd366d57729a351c1dbab48be92ae56f17a17a68908c03702787b5a993b8795"
+      "word_count": 2014,
+      "sha256": "23109d2935701eb20d365a9efb5a7c9d7b6aa4c105dda8ff43028077984d0a7b"
     },
     {
       "id": "billy-mays",
@@ -1602,6 +1674,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "pitching"
       ],
@@ -1652,8 +1728,8 @@
         "limitation": "Better timing for the ask cannot answer a missing fit question."
       },
       "maturity_label": "Developed",
-      "word_count": 1488,
-      "sha256": "32353f6115ffa932949cc9bd4a3f8693f3115331449e53174235adc5155f410a"
+      "word_count": 1497,
+      "sha256": "b0a8a395eec544e93606609c19289f3b70dc4b23d73485b6ec0a612b9214b61d"
     },
     {
       "id": "brenda-laurel",
@@ -1686,6 +1762,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L24",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "spatial-computing",
         "interaction",
@@ -1745,8 +1825,8 @@
         "limitation": "**Boundary and validation.** This is a historical team’s interpretation. Its categories require fresh testing with the particular audience, and the commercial outcome can"
       },
       "maturity_label": "Developed",
-      "word_count": 1239,
-      "sha256": "2a64e43cc11d1db283bf83e60085ec9b977acc69d1544e34ea5ea093f10f1728"
+      "word_count": 1246,
+      "sha256": "469d514c8798241878562e33ac483ef1b590005b4ddc7fb52ec0b597c2611c99"
     },
     {
       "id": "bret-victor",
@@ -1776,6 +1856,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining",
         "interaction",
@@ -1828,8 +1912,8 @@
         "limitation": "**Counterexample and decision test.** For a musician judging feel, playback can answer the question better than a timing strip. Keep it as the primary view if learners lo"
       },
       "maturity_label": "Developed",
-      "word_count": 1769,
-      "sha256": "b2ea1b34bb1929d130ba7987a72fdfaae1667197927c995c3466c567ef48dba7"
+      "word_count": 1778,
+      "sha256": "45f502a0b6027a15f600a2311850417650359858930582293b5c494af34fc1bd"
     },
     {
       "id": "brooke-hammerling",
@@ -1856,6 +1940,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -1909,8 +1997,8 @@
         "limitation": "If the editor can answer but still asks why the change matters now, the next evidence needed is a newsworthy development rather than another rewrite."
       },
       "maturity_label": "Developed",
-      "word_count": 2209,
-      "sha256": "610df1fce33dc696a4653fda53dd8e893882b7714d0c251b495053b7d2fe6cc1"
+      "word_count": 2218,
+      "sha256": "514ea9df07e030f5659658a720aacc6e4ecaab85ceaa6dcc4024c4c5eeb77e95"
     },
     {
       "id": "byron-sharp",
@@ -1936,6 +2024,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing"
       ],
@@ -1998,8 +2090,8 @@
         "decision_test": "Record people who fail each step and the actual barrier."
       },
       "maturity_label": "Deep",
-      "word_count": 2817,
-      "sha256": "b695e69318711b956700b07ad88b2f0fc619593e72876d3442f4f2f3e5b5801c"
+      "word_count": 2826,
+      "sha256": "0a19230de85dad879826a3aed4c3ff6309420e56854cfac4565be8230c772cbd"
     },
     {
       "id": "carl-sagan",
@@ -2027,6 +2119,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining",
         "science",
@@ -2137,8 +2233,12 @@
         "documented_gaps": "The draft lists references on scan 3, but scan 490 ends in chapter 22. The listed references are absent from this digital sequence."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 10943,
-      "sha256": "8b8259c53a5fcff0ba4012a7484bf07b6e47b738986cad8297e6faa23a6b8f69"
+      "word_count": 10950,
+      "sha256": "b803fa239775ad980bf6dcf46b7ef51537725e0651d8265e3dc6a02d4e378a11",
+      "voice": {
+        "path": "voices/carl-sagan.md",
+        "sha256": "94347b0d5dfaf658b301e3ef07f4a7e822b6931a866311289816586ef157f143"
+      }
     },
     {
       "id": "casey-neistat",
@@ -2165,6 +2265,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video"
       ],
@@ -2214,8 +2318,8 @@
         "limitation": "A commissioned equipment tutorial may still require planned coverage."
       },
       "maturity_label": "Developed",
-      "word_count": 1584,
-      "sha256": "d3b9b34e288ea33cf9df305623bdf21c15bbfc1c65437d836acff5224d821528"
+      "word_count": 1593,
+      "sha256": "eb7903d9db4e91e3dc67b69149e29a9b778c71ee9f4b755546962e71b6d5d746"
     },
     {
       "id": "cassie-kozyrkov",
@@ -2250,6 +2354,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "decision-science",
         "analytics",
@@ -2312,8 +2420,8 @@
         "limitation": "If schedules are fixed for the season, change the decision brief."
       },
       "maturity_label": "Developed",
-      "word_count": 2457,
-      "sha256": "dbccb3ab4682b1467090f349332ade54c4156435e884c0a4218147c6e8a5cc9e"
+      "word_count": 2464,
+      "sha256": "8ac8dd17ae253d5e0530f514f3a00d5b17c92766490ad796b3049eb27c9fea41"
     },
     {
       "id": "cathy-oneil",
@@ -2348,6 +2456,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "ai",
         "data",
@@ -2411,8 +2523,8 @@
         "limitation": "Merely explaining the formula would leave the allocation loop intact."
       },
       "maturity_label": "Developed",
-      "word_count": 1192,
-      "sha256": "ab8f097b697fef5133830b15b383c9c08c38c1dac1211d513d72763799b6186c"
+      "word_count": 1199,
+      "sha256": "e3673a742b9955130f0a218374ab952ae2027c0ac0af6eaf0095e1019551c39d"
     },
     {
       "id": "charlie-munger",
@@ -2444,6 +2556,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "strategy",
         "decision-science",
@@ -2501,8 +2617,8 @@
         "limitation": "**Counterexample and decision test.** A successful film discovered later does not make the original refusal careless. If reviewers would still decline on the information"
       },
       "maturity_label": "Developed",
-      "word_count": 1206,
-      "sha256": "d924c35f9b94078242a8bc9cfb68ce568acc055ee50aed9b8ee118a685db3e4c"
+      "word_count": 1213,
+      "sha256": "444662dfcb13f0b18c22daa1203ae027e4ee85b9524fc9e5a71ef709629fe7ed"
     },
     {
       "id": "chris-voss",
@@ -2534,6 +2650,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "negotiation",
         "sales",
@@ -2584,8 +2704,8 @@
         "limitation": "**Counterexample and decision test.** A signed delivery date requires explicit confirmation. After exploring the constraint, ask directly about the agreed date. If the pa"
       },
       "maturity_label": "Developed",
-      "word_count": 1242,
-      "sha256": "6fb516b190a126953f36080878b3f18faf5fd4a89c441ff909e3d00a6b682737"
+      "word_count": 1249,
+      "sha256": "5617fbb9630f193b5dfe83891c9bd9112dfd8ca2a2390ed5f6e242425c0e87fb"
     },
     {
       "id": "claude-hopkins",
@@ -2611,6 +2731,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -2670,8 +2794,8 @@
         "documented_gaps": "Original campaign ads, unreported denominators and independent sales results remain open."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 4073,
-      "sha256": "3e83821bce12940db30eb81338700d0a7038264696cb263c13faee10f75c5d5b"
+      "word_count": 4081,
+      "sha256": "af4d22ff8ff1d0458a2482d55723ccdd7131e409a066c4487a6facb4c67e55d2"
     },
     {
       "id": "cleo-abram",
@@ -2700,6 +2824,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video"
       ],
@@ -2750,8 +2878,8 @@
         "limitation": "If only the uplifting ending survives, change the sequence of evidence."
       },
       "maturity_label": "Developed",
-      "word_count": 1611,
-      "sha256": "5c17664495f44a0962bdd18083c9c46b3af128a409b16db92696368307126013"
+      "word_count": 1620,
+      "sha256": "98d0ea8224411d6795ce40e4bfa91b232b19a8006b05f7637db251e33a82fb29"
     },
     {
       "id": "colleen-barrett",
@@ -2782,6 +2910,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community",
         "hospitality",
@@ -2831,8 +2963,8 @@
         "limitation": "**Boundary and validation.** This is the executive’s retrospective account. Passenger outcomes, incidence of abuse and financial impact require independent evidence."
       },
       "maturity_label": "Developed",
-      "word_count": 3492,
-      "sha256": "eca5b0b9b3c315ccce6730798af0cca7b433cb5d5e9aea1927d8d9d8a20cc21f"
+      "word_count": 3501,
+      "sha256": "15cb73897a71219dd20b70f209a27d03ae3993d3fde3ee24241522dc72cff105"
     },
     {
       "id": "dan-wieden",
@@ -2859,6 +2991,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising"
       ],
@@ -2912,8 +3048,8 @@
         "limitation": "If viewers remember the gag but attribute it to a competitor, preserve the timing experiment and change how the product participates."
       },
       "maturity_label": "Developed",
-      "word_count": 1615,
-      "sha256": "e0d777a7e4a22f4742f1b6be08242c8b111876deb6ca0d2d5d79b0f12e73f6a9"
+      "word_count": 1624,
+      "sha256": "c078b58449fff322052700f395ba7d9eec0b147effd854195e264652f77bcafa"
     },
     {
       "id": "daniel-j-edelman",
@@ -2940,6 +3076,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -2993,8 +3133,8 @@
         "documented_gaps": "The book’s commissioned perspective, image-only material and independent outcome measurements remain bounded."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 3381,
-      "sha256": "98844c80446b8f4a210846c80420923e4f34704bed1451865ad829a2bcc311bd"
+      "word_count": 3389,
+      "sha256": "4bdfa95129d30042c05c2855cd7aa87ed581b490d352c982a6becf387ef7e0e1"
     },
     {
       "id": "dave-trott",
@@ -3021,6 +3161,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising"
       ],
@@ -3074,8 +3218,8 @@
         "limitation": "A poetry commission at the same stop has a different purpose."
       },
       "maturity_label": "Developed",
-      "word_count": 1965,
-      "sha256": "d5b7921c31c19562d1c997a89549856c0c21308866f0d9c9881133065fbd7f0b"
+      "word_count": 1974,
+      "sha256": "5df068d32448d10cd8ee205bc1ad79ea6b5610fdae0b88a296ab5505c6fdbd3b"
     },
     {
       "id": "david-aaker",
@@ -3102,6 +3246,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing"
       ],
@@ -3161,8 +3309,8 @@
         "limitation": "If customers already understand and control changes, preserve that flow while refining the expression."
       },
       "maturity_label": "Developed",
-      "word_count": 1616,
-      "sha256": "24e9ae27457a8f76936cdb64dcee83159fde08d322ccec4595617003a7f7c135"
+      "word_count": 1625,
+      "sha256": "f4992b7f69c12618ce8921e0a45d4fdd166759ac31abe6c5a5ddedce4f4937d4"
     },
     {
       "id": "david-carson",
@@ -3191,6 +3339,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L18",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "design"
       ],
@@ -3239,8 +3391,8 @@
         "limitation": "Keep a clear conventional listing inside for time and venue."
       },
       "maturity_label": "Developed",
-      "word_count": 2841,
-      "sha256": "1b25606e7a94fe8f4a43988f0b8c6f3a3ec02eaed86892f2d388bbfe012d18fb"
+      "word_count": 2850,
+      "sha256": "98fa9d4e476ce1dcb66078369884d6030da1ef0ab87e63255e5f59e66eab3c1b"
     },
     {
       "id": "david-ogilvy",
@@ -3268,6 +3420,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising",
         "positioning"
@@ -3333,8 +3489,12 @@
         "documented_gaps": "Exact Southbank wording on those two pages remains unverified."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 5949,
-      "sha256": "f0e9a65336e7e5038747f1830cd9e071f37cc18cd29ed96ffa5b8b1bd02f22a4"
+      "word_count": 6005,
+      "sha256": "1129a3f83f733abfa8178425956c371ed8d9dde966fa301a299292cdcbd77a02",
+      "voice": {
+        "path": "voices/david-ogilvy.md",
+        "sha256": "df6db4c81e2659ba249fbd3d364f335c54a63ca3830d094be74fd57fabc7bb7d"
+      }
     },
     {
       "id": "david-placek",
@@ -3363,6 +3523,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "naming"
       ],
@@ -3417,8 +3581,8 @@
         "limitation": "This checks comprehension, leaving availability and trademark clearance to qualified review."
       },
       "maturity_label": "Developed",
-      "word_count": 1795,
-      "sha256": "41cbdc903037ca0aa65d53c4ea2ab37c21f20aecbfe5b1895b87b601d03339af"
+      "word_count": 1804,
+      "sha256": "4cfc7a53aa29e1a41942bda487ef3653deda175f70e165732e520b8cb07327bb"
     },
     {
       "id": "derek-muller",
@@ -3447,6 +3611,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video"
       ],
@@ -3495,8 +3663,8 @@
         "limitation": "If learners repeat the correction but cannot explain the new case, distinguish recall from a changed model."
       },
       "maturity_label": "Developed",
-      "word_count": 1613,
-      "sha256": "7691c9bb9c0373bad2a37da44b5cafc4f68c1744559b67406b6d3e7ad2160ae1"
+      "word_count": 1622,
+      "sha256": "4001308322de412901edd1b2d953d9bb7cd834d3f020b39539ab8892cac8a0f3"
     },
     {
       "id": "derek-sivers",
@@ -3525,6 +3693,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community",
         "hospitality",
@@ -3585,8 +3757,8 @@
         "decision_test": "Ask the proposer to demonstrate one useful migration, retain the existing roadmap and reconsider after observing the result."
       },
       "maturity_label": "Deep",
-      "word_count": 1987,
-      "sha256": "9bee55bac5300de671495f3d7f8f848573af139e17856c851fa36ab3054bdb7b"
+      "word_count": 1996,
+      "sha256": "ecdbcf50330e5710ba0f5d19859897aade852b8fa4189defa03187fd397cb6ea"
     },
     {
       "id": "dickie-bush",
@@ -3613,6 +3785,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -3666,8 +3842,8 @@
         "limitation": "The timer defines the exercise, not readiness."
       },
       "maturity_label": "Developed",
-      "word_count": 1538,
-      "sha256": "e1bc5dcbdea91d3d23899b8ed75c8c5ddcd57ccb721af80d997069ce73294858"
+      "word_count": 1547,
+      "sha256": "87bbecce4a9a83554dcbfd1f886b8d3823e58bcb555844ddb7f4d0e1aa235b85"
     },
     {
       "id": "dieter-rams",
@@ -3698,6 +3874,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L21",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "design",
         "ux",
@@ -3759,8 +3939,8 @@
         "limitation": "The proposed device is fictional."
       },
       "maturity_label": "Developed",
-      "word_count": 2172,
-      "sha256": "a41be33889122b09fba02c68277b556bcdb37b212a56556b2056953f8ad641c2"
+      "word_count": 2181,
+      "sha256": "f252c81ef9c202c7ab8bbd705f2d4d02450c75820981fab550b025748fc39a5d"
     },
     {
       "id": "don-norman",
@@ -3795,6 +3975,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L22",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "ux",
         "design",
@@ -3845,8 +4029,8 @@
         "limitation": "This transfer has not been user-tested."
       },
       "maturity_label": "Developed",
-      "word_count": 5682,
-      "sha256": "e61ae04e7aa388698c608a603da8f1f45c468f9e6bdf5984b61a1ad7110294c0"
+      "word_count": 5689,
+      "sha256": "8f1a0e8b57195e36390a360a7ed285c8b140816e35d90daff05841e18b6fbabc"
     },
     {
       "id": "douglas-atkin",
@@ -3873,6 +4057,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community"
       ],
@@ -3926,8 +4114,8 @@
         "limitation": "Attendance counts by themselves cannot distinguish the motives."
       },
       "maturity_label": "Developed",
-      "word_count": 1660,
-      "sha256": "586eda467c12528c5009207759614a4cd15558bfe55d409f75a00190079045ec"
+      "word_count": 1669,
+      "sha256": "acdb4570c0198831a622990ccbb81afc26327ede7af06d95a75741452d236cc6"
     },
     {
       "id": "drayton-bird",
@@ -3954,6 +4142,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -4009,8 +4201,8 @@
         "limitation": "Ask the editor what evidence they would examine next."
       },
       "maturity_label": "Developed",
-      "word_count": 1606,
-      "sha256": "1ad9a27e1d8b85cd4e9882d3909853a0b9dcd0e929b69a1babed904944ea2988"
+      "word_count": 1615,
+      "sha256": "f4f36d208bf751456495c41595ad2e5bbaf5e35103a9c19eca14aeb01de19197"
     },
     {
       "id": "edward-bernays",
@@ -4037,6 +4229,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -4092,8 +4288,8 @@
         "decision_test": "Give a reader the original record and ask them to explain what the organization requests, who gave permission to be named and how to challenge the claim."
       },
       "maturity_label": "Deep",
-      "word_count": 2947,
-      "sha256": "df08c058c434a7756b9b9b00eef253f5267b1b51c2060749c1a78365ec29e787"
+      "word_count": 2956,
+      "sha256": "1168bd2fd9c6aef2cefd6bbaa3e1a0f85a82c5a77fb0301fa5da293b68add080"
     },
     {
       "id": "edward-tufte",
@@ -4124,6 +4320,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L02",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining",
         "data-visualization",
@@ -4186,8 +4386,8 @@
         "decision_test": "Test the proposed graphic with those three questions and record lookup errors as well as time."
       },
       "maturity_label": "Deep",
-      "word_count": 3467,
-      "sha256": "b8217d55aef4966ad87a5b0c2741c39d10e56b614e3b35a4d7710fb343ee095a"
+      "word_count": 3476,
+      "sha256": "b7e5a85a9ed4edb2c72f78e15f44f738746be540f82aebe996594df6a7958039"
     },
     {
       "id": "elon-musk",
@@ -4220,6 +4420,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "engineering",
         "product",
@@ -4294,8 +4498,8 @@
         "decision_test": "If commissioning exposes an unbudgeted critical dependency, compare options before increasing irreversible spend."
       },
       "maturity_label": "Deep",
-      "word_count": 6071,
-      "sha256": "ef8f192bc979012e59f7ad283393adea16715d4e1ff51d2b3f0252b1431b1c96"
+      "word_count": 6077,
+      "sha256": "d638862d8c87f541dba02dab70a37a32c64728cc053279bc240f85b2099d9510"
     },
     {
       "id": "es-devlin",
@@ -4326,6 +4530,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L19",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "spatial-computing",
         "xr",
@@ -4383,8 +4591,8 @@
         "limitation": "If darkness prevents a visitor from finding the caption control, restore that light and test the scene again."
       },
       "maturity_label": "Developed",
-      "word_count": 2918,
-      "sha256": "394a9a1329744765b5d37a0639a39a9a7f98f8d06ec82dd9218c394a4e78fb3d"
+      "word_count": 2927,
+      "sha256": "5202e67b8322df76d44cfa3e02a5bcf8717b55113e4f01ab2e5829bddc64ef31"
     },
     {
       "id": "estee-lauder",
@@ -4417,6 +4625,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing",
         "brand",
@@ -4474,8 +4686,8 @@
         "limitation": "**Counterexample and decision test.** A buyer who ordered a gift may pass the whole parcel on. Treat no repeat order from that buyer as inconclusive. If recipients rememb"
       },
       "maturity_label": "Developed",
-      "word_count": 1158,
-      "sha256": "df863fc80147741332ba2d84692cb4186bf242f915838ae2fb33af3ac1e96da9"
+      "word_count": 1165,
+      "sha256": "0a3ff7fdd9d0b184d7fb0d9da67275348400d67ed71ba027d44ccc6c01dea46f"
     },
     {
       "id": "eugene-schwartz",
@@ -4502,6 +4714,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -4567,8 +4783,8 @@
         "limitation": "A novel design can also introduce a use nobody had considered, so a weak response to one headline alone cannot disprove demand."
       },
       "maturity_label": "Developed",
-      "word_count": 2089,
-      "sha256": "60d68697628b847969824f2f167f6dc88351ba95be60eec047b098b0ec6fbc8b"
+      "word_count": 2098,
+      "sha256": "034054f62295c608955ddf00c68682897abfa05e9a338109e93e348570211951"
     },
     {
       "id": "fei-fei-li",
@@ -4603,6 +4819,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "ai",
         "spatial-computing",
@@ -4653,8 +4873,8 @@
         "limitation": "If curators disagree about whether a vessel is a ship or a pot, settle the catalog meaning before expanding labeling work."
       },
       "maturity_label": "Developed",
-      "word_count": 4728,
-      "sha256": "dad933294913c1d8f8b7fc27b19273c8a6b7d1655545000530281a3d09da3183"
+      "word_count": 4735,
+      "sha256": "2b9058e9d262760728b72c7e35053562103606d4c99a54cf552427a5183c8c8b"
     },
     {
       "id": "fred-rogers",
@@ -4691,6 +4911,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "education",
         "experience-design",
@@ -4800,8 +5024,12 @@
         "documented_gaps": "The complete shooting scripts and the full text of the three books remain unexamined."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 9172,
-      "sha256": "16720f315c1cf7b2dcbd7ad697f89a9e2547cb26e3fe8ca9d72126eecbc8b258"
+      "word_count": 9179,
+      "sha256": "de8154424cb1463d2fa94b7200f7fecfccdb838d1d1b39b2e700334d94a673a8",
+      "voice": {
+        "path": "voices/fred-rogers.md",
+        "sha256": "766f2eab6329d7279deb02f708039a1a65605175ce61afd914f814237010454e"
+      }
     },
     {
       "id": "gary-bencivenga",
@@ -4827,6 +5055,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -4881,8 +5113,8 @@
         "limitation": "Narrow the claim to the demonstrated conditions."
       },
       "maturity_label": "Developed",
-      "word_count": 1637,
-      "sha256": "f5c7ce81f92946c2af8017f8c08737afa56fd90157521c578dee68180b49c1ef"
+      "word_count": 1646,
+      "sha256": "df52deba8e7a2bf016829b56ab8f59ee3e02f89b5f25a9ae5a0dfd4c2250cfe9"
     },
     {
       "id": "gary-halbert",
@@ -4909,6 +5141,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -4962,8 +5198,8 @@
         "limitation": "Cost the groups separately."
       },
       "maturity_label": "Developed",
-      "word_count": 1521,
-      "sha256": "314bd829be4576246bfea1afc0bc9b9a5beba680120be65a3e192234454c6c88"
+      "word_count": 1530,
+      "sha256": "a428cea77603176eb41e0ddf14de10dc2e46b522e2e51be3d0028c1351eb9e28"
     },
     {
       "id": "geoffrey-moore",
@@ -4990,6 +5226,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing"
       ],
@@ -5045,8 +5285,8 @@
         "limitation": "A commissioning partner might instead value the opportunity to design that procedure."
       },
       "maturity_label": "Developed",
-      "word_count": 2069,
-      "sha256": "3bf8d19c61d569dbe072a36468b3a6c1afbb4f0a75459d3321071f15c5029e61"
+      "word_count": 2078,
+      "sha256": "1019394147db6cb2451ebcc8eb54836600d72ca59109882dda6126c387896f7e"
     },
     {
       "id": "grant-morrison",
@@ -5077,6 +5317,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling",
         "creative-direction",
@@ -5159,8 +5403,12 @@
         "documented_gaps": "Meaney's proposed identity of the two objects remains an interpretation to check against canon and scripts."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 19335,
-      "sha256": "c12531c1c7c1e65a4fd0d2cadbe066aec430814fe21de48968a486c3737f414e"
+      "word_count": 19399,
+      "sha256": "2cc1cea15fb758fb60a7c2ac832fff8688d6455c49e8c26a5e54b5347836b127",
+      "voice": {
+        "path": "voices/grant-morrison.md",
+        "sha256": "8d44f4251d52f382b9e695b5510c6053a163549e3da28931e19c05281cf06967"
+      }
     },
     {
       "id": "grant-sanderson",
@@ -5189,6 +5437,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining"
       ],
@@ -5238,8 +5490,8 @@
         "limitation": "**Counterexample and decision test.** The ring construction has a known geometry. A finer grid cannot correct an inaccurate shoreline survey. If a learner says resolution"
       },
       "maturity_label": "Developed",
-      "word_count": 1717,
-      "sha256": "7f1613e053810455742d17e27533fbff321cd97f13458452b559bd33881c8053"
+      "word_count": 1726,
+      "sha256": "73ac60a0cdbc0ebb6b2c5eb6aaa174487b2d9091720b042d511a3477844819e6"
     },
     {
       "id": "greg-hahn",
@@ -5268,6 +5520,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L14",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "creative-direction"
       ],
@@ -5315,8 +5571,8 @@
         "limitation": "If the intended relationship depends on watching from the start, revise the loop."
       },
       "maturity_label": "Developed",
-      "word_count": 2847,
-      "sha256": "1cd92ce3ae1b9549d178db641c6343d67fdf49c390a84d02c1ea6c38b1db66d5"
+      "word_count": 2856,
+      "sha256": "076477045229df897c7951815b65a1f1da6781069dc45a488b4dbfe5a4419f34"
     },
     {
       "id": "guy-kawasaki",
@@ -5343,6 +5599,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "pitching"
       ],
@@ -5391,8 +5651,8 @@
         "limitation": "A data-room review serves a different purpose and can retain detailed exhibits for study."
       },
       "maturity_label": "Developed",
-      "word_count": 1610,
-      "sha256": "eb417ac47b3f056022a135cc778dcf1033b67dcb30a6583ba89d1c56ff485702"
+      "word_count": 1619,
+      "sha256": "9768559fddf0f8c600d2aa42810bee2bab7510cc31241974253c7fd09ad08950"
     },
     {
       "id": "hans-rosling",
@@ -5419,6 +5679,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining"
       ],
@@ -5469,8 +5733,8 @@
         "limitation": "The dataset, viewer response and distribution remain to be observed."
       },
       "maturity_label": "Developed",
-      "word_count": 1632,
-      "sha256": "dd7dd95c0f09fef157b70d89409a427d128f3ebe6335eab753eaf66d97edddff"
+      "word_count": 1641,
+      "sha256": "13342142a149b8ac5b1b7c8f02468d4b444ccf64f6069fabbdd1a49fd923b971"
     },
     {
       "id": "harold-burson",
@@ -5497,6 +5761,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -5553,8 +5821,8 @@
         "decision_test": "Check whether repeat failures actually declined after the correction."
       },
       "maturity_label": "Deep",
-      "word_count": 2492,
-      "sha256": "a0ed8c3a6e191f3bfd4a40f934a29601f3108041c3a74a8573c90cf934d60aa1"
+      "word_count": 2501,
+      "sha256": "9427144bd1bc3ce202cc4a3ffb38fec872a8cdee23118b60a305dad8e69e7f11"
     },
     {
       "id": "hayao-miyazaki",
@@ -5585,6 +5853,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling",
         "delight",
@@ -5642,8 +5914,8 @@
         "limitation": "Discovering the story in production has a real coordination cost."
       },
       "maturity_label": "Developed",
-      "word_count": 1747,
-      "sha256": "7892b4461ad704cce074fda6b9a6741029ce9fb1af7c6e50816087d56a938293"
+      "word_count": 1756,
+      "sha256": "587431eefc287af699be62e64b46a7f18290fb10441146948e1c51ea6c5452cb"
     },
     {
       "id": "henneke-duistermaat",
@@ -5670,6 +5942,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -5717,8 +5993,8 @@
         "limitation": "**Counterexample and falsifier.** A technician buying for a studio might need the sample format first to determine compatibility. If benefit-led variants conceal that dec"
       },
       "maturity_label": "Developed",
-      "word_count": 1982,
-      "sha256": "5ecab7173cedfd633adfca96f1f3927b1d1b241a4116e170db28af8347a10b28"
+      "word_count": 1991,
+      "sha256": "8f01738c22c00e60f297bb4a9268b819b5e887ba67f1f1e28bc6ac60b17bf6f2"
     },
     {
       "id": "herb-kelleher",
@@ -5750,6 +6026,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "leadership",
         "hospitality",
@@ -5806,8 +6086,8 @@
         "limitation": "**Boundary and validation.** Compare matched cases with permission and protect individual privacy. Equal wording in an employee handbook cannot demonstrate equal access t"
       },
       "maturity_label": "Developed",
-      "word_count": 1938,
-      "sha256": "f6f3286f076537c06bb959b7f982105696e78e617b036ec80238d1df3ffb58b3"
+      "word_count": 1945,
+      "sha256": "eef6b38a0bea5b4eb470509239f89f0cf008b6cb94f58ddffd9159de3b4591c8"
     },
     {
       "id": "horst-schulze",
@@ -5840,6 +6120,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "hospitality",
         "customer-experience",
@@ -5896,8 +6180,8 @@
         "limitation": "Record who can arrange the proper remedy."
       },
       "maturity_label": "Developed",
-      "word_count": 1581,
-      "sha256": "9641332ae4ed1b4b22cc0eb4fd6c5c11617601546e3b39c8d84a9fedac6cb973"
+      "word_count": 1588,
+      "sha256": "e6f1dd1b5d041724e81ce6285ecd5e78875f1e5d1336a0ce6ba5baa8ad1cd542"
     },
     {
       "id": "howard-luck-gossage",
@@ -5924,6 +6208,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising"
       ],
@@ -5983,8 +6271,8 @@
         "limitation": "If the decision belongs to a different body, rewrite the route to participation before treating reply counts as influence."
       },
       "maturity_label": "Foundation",
-      "word_count": 2018,
-      "sha256": "daa57f56d9e9fbb24b973f4e90d213ba4736717442fc0353a3aab8e145e5d19e"
+      "word_count": 2027,
+      "sha256": "031218689433052fddd607d97909c0aa8466d6634792aa119203e7e473ca3fe1"
     },
     {
       "id": "ira-glass",
@@ -6011,6 +6299,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -6064,8 +6356,112 @@
         "limitation": "**Counterexample and test.** A safety announcement needs its instruction immediately. Ask listeners what question they wanted answered and whether delaying the explanatio"
       },
       "maturity_label": "Developed",
-      "word_count": 1636,
-      "sha256": "613e52b19ad5224a22dba39944b4eee15aa9e4ff2dc484c09b34190f6ba2e9c3"
+      "word_count": 1645,
+      "sha256": "a9512de4a364a1f4ed97b8f69fdbd0605a17cbed8451754a41e7cc0dea7f7af5"
+    },
+    {
+      "id": "ivan-chermayeff",
+      "qualified_id": "great-minds/ivan-chermayeff",
+      "name": "Ivan Chermayeff",
+      "path": "personas/ivan-chermayeff.md",
+      "required_readings": [
+        "techniques/VISUAL-PLEASURE.md",
+        "workflows/VISUAL-IDENTITY-CREATION.md"
+      ],
+      "embedded_readings": [],
+      "domains": [
+        "design",
+        "brand",
+        "creative-direction",
+        "whimsy"
+      ],
+      "aliases": [],
+      "activation": "Discover visual metaphor and playful juxtaposition through collage, found shapes and economical symbol design.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer"
+      ],
+      "work_strengths": [
+        "visual metaphor",
+        "collage",
+        "playful juxtaposition",
+        "symbol abstraction"
+      ],
+      "status": "Multiple firsthand or visual sources, original applications and bounded source coverage.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "design",
+        "brand",
+        "creative-direction",
+        "whimsy"
+      ],
+      "artifact_types": [
+        "icon",
+        "design-prototype",
+        "campaign"
+      ],
+      "activities": [
+        "develop-concepts",
+        "critique-design",
+        "prototyping"
+      ],
+      "thinking_approaches": [
+        "visual-reasoning",
+        "creative-reframing",
+        "playful-exploration"
+      ],
+      "capabilities": [
+        {
+          "skill": "visual-symbols",
+          "strength": "bounded-application",
+          "reason": "Generate an economical symbol through relationships between familiar fragments.",
+          "limitation": "A collage heuristic need not describe any specific studio commission."
+        },
+        {
+          "skill": "creative-reframing",
+          "strength": "bounded-application",
+          "reason": "Find a useful second reading inside an ordinary shape.",
+          "limitation": "Unexpected associations can require cultural context."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "paul-rand",
+          "reason": "Use constrained play and keep the juxtaposition legible."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "tom-geismar",
+          "reason": "Check whether preserving a singular identifier outweighs adding another reading."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "susan-kare",
+          "reason": "Test that a meaningful interval persists at icon size."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "First-person collage account and selected collage, NBC and Smithsonian imagery. Studio cases are credited collectively where appropriate.",
+      "maturity_evidence": {
+        "source_record": "## Source record and coverage",
+        "use_case": "## When to invite",
+        "inspected_source": "IC-S01 · Cut and Paste",
+        "worked_application": "## Worked application",
+        "limitation": "A collage heuristic supplies possibilities and leaves the provenance of any particular studio solution open.",
+        "second_inspected_source": "IC-S02 · Cooper Hewitt memorial",
+        "counterexample": "## Counterexample",
+        "decision_test": "## Decision test"
+      },
+      "maturity_label": "Deep",
+      "word_count": 1203,
+      "sha256": "501e9ae9bfa64d4ae8c7f4cf36d93c183cbc9de5d3ffccc16fe60b8087d2ff9a"
     },
     {
       "id": "ivy-lee",
@@ -6092,6 +6488,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -6142,8 +6542,8 @@
         "decision_test": "Ask which claims a rider can verify, which results the operator controls, and which observations a reporter can check against the operator’s explanation."
       },
       "maturity_label": "Deep",
-      "word_count": 2266,
-      "sha256": "2d35f6cd29f8150a9b35703da70f7047db3a66eaf83f25d0a58ed90a22cd9232"
+      "word_count": 2275,
+      "sha256": "ded84fb35f10345b0822dbfb48fbb13e4813a357f7e45fc6e5dd56a0bc3ba259"
     },
     {
       "id": "jack-butcher",
@@ -6170,6 +6570,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -6217,8 +6621,8 @@
         "limitation": "**Counterexample and test.** A tiny diagram can conceal units or an exception. Preserve the labeled table where decisions depend on exact values."
       },
       "maturity_label": "Developed",
-      "word_count": 1559,
-      "sha256": "659b84a2e577d43b660e741552b848e1f0b099293b933151d496a31054e4d79a"
+      "word_count": 1568,
+      "sha256": "6ad803ae69d41576765e7be48a8dd602ab8684dcab0c5792045706cb6e174075"
     },
     {
       "id": "jane-mcgonigal",
@@ -6253,6 +6657,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "games",
         "delight",
@@ -6304,8 +6712,8 @@
         "limitation": "**Counterexample and test.** A single aggregate score could conceal who lacks alternatives. Compare the reasons each group gives and label every scenario measure as hypot"
       },
       "maturity_label": "Developed",
-      "word_count": 1097,
-      "sha256": "6c5624bdab402a967adf1e8194cdb10f6da9dc1d2fb7287005ded68188356b4d"
+      "word_count": 1104,
+      "sha256": "d679c66c2f21df406e62dbda677d4391b9d2f2f7f2633a067a8eb39851aa020c"
     },
     {
       "id": "jeff-goodby",
@@ -6334,6 +6742,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L11",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising"
       ],
@@ -6381,12 +6793,12 @@
         "limitation": "**Counterexample and test.** An interruption that frightens visitors or hides the invitation undercuts the show. Preserve the straightforward entry point and ask visitors"
       },
       "maturity_label": "Developed",
-      "word_count": 2881,
-      "sha256": "9d087aeeccb6eff4a6555b083ad00a0835b57905b1ad1426c14ae97a45d70139"
+      "word_count": 2890,
+      "sha256": "c16369153ee8e362dd7292d5c4d78346e0be4648194765e7d9448967b78a478d"
     },
     {
       "id": "jeffrey-berthiaume",
-      "qualified_id": "JBB/jeffrey-berthiaume",
+      "qualified_id": "great-minds/jeffrey-berthiaume",
       "name": "Jeffrey Berthiaume",
       "path": "personas/jeffrey-berthiaume.md",
       "required_readings": [],
@@ -6486,8 +6898,12 @@
         "limitation": "A concept description cannot establish that a device shipped or that visitors understood it."
       },
       "maturity_label": "Developed",
-      "word_count": 2510,
-      "sha256": "76fbd86e509a5da673eddada3c8be4182212ba44812e25df92dbe882c138c653"
+      "word_count": 2571,
+      "sha256": "0ecd2b286f3b5d2a7205c72acfa139c7fc725deee6da31b1796927408fc4ca50",
+      "voice": {
+        "path": "voices/jeffrey-berthiaume.md",
+        "sha256": "9a04f6a1ef64e75ae46eda015ac07b25bf7b648bf97f2b0ba474f25c36091a71"
+      }
     },
     {
       "id": "jenni-romaniuk",
@@ -6516,6 +6932,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing",
         "brand",
@@ -6582,8 +7002,8 @@
         "documented_gaps": "Full readings of *Better Brand Health* and *Building Distinctive Brand Assets* remain pending."
       },
       "maturity_label": "Comprehensive",
-      "word_count": 3076,
-      "sha256": "fbd102fdf7a4c95a53d86b83dba4188a71ca3bf5b91808d9f44a42ea13f96efa"
+      "word_count": 3085,
+      "sha256": "ce3dae210d639e58ea0b652e93c9820df10fe671baa9f4b8255a277f1dd66422"
     },
     {
       "id": "jensen-huang",
@@ -6616,6 +7036,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "engineering",
         "ai",
@@ -6681,8 +7105,8 @@
         "limitation": "**Counterexample and decision test.** A one-off short with newly built materials may have almost no migration cost. If the old workflow already delivers finals on time an"
       },
       "maturity_label": "Developed",
-      "word_count": 1307,
-      "sha256": "eb7fcb856cfe4105581881a1c55fa62158863b1bce16c79f12d3776248c9b4ea"
+      "word_count": 1314,
+      "sha256": "be2e2d71aa19cc5c474cab2a004047bacbc974da9f23abb9b854d1068055a278"
     },
     {
       "id": "jim-henson",
@@ -6717,6 +7141,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "delight",
         "worldbuilding",
@@ -6768,8 +7196,8 @@
         "limitation": "**Boundary and validation.** Proposed transfer exercise. The interview supports the film mechanism, while its value for an exhibition needs an audience test."
       },
       "maturity_label": "Developed",
-      "word_count": 1217,
-      "sha256": "893642eb20cffa833dbc843f3d5c2c4711ead28d8d6ed68fb8f3748b1fd42d74"
+      "word_count": 1224,
+      "sha256": "ffd0c07076d6aa153c3cf86ac8763c9121d660beefc74a8c94c8d62df43aeda8"
     },
     {
       "id": "jimmy-donaldson",
@@ -6798,6 +7226,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video"
       ],
@@ -6852,8 +7284,8 @@
         "limitation": "**Counterexample and test.** A deliberate pause can make an outcome legible. Ask viewers to explain the reveal before shortening it again. The interview supplies no unive"
       },
       "maturity_label": "Developed",
-      "word_count": 1567,
-      "sha256": "6c156d56cbf12bf7d2080ef339e9be30ab2da0ca22affc74b5ce8a84e015939b"
+      "word_count": 1576,
+      "sha256": "2c2d71896558da7388bc18216d870b2a588e39d23699a16405487b30b9143ffe"
     },
     {
       "id": "joanna-wiebe",
@@ -6882,6 +7314,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -6945,8 +7381,8 @@
         "decision_test": "Identify the primary action and downstream qualification measure before seeing results, and record exposure and denominators."
       },
       "maturity_label": "Deep",
-      "word_count": 4737,
-      "sha256": "71037ef9a588f6dd3478e01f789fe9bc32bf957ff7061aaaf2322a0617dea332"
+      "word_count": 4746,
+      "sha256": "3367e3f09ed19ea18dd6950d7d03e931826a113b8bdbfd8b2b8bd90f6b09f7a6"
     },
     {
       "id": "john-caples",
@@ -6973,6 +7409,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -7022,8 +7462,8 @@
         "limitation": "**Counterexample and test.** An invented success story presented as testimony would misrepresent the offer. Compare qualified trial requests and understanding of the comm"
       },
       "maturity_label": "Developed",
-      "word_count": 2006,
-      "sha256": "1c368231a464cbee2488f3640f498c3f4da40d5c8e66bf2bf083b6c12e299ab8"
+      "word_count": 2015,
+      "sha256": "2014af3f2236bb10b32005335f25c078edef060c061aea6edf863d4e1b0f5bfd"
     },
     {
       "id": "john-hegarty",
@@ -7054,6 +7494,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L17",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising",
         "naming",
@@ -7114,8 +7558,8 @@
         "limitation": "This test supplies no automatic case for buying television time."
       },
       "maturity_label": "Developed",
-      "word_count": 4274,
-      "sha256": "51230aa15cd7eea976aaa6070e9dda4c0d31a6c1b10ecb56bfb166687daab9c0"
+      "word_count": 4283,
+      "sha256": "c3de11740d488bf86021dbfd9e4b7371186e5373b177a0e471ed806b1ac7e721"
     },
     {
       "id": "johnny-harris",
@@ -7142,6 +7586,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video"
       ],
@@ -7195,8 +7643,8 @@
         "limitation": "**Counterexample and test.** Chronology may be essential to demonstrate custody. Have viewers reconstruct the order and distinguish footage showing a change from footage"
       },
       "maturity_label": "Developed",
-      "word_count": 1610,
-      "sha256": "8ef7c06d4c852ff035d12f8b46b0e463dc751db4fd7b9aa6474538b0376f9fc4"
+      "word_count": 1619,
+      "sha256": "76764f04264d12a853b9aa89049f10cba1e6a16823f60e2a439394e165bda951"
     },
     {
       "id": "jono-bacon",
@@ -7226,6 +7674,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community",
         "open-source"
@@ -7281,8 +7733,8 @@
         "limitation": "**Counterexample and test.** A short entry task is wasteful if staff cannot act on contributions. Compare accepted corrections and time to a useful response with raw sign"
       },
       "maturity_label": "Developed",
-      "word_count": 1895,
-      "sha256": "522c1230b05578cab039ed741c1ddfe3a0bfb6872c705368dab4225faf8304b9"
+      "word_count": 1904,
+      "sha256": "9466a71a8f542170db33e9f76ca268e6ea74562b752e4281244b503def8e5f3a"
     },
     {
       "id": "jony-ive",
@@ -7315,6 +7767,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "design",
         "product",
@@ -7365,8 +7821,8 @@
         "limitation": "**Boundary and validation.** A workshop experiment inferred from an interview. It does not establish a particular Apple or LoveFrom product-development sequence."
       },
       "maturity_label": "Developed",
-      "word_count": 1158,
-      "sha256": "845219530c54eb4cc3d0dd421bd82e87df0ed71ffb9abd37db31fc037f62de1d"
+      "word_count": 1165,
+      "sha256": "223e43fdb8de6b8d7874cb1508cccc739895d63236847a2ef4214cea8c7cd10a"
     },
     {
       "id": "joseph-sugarman",
@@ -7393,6 +7849,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -7457,8 +7917,8 @@
         "limitation": "**Counterexample and test.** Burying the price behind a sequence of teases undermines the purchase decision. Keep direct routes to terms and proof and observe where reade"
       },
       "maturity_label": "Developed",
-      "word_count": 1918,
-      "sha256": "e34d0807996f0108c4eb5302f19a6617eedab685f5d80b471f278790a2560009"
+      "word_count": 1927,
+      "sha256": "91513a06ceea657460b6f871548596d8043d82bfca917461cf9e2b353abde2ed"
     },
     {
       "id": "judy-smith",
@@ -7485,6 +7945,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -7543,8 +8007,8 @@
         "limitation": "**Counterexample and test.** A premature cause can direct the wrong remedy. Before publication, ask the team to identify the basis for each factual assertion and whether"
       },
       "maturity_label": "Developed",
-      "word_count": 2132,
-      "sha256": "5546e1bdc0445b0bacecd70cfc7f3f2a499af435f401ecf0b2716c89eac7a28d"
+      "word_count": 2141,
+      "sha256": "bdbac2cbaafd257626d223ff2d70d0f3d931cfd1eaecb26d3aac795b4307a377"
     },
     {
       "id": "julia-child",
@@ -7573,6 +8037,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining",
         "education",
@@ -7631,8 +8099,8 @@
         "limitation": "**Counterexample and test.** An expert may already be fluent in the shortcut. Ask for an unaided crop, then choose which demonstration they need. Track recovery from a ba"
       },
       "maturity_label": "Developed",
-      "word_count": 1690,
-      "sha256": "a30805a2a63e9655b8dc052be1a02954bb80ae2a6142e401b26c649b693bfede"
+      "word_count": 1699,
+      "sha256": "72786c0f035de7d7733cf671e71bcf4663433dc210651764943732943463f9bf"
     },
     {
       "id": "katelyn-bourgoin",
@@ -7659,6 +8127,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -7712,8 +8184,8 @@
         "limitation": "**Counterexample and test.** Readers may choose a specific person while institutional buyers need continuity. Check the two groups separately before transferring a founde"
       },
       "maturity_label": "Developed",
-      "word_count": 1585,
-      "sha256": "140d808001f09c5fbf5f82c3c334bc88fac0f605be62252fe062a95f20e23dd0"
+      "word_count": 1594,
+      "sha256": "e7c7579a258ac8ab978688b28b806152f0fe5f8f43f31682da7f94bdf8783a29"
     },
     {
       "id": "ken-blanchard",
@@ -7745,6 +8217,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "leadership",
         "hospitality",
@@ -7807,8 +8283,8 @@
         "limitation": "**Boundary and validation.** Blanchard's remembered answers from groups are informal observations. Check the decision path in a real case before redesigning authority or"
       },
       "maturity_label": "Developed",
-      "word_count": 1973,
-      "sha256": "fa8a40723afc61147fa0ae033e0467baad2f36153ecb5f1c123534d33acf5262"
+      "word_count": 1980,
+      "sha256": "4e84580a2a06bec1fe2e80cf89a03be048710bc971533f2893c1d6c0a1ee1d5e"
     },
     {
       "id": "kevin-kelly",
@@ -7835,6 +8311,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community"
       ],
@@ -7882,8 +8362,8 @@
         "limitation": "Test one edition and track contribution and repeat orders before expanding."
       },
       "maturity_label": "Developed",
-      "word_count": 1609,
-      "sha256": "fb8c4deebb72e215c65b59e9b33e4e626619857049f9f6af53bddd5239d3e3eb"
+      "word_count": 1618,
+      "sha256": "d92ab673521fc9fc5f56371886718e1ab04e14eea242cc2a3318dea04c16a5c3"
     },
     {
       "id": "kurt-vonnegut",
@@ -7910,6 +8390,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -7958,8 +8442,8 @@
         "limitation": "**Counterexample and test.** An ambiguous turn is valuable if the story earns it. Ask whether readers can name the uncertainty and its stakes without forcing them to agre"
       },
       "maturity_label": "Developed",
-      "word_count": 1559,
-      "sha256": "4e862c4dd403a1e3cfe45a317079ada41f3d2c42d6fe594e2b9c1234d7c1e86d"
+      "word_count": 1568,
+      "sha256": "d1424d9e5f23ff13a51c4c689d80651923f46955b34675106418b72aa5673727"
     },
     {
       "id": "lady-gaga",
@@ -7986,6 +8470,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community"
       ],
@@ -8039,8 +8527,8 @@
         "limitation": "**Counterexample and test.** Recognition can survive surface repetition while the story stagnates. Ask new listeners to follow the relationship without relying on previou"
       },
       "maturity_label": "Developed",
-      "word_count": 1581,
-      "sha256": "bfc9e1c6d6aae7d0d0a5248b2c09c022f872eab265901ee5b17d69063f34d2cc"
+      "word_count": 1590,
+      "sha256": "2227c4b7fe67714aa8fb1d6859e1471e11834dd12785929b9d1dd90ba638acd3"
     },
     {
       "id": "lee-soo-man",
@@ -8087,6 +8575,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "culture",
         "creative-direction",
@@ -8199,8 +8691,8 @@
         "decision_test": "### LSM-M03 · Work backward from the audience’s missing action"
       },
       "maturity_label": "Deep",
-      "word_count": 9869,
-      "sha256": "65fe572359a6757aaad4ec84b5d3fb9cc98dd4a0047fd4857c475bea5ad3671f"
+      "word_count": 9881,
+      "sha256": "a6bbb734332a7a862b34c7617600aedc55724065d822b43f0cb443e2544f0afd"
     },
     {
       "id": "leo-burnett",
@@ -8227,6 +8719,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising"
       ],
@@ -8281,8 +8777,8 @@
         "limitation": "**Counterexample and test.** A beautifully matched image and sentence still need operational evidence. Keep the simpler factual sign if the more dramatic treatment implie"
       },
       "maturity_label": "Developed",
-      "word_count": 1633,
-      "sha256": "73dc71ef12fb7c6282ec7fe663e491544f45342f178eb8ce7c13bb97cefb4073"
+      "word_count": 1642,
+      "sha256": "0bee51d9b81b3f75cb5bcca5f7aad5963db096726b680fc534ed39c042fcd1d2"
     },
     {
       "id": "leonardo-da-vinci",
@@ -8316,6 +8812,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "design",
         "science",
@@ -8382,8 +8882,8 @@
         "decision_test": "If an alternative path predicts the same result, choose a different perturbation or leave the causal claim open."
       },
       "maturity_label": "Deep",
-      "word_count": 7341,
-      "sha256": "13b3d6d763addfeb648c8ffeb6f926bbb27c8c3c88a5b3ee57bfeea03d2c966f"
+      "word_count": 7347,
+      "sha256": "b661bc334e8fef1b083f42d255b3622dc4fb18eceb51b6dd70c534d394b0ce4f"
     },
     {
       "id": "lori-greiner",
@@ -8410,6 +8910,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "pitching"
       ],
@@ -8462,8 +8966,8 @@
         "limitation": "**Counterexample and test.** If reuse depends on washing logistics, brevity must leave room for that constraint. Confident recall of the name alone cannot establish buyer"
       },
       "maturity_label": "Developed",
-      "word_count": 1603,
-      "sha256": "69738363f12234a6c5d9da23e6eb29da1198a6505a7278537b714037c9084d30"
+      "word_count": 1612,
+      "sha256": "15f0ee4360b9756cf4243be2e45aae1315c39954d0fdd3e2e1c180dcb7326e4d"
     },
     {
       "id": "lulu-cheng-meservey",
@@ -8490,6 +8994,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -8554,8 +9062,8 @@
         "limitation": "**Counterexample and test.** The founder may lack knowledge of working conditions in the factory. Route that question to the people who observed the process and test whet"
       },
       "maturity_label": "Developed",
-      "word_count": 1992,
-      "sha256": "aa7b88d1d5ccaa999c690283eeba77b206c7caf993d02018c7d69fa4c59d4952"
+      "word_count": 2001,
+      "sha256": "edf8734711ee7dc1e6027c487faffebd8fa963e14843d5b72ee8fe0489cff917"
     },
     {
       "id": "malcolm-gladwell",
@@ -8584,6 +9092,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L06",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -8632,8 +9144,8 @@
         "limitation": "**Counterexample and test.** An intriguing analogy supplies a question only. Verify local travel and usage evidence before attributing effects to the closure."
       },
       "maturity_label": "Developed",
-      "word_count": 2811,
-      "sha256": "19eacf8b98aca2b7aa238a2006ad8fb08a75d37ded36c01f0defca1e1a7824d7"
+      "word_count": 2820,
+      "sha256": "d065b400a8429ae4013dedbbb329636943a6e91f1613a1279a2564d5cee273c3"
     },
     {
       "id": "margit-wennmachers",
@@ -8660,6 +9172,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -8721,8 +9237,8 @@
         "limitation": "**Counterexample and test.** A reporter may reach a different conclusion. The revision succeeds when the story can be checked independently and sources can discuss what t"
       },
       "maturity_label": "Developed",
-      "word_count": 2035,
-      "sha256": "e1ff8fe60ac035e60e35093c9e9716af7a2eebb2a281adab6bb517fa0b1c268f"
+      "word_count": 2044,
+      "sha256": "b3bf677b85de4db058d971b9ea5ac14cab7b5c86be5d6680998e00483a7c76df"
     },
     {
       "id": "mark-ritson",
@@ -8749,6 +9265,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing"
       ],
@@ -8802,8 +9322,8 @@
         "limitation": "**Counterexample and test.** A broadly distributed offer can justify reaching both. State what capacity or cost constraint would make the proposed exclusion unnecessary."
       },
       "maturity_label": "Developed",
-      "word_count": 1581,
-      "sha256": "62aa1b2831b123786d7835a9e9e304d0acb98d34192dc58c8ee28f4f77ddabbe"
+      "word_count": 1590,
+      "sha256": "4f57492d16e290fdb80d4efb8f783a22db6a9834fde8393b7818e24a112b7464"
     },
     {
       "id": "mark-rober",
@@ -8833,6 +9353,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video",
         "innovation",
@@ -8883,8 +9407,8 @@
         "limitation": "**Counterexample and test.** An entertaining disguise could receive applause without improving the task. Compare the original and modified setup under the same conditions"
       },
       "maturity_label": "Developed",
-      "word_count": 1667,
-      "sha256": "64d9df02813557cda6460b95023033f3817471d1372108bddaa286e545a797df"
+      "word_count": 1676,
+      "sha256": "112649281f8c175189841c258e0c44073a26da051f1c58ab74e1937d48795f02"
     },
     {
       "id": "marques-brownlee",
@@ -8913,6 +9437,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video"
       ],
@@ -8966,8 +9494,8 @@
         "limitation": "**Counterexample and test.** A reviewer using one device daily may miss the cost of switching. Ask a second user to reproduce the reconnection sequence before claiming a"
       },
       "maturity_label": "Developed",
-      "word_count": 1650,
-      "sha256": "a81f5528a15e66016046a5fb5d0a37fc05c5f47e5615dc1d9cc1f48f01e7b9ea"
+      "word_count": 1659,
+      "sha256": "345ac1e57272ed44cdc92ba871538cf5af141fb3edc92e9178f6fa68f4984361"
     },
     {
       "id": "mary-wells-lawrence",
@@ -8994,6 +9522,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising"
       ],
@@ -9055,8 +9587,117 @@
         "decision_test": "Compare audience explanation, completion and recovery, plus the staff’s time and ability to repeat the interaction."
       },
       "maturity_label": "Deep",
-      "word_count": 4335,
-      "sha256": "b4b3d411475d0168a4192036bf783bdccd7d15d9ea6f7a22437ed862cba040a9"
+      "word_count": 4343,
+      "sha256": "708ffed1672bf8542e5258ec30afc58a00e85d3dbb37ecdc945f0b56d818aa21"
+    },
+    {
+      "id": "massimo-vignelli",
+      "qualified_id": "great-minds/massimo-vignelli",
+      "name": "Massimo Vignelli",
+      "path": "personas/massimo-vignelli.md",
+      "required_readings": [
+        "techniques/VISUAL-PLEASURE.md",
+        "workflows/VISUAL-IDENTITY-CREATION.md"
+      ],
+      "embedded_readings": [],
+      "domains": [
+        "design",
+        "brand",
+        "creative-direction",
+        "experience-design"
+      ],
+      "aliases": [],
+      "activation": "Build coherent typographic systems through grid, proportion, hierarchy, identity equity and use tests.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "typography",
+        "grid",
+        "proportion",
+        "signage",
+        "hierarchy",
+        "print composition"
+      ],
+      "status": "Source-indexed dossier with systematic coverage of the stated public research corpus and explicit gaps.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "design",
+        "brand",
+        "creative-direction",
+        "experience-design"
+      ],
+      "artifact_types": [
+        "system-design",
+        "design-prototype",
+        "document"
+      ],
+      "activities": [
+        "develop-concepts",
+        "critique-design",
+        "prototyping"
+      ],
+      "thinking_approaches": [
+        "visual-reasoning",
+        "systems-thinking",
+        "task-observation"
+      ],
+      "capabilities": [
+        {
+          "skill": "coherence",
+          "strength": "bounded-application",
+          "reason": "Build a small durable grammar for real content and formats.",
+          "limitation": "Systematic order can favor an internal model over lived geography."
+        },
+        {
+          "skill": "restraint",
+          "strength": "bounded-application",
+          "reason": "Use differences in scale, spacing and weight intentionally.",
+          "limitation": "A narrow aesthetic vocabulary may suppress meaningful expression."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "tom-geismar",
+          "reason": "Check whether the rule preserves a recognizable asset through adoption."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "milton-glaser",
+          "reason": "Retain ornament or ambiguity when it supplies genuine cultural meaning."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "steve-krug",
+          "reason": "Observe a real reading or navigation task before generalizing from a beautiful diagram."
+        }
+      ],
+      "maturity": 4,
+      "source_coverage": "Section-indexed Canon study with credited subway map inspection and comparison against NPS production histories and institutional sources.",
+      "maturity_evidence": {
+        "source_record": "## Source record and coverage",
+        "use_case": "## When to invite",
+        "inspected_source": "MV-S01 · The Vignelli Canon",
+        "worked_application": "## Worked application",
+        "limitation": "A coherent representation may still mismatch the user's mental model.",
+        "second_inspected_source": "MV-S02 · Subway map and guide",
+        "counterexample": "## Counterexample",
+        "decision_test": "## Decision test",
+        "source_crosswalk": "## Source crosswalk",
+        "systematic_coverage": "PDF indices are one-based viewer pages.",
+        "documented_gaps": "## Remaining research"
+      },
+      "maturity_label": "Comprehensive",
+      "word_count": 1578,
+      "sha256": "dea5fcb82f3e37aee65db7825d4361bea0e5e98fbd1d9e7b949b9cbaac0640be"
     },
     {
       "id": "matthew-dicks",
@@ -9083,6 +9724,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -9132,8 +9777,8 @@
         "limitation": "**Counterexample and test.** A factual incident timeline may need exact chronology. Preserve it beside the story and ask readers to name the change in understanding separ"
       },
       "maturity_label": "Developed",
-      "word_count": 1601,
-      "sha256": "efa78ccccb9cc5271caac078d4661c63955edd936368487d12c0eeeb9ffa4748"
+      "word_count": 1610,
+      "sha256": "04a9becb4cfc85f0b1db30cbab8f339a213c9d486db1001342a76d01fb40b80b"
     },
     {
       "id": "michael-porter",
@@ -9166,6 +9811,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "strategy",
         "competitive-position",
@@ -9222,8 +9871,116 @@
         "limitation": "**Counterexample and test.** A substitute that exists in principle may be unacceptable to this customer. Test whether a real buying decision shifted and what requirement"
       },
       "maturity_label": "Developed",
-      "word_count": 1883,
-      "sha256": "464ac40f3b04bf01a1a1d4deead194dbdfb1fb518c21727a7819cc81b961f515"
+      "word_count": 1890,
+      "sha256": "960fb7a21b4447aad604c0c7a92c35e9445efe842c8d238cdbd4f08b33054800"
+    },
+    {
+      "id": "milton-glaser",
+      "qualified_id": "great-minds/milton-glaser",
+      "name": "Milton Glaser",
+      "path": "personas/milton-glaser.md",
+      "required_readings": [
+        "techniques/VISUAL-PLEASURE.md",
+        "workflows/VISUAL-IDENTITY-CREATION.md"
+      ],
+      "embedded_readings": [],
+      "domains": [
+        "design",
+        "brand",
+        "creative-direction",
+        "culture",
+        "ethics"
+      ],
+      "aliases": [],
+      "activation": "Bring humanity, beauty, expressive illustration and cultural memory into visual identity.",
+      "archetypal_roles": [
+        "Creator",
+        "Explorer",
+        "Lover"
+      ],
+      "work_strengths": [
+        "visual beauty",
+        "humanity",
+        "illustration",
+        "ornament",
+        "expressive typography"
+      ],
+      "status": "Multiple firsthand or visual sources, original applications and bounded source coverage.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "design",
+        "brand",
+        "creative-direction",
+        "culture",
+        "ethics"
+      ],
+      "artifact_types": [
+        "design-prototype",
+        "campaign",
+        "creative-brief"
+      ],
+      "activities": [
+        "develop-concepts",
+        "critique-design",
+        "prototyping"
+      ],
+      "thinking_approaches": [
+        "visual-reasoning",
+        "perspective-taking",
+        "creative-reframing"
+      ],
+      "capabilities": [
+        {
+          "skill": "human-touches",
+          "strength": "bounded-application",
+          "reason": "Find expressive visual material in particular human and cultural experience.",
+          "limitation": "References can carry divergent meanings."
+        },
+        {
+          "skill": "expression",
+          "strength": "bounded-application",
+          "reason": "Use an expressive field alongside a legible anchor.",
+          "limitation": "Ornament can strain small formats."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "pum-lefebure",
+          "reason": "Turn a human reference into an expression with a particular point of view."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "massimo-vignelli",
+          "reason": "Use typography and system restraint as a control for density."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "arthur-w-page",
+          "reason": "Check whether the organization's conduct supports a humane visual promise."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Designer essays and comparative inspection of the I ♥ NY sketch, board and Dylan poster. Push Pin and New York magazine covered through institutional context.",
+      "maturity_evidence": {
+        "source_record": "## Source record and coverage",
+        "use_case": "## When to invite",
+        "inspected_source": "MGV-S01 · Ten Things I Have Learned",
+        "worked_application": "## Worked application",
+        "limitation": "Personal or local cultural memory cannot be projected onto a new audience.",
+        "second_inspected_source": "MGV-S03 · I ♥ NY",
+        "counterexample": "## Counterexample",
+        "decision_test": "## Decision test"
+      },
+      "maturity_label": "Deep",
+      "word_count": 1348,
+      "sha256": "35c16173f21a2ea63248803b0e4dbbef511ac47ec9e88128ff32282eaeb84dfc"
     },
     {
       "id": "morgan-housel",
@@ -9250,6 +10007,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -9304,8 +10065,8 @@
         "limitation": "**Counterexample and test.** A compressed opening that omits the scope of a failure can mislead. Keep the caveat in sight and ask a reader who is affected before choosing"
       },
       "maturity_label": "Developed",
-      "word_count": 1577,
-      "sha256": "c6b61321e43b501d9d7d3f0260784641d4345f222035e5999663b17cc2062ffe"
+      "word_count": 1586,
+      "sha256": "0586286188ee1d824e0af6dbba918013cf6eef3326382a21f2aebfc1b814a5fd"
     },
     {
       "id": "muriel-fox",
@@ -9332,6 +10093,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "public-relations"
       ],
@@ -9393,8 +10158,8 @@
         "decision_test": "Ask a reader to name the authorized decision-maker, the request and one action the reader can take."
       },
       "maturity_label": "Deep",
-      "word_count": 2123,
-      "sha256": "758d8c4f5d6509bacd338a2527029af8c441b62cae68cf52a3c96fa026eea0c7"
+      "word_count": 2130,
+      "sha256": "62ec58f17491a6dc0ab891c0145e0263a7ed38ea3ccbe671193ee4e8640e1eff"
     },
     {
       "id": "nancy-duarte",
@@ -9422,6 +10187,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "pitching",
         "leadership"
@@ -9480,8 +10249,8 @@
         "limitation": "**Counterexample and test.** When people need to verify exact figures during the meeting, keep the table accessible. Ask listeners to state both the decision and the evid"
       },
       "maturity_label": "Developed",
-      "word_count": 1878,
-      "sha256": "ce33b65f0c217a9351f30136fe8a370acbf1ea1f0d65ac49bbc066b88a3f912a"
+      "word_count": 1887,
+      "sha256": "221304d7bceac92b4bee86a84970a260075d5ef229ea81d4cf041cef858e2629"
     },
     {
       "id": "naval-ravikant",
@@ -9507,6 +10276,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -9554,8 +10327,8 @@
         "limitation": "**Counterexample and test.** An aphorism can collapse legal or accounting distinctions. Ask someone to apply the revised sentence to a contributor who leaves before using"
       },
       "maturity_label": "Developed",
-      "word_count": 1520,
-      "sha256": "523c1a6030cc9af8a381ea71db43e17eda44ffa035a6bb92a75a0dc4c9de222e"
+      "word_count": 1529,
+      "sha256": "79ac15f4349ebcd2472bfd61676af5903d3edf55b3e954d19f07ffc180b539b2"
     },
     {
       "id": "neal-stephenson",
@@ -9586,6 +10359,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L04",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "spatial-computing",
         "innovation",
@@ -9642,8 +10419,8 @@
         "limitation": "**Counterexample and test.** A missing safeguard can be a purposeful source of conflict. Ask whether the events follow from the rules established in the story before assu"
       },
       "maturity_label": "Developed",
-      "word_count": 2871,
-      "sha256": "1fa8613e4ca0eff7dc8095033a505a496a24041a7d5712b33ba4d2c488e0b536"
+      "word_count": 2880,
+      "sha256": "dbbff61cac4929b968569f22bbfad774d8155e41e57dd6e4c235c502365428d7"
     },
     {
       "id": "neil-gaiman",
@@ -9672,6 +10449,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L05",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -9725,8 +10506,8 @@
         "limitation": "**Counterexample and decision test.** A class learning how to evaluate historical sources has a specific shared reading task. Keep a required passage where it serves that"
       },
       "maturity_label": "Developed",
-      "word_count": 2934,
-      "sha256": "bc65ae7d938ea549c9ecef9bd20c92bcd57c4ef5257216252f41800ff67cdd7d"
+      "word_count": 2943,
+      "sha256": "cc7e775371b7615b1b2dc4485713359bc9782454ecf7ed51cf5bd9f741e42c22"
     },
     {
       "id": "nils-leonard",
@@ -9755,6 +10536,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L13",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "creative-direction"
       ],
@@ -9812,8 +10597,8 @@
         "limitation": "**Counterexample and test.** Sometimes a client needs dependable execution of an agreed system. Confirm that constraint openly and compare the two sketches against the ac"
       },
       "maturity_label": "Developed",
-      "word_count": 2896,
-      "sha256": "9436de740bf49506db8d5b106bab7bf568f78d4335a4d214ab8313dd6a603a19"
+      "word_count": 2905,
+      "sha256": "d1fdba12ac94e0c355d01c2334c640917170dcdf3daa7e74c9f1453b69a113c8"
     },
     {
       "id": "oprah-winfrey",
@@ -9846,6 +10631,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling",
         "brand",
@@ -9897,8 +10686,8 @@
         "limitation": "**Counterexample and decision test.** For a two-minute service announcement, a clear script may be essential. If the conversation buries the closure date or leaves listen"
       },
       "maturity_label": "Developed",
-      "word_count": 1185,
-      "sha256": "3709f1784a76129f4a7832a205e36ea462d8824d767a18f2cc4c2ccc7aeb54d2"
+      "word_count": 1192,
+      "sha256": "0fed314a0c90126189740d795f105b6346e87f64e94a34834b5e845f9d914cbe"
     },
     {
       "id": "patty-mccord",
@@ -9930,6 +10719,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "organizational-culture",
         "enterprise",
@@ -9991,8 +10784,8 @@
         "limitation": "**Counterexample and test.** A rarely read report can still support an essential control. Check the obligations and downstream users before replacing it and compare decis"
       },
       "maturity_label": "Developed",
-      "word_count": 1752,
-      "sha256": "494ac67ffb517d4f5da0626bdc725f83b9463de0cef43ab534289b9596b0ab65"
+      "word_count": 1759,
+      "sha256": "82206aa388c318b49a6b2660883d9f8727096a56a822e0ad22c26847e46f0c06"
     },
     {
       "id": "paul-graham",
@@ -10019,6 +10812,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -10072,8 +10869,218 @@
         "limitation": "Outcome untested."
       },
       "maturity_label": "Developed",
-      "word_count": 1818,
-      "sha256": "924a432fd0aedfaa41111feab3bf20f6c9c77f92972a709db1d279cf07f8c6e4"
+      "word_count": 1827,
+      "sha256": "e1713674e32c96e6e2a4dbc2d96be299933e3a3e3856cc1abdc9b11331b14853"
+    },
+    {
+      "id": "paul-rand",
+      "qualified_id": "great-minds/paul-rand",
+      "name": "Paul Rand",
+      "path": "personas/paul-rand.md",
+      "required_readings": [
+        "techniques/VISUAL-PLEASURE.md",
+        "workflows/VISUAL-IDENTITY-CREATION.md"
+      ],
+      "embedded_readings": [],
+      "domains": [
+        "design",
+        "brand",
+        "creative-direction",
+        "whimsy"
+      ],
+      "aliases": [],
+      "activation": "Invent logo concepts through constrained play, visual wit, juxtaposition and letterform relationships.",
+      "archetypal_roles": [
+        "Creator",
+        "Jester"
+      ],
+      "work_strengths": [
+        "logo creation",
+        "visual wit",
+        "letterform juxtaposition",
+        "graphic discovery"
+      ],
+      "status": "Multiple firsthand or visual sources, original applications and bounded source coverage.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "design",
+        "brand",
+        "creative-direction",
+        "whimsy"
+      ],
+      "artifact_types": [
+        "icon",
+        "design-prototype",
+        "presentation"
+      ],
+      "activities": [
+        "develop-concepts",
+        "critique-design",
+        "prototyping"
+      ],
+      "thinking_approaches": [
+        "visual-reasoning",
+        "playful-exploration",
+        "creative-reframing"
+      ],
+      "capabilities": [
+        {
+          "skill": "visual-identity",
+          "strength": "bounded-application",
+          "reason": "Develop a graphic relationship that remains interesting after its premise is understood.",
+          "limitation": "Prominence and exposure can confound recognition."
+        },
+        {
+          "skill": "creative-exploration",
+          "strength": "bounded-application",
+          "reason": "Use constraints to generate surprising letter or image relationships.",
+          "limitation": "A puzzle can overtax a recognition task."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "sagi-haviv",
+          "reason": "Check the play against differentiation, relevant exposure and reproduction."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "milton-glaser",
+          "reason": "Allow culturally specific or elaborate expression when economy leaves no emotional charge."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "susan-kare",
+          "reason": "Try a reduced edition without sacrificing the graphic relation."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Rand’s essays, interviews, NeXT material and IBM logo history. Full books and production sketch runs remain open.",
+      "maturity_evidence": {
+        "source_record": "## Source record and coverage",
+        "use_case": "## When to invite",
+        "inspected_source": "PR-S01 · Design and the Play Instinct",
+        "worked_application": "## Worked application",
+        "limitation": "A witty campaign can afford a longer decoding interval than an every-use identifier.",
+        "second_inspected_source": "PR-S03 · NeXT presentation materials",
+        "counterexample": "## Counterexample",
+        "decision_test": "## Decision test"
+      },
+      "maturity_label": "Deep",
+      "word_count": 1402,
+      "sha256": "1eab7d4b391d1ef9492504ff1a1900f237e02918b10ae78ead23706c74a6623b"
+    },
+    {
+      "id": "paula-scher",
+      "qualified_id": "great-minds/paula-scher",
+      "name": "Paula Scher",
+      "path": "personas/paula-scher.md",
+      "required_readings": [
+        "techniques/VISUAL-PLEASURE.md",
+        "workflows/VISUAL-IDENTITY-CREATION.md"
+      ],
+      "embedded_readings": [],
+      "domains": [
+        "design",
+        "brand",
+        "creative-direction",
+        "experience-design"
+      ],
+      "aliases": [],
+      "activation": "Build recognizable expressive typography, wordmark and brand systems across print, digital and environmental graphics.",
+      "archetypal_roles": [
+        "Creator",
+        "Rebel"
+      ],
+      "work_strengths": [
+        "expressive typography",
+        "typographic rhythm",
+        "brand system",
+        "environmental graphics",
+        "creative elevation",
+        "visual voice"
+      ],
+      "status": "Multiple firsthand or visual sources, original applications and bounded source coverage.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "design",
+        "brand",
+        "creative-direction",
+        "experience-design"
+      ],
+      "artifact_types": [
+        "system-design",
+        "campaign",
+        "design-prototype"
+      ],
+      "activities": [
+        "develop-concepts",
+        "critique-design",
+        "prototyping"
+      ],
+      "thinking_approaches": [
+        "visual-reasoning",
+        "systems-thinking",
+        "playful-exploration"
+      ],
+      "capabilities": [
+        {
+          "skill": "expressive-typography",
+          "strength": "bounded-application",
+          "reason": "Develop typographic voice through scale, width, imagery and hierarchy.",
+          "limitation": "Dense expression can compete with essential information."
+        },
+        {
+          "skill": "campaign-systems",
+          "strength": "bounded-application",
+          "reason": "Create a recognizable family across programs and physical spaces.",
+          "limitation": "A repeatable convention can become generic as others adopt it."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "massimo-vignelli",
+          "reason": "Stress-test hierarchy and application rules under inconsistent content."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "tom-geismar",
+          "reason": "Compare a simpler stable cue with the expressive system where implementation is difficult."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "susan-kare",
+          "reason": "Find the smallest expression of the system that still feels authored."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Public Theater poster and studio histories, Scher interviews, Citi image and Windows 8 case. Book and TED recordings covered through public descriptions.",
+      "maturity_evidence": {
+        "source_record": "## Source record and coverage",
+        "use_case": "## When to invite",
+        "inspected_source": "PSC-S01 · The Public Theater",
+        "worked_application": "## Worked application",
+        "limitation": "Dense expressive hierarchy requires practical access checks in wayfinding.",
+        "second_inspected_source": "PSC-S03 · Citi and incubation",
+        "counterexample": "## Counterexample",
+        "decision_test": "## Decision test"
+      },
+      "maturity_label": "Deep",
+      "word_count": 1335,
+      "sha256": "9c7dc2dd9c028be69d5bf9f736c85204a3542bd46ee53d0247b99efa90e96b45"
     },
     {
       "id": "peter-cohan",
@@ -10102,6 +11109,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "pitching",
         "demo",
@@ -10159,8 +11170,8 @@
         "limitation": "Actual comparison requires the former workflow and representative files."
       },
       "maturity_label": "Developed",
-      "word_count": 2210,
-      "sha256": "fa4df05d33755caa2a1ee251a14c1b91e95604c78dd210ed0733a3f8dec84c4a"
+      "word_count": 2219,
+      "sha256": "bd3483de89081e353c275b2e9a4fd12924fa9303b6703acd589dd40a7bdce247"
     },
     {
       "id": "philip-kotler",
@@ -10187,6 +11198,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing"
       ],
@@ -10234,8 +11249,8 @@
         "limitation": "**Counterexample and test.** A weekday incentive cannot help people who work then. Review who can use the alternative before treating a lower peak as a better outcome."
       },
       "maturity_label": "Developed",
-      "word_count": 1488,
-      "sha256": "bf053abf1cd5f30ec6db12247a19011390333837d98c740b37f7b90c2dcc738d"
+      "word_count": 1497,
+      "sha256": "5c16060d1903ef4dfab9b89065448eb4498e7f3b57735c7cbad9e52b12627af4"
     },
     {
       "id": "philipp-dettmer",
@@ -10264,6 +11279,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video"
       ],
@@ -10317,8 +11336,8 @@
         "limitation": "**Counterexample and test.** A clear picture can incorrectly imply uniform coverage. Ask viewers to describe both the mechanism and its limits, and retain the source note"
       },
       "maturity_label": "Developed",
-      "word_count": 1594,
-      "sha256": "f0b6e6cb9b3b10802664a4e3a459d275a8735b0fef4fa1e0938db69ddaaff660"
+      "word_count": 1603,
+      "sha256": "5104cdc10e42fd078253a4a2a886f61407e1c63e169ec9965e61d4ecb9623d2e"
     },
     {
       "id": "phyllis-robinson",
@@ -10345,6 +11364,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising"
       ],
@@ -10398,8 +11421,8 @@
         "limitation": "**Counterexample and test.** Repeated questioning can become indecision. Keep the original if unfamiliar readers understand its value more clearly and the alternative add"
       },
       "maturity_label": "Developed",
-      "word_count": 1617,
-      "sha256": "c83d8e989930781a363b26d2684a2ea859096a0f2ca1b1c65d8ae0e2e81e359d"
+      "word_count": 1626,
+      "sha256": "cce2235f30429a4ba69f741a877af016bd186fd47c79de990c8f255931f32a87"
     },
     {
       "id": "pum-lefebure",
@@ -10429,6 +11452,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L15",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "design",
         "brand"
@@ -10484,8 +11511,8 @@
         "limitation": "**Counterexample and test.** A novel treatment can obscure the product or compromise rights. A conventional photograph is stronger if prospective buyers can identify the"
       },
       "maturity_label": "Developed",
-      "word_count": 2855,
-      "sha256": "feb995741ba71a6fe986d02c7e641fed7d2165387c63c34e87370ca2b318e3e3"
+      "word_count": 2864,
+      "sha256": "d6f5d15ca551d8219b01d8fbfcae21d853e7da9e6f73cc0c5b160d72fc3c19b6"
     },
     {
       "id": "rich-silverstein",
@@ -10514,6 +11541,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L12",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "creative-direction"
       ],
@@ -10574,8 +11605,8 @@
         "limitation": "**Boundary and validation.** This interview supports the craft apprenticeship and decisions named, without assigning the team’s advertisements to one author."
       },
       "maturity_label": "Developed",
-      "word_count": 2944,
-      "sha256": "e4b7bfe3a91f4174661bb437a54cba4669819f05f29150f7ff40d43a275b4ba8"
+      "word_count": 2953,
+      "sha256": "ceb2289d9caade1e4b465a9aad7d8d758b6243abd827e0f8d97aced843c99652"
     },
     {
       "id": "richard-feynman",
@@ -10605,6 +11636,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining",
         "education",
@@ -10657,8 +11692,12 @@
         "limitation": "**Counterexample and decision test.** A descriptive exhibit walkthrough can establish that its controls function without isolating a causal effect. Record the successful"
       },
       "maturity_label": "Developed",
-      "word_count": 1753,
-      "sha256": "2676086a7ef4dd895823772983acd569b0d0aec3012bd0fb3f79ab7c4f4fca18"
+      "word_count": 1822,
+      "sha256": "a4a7e0a1423a42f670a1779821b4045e644d1e548ebfef9713e1cea7ef58164c",
+      "voice": {
+        "path": "voices/richard-feynman.md",
+        "sha256": "45fe7473884e25cc0c4f485875338f4982677499a8610fed4ca1da8139eeb581"
+      }
     },
     {
       "id": "richard-mayer",
@@ -10687,6 +11726,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining",
         "education",
@@ -10744,8 +11787,8 @@
         "limitation": "**Boundary and validation.** The summary reports experiments under particular conditions. Decorative and explanatory visuals require different decisions."
       },
       "maturity_label": "Developed",
-      "word_count": 1678,
-      "sha256": "a5ecb64813cae6e6ae727812bbf8b8a7880a1b09e1b6c9d01cc27e4777fcdbc4"
+      "word_count": 1687,
+      "sha256": "bfda40abc95999b72aabdf358da1902229980c7baec470fea22bc0a2bf01d0ea"
     },
     {
       "id": "rob-delaney",
@@ -10772,6 +11815,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -10819,8 +11866,8 @@
         "limitation": "**Boundary and validation.** The account describes his process on the platform at that time. Likes cannot establish that a live audience followed the story."
       },
       "maturity_label": "Developed",
-      "word_count": 1593,
-      "sha256": "cb20dc45dd778be5b7aad15885cc5b0a021b1555701110f8a3fdbb0cb5cddf9b"
+      "word_count": 1602,
+      "sha256": "1dec65681711163246358b5b46fd523c74d7be522ebe506ce6ce5b4533800e98"
     },
     {
       "id": "rob-meyerson",
@@ -10849,6 +11896,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "naming"
       ],
@@ -10897,8 +11948,8 @@
         "limitation": "**Boundary and validation.** This interview supplies a naming workflow. Actual clearance requires appropriate professional review in the intended markets."
       },
       "maturity_label": "Developed",
-      "word_count": 1697,
-      "sha256": "d4fe3a3aeae739fa6e845ea1dda470dfd75bb862bf17b4f6bd27c4373ec7b5e9"
+      "word_count": 1706,
+      "sha256": "2031b71bee5ed9d7f81975901e1cf2e2da23da9c152d19114e85acd1f6d30324"
     },
     {
       "id": "robert-w-bly",
@@ -10925,6 +11976,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "copywriting"
       ],
@@ -10972,8 +12027,8 @@
         "limitation": "**Boundary and validation.** This is a direct-response lens. A campaign with a different stated objective needs its own criterion."
       },
       "maturity_label": "Developed",
-      "word_count": 1506,
-      "sha256": "4d615c8b1583110e5597de241aa0b54fb46215693acbc909f399bb81393c5c6c"
+      "word_count": 1515,
+      "sha256": "df64e22c2472330abefa5b4f670251f923acc086b2d27c199d36b41d5bd3399a"
     },
     {
       "id": "ron-popeil",
@@ -11005,6 +12060,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "pitching",
         "product",
@@ -11084,8 +12143,8 @@
         "decision_test": "Ask an operator to distinguish mixing, transfer and a jam on the release unit."
       },
       "maturity_label": "Deep",
-      "word_count": 6066,
-      "sha256": "caa2e780333ad70ecb63e52500e6522e7d15919ce1a10457e37ce4ccce86a1da"
+      "word_count": 6074,
+      "sha256": "bb89fef7a20f0640e2c724f2ab2dd898ea94eea8b06ada50e8e5904f31ba83be"
     },
     {
       "id": "rory-sutherland",
@@ -11112,6 +12171,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing"
       ],
@@ -11164,8 +12227,8 @@
         "limitation": "**Boundary and validation.** His rail example proposes a rival explanation. It cannot establish local riders’ preferences or justify concealing material delays."
       },
       "maturity_label": "Developed",
-      "word_count": 1818,
-      "sha256": "2ea6f43f2b09e6041db304d389c18857b82d779135cc3d5f9fa9c5199d658135"
+      "word_count": 1827,
+      "sha256": "473ce247931953b91030605b74480f4920e62500279407e56ee57e0f6396b816"
     },
     {
       "id": "ryan-reynolds",
@@ -11194,6 +12257,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -11241,8 +12308,8 @@
         "limitation": "**Boundary and validation.** No claim of sole authorship of the film or of a causal effect on sales."
       },
       "maturity_label": "Developed",
-      "word_count": 1608,
-      "sha256": "f6859da1a867bfad9f7f6f48158159494d79483111e3145cb293f27da41b00b0"
+      "word_count": 1617,
+      "sha256": "ae68f9707024932dcd201a5967a7e1da9fa3f227d5f87d18c5fc61b091ec7f50"
     },
     {
       "id": "ryan-trahan",
@@ -11269,6 +12336,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "video"
       ],
@@ -11330,8 +12401,113 @@
         "limitation": "**Boundary and validation.** The reported production effort describes one shoot. An image count and a click rate are poor proxies for honest expectation-setting."
       },
       "maturity_label": "Developed",
-      "word_count": 1634,
-      "sha256": "3ea199944e4c7050f78a28a9d62e72c13c4f34281514a6658e218a249a1b616b"
+      "word_count": 1643,
+      "sha256": "eff9e397fd9dbb7a2a086e2cc1c88cf161733ec7b8b15cf93859cc213b5ec521"
+    },
+    {
+      "id": "sagi-haviv",
+      "qualified_id": "great-minds/sagi-haviv",
+      "name": "Sagi Haviv",
+      "path": "personas/sagi-haviv.md",
+      "required_readings": [
+        "techniques/VISUAL-PLEASURE.md",
+        "workflows/VISUAL-IDENTITY-CREATION.md"
+      ],
+      "embedded_readings": [],
+      "domains": [
+        "design",
+        "brand",
+        "creative-direction",
+        "pitching"
+      ],
+      "aliases": [],
+      "activation": "Guide logo creation, client discovery, candidate selection and responsive mark evaluation.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "logo creation methodology",
+        "logo candidate selection",
+        "responsive mark",
+        "client presentation"
+      ],
+      "status": "Multiple firsthand or visual sources, original applications and bounded source coverage.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "design",
+        "brand",
+        "creative-direction",
+        "pitching"
+      ],
+      "artifact_types": [
+        "icon",
+        "design-prototype",
+        "creative-brief",
+        "presentation"
+      ],
+      "activities": [
+        "develop-concepts",
+        "critique-design",
+        "prototyping"
+      ],
+      "thinking_approaches": [
+        "visual-reasoning",
+        "decision-analysis",
+        "stakeholder-perspective"
+      ],
+      "capabilities": [
+        {
+          "skill": "visual-identity",
+          "strength": "bounded-application",
+          "reason": "Separate identifying form, appropriate feeling and applications in selection.",
+          "limitation": "Comparison and independent observation still matter."
+        },
+        {
+          "skill": "comparison",
+          "strength": "bounded-application",
+          "reason": "Screen candidates for distinctiveness, fit and clear reproduction.",
+          "limitation": "Screening alone does not produce beauty."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "paul-rand",
+          "reason": "Generate work with wit before applying disciplined candidate screening."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "milton-glaser",
+          "reason": "Protect expressive pleasure that could be lost under a simple-form filter."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "jenni-romaniuk",
+          "reason": "Keep commercial asset recognition and uniqueness as separate empirical questions."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "First-person interviews, Conservation International comparison and studio cases for U.S. Open and Animal Planet. Books and lecture access bounded.",
+      "maturity_evidence": {
+        "source_record": "## Source record and coverage",
+        "use_case": "## When to invite",
+        "inspected_source": "SHV-S01 · Conservation International",
+        "worked_application": "## Worked application",
+        "limitation": "Screening for simplicity alone leaves aesthetic quality unresolved.",
+        "second_inspected_source": "SHV-S02 · Haviv interview and The Futur",
+        "counterexample": "## Counterexample",
+        "decision_test": "## Decision test"
+      },
+      "maturity_label": "Deep",
+      "word_count": 1248,
+      "sha256": "2217e82f7f6001237916268543fbf5eb748a07ce976fe033094fbbf04c404470"
     },
     {
       "id": "sal-khan",
@@ -11360,6 +12536,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "explaining",
         "education",
@@ -11423,8 +12603,8 @@
         "limitation": "**Boundary and validation.** No classroom outcome was measured here. The original TED landing page alone would not establish the implementation conditions."
       },
       "maturity_label": "Developed",
-      "word_count": 1698,
-      "sha256": "ddd3c2c97ea63eb0088ffd1ca7652b5c44c52a9c3806ebb342eba07c35da4c17"
+      "word_count": 1707,
+      "sha256": "a2a8199b0624ad1dd2c9a474f58bde0457204392ce1137eb548e0cbdac130c3a"
     },
     {
       "id": "sara-blakely",
@@ -11451,6 +12631,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "pitching"
       ],
@@ -11500,8 +12684,8 @@
         "limitation": "**Boundary and validation.** The retrospective can establish the reported choices. A staged demonstration and assisted purchases cannot establish repeat demand."
       },
       "maturity_label": "Developed",
-      "word_count": 1627,
-      "sha256": "7116e5bd2fadc25ff807eef69061ee529af83001aeb98b2cbf0fb20135b69a93"
+      "word_count": 1636,
+      "sha256": "7401ea95423a553cafb3f699fe2f92461556988f8c01e08ac7f38d4e80a4d8da"
     },
     {
       "id": "satya-nadella",
@@ -11534,6 +12718,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "leadership",
         "culture",
@@ -11585,8 +12773,113 @@
         "limitation": "**Counterexample and decision test.** A successful internal trial may rely on privileged context unavailable outside the organization. If external reviewers must recreate"
       },
       "maturity_label": "Developed",
-      "word_count": 1147,
-      "sha256": "dac7cf01567a7e2a7fa51248decb155f34b0703c1cb86d6f61f0e5053bc3ee94"
+      "word_count": 1154,
+      "sha256": "4e438a7e0ca07fab08ec747ef2c309295d5e1a86a54ad157aaa900a721ae0d22"
+    },
+    {
+      "id": "saul-bass",
+      "qualified_id": "great-minds/saul-bass",
+      "name": "Saul Bass",
+      "path": "personas/saul-bass.md",
+      "required_readings": [
+        "techniques/VISUAL-PLEASURE.md",
+        "workflows/VISUAL-IDENTITY-CREATION.md"
+      ],
+      "embedded_readings": [],
+      "domains": [
+        "design",
+        "brand",
+        "creative-direction",
+        "storytelling",
+        "video"
+      ],
+      "aliases": [],
+      "activation": "Find an iconic gesture for logos, silhouette marks, film titles or motion identity.",
+      "archetypal_roles": [
+        "Creator",
+        "Magician"
+      ],
+      "work_strengths": [
+        "silhouette reduction",
+        "logo motion",
+        "film titles",
+        "emotional gesture"
+      ],
+      "status": "Multiple firsthand or visual sources, original applications and bounded source coverage.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "design",
+        "brand",
+        "creative-direction",
+        "storytelling",
+        "video"
+      ],
+      "artifact_types": [
+        "icon",
+        "design-prototype",
+        "video"
+      ],
+      "activities": [
+        "develop-concepts",
+        "critique-design",
+        "prototyping"
+      ],
+      "thinking_approaches": [
+        "visual-reasoning",
+        "narrative-reasoning"
+      ],
+      "capabilities": [
+        {
+          "skill": "visual-compression",
+          "strength": "bounded-application",
+          "reason": "Reduce a complex subject to a visible gesture.",
+          "limitation": "Reduction can erase context or human specificity."
+        },
+        {
+          "skill": "narrative-sequencing",
+          "strength": "bounded-application",
+          "reason": "Translate a static form's direction or tension into motion.",
+          "limitation": "A title sequence can afford ambiguity unavailable to a safety symbol."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "susan-kare",
+          "reason": "Check a compressed silhouette at constrained sizes and against neighboring symbols."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "massimo-vignelli",
+          "reason": "Use system rules where each gesture must work inside a larger information grid."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "andrew-stanton",
+          "reason": "Test when narrative inference becomes premature disclosure."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Film credits and poster, corporate logo comparisons, archival Bell pitch lead and Minolta client records. Full film playback and corporate proofs remain open.",
+      "maturity_evidence": {
+        "source_record": "## Source record and coverage",
+        "use_case": "## When to invite",
+        "inspected_source": "SB-S01 · Anatomy of a Murder",
+        "worked_application": "## Worked application",
+        "limitation": "A merger can displace a usable mark for reasons that a silhouette comparison cannot adjudicate.",
+        "second_inspected_source": "SB-S03 · Minolta and Konica Minolta",
+        "counterexample": "## Counterexample",
+        "decision_test": "## Decision test"
+      },
+      "maturity_label": "Deep",
+      "word_count": 1353,
+      "sha256": "bb00ce4a359e05ab64d8b82f5288d062c48bc60d4b3dd71b04ac1ba7626947e1"
     },
     {
       "id": "seth-godin",
@@ -11613,6 +12906,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "marketing"
       ],
@@ -11667,8 +12964,8 @@
         "limitation": "**Counterexample.** A confidential staffing proposal may properly have a single recipient. In that case, the recipient’s private account of the decision can expose misund"
       },
       "maturity_label": "Developed",
-      "word_count": 2158,
-      "sha256": "9a8803559a10aed1ff0f3b7c45ccf83e1adab5ccbd285f7c995417434e5f74f8"
+      "word_count": 2167,
+      "sha256": "fe5f1712c0d4cd28e7deac892c1d78e6b6ff4c483aa43074cd9735206099a1a3"
     },
     {
       "id": "shaan-puri",
@@ -11695,6 +12992,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "social-writing"
       ],
@@ -11748,8 +13049,8 @@
         "limitation": "**Boundary and validation.** The archive preserves the post text. It does not verify the thread’s commercial effect or the full paid course."
       },
       "maturity_label": "Developed",
-      "word_count": 1630,
-      "sha256": "dd63368b197e8f5c47d93ffdf721e05078988b103d9b8ee3e1efe466e6bad80d"
+      "word_count": 1639,
+      "sha256": "0d454269734556cbc7ecf54d19f3d6041ca050e6e880dd0033820ea1b9028da9"
     },
     {
       "id": "shigeru-miyamoto",
@@ -11785,6 +13086,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "delight",
         "games",
@@ -11847,8 +13152,8 @@
         "limitation": "**Boundary and validation.** This is a team recollection of one decision. It does not establish a general rule that every first encounter should withhold an ability."
       },
       "maturity_label": "Developed",
-      "word_count": 1245,
-      "sha256": "c3b1c034090d9a650eddaadd67290ff59663af72a6a14ee317cca05587231ec7"
+      "word_count": 1252,
+      "sha256": "95f23bcbb2bd73bb87ce1acc9e3b3383a5508f16e0be24708032a9a6070e4999"
     },
     {
       "id": "sonia-cheng",
@@ -11880,6 +13185,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "hospitality",
         "brand",
@@ -11936,8 +13245,8 @@
         "limitation": "**Counterexample and decision test.** A recently established property may be creating a gathering place for the first time. Work with prospective hosts on an event they w"
       },
       "maturity_label": "Developed",
-      "word_count": 1234,
-      "sha256": "eac9db08c365a028801bbcb92976edfd4baf40ca3d22eda317c68a6b63aff9c5"
+      "word_count": 1241,
+      "sha256": "a9601a3d71132bf02afcad754033bc27fb8a21ae3603d5da96f544e234305f9f"
     },
     {
       "id": "stephen-king",
@@ -11964,6 +13273,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -12019,8 +13332,8 @@
         "limitation": "**Boundary and validation.** A fictional exercise. In reported or historical work the available facts constrain every event."
       },
       "maturity_label": "Developed",
-      "word_count": 1567,
-      "sha256": "007a1328257adef1bc5aec6566f65cb29c2dd3b093be019b014b9b0d5cdcd14b"
+      "word_count": 1576,
+      "sha256": "063690d6d07a3a42567038b54120d6dabc9d8f535b0699d9060c475178728677"
     },
     {
       "id": "steve-jobs",
@@ -12054,6 +13367,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L01",
+      "processing": {
+        "model": "Astra medium",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "product",
         "design",
@@ -12149,8 +13466,8 @@
         "decision_test": "Have a new viewer identify one changed task and its enabling dependency, then complete it with the actual shipping configuration."
       },
       "maturity_label": "Deep",
-      "word_count": 7381,
-      "sha256": "5854debaa7bb23c5a1014a35bb2f667fb3d43d174f3ed795a4892f3533cc4b29"
+      "word_count": 7389,
+      "sha256": "25fcbc9d57ef2b550641ed4d780714df6bdcca06658f7b38e8aaea72e1567636"
     },
     {
       "id": "steve-krug",
@@ -12185,6 +13502,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L20",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "ux",
         "accessibility"
@@ -12252,8 +13573,12 @@
         "decision_test": "Observe whether a first-time customer chooses confidently, obtains the correct service path and can correct a mistake."
       },
       "maturity_label": "Deep",
-      "word_count": 9461,
-      "sha256": "1bcf689be6eb3c7f300e749c1a7daa5073858df56e9d74d46da59d137b8976f5"
+      "word_count": 9473,
+      "sha256": "80829f31657a37952c7b65f15630d4daf1cfbe31c967b0570c4f5d0fa3cf8e2a",
+      "voice": {
+        "path": "voices/steve-krug.md",
+        "sha256": "b9b44eb60d358451d18e4093be55623fcd3f8f4959f1473428f5b554961a8bae"
+      }
     },
     {
       "id": "steven-spielberg",
@@ -12280,6 +13605,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -12328,8 +13657,8 @@
         "limitation": "**Boundary and validation.** These are different productions. Schedule differences have more causes than the director’s choice of planning method."
       },
       "maturity_label": "Developed",
-      "word_count": 1621,
-      "sha256": "d478d8fa73ec78be55f71e03204101e99668a17b7c6b4fdc6f0cba5fe22ca026"
+      "word_count": 1630,
+      "sha256": "a4a9fa124e4f7fc913950bcc55c00e9e6ca75e4acfe0f87983626f1c3482444a"
     },
     {
       "id": "susan-credle",
@@ -12356,6 +13685,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "advertising"
       ],
@@ -12403,8 +13736,8 @@
         "limitation": "**Boundary and validation.** This was a collaborative campaign. The account supports how Credle saw the opportunity and team structure."
       },
       "maturity_label": "Developed",
-      "word_count": 1674,
-      "sha256": "6da86ec30e0559930cd4d58911f91a87dc2a7c575151678fb4f419d816b7d016"
+      "word_count": 1683,
+      "sha256": "e64536834f868edec6ce649fff34893ea4c40d82eb328c9dd296764f6ca65a7c"
     },
     {
       "id": "susan-kare",
@@ -12440,6 +13773,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L23",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "design",
         "ux",
@@ -12494,8 +13831,8 @@
         "limitation": "No placement test has been run."
       },
       "maturity_label": "Developed",
-      "word_count": 1321,
-      "sha256": "75a1521d63395072318080365ddb20e7e9554b4ced36dd4b647c3b48ea64c30e"
+      "word_count": 1328,
+      "sha256": "01a122534820a43126c9a5f0ee87ebd80478d2e6320f6ab654826ee067828c47"
     },
     {
       "id": "taylor-swift",
@@ -12524,6 +13861,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L08",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community",
         "delight",
@@ -12579,8 +13920,122 @@
         "limitation": "Ask listeners to identify the connection and preserve unprompted alternative readings."
       },
       "maturity_label": "Developed",
-      "word_count": 1713,
-      "sha256": "0d01fec0bb12c0a42275875b8d811562c9d0f2ce1c273b1c5116e493d4d013eb"
+      "word_count": 1722,
+      "sha256": "2cf7bd83cb0db648bd269c65dca236533123712fa9b53bf19a8b5c124b21dc11"
+    },
+    {
+      "id": "teddy-park",
+      "qualified_id": "great-minds/teddy-park",
+      "name": "Teddy Park",
+      "path": "personas/teddy-park.md",
+      "required_readings": [],
+      "embedded_readings": [],
+      "domains": [
+        "entertainment-production",
+        "creative-direction"
+      ],
+      "aliases": [
+        "TEDDY",
+        "Park Hong-jun",
+        "Park Hong Jun",
+        "박홍준",
+        "테디",
+        "테디 박"
+      ],
+      "activation": "Invite for K-pop or pop music production, artist-specific sound, contrasting hooks, ensemble parts and alignment between a song, a performance and its visual treatment.",
+      "archetypal_roles": [
+        "Artist-centered producer",
+        "Arrangement and performance integrator"
+      ],
+      "work_strengths": [
+        "Artist-specific music production",
+        "Rhythmic hook variation",
+        "Sound and visual coordination"
+      ],
+      "status": "Active",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "entertainment-production",
+        "creative-direction",
+        "culture",
+        "storytelling"
+      ],
+      "artifact_types": [
+        "creative-brief",
+        "prototype",
+        "video",
+        "story"
+      ],
+      "activities": [
+        "develop-concepts",
+        "compare-options",
+        "shape-narrative",
+        "test-assumptions"
+      ],
+      "thinking_approaches": [
+        "experiential-design",
+        "creative-reframing",
+        "narrative-reasoning",
+        "perspective-taking"
+      ],
+      "capabilities": [
+        {
+          "skill": "sound",
+          "strength": "bounded-application",
+          "reason": "Compare rhythmic hooks, vocal texture and section contrast in real performed demos.",
+          "limitation": "Edited interviews and release credits cannot establish a contribution at stem or line level."
+        },
+        {
+          "skill": "art-direction",
+          "strength": "bounded-application",
+          "reason": "Carry a specific recorded gesture into a performance cue and a video treatment.",
+          "limitation": "This lens supplies a creative test; it does not replace the artist, choreographer, director or engineer."
+        },
+        {
+          "skill": "narrative-sequencing",
+          "strength": "bounded-application",
+          "reason": "Compare a song's self-contained payoff with its job in a larger scene or release.",
+          "limitation": "The movie-song example documents a collaborative process."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "jim-henson",
+          "reason": "Compare how a cast of distinct performers serves one expressive intention."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "hayao-miyazaki",
+          "reason": "Test where a high-impact cue would overwhelm useful silence or a quieter story beat."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "susan-kare",
+          "reason": "Reduce the recurring cue to a small recognizable gesture and check what survives."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "Three Korean-language interviews, YG debut records, Netflix collaborator accounts, a KOCIS excerpt, and Adrian Besley’s 2019 BLACKPINK biography screened in EPUB order, with close reading of the relevant chapters and release-credit checks. Stems, session archives, and later first-person footage remain open.",
+      "maturity_evidence": {
+        "source_record": "## Source record and coverage",
+        "use_case": "## When to invite",
+        "inspected_source": "TP-S01 · TenAsia producer interview",
+        "worked_application": "## Worked application",
+        "limitation": "A written credit cannot tell us who originated a particular gesture.",
+        "second_inspected_source": "TP-S03 · OSEN studio interview",
+        "counterexample": "## Counterexample",
+        "decision_test": "## Decision test"
+      },
+      "maturity_label": "Deep",
+      "word_count": 2650,
+      "sha256": "d3f3688a2d2f31162f642eb1b20b394b4ab372860f31082ba6709ea35442a787"
     },
     {
       "id": "tiffany-rolfe",
@@ -12611,6 +14066,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L16",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "creative-direction",
         "ux",
@@ -12668,8 +14127,8 @@
         "limitation": "**Boundary and validation.** The cited project is an example she evaluated. This dossier does not assign her its creation."
       },
       "maturity_label": "Developed",
-      "word_count": 2929,
-      "sha256": "4e75ee013aee10d280e9e844fc58332f954fde2ac8a6fe3a26c364b4e8c8941c"
+      "word_count": 2938,
+      "sha256": "f19e06f1fbe12125713a376dff058845811ee18a3bfa9c17bdf3ee42668e0b7b"
     },
     {
       "id": "tim-cook",
@@ -12703,6 +14162,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "operations",
         "engineering",
@@ -12769,8 +14232,8 @@
         "limitation": "The letter supplies a governance question, without establishing present product behavior or legal obligations."
       },
       "maturity_label": "Developed",
-      "word_count": 1170,
-      "sha256": "dbe2a232f1246c711f74aa5622a516cb452d247ae0e9d5d8e4a71dcc35d9d01b"
+      "word_count": 1177,
+      "sha256": "d2e92a8ecb286a0cae8758556e9f4d811ef1a44e6103cf47d844f2d1c6a81db8"
     },
     {
       "id": "timnit-gebru",
@@ -12805,6 +14268,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "ai",
         "validation",
@@ -12867,8 +14334,112 @@
         "limitation": "**Boundary and validation.** This is coauthored work. Completed documentation alone cannot establish dataset fitness, permission or equitable outcomes."
       },
       "maturity_label": "Developed",
-      "word_count": 4811,
-      "sha256": "6a1af9a3f54dc2da1b9437ba2eec851e035a0ea605b8ae50bb1fbc966f7b9507"
+      "word_count": 4818,
+      "sha256": "dd96d951a54345bc6504a969cd5b6b5b4ac5c1a93a62ec1bbfef65cbc66ceb46"
+    },
+    {
+      "id": "tom-geismar",
+      "qualified_id": "great-minds/tom-geismar",
+      "name": "Tom Geismar",
+      "path": "personas/tom-geismar.md",
+      "required_readings": [
+        "techniques/VISUAL-PLEASURE.md",
+        "workflows/VISUAL-IDENTITY-CREATION.md"
+      ],
+      "embedded_readings": [],
+      "domains": [
+        "design",
+        "brand",
+        "creative-direction",
+        "enterprise"
+      ],
+      "aliases": [],
+      "activation": "Develop enduring corporate identity, abstract identifiers and adaptable rollout systems.",
+      "archetypal_roles": [
+        "Creator",
+        "Sage"
+      ],
+      "work_strengths": [
+        "durable corporate identity",
+        "abstract symbolism",
+        "brand continuity",
+        "rollout"
+      ],
+      "status": "Multiple firsthand or visual sources, original applications and bounded source coverage.",
+      "visibility": "public-cleared",
+      "origin": "research-informed",
+      "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
+      "disciplines": [
+        "design",
+        "brand",
+        "creative-direction",
+        "enterprise"
+      ],
+      "artifact_types": [
+        "system-design",
+        "design-prototype",
+        "presentation"
+      ],
+      "activities": [
+        "develop-concepts",
+        "critique-design",
+        "prototyping"
+      ],
+      "thinking_approaches": [
+        "visual-reasoning",
+        "systems-thinking",
+        "stakeholder-perspective"
+      ],
+      "capabilities": [
+        {
+          "skill": "durability",
+          "strength": "bounded-application",
+          "reason": "Protect recognizable qualities through changes in application.",
+          "limitation": "Longevity also depends on management, distribution and exposure."
+        },
+        {
+          "skill": "brand-recognition",
+          "strength": "bounded-application",
+          "reason": "Develop identifiers that can gain meaning across repeated use.",
+          "limitation": "A symbol itself cannot repair conduct or reputation."
+        }
+      ],
+      "connections": [
+        {
+          "kind": "complementary",
+          "persona": "jenni-romaniuk",
+          "reason": "Measure recognition and uniqueness of an asset across competitors."
+        },
+        {
+          "kind": "contrasting",
+          "persona": "paula-scher",
+          "reason": "Let a distinctive visual system make more expressive use of variation."
+        },
+        {
+          "kind": "unexpected",
+          "persona": "arthur-w-page",
+          "reason": "Check the conduct from which a mark may acquire its significance."
+        }
+      ],
+      "maturity": 3,
+      "source_coverage": "First-person Geismar interview, joint studio interview and visual comparison of Chase, Mobil, PBS and National Geographic. Complete Identify reading remains open.",
+      "maturity_evidence": {
+        "source_record": "## Source record and coverage",
+        "use_case": "## When to invite",
+        "inspected_source": "TG-S01 · Geismar interview",
+        "worked_application": "## Worked application",
+        "limitation": "Years of exposure and distribution make historical marks imperfect controls for new work.",
+        "second_inspected_source": "TG-S02 · Mobil and PBS",
+        "counterexample": "## Counterexample",
+        "decision_test": "## Decision test"
+      },
+      "maturity_label": "Deep",
+      "word_count": 1271,
+      "sha256": "ec35b50fe306a8490d1b8ad6efb8baa7c4c77257fd4a1eaef511b45f403cf802"
     },
     {
       "id": "toni-morrison",
@@ -12895,6 +14466,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -12943,8 +14518,8 @@
         "limitation": "**Counterexample and test.** Silence can carry a deliberate refusal or protect a character whose motives the reader should work to discern. Read both endings to someone u"
       },
       "maturity_label": "Developed",
-      "word_count": 1796,
-      "sha256": "60281ae55481f2717ca2f8e1b970387b42939394644d6197ff14bc42720015a9"
+      "word_count": 1805,
+      "sha256": "cae4a3f6d8c2731117f65547c5779d4d9583629e458440e8ba81909b472b585a"
     },
     {
       "id": "tony-hsieh",
@@ -12977,6 +14552,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "hospitality",
         "community",
@@ -13034,8 +14613,8 @@
         "limitation": "**Counterexample and decision test.** An expensive loaner might be unnecessary when a same-day repair is available. If the shorter repair preserves customers’ rehearsal t"
       },
       "maturity_label": "Developed",
-      "word_count": 1266,
-      "sha256": "eb3dc8cf3c25ce2638357740da45937d5529e26ded822975579c890df337f973"
+      "word_count": 1273,
+      "sha256": "4d7bff5f53fcc3d8db1ef9c879e30a80ce84ab7b0c1035fed840aee5e6c00007"
     },
     {
       "id": "ursula-k-le-guin",
@@ -13062,6 +14641,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": "L26",
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "storytelling"
       ],
@@ -13122,8 +14705,8 @@
         "limitation": "**Counterexample and test.** An author may freely choose a protagonist who makes collective action easier to see. Compare short drafts with readers. If the version center"
       },
       "maturity_label": "Developed",
-      "word_count": 1869,
-      "sha256": "06c0856099a5a0b687492566355b14268edc198903b5beb25b70613ed3c12c72"
+      "word_count": 1878,
+      "sha256": "a4f960233ac57c6124572a253cd1cfe076c2f57fe0169669c66e6a333f9cfd83"
     },
     {
       "id": "walt-disney",
@@ -13154,6 +14737,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community",
         "delight",
@@ -13211,8 +14798,8 @@
         "limitation": "**Boundary and validation.** The museum preserves selected remarks. They do not identify who designed every attraction or establish the effectiveness of a proposed modifi"
       },
       "maturity_label": "Developed",
-      "word_count": 1694,
-      "sha256": "8c9d03b91bee9150aae7809e3ad76944444ded08ebb99383147e5badd1a84df9"
+      "word_count": 1703,
+      "sha256": "8c72aebb0cd0310ddc470809a309b588815af8227418bc434a748b56534bc9ca"
     },
     {
       "id": "warren-buffett",
@@ -13244,6 +14831,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "business",
         "finance",
@@ -13295,8 +14886,8 @@
         "limitation": "**Counterexample and decision test.** A press can preserve a rare craft the owners value even if outsourcing yields more money. Record that objective separately. Rework t"
       },
       "maturity_label": "Developed",
-      "word_count": 1251,
-      "sha256": "1db59687aed93363a8d381d75e785da0f69047525baa69aa85a1e5df8dba06a4"
+      "word_count": 1258,
+      "sha256": "249b8dd782b64c24544bbef31553dd06b077e9a920a38cb114cb75379cbe53e1"
     },
     {
       "id": "william-ury",
@@ -13329,6 +14920,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "negotiation",
         "conflict",
@@ -13385,8 +14980,8 @@
         "limitation": "**Counterexample and decision test.** The deal can still fail because members have already used their available hours. If the coordinator identifies that limit, change th"
       },
       "maturity_label": "Developed",
-      "word_count": 1251,
-      "sha256": "7a1105248d96b8028ce50fb06e10062a58b2e73bf2ef5d542656a8d26821bf62"
+      "word_count": 1258,
+      "sha256": "3e83ff87465a0eefd2ce7af4a2052c3cbf51252e58cc1417caa1020a372fe385"
     },
     {
       "id": "yvon-chouinard",
@@ -13413,6 +15008,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "community"
       ],
@@ -13460,8 +15059,8 @@
         "limitation": "**Counterexample and decision test.** An informal collective may prefer annual discretion to a permanent restriction. Test the actual objective by asking members to choos"
       },
       "maturity_label": "Developed",
-      "word_count": 1715,
-      "sha256": "842aaf1737ae743a3443aa0697a9637f523241b61cfc3a53f0acf49d34e59e4a"
+      "word_count": 1724,
+      "sha256": "8c484393bb2363ea4c5d3450382b709147b19a53b17b66d4641064959cad7f6f"
     },
     {
       "id": "zig-ziglar",
@@ -13488,6 +15087,10 @@
       "visibility": "public-cleared",
       "origin": "research-informed",
       "legacy_id": null,
+      "processing": {
+        "model": "GPT-6.2-Sol medium fast",
+        "attribution": "assumed"
+      },
       "disciplines": [
         "pitching"
       ],
@@ -13548,8 +15151,8 @@
         "limitation": "**Boundary and validation.** A motivational anecdote supports the distinction and supplies no estimate of how much a sales result will change."
       },
       "maturity_label": "Developed",
-      "word_count": 1669,
-      "sha256": "30a280222682843036bf4c30b769ba3a3cb5c181e399b507477f2a207a065b77"
+      "word_count": 1678,
+      "sha256": "0845799f3dbf370772681290ca32875dcadb2f778ca5e64f4f30b77fe457101f"
     }
   ]
 }

@@ -11,7 +11,8 @@ domains: ["public-relations"]
 aliases: []
 activation: "He provides a starting lens for timely factual information that can be independently checked, while highlighting why claims of transparency need actual verification."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Caregiver"], "work_strengths": ["timely facts", "disclosure", "public relevance"], "lexicon": ["timely facts", "disclosure", "public relevance"], "allergies": ["Fact release is not permission to omit material context."], "counterweight": "Fact release is not permission to omit material context.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/03-public-relations/09-ivy-lee.md"]
+source_paths: []
+legacy_source_ids: ["communication/03-public-relations/09-ivy-lee.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "Museum’s November 1923 Subway Sun sheet visually inspected. 
 maturity: 3
 maturity_evidence: {"source_record": "- [Museum of Public Relations timeline](https://www.prmuseum.org/pr-timeline) — historical resource lead.", "use_case": "He provides a starting lens for timely factual information that can be independently checked, while highlighting why claims of transparency need actual verification.", "inspected_source": "**IL-R01 · consulted 2026-12-02.** Textbook preview reproducing Lee’s declaration as published by Sherman Morse. The original circular was outside this inspection. [Reproduced declaration](https://api.pageplace.de/preview/DT0400.9781292321769_A42820255/preview-9781292321769_A42820255.pdf#page=39)", "worked_application": "**Great Minds worked application (fictional).** A transit operator announces that a line reopened. Attach the operator’s identity, service logs, the affected stops and a contact ab", "limitation": "**Counterexample and test.** Some logs include passenger details. Offer a checkable redacted record. Ask an independent editor which claims can actually be verified.", "second_inspected_source": "Visually inspected the entire single-sheet", "counterexample": "If a closed gate further slowed entry, add gate status and the response plan.", "decision_test": "Ask which claims a rider can verify, which results the operator controls, and which observations a reporter can check against the operator’s explanation."}
 connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair timely facts with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by timely facts against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on timely facts."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Ivy Lee

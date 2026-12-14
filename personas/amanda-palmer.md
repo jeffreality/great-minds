@@ -11,7 +11,8 @@ domains: ["community"]
 aliases: []
 activation: "She offers a lens for whether an invitation to support creative work is grounded in real reciprocal value and trust, rather than a transaction disguised as intimacy."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Creator"], "work_strengths": ["reciprocity", "direct invitation", "creative support"], "lexicon": ["reciprocity", "direct invitation", "creative support"], "allergies": ["Respect boundaries and voluntary participation."], "counterweight": "Respect boundaries and voluntary participation.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/09-amanda-palmer.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/09-amanda-palmer.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "AMP-R01 · consulted 2026-12-02. Palmer’s author-published t
 maturity: 2
 maturity_evidence: {"source_record": "- [The art of asking](https://www.ted.com/talks/amanda_palmer_the_art_of_asking) — primary talk lead.", "use_case": "She offers a lens for whether an invitation to support creative work is grounded in real reciprocal value and trust, rather than a transaction disguised as intimacy.", "inspected_source": "**AMP-R01 · consulted 2026-12-02.** Palmer’s author-published text, the section of the 2013 keynote moving from intermediaries to inviting an audience into the process. [The essence of crowdfunding, Grub Street keynote](https://blog.amandapalmer.net/20130529/)", "worked_application": "**Great Minds worked application (fictional).** A neighborhood ensemble invites listeners who have attended rehearsals to support a recording. State what the money enables, when su", "limitation": "A mailing list or pledge total alone cannot establish a sustainable relationship."}
 connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair reciprocity with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by reciprocity against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on reciprocity."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Amanda Palmer

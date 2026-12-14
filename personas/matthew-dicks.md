@@ -11,7 +11,8 @@ domains: ["storytelling"]
 aliases: []
 activation: "He helps discover the small transformation at the center of a product-origin story rather than reciting a resume, feature list or chronology."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Everyperson", "Creator"], "work_strengths": ["personal stories", "moments of change", "specificity"], "lexicon": ["personal stories", "moments of change", "specificity"], "allergies": ["Avoid treating a single anecdote as representative evidence."], "counterweight": "Avoid treating a single anecdote as representative evidence.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/01-storytelling/05-matthew-dicks.md"]
+source_paths: []
+legacy_source_ids: ["communication/01-storytelling/05-matthew-dicks.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "MD-R01 · consulted 2026-12-02. Author’s discussion of very 
 maturity: 2
 maturity_evidence: {"source_record": "- [Storyworthy and storytelling resources](https://matthewdicks.com/storytelling/) — author resource lead.", "use_case": "He helps discover the small transformation at the center of a product-origin story rather than reciting a resume, feature list or chronology.", "inspected_source": "**MD-R01 · consulted 2026-12-02.** Author’s discussion of very short moments of personal change and why dramatic events alone do not create a story. [The Secret to Great Storytelling](https://www.creativity-portal.com/articles/matthew-dicks/secret-great-storytelling.html)", "worked_application": "**Great Minds worked application (fictional).** A launch retrospective recounts three outages in sequence. Locate the moment a developer stopped treating delayed alerts as an annoy", "limitation": "**Counterexample and test.** A factual incident timeline may need exact chronology. Preserve it beside the story and ask readers to name the change in understanding separ"}
 connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair personal stories with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by personal stories against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on personal stories."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Matthew Dicks

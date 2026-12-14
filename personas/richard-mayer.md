@@ -11,7 +11,8 @@ domains: ["explaining", "education", "learning"]
 aliases: []
 activation: "He supplies a research-grounded lens for removing irrelevant material, aligning explanatory text and visuals, and managing cognitive load in tutorials and onboarding."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Caregiver"], "work_strengths": ["instructional coherence", "attention", "learning design"], "lexicon": ["instructional coherence", "attention", "learning design"], "allergies": ["Preserve expressive elements that serve the actual purpose."], "counterweight": "Preserve expressive elements that serve the actual purpose.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/09-explaining/10-richard-mayer.md"]
+source_paths: []
+legacy_source_ids: ["communication/09-explaining/10-richard-mayer.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "RMA-R01 · consulted 2026-12-02. Author’s publisher-hosted t
 maturity: 2
 maturity_evidence: {"source_record": "- [Multimedia Learning: Coherence Principle](https://www.cambridge.org/core/books/abs/multimedia-learning/coherence-principle/4E80B70CB76E2166B76E5653EBDE7D3E) — author chapter summary, checked excerpt.", "use_case": "He supplies a research-grounded lens for removing irrelevant material, aligning explanatory text and visuals, and managing cognitive load in tutorials and onboarding.", "inspected_source": "**RMA-R01 · consulted 2026-12-02.** Author’s publisher-hosted theoretical and empirical rationale and worked comparison. Full chapter access was unavailable. [Coherence Principle, chapter 4 summary](https://www.cambridge.org/core/books/abs/multimedia-learning/coherence-principle/4E80B70CB76E2166B76E5653EBDE7D3E)", "worked_application": "**Great Minds worked application (fictional).** A circuit lesson opens with a dramatic blackout video. Compare versions with and without that clip, keeping the circuit explanation", "limitation": "**Boundary and validation.** The summary reports experiments under particular conditions. Decorative and explanatory visuals require different decisions."}
 connections: [{"kind": "complementary", "persona": "don-norman", "reason": "Pair instructional coherence with Don Norman’s focus on perceived actions, conventions when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by instructional coherence against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on instructional coherence."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Richard Mayer

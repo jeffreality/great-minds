@@ -1,4 +1,4 @@
-import unittest, sys
+import unittest, sys, re
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'scripts'))
 import gm
@@ -7,21 +7,24 @@ class GreatMinds(unittest.TestCase):
         self.assertEqual(gm.load('catalog/index.json')['namespace'], 'great-minds')
         self.assertIn('name: great-minds', (gm.ROOT / 'SKILL.md').read_text().splitlines())
         for profile in gm.catalog():
-            prefix = 'JBB' if profile['id'] == 'jeffrey-berthiaume' else 'great-minds'
-            self.assertEqual(profile['qualified_id'], f"{prefix}/{profile['id']}")
-        for name in ['steve-jobs', 'great-minds/steve-jobs', 'JBB/steve-jobs']:
+            self.assertEqual(profile['qualified_id'], f"great-minds/{profile['id']}")
+        legacy = [prefix + '/steve-jobs' for prefix in gm.legacy_namespaces()]
+        for name in ['steve-jobs', 'great-minds/steve-jobs', *legacy]:
             _, selected = gm.select('innovation', name, 'neal-stephenson')
             self.assertIn('steve-jobs', [row['id'] for row in selected])
         self.assertEqual(gm.packet('ux').splitlines()[0], '# Great Minds review packet')
 
-    def test_public_jeffrey_berthiaume(self):
-        slug = 'jeffrey-berthiaume'
-        dossier = (gm.ROOT / 'personas' / (slug + '.md')).read_text()
-        self.assertNotRegex(dossier, r'(?i)\bJB\b|@|://|mailto:|%40|\]\(|\.local\.md|gmail|message.id|\[.+?\]:')
-        for number in range(1, 11):
-            self.assertIn(f'JBB-Q{number}:', dossier)
-        for key in ['Jeffrey Berthiaume', 'JBB', slug, 'JBB/' + slug]:
-            self.assertIn(dossier.strip(), gm.packet(personas=key))
+    def test_every_persona_has_one_canonical_identity(self):
+        people = {p['id']: p for p in gm.catalog()}
+        for pid, person in people.items():
+            with self.subTest(persona=pid):
+                for value in [pid, person['name'], person['qualified_id'], *person['aliases']]:
+                    self.assertEqual(gm.resolve_persona(value, people), pid)
+                dossier = (gm.ROOT / person['path']).read_text()
+                self.assertIn(dossier.strip(), gm.packet(personas=pid))
+
+    def test_contributor_guides_match(self):
+        self.assertEqual((gm.ROOT/'AGENTS.md').read_bytes(), (gm.ROOT/'CODEX.md').read_bytes())
 
     def test_catalog(self): self.assertEqual(gm.validate(),[])
     def test_ux(self): self.assertEqual(gm.route('review the onboarding UX')[0]['team']['id'],'ux')
@@ -100,6 +103,27 @@ class GreatMinds(unittest.TestCase):
                 self.assertEqual(packet.count('<!-- BEGIN personas/'), len(manual))
                 for persona in manual:
                     path = f'personas/{persona}.md'
-                    self.assertIn(f'<!-- BEGIN {path} -->\n\n' + (gm.ROOT / path).read_text(), packet)
+                    self.assert_dossier_present(packet, path)
+
+    def assert_dossier_present(self, packet, path):
+        part = packet.split(f'<!-- BEGIN {path} -->\n\n')[1].split(f'\n<!-- END {path} -->')[0]
+        def expand(match):
+            method, first = match.groups()
+            source = packet.split(f'<!-- BEGIN {first} -->')[1].split(f'<!-- END {first} -->')[0]
+            start = f'## Embedded working material: `{method}`'
+            end = f'<!-- END EMBED: {method} -->'
+            return start + source.split(start)[1].split(end)[0] + end
+        restored = re.sub(r'^> See the complete `([^`]+)` above in `([^`]+)`\.$', expand, part, flags=re.M)
+        self.assertEqual(restored, (gm.ROOT / path).read_text())
+
+    def test_team_methods_are_shared_once(self):
+        for team in gm.teams():
+            with self.subTest(team=team['id']):
+                packet = gm.packet(team['id'])
+                for row in gm.select(team['id'])[1]:
+                    self.assert_dossier_present(packet, row['path'])
+                    for method in row['embedded_readings']:
+                        self.assertEqual(packet.count(f'## Embedded working material: `{method}`'), 1)
+                        self.assertNotIn(f'<!-- BEGIN {method} -->', packet)
 
 if __name__=='__main__':unittest.main()

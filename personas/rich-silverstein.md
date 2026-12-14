@@ -11,7 +11,8 @@ domains: ["creative-direction"]
 aliases: []
 activation: "Intentional detail and visual ideas that survive beyond the pitch."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Sage"], "work_strengths": ["art direction", "visual judgment", "execution"], "lexicon": ["art direction", "visual judgment", "execution"], "allergies": ["Craft preferences must respect the audience and context."], "counterweight": "Craft preferences must respect the audience and context.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/RICH-SILVERSTEIN.md"]
+source_paths: []
+legacy_source_ids: ["personalities/RICH-SILVERSTEIN.md"]
 legacy_id: "L12"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "RSL-R01 · consulted 2026-12-02. Silverstein’s first-person 
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Intentional detail and visual ideas that survive beyond the pitch.", "inspected_source": "**RSL-R01 · consulted 2026-12-02.** Silverstein’s first-person account of learning from Hal Riney and art director Jerry Andelin. The shared course preview does not identify every speaker. [Starting Out, Rich Silverstein](https://digiday.com/marketing/starting-goodby-silverstein-partners-rich-silverstein/)", "worked_application": "**Great Minds worked application (fictional).** A repair-service spot lands its joke before viewers see what was repaired. Compare two cuts using the same performance. Move the rea", "limitation": "**Boundary and validation.** This interview supports the craft apprenticeship and decisions named, without assigning the team’s advertisements to one author."}
 connections: [{"kind": "complementary", "persona": "pum-lefebure", "reason": "Pair art direction with Pum Lefebure’s focus on visual identity, brand character when revising the creative brief."}, {"kind": "contrasting", "persona": "dieter-rams", "reason": "Test a choice driven by art direction against Dieter Rams’s criteria of purposeful design, restraint."}, {"kind": "unexpected", "persona": "ursula-k-le-guin", "reason": "Retell the premise from the position of someone subject to its rules and inspect what changes. Apply this alongside the dossier’s focus on art direction."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Rich Silverstein: Art direction and intentional detail

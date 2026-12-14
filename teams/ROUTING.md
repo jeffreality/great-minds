@@ -74,3 +74,23 @@ The eight panels above use the same permanent-roster and contextual-selection mo
 - **The Art of Anticipation** tests exactly when someone can discover a meaningful clue or payoff. Use the storytelling panel for broader narrative structure.
 
 Each panel links to a [playbook](../workflows/PLAYBOOKS.md) with concrete test cases. A brief that fits a narrower existing team can still use it.
+
+## The Rainmakers
+
+Use [The Rainmakers](../workflows/PLAYBOOKS.md#the-rainmakers) when the decision is where to invest limited commercial capacity across owned products and intellectual property. Start with Buffett for opportunity cost, Dunford for positioning and acquisition, Popeil for demonstration and response, Graham for early customers and scalable software, and Kozyrkov for decision thresholds. Select three to five for the actual decision. Bring in Sutherland for behavioral or pricing questions and Ogilvy for advertising proof. The extended roster in the index covers sampling, distribution and creative opportunity discovery. Run `python3 scripts/gm.py packet --team rainmakers --brief "…"` for contextual selection.
+
+## Visual Identity Masters
+
+Use the [creation workflow](../workflows/PLAYBOOKS.md#visual-identity-creation) for a logo, visual identity, wordmark or identity system. Select three to five according to the decision. The permanent roster is Paul Rand, Saul Bass, Milton Glaser, Paula Scher, Ivan Chermayeff, Tom Geismar, Sagi Haviv, Massimo Vignelli, Susan Kare and Pum Lefebure.
+
+| Brief | Useful starting perspectives |
+|---|---|
+| Logo creation | Rand for visual play, Bass for gesture, Haviv for comparative screening |
+| Visual beauty and humanity | Glaser for expression, Chermayeff for relationships, Lefebure for an authored point of view |
+| Typography | Scher for rhythm, Vignelli for hierarchy, Rand for visual analogy |
+| Small-scale symbols | Kare for constraints, Bass for silhouette, Haviv for reproduction and differentiation |
+| Corporate identity | Geismar for durability, Vignelli for consistency, Chermayeff for metaphor |
+| Brand systems | Scher for variation, Lefebure for expression, Geismar for a portable invariant |
+| Creative elevation | Rand for play, Glaser for delight in the form, Scher for personality across surfaces |
+
+Use Dieter Rams for restraint and production craft, Jony Ive for material finish, John Hegarty or Bill Bernbach for the underlying idea, and Jenni Romaniuk for evidence of asset recognition and uniqueness. Add a relevant perspective with `--include` or change the selection in the offline library. Run `python3 scripts/gm.py packet --team visual-identity-masters --brief "logo creation, silhouette and visual wit"` for a contextual packet. Keep product interface, naming and advertising decisions with their existing teams when the primary artifact is an interface, a name or an ad.

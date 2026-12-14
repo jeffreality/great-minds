@@ -11,7 +11,8 @@ domains: ["community", "hospitality", "delight"]
 aliases: []
 activation: "He helps find small, inexpensive ways a product can be useful and memorable through real care rather than adding features, loyalty mechanics or elaborate branding."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Everyperson", "Caregiver"], "work_strengths": ["human touches", "customer experience", "friction removal"], "lexicon": ["human touches", "customer experience", "friction removal"], "allergies": ["Do not add personality at the expense of clear service."], "counterweight": "Do not add personality at the expense of clear service.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/05-derek-sivers.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/05-derek-sivers.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "DS-S01 and DS-S02, DIRECT. Sivers conditions his invitation fi
 maturity: 3
 maturity_evidence: {"source_record": "- [CD Baby story and unusual confirmation email](https://sive.rs/cdbf) — author story lead.", "use_case": "He helps find small, inexpensive ways a product can be useful and memorable through real care rather than adding features, loyalty mechanics or elaborate branding.", "inspected_source": "[Commitments, 2009](https://sive.rs/hellyeah)", "worked_application": "**Synthetic calibration case.** A maintainer likes a proposed extension but already owes users a migration guide. Ask the proposer to demonstrate one useful migration, retain the e", "limitation": "No observed trial.", "second_inspected_source": "[execution, 2005](https://sive.rs/multiply)", "counterexample": "If the extension fixes a contractual accessibility failure, obligation and impact outweigh enthusiasm.", "decision_test": "Ask the proposer to demonstrate one useful migration, retain the existing roadmap and reconsider after observing the result."}
 connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair human touches with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by human touches against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on human touches."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Derek Sivers

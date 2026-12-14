@@ -11,7 +11,8 @@ domains: ["advertising", "naming", "creative-direction"]
 aliases: []
 activation: "He challenges the brief itself and helps teams find a simpler, more distinctive concept instead of optimizing a predictable execution."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Creator"], "work_strengths": ["questioning conventions", "creative constraints", "differentiation"], "lexicon": ["questioning conventions", "creative constraints", "differentiation"], "allergies": ["Difference must serve the actual problem."], "counterweight": "Difference must serve the actual problem.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/04-advertising/05-john-hegarty.md", "personalities/JOHN-HEGARTY.md"]
+source_paths: []
+legacy_source_ids: ["communication/04-advertising/05-john-hegarty.md", "personalities/JOHN-HEGARTY.md"]
 legacy_id: "L17"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "JHGT-R01 · consulted 2026-12-02. The Guardian’s June 2011 i
 maturity: 2
 maturity_evidence: {"source_record": "- [Hegarty on Advertising](https://www.thamesandhudson.com/products/hegarty-on-advertising) — author book lead.", "use_case": "He challenges the brief itself and helps teams find a simpler, more distinctive concept instead of optimizing a predictable execution.", "inspected_source": "**JHGT-R01 · consulted 2026-12-02.** The Guardian’s June 2011 interview, the exchange about mass exposure and social discussion. [John Hegarty on television and advertising](https://www.theguardian.com/media/2011/jun/13/interview-john-hegarty-bbh)", "worked_application": "**Great Minds worked application (fictional).** For a repair festival, replace a calendar of generic social posts with one public repair whose surprising result people can describe", "limitation": "This test supplies no automatic case for buying television time."}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair questioning conventions with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by questioning conventions against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on questioning conventions."}, {"kind": "contrasting", "persona": "jenni-romaniuk", "reason": "Use Hegarty to break a category convention and Romaniuk to test whether the new execution remains correctly attributable."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # John Hegarty
@@ -371,4 +373,4 @@ A conventional brief treats constraints as a set of permitted formats. In his 20
 
 **Research checkpoint.** Read the full accessible D&AD question-and-answer body and the full Levi historian's written account. Campaign footage and market records remain open. Resume at the embedded Levi film and log the product and asset cues shot by shot, then compare to credited campaign records. Recollection and company history are distinct perspectives with a shared stake in the result.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

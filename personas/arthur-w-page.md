@@ -11,7 +11,8 @@ domains: ["public-relations"]
 aliases: []
 activation: "He supplies a conduct-first audit: communications should be a truthful expression of how the organization actually operates, not a substitute for responsible action."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Sage"], "work_strengths": ["trust", "stakeholder listening", "conduct"], "lexicon": ["trust", "stakeholder listening", "conduct"], "allergies": ["Do not equate stated values with observed conduct."], "counterweight": "Do not equate stated values with observed conduct.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/03-public-relations/03-arthur-w-page.md"]
+source_paths: []
+legacy_source_ids: ["communication/03-public-relations/03-arthur-w-page.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "All 38 Penn State Page Center HTML speech texts read in archiv
 maturity: 4
 maturity_evidence: {"source_record": "- [Page Principles](https://page.org/who-we-are/page-principles/) — official retrospective principles, checked excerpt.", "use_case": "He supplies a conduct-first audit: communications should be a truthful expression of how the organization actually operates, not a substitute for responsible action.", "inspected_source": "**ARTHUR-W-PAGE-R02 · consulted 2026-12-02.** In the archived speech passage on rules and courtesy, Page links staff understanding of a policy’s reason with their ability to explain it to customers, then argues for discretion where routines cannot cover an event. The later Page Principles are a society compilation. [Inspected source](https://pagecenter.psu.edu/assets/uploads/documents/page_speech_archive.pdf)", "worked_application": "**Great Minds worked application (fictional).** A library patron asks why the last bookable study slot ends early. Ask the clerk to explain the operational reason and what exceptio", "limitation": "A real staffing limit still applies.", "second_inspected_source": "Page distinguishes the Bell System’s overall reputation from experiences such as an unintelligible bill or a midnight callback about an already canceled call.", "counterexample": "If the existing bill already describes the charge accurately and representative users can predict it, keep that part of the bill.", "decision_test": "Take one public claim to a recent unselected service encounter.", "source_crosswalk": "| 1–6 | AWP-P01–P03, AWP-M01, AWP-E01–E02.", "systematic_coverage": "Every text version was read in archive order from April 1927 to November 1955.", "documented_gaps": "Graphic materials, referenced attachments, longer underlying versions of the published excerpts and independent outcome records remain open."}
 connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair trust with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by trust against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on trust."}, {"kind": "contrasting", "persona": "edward-bernays", "reason": "Compare effects of channels and influence with whether the underlying public promise is supported by management and actual service."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Arthur W. Page
@@ -172,7 +174,7 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 ## Bell System speeches and later addresses, 1927–1955
 
-**AWP-S01, first-party archive.** Consulted 2026-12-03. The 38 text versions and available discussions were read in the order indexed. The research receipt identifies supplementary visual and documentary material to check. The Society’s published principles are retrospective. [Speech-by-speech coverage and exact resume point](../research/ARTHUR-W-PAGE-RESEARCH-RECEIPT.md)
+**AWP-S01, first-party archive.** Consulted 2026-12-03. The 38 text versions and available discussions were read in the order indexed. The research receipt identifies supplementary visual and documentary material to check. The Society’s published principles are retrospective. [Speech-by-speech coverage and exact resume point](../reference/evidence/ARTHUR-W-PAGE-RESEARCH-RECEIPT.md)
 
 ### AWP-P01 · Make the service encounter a test of the public statement
 
@@ -261,7 +263,7 @@ In the 1943 pamphlet, Page imagines an improvement moving from invention through
 
 ### Coverage crosswalk
 
-The declared scope is the 38 public HTML texts indexed by the Penn State Page Center. Every text version was read in archive order from April 1927 to November 1955. The Page Center’s advisory categories and the Society’s later principles do not substitute for these items. See the receipt for an exact locator and a disposition for each speech, including overlaps and cases awaiting independent evidence. [Research receipt](../research/ARTHUR-W-PAGE-RESEARCH-RECEIPT.md)
+The declared scope is the 38 public HTML texts indexed by the Penn State Page Center. Every text version was read in archive order from April 1927 to November 1955. The Page Center’s advisory categories and the Society’s later principles do not substitute for these items. See the receipt for an exact locator and a disposition for each speech, including overlaps and cases awaiting independent evidence. [Research receipt](../reference/evidence/ARTHUR-W-PAGE-RESEARCH-RECEIPT.md)
 
 | Archive items | Dossier findings |
 | --- | --- |

@@ -7,4 +7,4 @@ Read [RUN.md](RUN.md) and its linked contract, mode and routing. Select relevant
 
 Follow [persona depth](core/PROFILE-DEPTH.md). Read selected dossiers in full including embedded methods.
 
-For persona research, start with [the research assignment](RUN-ADD-PERSONA.md). For an activity such as invention, rehearsal or an architecture decision, select a [task workflow](workflows/PLAYBOOKS.md) and apply the chosen mode to the actual brief. The [Markdown roster](personas/ROSTER.md) supports direct browsing.
+When asked to add someone to Great Minds, treat the name and optional affiliation as an assignment and follow [the research runner](RUN-ADD-PERSONA.md) through intake, online research and the dossier. Add a [voice reference](voices/README.md) only when substantial directly attributed samples support repeatable patterns. For an activity such as invention, rehearsal or an architecture decision, select a [task workflow](workflows/PLAYBOOKS.md) and apply the chosen mode to the actual brief. The [Markdown roster](personas/ROSTER.md) supports direct browsing.

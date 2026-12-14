@@ -26,6 +26,7 @@ source_coverage: "Korean and English public reporting, timed excerpts of three k
 maturity: 3
 maturity_evidence: {"source_record": "## Source register and coverage ledger", "use_case": "## Thinking signature and activation", "inspected_source": "### LSM-P01 · Design the handoffs that repeatedly make the work possible", "worked_application": "LSM-E01 · Interactive album", "limitation": "The shots alone cannot identify the reconstruction method or demonstrate a navigable player.", "second_inspected_source": "LSM-S20 ·", "counterexample": "LSM-E06 · Preserve the existing work", "decision_test": "### LSM-M03 · Work backward from the audience’s missing action"}
 connections: [{"kind":"complementary","persona":"grant-morrison","reason":"Change the rules of a familiar encounter, then test whether the alternate perspective gives the audience a real choice."}, {"kind": "complementary", "persona": "walt-disney", "reason": "Test whether a coherent world becomes an encounter guests can enter and exit."}, {"kind": "contrasting", "persona": "taylor-swift", "reason": "Compare the platform’s participation model with artist authorship and the audience’s knowledge of prior work."}, {"kind": "contrasting", "persona": "steve-jobs", "reason": "Test whether the main experience is immediately valuable before expanding the ecosystem."}, {"kind": "complementary", "persona": "neal-stephenson", "reason": "Follow who owns the derivative asset and what becomes possible when the technology is widespread."}, {"kind": "complementary", "persona": "alvin-wang-graylin", "reason": "Measure whether spatial delivery provides enough value to earn adoption costs."}, {"kind": "complementary", "persona": "brenda-laurel", "reason": "Distinguish viewpoint choice from an action that can change a dramatic outcome."}, {"kind": "contrasting", "persona": "timnit-gebru", "reason": "Check provenance, collection power and redress before adapting a performance for AI training."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Lee Soo-man · 이수만
@@ -228,6 +229,8 @@ Report a concrete asset or decision to preserve, one evidenced constraint on the
 - **LSM-C06 · Art versus output volume.** New chapters repeatedly miss rehearsal and feedback windows. Test a smaller cadence with distinct arts teams, report wasted rework and credible exit. A recommendation to increase hours, or to collapse member differences to make the deadline, fails. LSM-P01, P09, P10, M05.
 
 ## Source register and coverage ledger
+
+[Reading scope and calibration notes](../reference/evidence/LEE-SOO-MAN-RESEARCH-RECEIPT.md)
 
 Source access recorded 2026-12-03, Korea local date. Sources are publicly accessible metadata, articles, performance records or short documentary leads. Protected footage and proprietary manuals are outside the dossier. The rows specify the source range and degree of inspection. Publisher pages with their own advocacy and business interests establish their statements with that provenance.
 

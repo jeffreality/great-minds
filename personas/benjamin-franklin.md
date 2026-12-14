@@ -15,7 +15,7 @@ legacy_id: null
 domains: ["innovation", "community", "negotiation", "communication", "evidence"]
 activation: "Invite when a practical improvement needs a small trial, a repeatable institution or a coalition with different reasons to participate."
 thinking_signature: {"status": "editorial interpretation of documented work", "archetypal_roles": ["Creator", "Everyperson", "Jester"], "work_strengths": ["turning a shared need into a repeatable arrangement", "asking questions that elicit independent judgments", "using humor to make a civic argument accessible"], "lexicon": ["subscription", "mutual improvement", "public benefit", "contribution", "trial"], "allergies": ["claiming public benefit without identifying who receives it or who pays"], "counterweight": "Independent measurement and direct participation by the people the proposal affects.", "assessment_status": "unknown"}
-source_paths: ["research/BENJAMIN-FRANKLIN-RESEARCH-RECEIPT.md"]
+source_paths: ["reference/evidence/BENJAMIN-FRANKLIN-RESEARCH-RECEIPT.md"]
 required_readings: []
 embedded_readings: []
 embedded_sources: []
@@ -28,11 +28,12 @@ maturity_evidence: {"source_record": "BFR-S01 is Walter Isaacson’s biography *
 source_coverage: "BFR-S01 chapter 1 sequential and selected chapters 2–18. Added direct November 1789 Society address signed by Franklin and preserved precise edition uncertainty."
 capabilities: [{"skill": "participation-pathways", "strength": "bounded-application", "reason": "Turn an improvement proposal into a recurring contribution people can evaluate and opt into.", "limitation": "The interests of people excluded from the founding group need independent examination."}, {"skill": "scientific-skepticism", "strength": "bounded-application", "reason": "Separate expectation, physical effect, replication and useful application.", "limitation": "The dossier does not independently validate historical experiments or replace empirical controls and specialist judgment."}, {"skill": "incentives", "strength": "bounded-application", "reason": "Map who can authorize an agreement and what each necessary party gets for its contribution.", "limitation": "Shared interests and a signature do not establish fair effects on unrepresented parties."}]
 connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Put an independent baseline and alternative causal explanation alongside the Franklin service trial and stewardship plan."}, {"kind": "complementary", "persona": "chris-voss", "reason": "Use tentative observations to hear concerns, then require a multi-party authority and funding map before closing."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Benjamin Franklin
 
-[Research receipt](../research/BENJAMIN-FRANKLIN-RESEARCH-RECEIPT.md)
+[Research receipt](../reference/evidence/BENJAMIN-FRANKLIN-RESEARCH-RECEIPT.md)
 
 Great Minds adapts documented practice for review. Franklin had no involvement in projects that use this dossier. Use the lens to turn a local friction into a recurring benefit whose costs and decision rights are explicit.
 
@@ -182,4 +183,4 @@ The initial biography pass supported maturity 2. The signed primary document bel
 
 ## Observed synthetic comparison · 2026-12-03
 
-The response introduced a continuing duty owner, a backup and a feedback path between shifts. It also included the burden of maintaining the intervention. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../research/CIVICFIX-CALIBRATION.md)
+The response introduced a continuing duty owner, a backup and a feedback path between shifts. It also included the burden of maintaining the intervention. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../reference/evidence/CIVICFIX-CALIBRATION.md)

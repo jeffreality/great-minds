@@ -11,7 +11,8 @@ domains: ["design", "ux", "product"]
 aliases: []
 activation: "Purpose, legibility, durability and restraint without forcing a uniform aesthetic."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Sage"], "work_strengths": ["purposeful design", "restraint", "durability"], "lexicon": ["purposeful design", "restraint", "durability"], "allergies": ["Apply simplicity to the intended purpose, not as a style mandate."], "counterweight": "Apply simplicity to the intended purpose, not as a style mandate.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/DIETER-RAMS.md"]
+source_paths: []
+legacy_source_ids: ["personalities/DIETER-RAMS.md"]
 legacy_id: "L21"
 required_readings: []
 embedded_readings: ["techniques/CRAFT-FINISH-GATE.md"]
@@ -26,6 +27,7 @@ source_coverage: "DR-R01 · consulted 2026-12-02. Vitsœ’s published Rams prin
 maturity: 2
 maturity_evidence: {"source_record": "The principle sequence below follows [Vitsœ's account](https://www.vitsoe.com/us/about/good-design). The tests, evidence rules, and software translations are this kit's own method.", "use_case": "Purpose, legibility, durability and restraint without forcing a uniform aesthetic.", "inspected_source": "**DR-R01 · consulted 2026-12-02.** Vitsœ’s published Rams principles, especially understandable structure, unobtrusiveness, honesty and the object captions. Vitsœ credits Jürgen Greubel alongside Rams on the MPZ 21 and Dietrich Lubs for the ET 66. [Good design](https://www.vitsoe.com/us/about/good-design)", "worked_application": "**Great Minds worked application (fictional).** A thermostat dial has a smooth face and one unlabeled light. Compare a small marker showing the setpoint and a distinct indicator fo", "limitation": "The proposed device is fictional."}
 connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair purposeful design with Susan Kare’s focus on visual symbols, small-scale craft when revising the design prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by purposeful design against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on purposeful design."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Dieter Rams: Purposeful, durable design

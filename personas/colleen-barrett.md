@@ -11,7 +11,8 @@ domains: ["community", "hospitality", "organizational-culture"]
 aliases: []
 activation: "She helps audit whether a product or internal initiative gives employees and users the support, dignity and discretion needed to deliver a consistently helpful experience."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Everyperson"], "work_strengths": ["service", "empowerment", "human care"], "lexicon": ["service", "empowerment", "human care"], "allergies": ["Measure whether policies and actions support the promise."], "counterweight": "Measure whether policies and actions support the promise.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/06-colleen-barrett.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/06-colleen-barrett.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: ["audits/ENTERPRISE-OPERATIONS-AUDIT.md"]
@@ -26,6 +27,7 @@ source_coverage: "CB-R01 · consulted 2026-12-02. Diane Tedeschi’s January 201
 maturity: 2
 maturity_evidence: {"source_record": "- [Colleen Barrett leadership materials](https://colleenbarrett.com/about/leadership/) — biographical and leadership resource lead.", "use_case": "She helps audit whether a product or internal initiative gives employees and users the support, dignity and discretion needed to deliver a consistently helpful experience.", "inspected_source": "**CB-R01 · consulted 2026-12-02.** Diane Tedeschi’s January 2017 interview, especially the question about an unsuccessful Southwest initiative. Prior book coverage remains an inherited ledger. [From Secretary to Company President](https://www.smithsonianmag.com/air-space-magazine/33_fm2017-interview-180961671/)", "worked_application": "**Great Minds worked application (fictional).** A venue promises families a compassionate cancellation credit. Walk an agent through a request with no supporting document. Record w", "limitation": "**Boundary and validation.** This is the executive’s retrospective account. Passenger outcomes, incidence of abuse and financial impact require independent evidence."}
 connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair service with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by service against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on service."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Colleen Barrett

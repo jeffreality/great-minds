@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: []
 activation: "He helps build short threads and launch posts that open a real question, move naturally and deliver what the hook promises."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Jester", "Creator"], "work_strengths": ["hooks", "conversational narrative", "payoff"], "lexicon": ["hooks", "conversational narrative", "payoff"], "allergies": ["Curiosity must pay off without misleading the reader."], "counterweight": "Curiosity must pay off without misleading the reader.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/02-shaan-puri.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/02-shaan-puri.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "SPU-R01 · consulted 2026-12-02. Reproduction of the author’
 maturity: 2
 maturity_evidence: {"source_record": "- [Shaan Puri on writing](https://maven.com/articles/shaan-puri-writing) — practitioner teaching lead.", "use_case": "He helps build short threads and launch posts that open a real question, move naturally and deliver what the hook promises.", "inspected_source": "**SPU-R01 · consulted 2026-12-02.** Reproduction of the author’s linked thread, item 5 on workplace writing. The direct X link returned an access error. The Maven article is a course-site paraphrase. [Puri’s seven writing tips, archived post](https://threadreaderapp.com/thread/1489012995388628998.html)", "worked_application": "**Great Minds worked application (fictional).** Instead of opening an incident memo with a tease, state which shipment slipped, distinguish the confirmed delay from its suspected c", "limitation": "**Boundary and validation.** The archive preserves the post text. It does not verify the thread’s commercial effect or the full paid course."}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair hooks with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by hooks against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on hooks."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Shaan Puri

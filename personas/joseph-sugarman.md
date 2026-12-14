@@ -11,7 +11,8 @@ domains: ["copywriting"]
 aliases: []
 activation: "He offers an editorial lens for ensuring that each sentence or section earns the reader's attention and smoothly advances toward a meaningful decision."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Sage"], "work_strengths": ["copy continuity", "curiosity", "reading momentum"], "lexicon": ["copy continuity", "curiosity", "reading momentum"], "allergies": ["Avoid prolonging copy past the audience's need."], "counterweight": "Avoid prolonging copy past the audience's need.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/08-copywriting/06-joseph-sugarman.md"]
+source_paths: []
+legacy_source_ids: ["communication/08-copywriting/06-joseph-sugarman.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "JS-R01 · consulted 2026-12-02. Exchange with Joey Bushnell ab
 maturity: 2
 maturity_evidence: {"source_record": "- [The Adweek Copywriting Handbook](https://books.google.com/books/about/The_Adweek_Copywriting_Handbook.html?id=Kbq0NAEACAAJ) — book catalog lead.", "use_case": "He offers an editorial lens for ensuring that each sentence or section earns the reader's attention and smoothly advances toward a meaningful decision.", "inspected_source": "**JS-R01 · consulted 2026-12-02.** Exchange with Joey Bushnell about the connections between headline, subheading and successive sentences. [Interview with Joe Sugarman](https://josephbushnell.com/joe-sugarman-interview/)", "worked_application": "**Great Minds worked application (fictional).** A repair-service page promises to rescue a damaged photo, then immediately lists scanner specifications. Try following the promise w", "limitation": "**Counterexample and test.** Burying the price behind a sequence of teases undermines the purchase decision. Keep direct routes to terms and proof and observe where reade"}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair copy continuity with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by copy continuity against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on copy continuity."}, {"kind": "complementary", "persona": "peter-cohan", "reason": "Use a familiar task to establish what the buyer should see, then demonstrate which capability differs in a reproducible outcome."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Joseph Sugarman
@@ -167,4 +169,4 @@ In Joey Bushnell’s published interview transcript, Sugarman recalls a programm
 
 **Research checkpoint.** Read the public written interview body from the school-paper story through the closing exchange, including purchase-environment, sequence, price, unfamiliarity and editing examples. Audio and commercial records remain open. Compare the account with a dated JS&A printed execution and shipping or payment evidence, and record credit for the photo, headline and product.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

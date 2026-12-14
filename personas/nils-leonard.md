@@ -11,7 +11,8 @@ domains: ["creative-direction"]
 aliases: []
 activation: "Originality through participatory encounters, not just a polished pitch."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Explorer"], "work_strengths": ["authored craft", "substantive ideas", "participation"], "lexicon": ["authored craft", "substantive ideas", "participation"], "allergies": ["Do not mistake cultural ambition for actual audience value."], "counterweight": "Do not mistake cultural ambition for actual audience value.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/NILS-LEONARD.md"]
+source_paths: []
+legacy_source_ids: ["personalities/NILS-LEONARD.md"]
 legacy_id: "L13"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "NL-R01 · consulted 2026-12-02. Barcelona interview, answer de
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Originality through participatory encounters, not just a polished pitch.", "inspected_source": "**NL-R01 · consulted 2026-12-02.** Barcelona interview, answer describing the first discussion after an agency brief lands. [People of Print interview](https://peopleofprint.com/editorial/interviews/nils-leonard-on-craft-culture-and-why-print-still-matters/)", "worked_application": "**Great Minds worked application (fictional).** A gallery requests an “unconventional poster.” Ask which audience action would make it worth commissioning and what the gallery is w", "limitation": "**Counterexample and test.** Sometimes a client needs dependable execution of an agreed system. Confirm that constraint openly and compare the two sketches against the ac"}
 connections: [{"kind": "complementary", "persona": "pum-lefebure", "reason": "Pair authored craft with Pum Lefebure’s focus on visual identity, brand character when revising the creative brief."}, {"kind": "contrasting", "persona": "dieter-rams", "reason": "Test a choice driven by authored craft against Dieter Rams’s criteria of purposeful design, restraint."}, {"kind": "unexpected", "persona": "ursula-k-le-guin", "reason": "Retell the premise from the position of someone subject to its rules and inspect what changes. Apply this alongside the dossier’s focus on authored craft."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Nils Leonard: An idea people can encounter and participate in

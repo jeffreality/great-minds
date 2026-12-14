@@ -11,7 +11,8 @@ domains: ["marketing"]
 aliases: []
 activation: "He tests whether an innovation has a credible path from intrigued enthusiasts to pragmatic customers who need reliability, references and a complete solution."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Ruler"], "work_strengths": ["market entry", "adoption barriers", "whole-product planning"], "lexicon": ["market entry", "adoption barriers", "whole-product planning"], "allergies": ["Avoid imposing the adoption model where the market behaves differently."], "counterweight": "Avoid imposing the adoption model where the market behaves differently.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/02-marketing/04-geoffrey-moore.md"]
+source_paths: []
+legacy_source_ids: ["communication/02-marketing/04-geoffrey-moore.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "GEOFFREY-MOORE-R02 · consulted 2026-12-02. Moore’s own book
 maturity: 2
 maturity_evidence: {"source_record": "- [Crossing the Chasm](https://geoffreyamoore.com/book/crossing-the-chasm) — author book lead.", "use_case": "He tests whether an innovation has a credible path from intrigued enthusiasts to pragmatic customers who need reliability, references and a complete solution.", "inspected_source": "**GEOFFREY-MOORE-R02 · consulted 2026-12-02.** Moore’s own book overview distinguishes a visionary buyer willing to help develop a new approach from a pragmatist wanting evidence in a recognizable setting. Coverage is the author’s overview of the transition. [Inspected source](https://geoffreyamoore.com/book/crossing-the-chasm)", "worked_application": "**Great Minds worked application (fictional).** A regional theatre considering new ticketing software asks for an opening-night reference. A stadium testimonial leaves its voluntee", "limitation": "A commissioning partner might instead value the opportunity to design that procedure."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair market entry with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by market entry against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on market entry."}, {"kind": "complementary", "persona": "seth-godin", "reason": "Use Godin to test which audience could sustain a focused service. Use Moore to find what must be supplied before a new constituency can finish the job."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Geoffrey Moore
@@ -175,4 +177,4 @@ In thoughtbot's interview transcript, Moore describes customers with a painful c
 
 **Research checkpoint.** Read the selected transcript sequence on the whole product, scaling choices, price hypotheses and geographical replication through Stockholm. These are practitioner and host accounts. Resume with Moore's response immediately after the exchange about Austin, New York and Raleigh. The rest of the interview and the book remain open.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

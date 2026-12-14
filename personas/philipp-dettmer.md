@@ -11,7 +11,8 @@ domains: ["video"]
 aliases: ["Kurzgesagt team"]
 activation: "It supplies a repeatable evidence-to-script-to-visual process for complex topics that need to be approachable without losing scientific or technical accuracy."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Sage"], "work_strengths": ["visual models", "research", "explanatory clarity"], "lexicon": ["visual models", "research", "explanatory clarity"], "allergies": ["Simplification must not distort evidence."], "counterweight": "Simplification must not distort evidence.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/06-video/08-kurzgesagt-team.md"]
+source_paths: []
+legacy_source_ids: ["communication/06-video/08-kurzgesagt-team.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "PD-R01 · consulted 2026-12-02. Studio’s description of the 
 maturity: 2
 maturity_evidence: {"source_record": "- [Philipp Dettmer, biography](https://www.philippdettmer.net/about) — checked public biography, 2026-12-01.", "use_case": "It supplies a repeatable evidence-to-script-to-visual process for complex topics that need to be approachable without losing scientific or technical accuracy.", "inspected_source": "**PD-R01 · consulted 2026-12-02.** Studio’s description of the research phase and sourcesheet, read alongside Dettmer’s founder biography. The production workflow is credited to the team. [Kurzgesagt studio process](https://kurzgesagt.org/what-we-do?visit=videos)", "worked_application": "**Great Minds worked application (fictional).** An animation shows a city cooling evenly after new trees are planted. Trace that frame to the underlying evidence, ask a specialist", "limitation": "**Counterexample and test.** A clear picture can incorrectly imply uniform coverage. Ask viewers to describe both the mechanism and its limits, and retain the source note"}
 connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair visual models with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by visual models against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on visual models."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Philipp Dettmer

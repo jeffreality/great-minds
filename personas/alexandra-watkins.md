@@ -11,7 +11,8 @@ domains: ["naming"]
 aliases: []
 activation: "Human appeal, meaningful wordplay, recall and natural pronunciation."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Jester", "Creator"], "work_strengths": ["meaningful wordplay", "memorability", "pronunciation"], "lexicon": ["meaningful wordplay", "memorability", "pronunciation"], "allergies": ["Test comprehension and relevance; do not equate preference or preliminary search with clearance."], "counterweight": "Test comprehension and relevance; do not equate preference or preliminary search with clearance.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/ALEXANDRA-WATKINS.md"]
+source_paths: []
+legacy_source_ids: ["personalities/ALEXANDRA-WATKINS.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: ["workflows/NAMING-PLAYBOOK.md"]
@@ -26,6 +27,7 @@ source_coverage: "ALEXANDRA-WATKINS-R02 · consulted 2026-12-02. In her podcast 
 maturity: 2
 maturity_evidence: {"source_record": "- Agency biography: https://eatmywords.com/our-chefs/alexandra-watkins-brand-name-consultant/ — consulted for background and credited examples.", "use_case": "Human appeal, meaningful wordplay, recall and natural pronunciation.", "inspected_source": "**ALEXANDRA-WATKINS-R02 · consulted 2026-12-02.** In her podcast interview at about 28–30 minutes, Watkins treats the creator’s fluency with a name as a poor guide to a newcomer’s pronunciation. The written transcript is imperfect, so the examples’ phonetic spellings carry no evidentiary weight. [Inspected source](https://oasisofcourage.com/095-hello-my-name-is-awesome-with-alexandra-watkins-chief-executive-boss-lady/)", "worked_application": "**Great Minds worked application (fictional).** Show the name of a new instrument shop silently, then ask people to say it into a phone. In a separate trial, play the spoken name a", "limitation": "If people enjoy it but need the founder to spell it, test another spelling."}
 connections: [{"kind": "complementary", "persona": "david-aaker", "reason": "Pair meaningful wordplay with David Aaker’s focus on brand architecture, associations when revising the naming brief."}, {"kind": "contrasting", "persona": "jenni-romaniuk", "reason": "Test a choice driven by meaningful wordplay against Jenni Romaniuk’s criteria of brand recognition, distinctive assets."}, {"kind": "unexpected", "persona": "susan-kare", "reason": "Sketch a recognizable symbol for the idea and ask a newcomer to identify it without a caption. Apply this alongside the dossier’s focus on meaningful wordplay."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Alexandra Watkins — memorable verbal identity

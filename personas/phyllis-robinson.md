@@ -11,7 +11,8 @@ domains: ["advertising"]
 aliases: []
 activation: "She helps review whether copy feels observant and human rather than stiff, interchangeable or unnaturally promotional."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Everyperson", "Creator"], "work_strengths": ["natural language", "human observation", "copy-image craft"], "lexicon": ["natural language", "human observation", "copy-image craft"], "allergies": ["Do not use familiar behavior to flatten the audience into stereotypes."], "counterweight": "Do not use familiar behavior to flatten the audience into stereotypes.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/04-advertising/09-phyllis-robinson.md"]
+source_paths: []
+legacy_source_ids: ["communication/04-advertising/09-phyllis-robinson.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "PR-R01 · consulted 2026-12-02. Robinson’s reproduced accoun
 maturity: 2
 maturity_evidence: {"source_record": "- [The women who built DDB: Phyllis Robinson](https://davedye.com/2021/03/30/the-women-who-built-ddb-1-phyllis-robinson/) — archival work and interview lead.", "use_case": "She helps review whether copy feels observant and human rather than stiff, interchangeable or unnaturally promotional.", "inspected_source": "**PR-R01 · consulted 2026-12-02.** Robinson’s reproduced account of working with Bob Gage, before the reprinted IDEA interview. This pass inspected the recollection, not original production records. [Robinson’s recollection of DDB collaboration](https://davedye.com/2021/03/30/the-women-who-built-ddb-1-phyllis-robinson/)", "worked_application": "**Great Minds worked application (fictional).** A headline and photograph each communicate the same punch line. Give writer and art director a night apart, then ask each to remove", "limitation": "**Counterexample and test.** Repeated questioning can become indecision. Keep the original if unfamiliar readers understand its value more clearly and the alternative add"}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair natural language with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by natural language against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on natural language."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Phyllis Robinson

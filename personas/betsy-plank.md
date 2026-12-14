@@ -11,7 +11,8 @@ domains: ["public-relations"]
 aliases: []
 activation: "She helps audit whether communicators' daily conduct, professional standards and treatment of stakeholders match the values they proclaim."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Sage"], "work_strengths": ["professional ethics", "trust", "consistency"], "lexicon": ["professional ethics", "trust", "consistency"], "allergies": ["Require actual behavior to substantiate values."], "counterweight": "Require actual behavior to substantiate values.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/03-public-relations/10-betsy-plank.md"]
+source_paths: []
+legacy_source_ids: ["communication/03-public-relations/10-betsy-plank.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "Full 2001 Plank Center clip in English captions. Penn State or
 maturity: 3
 maturity_evidence: {"source_record": "- [Commission on Public Relations Education ethics resources](https://www.commissionpred.org/the-professional-bond/ethics/) — professional education context lead.", "use_case": "She helps audit whether communicators' daily conduct, professional standards and treatment of stakeholders match the values they proclaim.", "inspected_source": "**BETSY-PLANK-R02 · consulted 2026-12-02.** On printed page 25 of The Professional Bond, the commission quotes Plank’s July 22, 2006 fax to Dean Kruckeberg. She questions what reciting an ethics code achieves if students plagiarize or faculty overlook it. The inspected passage is her attributed statement within a collective report. [Inspected source](https://www.commissionpred.org/wp-content/uploads/2018/03/report2-full.pdf)", "worked_application": "**Great Minds worked application (fictional).** Give a communications class a convincing but unattributed draft for an actual assignment. Check whether students locate the source,", "limitation": "A properly credited common fact should not be penalized merely to force a finding.", "second_inspected_source": "Plank treats communication as a means of equipping people to make informed choices in civic life, work and markets, including a choice to refuse or protest.", "counterexample": "Keep the fast acknowledgement mechanism and measure which families were reached.", "decision_test": "Test whether participants can explain how to disagree or request review."}
 connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair professional ethics with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by professional ethics against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on professional ethics."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Betsy Plank

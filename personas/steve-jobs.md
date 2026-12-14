@@ -11,7 +11,8 @@ domains: ["product", "design", "pitching", "innovation", "leadership", "strategy
 aliases: []
 activation: "Invite for a product decision, prototype, cross-functional design review or demonstration where an unfamiliar capability must become a usable, legible product."
 thinking_signature: {"status": "Editorial mapping of the research lens", "archetypal_roles": ["Creator", "Magician"], "work_strengths": ["Prioritizing coherent product commitments", "Diagnosing breaks at the seams of an experience", "Making unfamiliar capability legible through use", "Giving product and operating choices a shared artifact"], "lexicon": ["product focus", "impute", "digital hub", "reveal", "demonstration", "end-to-end experience"], "allergies": ["A proposition that outruns what the build can do", "Hidden coordination costs that users must absorb", "Taste requirements that overrule field evidence"], "counterweight": "Independent evidence for accessibility, affordability, reliability and actual use. Preserve specialist authority and practical dissent.", "assessment_status": "Unknown"}
-source_paths: ["communication/07-pitching/01-steve-jobs.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/01-steve-jobs.md"]
 legacy_id: "L01"
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "Selected Isaacson introduction, all 42 chapters and selected b
 maturity: 3
 maturity_evidence: {"source_record": "- [Steve Jobs Archive: Make Something Wonderful, Macworld speech (2007)](https://book.stevejobsarchive.com/) — primary archival transcript, checked excerpt.", "use_case": "He offers a lens for making an unfamiliar product feel inevitable through a recognizable premise, focused proposition, reveal and visible use rather than a specification dump.", "inspected_source": "**SJO-R01 · consulted 2026-12-02.** Jobs’s retrospective passage about returning to Apple in 1997 and asking individual contributors why they stayed. Inspected this passage in the collection. [Make Something Wonderful, Steve Jobs Archive](https://book.stevejobsarchive.com/)", "worked_application": "**Great Minds worked application (fictional).** A release keeps shipping inconsistent interactions. Trace a disputed handoff with the designers and engineers who built it, identify", "limitation": "**Boundary and validation.** Jobs’s assessment of managers was his retrospective judgment. It does not show that every skilled practitioner should become a manager.", "second_inspected_source": "Apple's 9 January 2007 iPhone release framed an unfamiliar device through phone, music and Internet activities.", "counterexample": "If an integrated first use hides a mandatory carrier, account, or hardware dependency that excludes the target audience", "decision_test": "Have a new viewer identify one changed task and its enabling dependency, then complete it with the actual shipping configuration."}
 connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair product focus with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by product focus against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on product focus."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Steve Jobs
@@ -332,7 +334,7 @@ These are proposed fixtures for **ORIGINAL** methods. Expected outputs are edito
 
 ## Source register and coverage
 
-[Research receipt](../research/STEVE-JOBS-RESEARCH-RECEIPT.md)
+[Research receipt](../reference/evidence/STEVE-JOBS-RESEARCH-RECEIPT.md)
 
 - **SJO-S01 · SECONDARY.** Walter Isaacson, *Steve Jobs*, Simon & Schuster, 2011, ebook ISBN 978-1-4516-4855-3, reviewed 2026-12-03. Introduction, selected passages in every ch. 1–42, selected acknowledgments, interview and source notes, and the contents. Chapter numbers and scene anchors survive reflow. Recorded scope excludes a continuous full-book reading, systematic photo review, unpublished records, interviews and any source merely cited by Isaacson.
 - **SJO-R01 · INHERITED-UNVERIFIED in this pass.** The public edition records a checked archive passage, reviewed 2026-12-02, about speaking to contributors on Jobs’s return in 1997. The legacy bibliography identifies Macworld 2007 by archive collection homepage and has a separate Apple events lead. Both remain as originally recorded. SJO-S01 ch. 36 separately supports the three-part reveal and credited collaboration. It cannot establish the scope of an earlier direct transcript check. [Steve Jobs Archive collection](https://book.stevejobsarchive.com/)
@@ -363,4 +365,4 @@ Confirm the exact 1997 passage and 2007 keynote with stable item locators in the
 
 ## Observed synthetic comparison · 2026-12-03
 
-The response checked whether the user could complete the whole handoff and explain the next step. The technical proposal mostly overlapped the baseline. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../research/CIVICFIX-CALIBRATION.md)
+The response checked whether the user could complete the whole handoff and explain the next step. The technical proposal mostly overlapped the baseline. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../reference/evidence/CIVICFIX-CALIBRATION.md)

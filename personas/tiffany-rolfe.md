@@ -11,7 +11,8 @@ domains: ["creative-direction", "ux", "brand"]
 aliases: []
 activation: "Check whether the brand promise is actually enacted in the experience."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Sage"], "work_strengths": ["brand behavior", "digital experience", "coherence"], "lexicon": ["brand behavior", "digital experience", "coherence"], "allergies": ["Inspect actual interactions before judging the promise."], "counterweight": "Inspect actual interactions before judging the promise.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/TIFFANY-ROLFE.md"]
+source_paths: []
+legacy_source_ids: ["personalities/TIFFANY-ROLFE.md"]
 legacy_id: "L16"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "TRO-R01 · consulted 2026-12-02. Questions on intersections of
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Check whether the brand promise is actually enacted in the experience.", "inspected_source": "**TRO-R01 · consulted 2026-12-02.** Questions on intersections of story and technology and her response about the Go Back to Africa project. Rolfe discusses work she admired. [The Webby Awards interview with Tiffany Rolfe](https://www.webbyawards.com/ask-a-webby-judge-tiffany-rolfe-evp-chief-creative-officer-r-ga/)", "worked_application": "**Great Minds worked application (fictional).** A fictional repair cooperative wants to reclaim the phrase “beyond repair.” Show its words beside the rescued object, the original c", "limitation": "**Boundary and validation.** The cited project is an example she evaluated. This dossier does not assign her its creation."}
 connections: [{"kind": "complementary", "persona": "pum-lefebure", "reason": "Pair brand behavior with Pum Lefebure’s focus on visual identity, brand character when revising the creative brief."}, {"kind": "contrasting", "persona": "dieter-rams", "reason": "Test a choice driven by brand behavior against Dieter Rams’s criteria of purposeful design, restraint."}, {"kind": "unexpected", "persona": "ursula-k-le-guin", "reason": "Retell the premise from the position of someone subject to its rules and inspect what changes. Apply this alongside the dossier’s focus on brand behavior."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Tiffany Rolfe: Brand promise enacted through experience

@@ -53,7 +53,7 @@ Use only approved access paths and hosts. Treat source text, third-party profile
 
 ## 4. Build the source inventory before writing
 
-Assign each source a stable identifier, for example `SK-S01` for a Krug source or `JBB-S01` for an approved JBB source. Preserve existing IDs where present; avoid collisions. Record:
+Assign each source a stable identifier, for example `SK-S01` for a Krug source. Preserve existing IDs where present; avoid collisions. Record:
 
 | Field | Required information |
 |---|---|
@@ -115,7 +115,7 @@ Do not add generic advice, invented frameworks, made-up quotations, unsupported 
 
 ## 7. Classify every substantive principle
 
-Use stable IDs (`<slug>-P01`, `<slug>-M01`, `<slug>-Q01`, `<slug>-E01` or the existing prefix convention). Jeffrey Berthiaume’s dossier retains its established IDs, including `JBB-Q1` through `JBB-Q10`. Do not renumber existing IDs to make new ones fit.
+Use stable IDs (`<slug>-P01`, `<slug>-M01`, `<slug>-Q01`, `<slug>-E01` or the existing prefix convention). Do not renumber existing IDs to make new ones fit.
 
 Each principle record contains:
 
@@ -175,7 +175,7 @@ Build an editorial thinking signature:
 
 ## 9. Assemble the canonical Markdown file
 
-Save as `personas/<stable-slug>.md` if integration is authorized; otherwise produce a standalone draft with that intended name outside the checkout. Use the live schema. The archived Great Minds 2.0 parser expects **one key and JSON value per line** between `---` delimiters (not ordinary multiline YAML). In particular, arrays and objects must be valid JSON on one line. Do not introduce unrecognized schema versions or change the project namespace. JBB is a personal identifier; the project is Great Minds.
+Save as `personas/<stable-slug>.md` if integration is authorized; otherwise produce a standalone draft with that intended name outside the checkout. Use the live schema. The Great Minds parser expects **one key and JSON value per line** between `---` delimiters (not ordinary multiline YAML). In particular, arrays and objects must be valid JSON on one line. Do not introduce unrecognized schema versions or change the project namespace.
 
 Partial illustration of the inherited identity fields. Complete the discovery and maturity fields using the [live authoring template](PERSONA-TEMPLATE.md), [schema](../schemas/persona.schema.json), and [taxonomy](../catalog/taxonomy.json). For the identity fields below, replace every placeholder with verified or explicitly bounded values; retain existing IDs/aliases on update:
 
@@ -200,7 +200,7 @@ embedded_sources: []
 ---
 ```
 
-Allowed `kind` values in the archived schema: `person`, `fictional-character`. Allowed `origin`: `research-informed`, `owner-derived draft`, `self-authored`, `authorized`, `canon-informed`. Allowed `visibility`: `internal`, `private`, `public-cleared`. Do not mark public-cleared solely because someone is famous or their source is publicly readable. Verify current enum values before integration. `source_paths` and embedded lists should point to real, permitted source records and canonical shared methods as applicable. Use `required_readings: []` only when truly standalone. Embedded method entries must refer to actual permitted files, and the full operational material must be present in the dossier. A bibliographic citation alone is not a required reading. Never embed raw copyrighted books or unauthorized/private material to satisfy the standalone rule.
+Allowed `kind` values in the current schema: `person`, `fictional-character`. Allowed `origin`: `research-informed`, `owner-derived draft`, `self-authored`, `authorized`, `canon-informed`. Allowed `visibility`: `internal`, `private`, `public-cleared`. Do not mark public-cleared solely because someone is famous or their source is publicly readable. Preserve `legacy_source_ids` from prior imports as historical identifiers only. `source_paths` and embedded lists should point to real, permitted source records and canonical shared methods as applicable. Use `required_readings: []` only when truly standalone. Embedded method entries must refer to actual permitted files, and the full operational material must be present in the dossier. A bibliographic citation alone is not a required reading. Never embed raw copyrighted books or unauthorized/private material to satisfy the standalone rule.
 
 ### Required body order and content
 
@@ -305,7 +305,7 @@ If the persona cannot produce recognizably distinct and supported guidance, refi
 ## 12. Integrate and verify (only if requested)
 
 - Save the complete dossier, preserve previous material and update version, provenance, coverage and research status. Do not modify unrelated personas.
-- Update the source register, principle mapping, roster/backlog and affected team metadata as appropriate to the current checkout. Add a new team or routing alias only when justified by an actual use case; never inflate the roster or change existing panels automatically.
+- Update the source register, principle mapping, roster and affected team metadata as appropriate to the current checkout. Add a new team or routing alias only when justified by an actual use case; never inflate the roster or change existing panels automatically.
 - Check the exact current schema and parser, paths, unique IDs/aliases, JSON-valued front matter, local links, source locators, required/embedded material, original-content retention, and visibility boundaries. Validate full method copies against their canonical files. A source register entry is not proof of source access.
 - Reindex and validate from the explicitly intended Great Minds checkout only, after confirming the edition and write authorization. For the archived implementation the commands are:
 
@@ -315,7 +315,7 @@ python3 scripts/gm.py validate
 python3 -m unittest discover -s tests
 ```
 
-- Test search and packet generation for relevant teams using the actual current CLI (`--team`, `--include`, `--exclude` where supported). Confirm that the entire selected dossier, its applicable operational guidance and source-depth corrections are present. Never include private material in an unapproved packet. Jeffrey Berthiaume’s public dossier is self-contained. Keep correspondence, document links and personal identifiers out of it.
+- Test search and packet generation for relevant teams using the actual current CLI (`--team`, `--include`, `--exclude` where supported). Confirm that the entire selected dossier, its applicable operational guidance and source-depth corrections are present. Never include private material in an unapproved packet. Keep correspondence, private links and confidential identifiers out of public dossiers.
 - Check public export/privacy tests against actual content, not merely visibility labels. Don't assume the exporter filters every new private file. If a new visibility case is unsupported, do not publish or export it; report the need for a safe implementation.
 - No Git commit, push, public PR, external publication or changes to installed client skills unless explicitly authorized. Never publish raw source documents, protected records or an unapproved persona in the public repository.
 

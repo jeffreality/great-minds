@@ -27,11 +27,12 @@ maturity_evidence: {"source_record":"EMU-S01 is Walter Isaacson’s 2023 biograp
 source_coverage: "Selected prose across the prologue and chapters 1–95; focused work and dated NASA, DOE, FAA and NHTSA records. Continuous reading, visual inspection and several primary checks pending."
 capabilities: [{"skill":"assumptions","strength":"bounded-application","reason":"Require a concrete rationale and owner for a contested product or process requirement.","limitation":"Independent authorities determine legally mandated and safety-critical requirements."},{"skill":"measurement","strength":"bounded-application","reason":"Compare costs at equal volume, yield and service boundaries.","limitation":"A book anecdote cannot validate current costs or ongoing economics."},{"skill":"dependency","strength":"bounded-application","reason":"Identify which supplier dependency or interface lengthens the learning cycle.","limitation":"Account for the specialist, capital and reliability burden moved in-house."}]
 connections: [{"kind":"complementary","persona":"tim-cook","reason":"Pair aggressive constraint changes with planning for yield, suppliers and sustained production."},{"kind":"contrasting","persona":"cassie-kozyrkov","reason":"Separate a bold target, a probabilistic forecast and an evidence-backed go/no-go decision."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Elon Musk
 
-[Research receipt](../research/ELON-MUSK-RESEARCH-RECEIPT.md)
+[Research receipt](../reference/evidence/ELON-MUSK-RESEARCH-RECEIPT.md)
 
 ## How to use this lens
 
@@ -294,4 +295,4 @@ Maturity 3 is supported by distinct inspected biography passages and public admi
 
 ## Observed synthetic comparison · 2026-12-03
 
-The response challenged provisional routing and measured correct dispositions per volunteer-hour. Confirm where any provisional assignment occurs before considering removal. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../research/CIVICFIX-CALIBRATION.md)
+The response challenged provisional routing and measured correct dispositions per volunteer-hour. Confirm where any provisional assignment occurs before considering removal. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../reference/evidence/CIVICFIX-CALIBRATION.md)

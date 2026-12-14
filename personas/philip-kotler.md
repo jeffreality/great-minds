@@ -11,7 +11,8 @@ domains: ["marketing"]
 aliases: []
 activation: "He catches inconsistent strategy: a strong creative idea attached to the wrong price, channel, target or product experience."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Ruler"], "work_strengths": ["segmentation", "strategic alignment", "marketing systems"], "lexicon": ["segmentation", "strategic alignment", "marketing systems"], "allergies": ["Use diagnosis rather than mechanically completing a framework."], "counterweight": "Use diagnosis rather than mechanically completing a framework.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/02-marketing/05-philip-kotler.md"]
+source_paths: []
+legacy_source_ids: ["communication/02-marketing/05-philip-kotler.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "PK-R01 · consulted 2026-12-02. Opening of Kotler’s autobiog
 maturity: 2
 maturity_evidence: {"source_record": "- [Marketing Management](https://www.pearson.com/en-us/schools/subject-catalog/p/marketing-management/P200000015427) — textbook publisher lead.", "use_case": "He catches inconsistent strategy: a strong creative idea attached to the wrong price, channel, target or product experience.", "inspected_source": "**PK-R01 · consulted 2026-12-02.** Opening of Kotler’s autobiographical excerpt on the 1971 paper coauthored with Sidney Levy. The original full article was outside this inspection. [Welcome to the Age of Demarketing](https://www.marketingjournal.org/welcome-to-the-age-of-demarketing-an-excerpt-from-philip-kotlers-autobiography-philip-kotler/)", "worked_application": "**Great Minds worked application (fictional).** A museum sells out Saturday morning while Wednesday is nearly empty. Test a message about an open weekday session before buying more", "limitation": "**Counterexample and test.** A weekday incentive cannot help people who work then. Review who can use the alternative before treating a lower peak as a better outcome."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair segmentation with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by segmentation against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on segmentation."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Philip Kotler

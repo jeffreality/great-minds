@@ -11,7 +11,8 @@ domains: ["storytelling"]
 aliases: []
 activation: "She provides a counterweight to conflict-and-victory pitches, useful when a product's value comes from cooperation, maintenance, ordinary care or connections among people."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Creator"], "work_strengths": ["systems of meaning", "relationships", "assumptions"], "lexicon": ["systems of meaning", "relationships", "assumptions"], "allergies": ["Do not erase conflict or agency when it matters."], "counterweight": "Do not erase conflict or agency when it matters.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/01-storytelling/09-ursula-k-le-guin.md"]
+source_paths: []
+legacy_source_ids: ["communication/01-storytelling/09-ursula-k-le-guin.md"]
 legacy_id: "L26"
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "UKL-R01 · consulted 2026-12-02. Read the complete transcript 
 maturity: 2
 maturity_evidence: {"source_record": "- [The Carrier Bag Theory of Fiction](https://www.ursulakleguin.com/the-carrier-bag-theory-of-fiction) — primary essay lead.", "use_case": "She provides a counterweight to conflict-and-victory pitches, useful when a product's value comes from cooperation, maintenance, ordinary care or connections among people.", "inspected_source": "**UKL-R01 · consulted 2026-12-02.** Read the complete transcript of Le Guin’s November 19, 2014 National Book Foundation medal acceptance, particularly the movement from imaginative alternatives to the example of sales departments directing editorial choices and the closing demand for fair compensation. Le Guin identifies a conflict between market incentives and artistic freedom while also defending payment for creative work. She credits her editors, agents, family and fellow writers. [Acceptance speech and transcript](https://www.ursulakleguin.com/nbf-medal)", "worked_application": "**Great Minds worked application (fictional).** An editor wants to introduce a sole savior into a story about a town learning to share scarce water. Ask which problem the editor sa", "limitation": "**Counterexample and test.** An author may freely choose a protagonist who makes collective action easier to see. Compare short drafts with readers. If the version center"}
 connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair systems of meaning with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by systems of meaning against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on systems of meaning."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Ursula K. Le Guin

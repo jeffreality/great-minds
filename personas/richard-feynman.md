@@ -11,7 +11,8 @@ domains: ["explaining", "education", "science", "evidence"]
 aliases: []
 activation: "He catches the difference between giving an idea an impressive label and actually enabling someone to understand what happens, why, and how to test it."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Explorer"], "work_strengths": ["mechanisms", "predictions", "testable explanation"], "lexicon": ["mechanisms", "predictions", "testable explanation"], "allergies": ["Avoid pretending that simplification resolves real unknowns."], "counterweight": "Avoid pretending that simplification resolves real unknowns.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/09-explaining/01-richard-feynman.md"]
+source_paths: []
+legacy_source_ids: ["communication/09-explaining/01-richard-feynman.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "RF-R01 · consulted 2026-12-02. In the 1974 Caltech address, F
 maturity: 2
 maturity_evidence: {"source_record": "- [What Is Science? (1966 lecture, published 1969)](https://feynman.com/science/what-is-science/) — primary lecture reproduction lead.", "use_case": "He catches the difference between giving an idea an impressive label and actually enabling someone to understand what happens, why, and how to test it.", "inspected_source": "**RF-R01 · consulted 2026-12-02.** In the 1974 Caltech address, Feynman describes asking a student to reproduce a previous result on her own apparatus before varying a condition. His account of a corridor experiment illustrates how subjects may respond to an incidental cue. These episodes support his argument for reporting plausible alternative explanations. The historical experiments themselves were not independently examined. [Cargo Cult Science](https://calteches.library.caltech.edu/51/2/CargoCult.htm)", "worked_application": "**Great Minds worked application (fictional).** An exhibit claims a new legend helps visitors identify bird migration routes. The demonstration uses a brighter display and starts o", "limitation": "**Counterexample and decision test.** A descriptive exhibit walkthrough can establish that its controls function without isolating a causal effect. Record the successful"}
 connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair mechanisms with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "don-norman", "reason": "Test a choice driven by mechanisms against Don Norman’s criteria of perceived actions, conventions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on mechanisms."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Richard Feynman
@@ -165,3 +167,7 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 **Great Minds worked application (fictional).** An exhibit claims a new legend helps visitors identify bird migration routes. The demonstration uses a brighter display and starts on a shorter route. Reproduce the old legend on that display with the same route, then rotate the route assignments. Ask visitors to explain which mark signaled direction. If the improvement follows the route, withdraw the legend claim.
 
 **Counterexample and decision test.** A descriptive exhibit walkthrough can establish that its controls function without isolating a causal effect. Record the successful walkthrough for what it demonstrates, and reserve the comparison for claims about improved understanding.
+
+## Voice evidence and boundaries
+
+Selected published letters and The Value of Science in What Do You Care What Other People Think? were compared with the published address Cargo Cult Science in Surely You’re Joking, Mr. Feynman! Editorial framing and reported dialogue were excluded. Printed addresses support reasoning and wording, with no reliable evidence of pause duration or spontaneous speech.

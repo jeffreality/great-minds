@@ -11,7 +11,8 @@ domains: ["public-relations"]
 aliases: []
 activation: "She helps build a clear founder narrative in which the creator can explain the project personally and respond to an audience without generic corporate boilerplate."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Ruler"], "work_strengths": ["founder narrative", "direct communication", "conviction"], "lexicon": ["founder narrative", "direct communication", "conviction"], "allergies": ["Conviction must remain subordinate to verified evidence."], "counterweight": "Conviction must remain subordinate to verified evidence.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/03-public-relations/07-lulu-cheng-meservey.md"]
+source_paths: []
+legacy_source_ids: ["communication/03-public-relations/07-lulu-cheng-meservey.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "LCM-R01 · consulted 2026-12-02. Rostra’s public thesis, ope
 maturity: 2
 maturity_evidence: {"source_record": "- [Rostra](https://rostra.co/) — firm/practitioner resource lead.", "use_case": "She helps build a clear founder narrative in which the creator can explain the project personally and respond to an audience without generic corporate boilerplate.", "inspected_source": "**LCM-R01 · consulted 2026-12-02.** Rostra’s public thesis, opening passages on founders as communicators. This is the firm’s stated position. [Rostra founding thesis](https://rostra.co/)", "worked_application": "**Great Minds worked application (fictional).** For a materials startup, record the inventor explaining which early attempt failed and what changed in the production sample. Let th", "limitation": "**Counterexample and test.** The founder may lack knowledge of working conditions in the factory. Route that question to the people who observed the process and test whet"}
 connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair founder narrative with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by founder narrative against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on founder narrative."}, {"kind": "contrasting", "persona": "brooke-hammerling", "reason": "Compare ownership of the original announcement with Hammerling’s deliberately independent evaluation. They can run in sequence when claims require scrutiny."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Lulu Cheng Meservey
@@ -170,4 +172,4 @@ In her signed four-part *Go Direct* manifesto, Meservey argues that a founder wh
 
 **Research checkpoint.** Read the accessible manifesto body through the final section. The original Lenny’s Podcast episode and its chapter listing at 39:46 establish a next source for the claimed audience-selection method. Its recording is unassessed in this pass. Seek contemporaneous release and response records before attributing results to a channel. [Episode page](https://www.lennysnewsletter.com/p/navigating-comms-and-pr-lulu-cheng)
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

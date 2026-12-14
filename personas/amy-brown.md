@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: []
 activation: "She offers a more specific lens for replies and timing than general influencer writing: react to an actual conversation with a relevant brand fact and personality."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Jester", "Everyperson"], "work_strengths": ["brand conversation", "timing", "concise wit"], "lexicon": ["brand conversation", "timing", "concise wit"], "allergies": ["A joke should not harm users or obscure relevant facts."], "counterweight": "A joke should not harm users or obscure relevant facts.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/07-amy-brown.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/07-amy-brown.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "AMY-BROWN-R02 · consulted 2026-12-02. Brown’s Daily Dot int
 maturity: 2
 maturity_evidence: {"source_record": "- [Interview about Wendy's Twitter voice](https://dailydot.com/wendys-twitter-burn-interview) — practitioner interview lead.", "use_case": "She offers a more specific lens for replies and timing than general influencer writing: react to an actual conversation with a relevant brand fact and personality.", "inspected_source": "**AMY-BROWN-R02 · consulted 2026-12-02.** Brown’s Daily Dot interview describes finding the post through routine monitoring, how often the refrigeration question arose and her surprise at the reach of the exchange. This account concerns a particular conversation and placement beneath a promoted post. [Inspected source](https://dailydot.com/wendys-twitter-burn-interview)", "worked_application": "**Great Minds worked application (fictional).** A café gets a skeptical reply about its dairy-free sorbet. Draft a playful reply and a plain answer. Have a newcomer identify what t", "limitation": "Reserve that approach for a conversational exchange where the factual answer stays unmistakable."}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair brand conversation with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by brand conversation against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on brand conversation."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Amy Brown

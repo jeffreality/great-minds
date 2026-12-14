@@ -11,7 +11,8 @@ domains: ["explaining"]
 aliases: ["Grant Sanderson / 3Blue1Brown"]
 activation: "He helps make unfamiliar mechanisms understandable by giving people an intuitive visual model before formal notation, terminology or implementation detail."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Creator"], "work_strengths": ["visual intuition", "progressive reasoning", "conceptual models"], "lexicon": ["visual intuition", "progressive reasoning", "conceptual models"], "allergies": ["Verify that the analogy transfers correctly."], "counterweight": "Verify that the analogy transfers correctly.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/09-explaining/03-grant-sanderson-3blue1brown.md"]
+source_paths: []
+legacy_source_ids: ["communication/09-explaining/03-grant-sanderson-3blue1brown.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "GS-R01 · consulted 2026-12-02. In the opening calculus lesson
 maturity: 2
 maturity_evidence: {"source_record": "- [3Blue1Brown: Bayes theorem lesson](https://www.3blue1brown.com/lessons/bayes-theorem/) — primary lesson corpus.", "use_case": "He helps make unfamiliar mechanisms understandable by giving people an intuitive visual model before formal notation, terminology or implementation detail.", "inspected_source": "**GS-R01 · consulted 2026-12-02.** In the opening calculus lesson, Sanderson develops circle area from thin rings. An unwrapped ring has unequal edge lengths. A rectangle with the inner circumference as its length leaves a visible discrepancy. Narrower rings reduce that discrepancy before the lesson introduces the limiting graph. Credit for the written adaptation belongs to Kurt Bruns. The ring construction and graph passage were inspected in text. [The Essence of Calculus](https://www.3blue1brown.com/lessons/essence-of-calculus/)", "worked_application": "**Great Minds worked application (fictional).** When explaining how a map estimates a lake’s area from a square grid, draw one deliberately coarse grid first. Before refining it, a", "limitation": "**Counterexample and decision test.** The ring construction has a known geometry. A finer grid cannot correct an inaccurate shoreline survey. If a learner says resolution"}
 connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair visual intuition with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by visual intuition against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on visual intuition."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Grant Sanderson

@@ -11,7 +11,8 @@ domains: ["pitching"]
 aliases: []
 activation: "She helps test whether a product can be understood quickly enough to prompt a useful evaluation by customers, buyers or investors."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Magician"], "work_strengths": ["product simplicity", "buyer fit", "commercial explanation"], "lexicon": ["product simplicity", "buyer fit", "commercial explanation"], "allergies": ["Avoid premature rejection solely because a product takes time to explain."], "counterweight": "Avoid premature rejection solely because a product takes time to explain.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/07-pitching/09-lori-greiner.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/09-lori-greiner.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "LG-R01 · consulted 2026-12-02. Direct answers on explaining t
 maturity: 2
 maturity_evidence: {"source_record": "- [Interview on pitching in Shark Tank](https://finance.yahoo.com/news/shark-tank-investor-lori-greiner-185730643.html) — practitioner interview lead.", "use_case": "She helps test whether a product can be understood quickly enough to prompt a useful evaluation by customers, buyers or investors.", "inspected_source": "**LG-R01 · consulted 2026-12-02.** Direct answers on explaining the product to a new listener and weighing the entrepreneur alongside the product. [Interview on pitching](https://www.chron.com/news/article/Lori-Greiner-of-Shark-Tank-Talks-13017276.php)", "worked_application": "**Great Minds worked application (fictional).** Pitch a reusable produce sleeve to an unfamiliar shopkeeper. Demonstrate what changes during unpacking and say who will organize ret", "limitation": "**Counterexample and test.** If reuse depends on washing logistics, brevity must leave room for that constraint. Confident recall of the name alone cannot establish buyer"}
 connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair product simplicity with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by product simplicity against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on product simplicity."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Lori Greiner

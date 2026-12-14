@@ -11,7 +11,8 @@ domains: ["video"]
 aliases: []
 activation: "He helps ensure a visual narrative is organized around meaningful evidence and geography or context, instead of using generic footage to accompany a script."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Sage"], "work_strengths": ["visual anchors", "context", "explanatory narrative"], "lexicon": ["visual anchors", "context", "explanatory narrative"], "allergies": ["Check visual evidence and avoid misleading causality."], "counterweight": "Check visual evidence and avoid misleading causality.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/06-video/09-johnny-harris.md"]
+source_paths: []
+legacy_source_ids: ["communication/06-video/09-johnny-harris.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "JH-R01 · consulted 2026-12-02. Public descriptions of the lin
 maturity: 2
 maturity_evidence: {"source_record": "- [Visual Storytelling course (Bright Trip)](https://www.brighttrip.com/courses/visual-storytelling) — practitioner teaching lead.", "use_case": "He helps ensure a visual narrative is organized around meaningful evidence and geography or context, instead of using generic footage to accompany a script.", "inspected_source": "**JH-R01 · consulted 2026-12-02.** Public descriptions of the linear and nonlinear storytelling lessons co-taught with Nathaniel Drew. The paid video lessons were outside this inspection. [Bright Trip course outline](https://www.brighttrip.com/courses/visual-storytelling)", "worked_application": "**Great Minds worked application (fictional).** A restoration diary proceeds from arrival to departure. Mark the moment the conservator discovers a second image. Try opening at tha", "limitation": "**Counterexample and test.** Chronology may be essential to demonstrate custody. Have viewers reconstruct the order and distinguish footage showing a change from footage"}
 connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair visual anchors with Richard Feynman’s focus on mechanisms, predictions when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by visual anchors against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on visual anchors."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Johnny Harris

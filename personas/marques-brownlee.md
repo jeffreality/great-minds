@@ -11,7 +11,8 @@ domains: ["video"]
 aliases: ["Marques Brownlee / MKBHD"]
 activation: "He adds a credible ownership lens: a viewer should understand what the product is like to use, what it does well, what it does poorly and who it fits."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Everyperson"], "work_strengths": ["product use", "comparison", "ownership perspective"], "lexicon": ["product use", "comparison", "ownership perspective"], "allergies": ["A review must disclose test limitations."], "counterweight": "A review must disclose test limitations.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/06-video/03-marques-brownlee-mkbhd.md"]
+source_paths: []
+legacy_source_ids: ["communication/06-video/03-marques-brownlee-mkbhd.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "MB-R01 · consulted 2026-12-02. Answer on the purpose of produ
 maturity: 2
 maturity_evidence: {"source_record": "- [Google interview with Marques Brownlee](https://business.google.com/en-all/think/search-and-video/marques-brownlee-interview/) — practitioner discussion lead.", "use_case": "He adds a credible ownership lens: a viewer should understand what the product is like to use, what it does well, what it does poorly and who it fits.", "inspected_source": "**MB-R01 · consulted 2026-12-02.** Answer on the purpose of product reviews and later exchange about viewers learning the reviewer’s preferences. [Think with Google interview](https://business.google.com/en-all/think/search-and-video/marques-brownlee-interview/)", "worked_application": "**Great Minds worked application (fictional).** Review a portable keyboard after packing it, pairing it with two devices and recharging it. Separate the reviewer’s preference for k", "limitation": "**Counterexample and test.** A reviewer using one device daily may miss the cost of switching. Ask a second user to reproduce the reconnection sequence before claiming a"}
 connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair product use with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by product use against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on product use."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Marques Brownlee

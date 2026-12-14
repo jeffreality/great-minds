@@ -11,7 +11,8 @@ domains: ["advertising"]
 aliases: []
 activation: "He treats advertising as a possible conversation and invitation to participate, especially useful for launches and campaigns that can evolve from real audience responses."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Jester", "Creator"], "work_strengths": ["participation", "creative invitations", "conversation"], "lexicon": ["participation", "creative invitations", "conversation"], "allergies": ["Do not demand engagement where no value is offered."], "counterweight": "Do not demand engagement where no value is offered.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/04-advertising/06-howard-luck-gossage.md"]
+source_paths: []
+legacy_source_ids: ["communication/04-advertising/06-howard-luck-gossage.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "HOWARD-LUCK-GOSSAGE-R02 · consulted 2026-12-02. The surviving
 maturity: 1
 maturity_evidence: {"source_record": "- [Communication Arts: Pioneers](https://www.commarts.com/favorites/pioneers) — historical craft archive lead.", "use_case": "He treats advertising as a possible conversation and invitation to participate, especially useful for launches and campaigns that can evolve from real audience responses.", "worked_application": "**Great Minds worked application (fictional).** A theatre asks local residents to preserve its rehearsal building. Give them the date of the hearing and the question the relevant b", "limitation": "If the decision belongs to a different body, rewrite the route to participation before treating reply counts as influence."}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair participation with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by participation against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on participation."}, {"kind": "contrasting", "persona": "edward-bernays", "reason": "Compare the named sponsor and direct voluntary participation with a persuasion mechanism whose true sponsor or route may not be obvious."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Howard Luck Gossage
@@ -173,4 +175,4 @@ The three-page Yale archive packet shows distinct Sierra Club advocacy execution
 
 **Research checkpoint.** Inspected all three full-page layouts and compared headline, body, illustrations, map and response structure. The Bancroft finding aid identifies campaign papers, writing and correspondence. Check the first relevant ad-copy folder and reconcile the finding aid’s conflicting collection reference strings with the repository before requesting an item. Find production and response evidence before assigning individual credit or effects. [Bancroft finding aid](https://oac.cdlib.org/findaid/ark:/13030/c8sb4dmn)
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

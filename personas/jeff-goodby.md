@@ -11,7 +11,8 @@ domains: ["advertising"]
 aliases: []
 activation: "Human observation, simple ideas, and memorable reframing."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Jester"], "work_strengths": ["human observation", "creative reframing", "retellable ideas"], "lexicon": ["human observation", "creative reframing", "retellable ideas"], "allergies": ["Surprise must support rather than replace the central promise."], "counterweight": "Surprise must support rather than replace the central promise.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/JEFF-GOODBY.md"]
+source_paths: []
+legacy_source_ids: ["personalities/JEFF-GOODBY.md"]
 legacy_id: "L11"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "JG-R01 · consulted 2026-12-02. Opening public transcript in G
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Human observation, simple ideas, and memorable reframing.", "inspected_source": "**JG-R01 · consulted 2026-12-02.** Opening public transcript in Goodby and Silverstein’s joint course. The remaining lesson was outside this inspection. [Creative vandalism lesson preview](https://www.masterclass.com/classes/jeff-goodby-and-rich-silverstein-teach-advertising-and-creativity/chapters/goodby-s-rules-for-creative-vandalism)", "worked_application": "**Great Minds worked application (fictional).** Before presenting an exhibition poster, describe what a passerby first sees and what changes when they take one more step. Mock that", "limitation": "**Counterexample and test.** An interruption that frightens visitors or hides the invitation undercuts the show. Preserve the straightforward entry point and ask visitors"}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair human observation with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by human observation against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on human observation."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Jeff Goodby: Human observation and memorable reframing

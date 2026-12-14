@@ -11,7 +11,8 @@ domains: ["storytelling"]
 aliases: []
 activation: "Story logic, concrete detail and earned emotional payoff."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Magician"], "work_strengths": ["narrative logic", "world detail", "emotional payoff"], "lexicon": ["narrative logic", "world detail", "emotional payoff"], "allergies": ["Do not impose story conventions on purely utilitarian tasks."], "counterweight": "Do not impose story conventions on purely utilitarian tasks.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/NEIL-GAIMAN.md"]
+source_paths: []
+legacy_source_ids: ["personalities/NEIL-GAIMAN.md"]
 legacy_id: "L05"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "NG-R01 · consulted 2026-12-02. Gaiman’s 2013 Reading Agency
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Story logic, concrete detail and earned emotional payoff.", "inspected_source": "**NG-R01 · consulted 2026-12-02.** Gaiman’s 2013 Reading Agency lecture argues that children’s voluntary genre choices can sustain reading. Inspected the passage addressing adults who discourage those choices. [Edited lecture](https://www.theguardian.com/books/2013/oct/15/neil-gaiman-future-libraries-reading-daydreaming)", "worked_application": "**Great Minds worked application (fictional).** A library exhibit begins with a compulsory introduction to its graphic novels. Try giving a visitor the opening spread of the volume", "limitation": "**Counterexample and decision test.** A class learning how to evaluate historical sources has a specific shared reading task. Keep a required passage where it serves that"}
 connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair narrative logic with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by narrative logic against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on narrative logic."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Neil Gaiman: Story logic and emotional payoff

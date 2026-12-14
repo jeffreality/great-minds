@@ -11,7 +11,8 @@ domains: ["advertising", "positioning"]
 aliases: []
 activation: "He disciplines creative work around interesting product truth, a substantial benefit and specific evidence rather than decorative or generic copy."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Creator"], "work_strengths": ["research", "headlines", "product proof"], "lexicon": ["research", "headlines", "product proof"], "allergies": ["Test the relevance and truth of the promise."], "counterweight": "Test the relevance and truth of the promise.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/04-advertising/01-david-ogilvy.md"]
+source_paths: []
+legacy_source_ids: ["communication/04-advertising/01-david-ogilvy.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "DOG-S01–S05 · Confessions read in order from foreword throu
 maturity: 4
 maturity_evidence: {"source_record": "- [Ogilvy on Advertising](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1) — book excerpt/resource lead.", "use_case": "He disciplines creative work around interesting product truth, a substantial benefit and specific evidence rather than decorative or generic copy.", "inspected_source": "**DAVID-OGILVY-R02 · consulted 2026-12-02.** The book’s campaign-preparation passage describes interviewing engineers and reading product literature before selecting a claim. Ogilvy recounts historical sales figures, which this reading does not isolate from other influences. [Inspected source](https://ogilvy.relayto.com/e/ogilvy-on-advertising-dq85bunnm5ady?settings=1)", "worked_application": "**Great Minds worked application (fictional).** An agency proposes describing a new bicycle hub as effortless. Let a mechanic demonstrate one maintenance operation and establish th", "limitation": "If a special tool is required, name it before promising convenience.", "second_inspected_source": "The archival Rolls-Royce Silver Cloud execution (DOG-S02)", "counterexample": "If a rival could publish the headline unchanged and honestly, investigate whether the audience needs comparative superiority or simply enough confidence to choose.", "decision_test": "Ask a fresh viewer to name the maker, what they expect, when it applies and what evidence would change their mind.", "source_crosswalk": "### Confessions source-to-principle crosswalk", "systematic_coverage": "The declared systematic scope is *Confessions of an Advertising Man* in the Southbank 2004 edition, with the chapter II gap read in the Atheneum edition.", "documented_gaps": "Exact Southbank wording on those two pages remains unverified."}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair research with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by research against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on research."}, {"kind": "contrasting", "persona": "bill-bernbach", "reason": "Compare product research and a persuasive proof point with Bernbach’s demand for a genuinely different creative treatment. Test the claim separately from the form."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # David Ogilvy
@@ -297,4 +299,8 @@ The declared systematic scope is *Confessions of an Advertising Man* in the Sout
 | XI, pp. 179–194 | Information, truthful inference and omission, product quality and repeat use, mass-media trade-offs, public causes. DOG-P07, P08, P10. |
 | Collected sayings, pp. 195–196, index through p. 207 | Redundant aphorisms and reference material examined for locators. Their editorial framing is separate from Ogilvy’s contextual arguments. |
 
-Ogilvy’s two books and Wells Lawrence’s memoir supply different perspectives on his methods. The agency archive reproduces artifacts that corroborate execution details while leaving the historical attribution of outcomes unresolved. [Research receipt](../research/DAVID-OGILVY-RESEARCH-RECEIPT.md)
+Ogilvy’s two books and Wells Lawrence’s memoir supply different perspectives on his methods. The agency archive reproduces artifacts that corroborate execution details while leaving the historical attribution of outcomes unresolved. [Research receipt](../reference/evidence/DAVID-OGILVY-RESEARCH-RECEIPT.md)
+
+## Voice evidence and boundaries
+
+Selected prose in Ogilvy on Advertising, chapters 1, 2, 6 and 16, supports the shift between personal judgment, practical instructions and dry self-correction. Quoted authorities and reproduced advertising were excluded. Delivery cues are adaptations of edited prose, with no interview or audio claim.

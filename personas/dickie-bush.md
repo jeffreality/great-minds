@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: []
 activation: "He helps turn a backlog of product observations into testable short ideas and identify which deserve expansion, rather than demanding a perfect long launch article upfront."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Sage"], "work_strengths": ["idea testing", "feedback", "iteration"], "lexicon": ["idea testing", "feedback", "iteration"], "allergies": ["Engagement metrics alone do not establish insight or demand."], "counterweight": "Engagement metrics alone do not establish insight or demand.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/10-dickie-bush.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/10-dickie-bush.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "DICKIE-BUSH-R02 · consulted 2026-12-02. Bush’s original pub
 maturity: 2
 maturity_evidence: {"source_record": "- [Creator Science interview with Dickie Bush](https://creatorscience.com/podcast/dickie-bush/) — practitioner discussion lead.", "use_case": "He helps turn a backlog of product observations into testable short ideas and identify which deserve expansion, rather than demanding a perfect long launch article upfront.", "inspected_source": "**DICKIE-BUSH-R02 · consulted 2026-12-02.** Bush’s original public challenge, preserved in a thread transcription, limited each short essay to one sitting of 45 minutes. The source documents his chosen constraint for the challenge. [Inspected source](https://threadreaderapp.com/thread/1328293801853657088.html)", "worked_application": "**Great Minds worked application (fictional).** Give a writer 45 minutes to explain one decision from a recent project. Check whether a reader can identify the decision, available", "limitation": "The timer defines the exercise, not readiness."}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair idea testing with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by idea testing against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on idea testing."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Dickie Bush

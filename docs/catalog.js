@@ -40,7 +40,8 @@
       [6, p.artifact_types], [6, p.activities], [5, p.disciplines],
       [4, p.thinking_approaches], [2, [p.activation]], [5, [focus]]
     ];
-    let score = [...identity, p.qualified_id, "JBB/" + p.id].some(name => words(name) === query) ? 100 : 0;
+    const historical = (data.legacy_namespaces || []).map(prefix => prefix + "/" + p.id);
+    let score = [...identity, p.qualified_id, ...historical].some(name => words(name) === query) ? 100 : 0;
     for (const [weight, entries] of groups) {
       score += weight * matchingTerms(terms, entries.join(" "));
     }
@@ -180,6 +181,7 @@
     }
     const actions = node("div",undefined,"card-actions");
     actions.append(selectionButton(p,"include"),selectionButton(p,"exclude"),docLink(p.path,"Full dossier ↗"));
+    if (p.voice) actions.append(docLink(p.voice.path,"Voice guide ↗"));
     content.append(coverage,actions); box.append(glyph(p),content); return box;
   }
   function renderResults() {
@@ -240,6 +242,12 @@
       }
       if (!set.size) list.append(node("li",id === "included" ? "Choose a suggested team or include a perspective." : "No exclusions.","empty"));
     }
+    const voice = el("voice"), previous = voice.value;
+    const guides = [...included].map(id => byId.get(id)).filter(p => p.voice);
+    el("voice-box").hidden = !guides.length;
+    voice.replaceChildren(new Option("Standard review", ""));
+    for (const p of guides) voice.add(new Option(p.name, p.id));
+    if (guides.some(p => p.id === previous)) voice.value = previous;
     el("copy").disabled = el("export").disabled = !included.size;
     el("manual-copy").hidden = true;
   }
@@ -267,9 +275,11 @@
   }
   function reviewPrompt() {
     const team = selectedTeam();
-    const lines = ["Use Great Minds to review " + (el("brief").value.trim() || "[artifact and decision]") + ".",
+    const lines = ["Use Great Minds for this assignment: " + (el("brief").value.trim() || "[artifact and decision]") + ".",
       "Read RUN.md and the full dossiers for this exact team:",
       ...[...included].map(id => "- " + byId.get(id).name + " (" + byId.get(id).path + ")")];
+    const guide = byId.get(el("voice").value)?.voice;
+    if (guide) lines.push("Read " + guide.path + " for phrasing only. Keep all findings intact and label examples as original writing.");
     if (excluded.size) lines.push("Exclude " + [...excluded].map(id => byId.get(id).name).join(", ") + ".");
     if (team) lines.push("Suggested workflow for this panel: " + team.workflow + ". Select applicable methods from " + [...team.methods,...team.techniques].join(", ") + ".");
     lines.push("Use the authorized artifact and context. Preserve working strengths, explain consequential trade-offs, and propose a verifiable next step. Identify missing evidence and source limits.");
@@ -278,9 +288,11 @@
   function packetCommand() {
     const team = selectedTeam();
     const command = ["python3", "scripts/gm.py", "packet"];
+    if (el("voice").value) command.push("--voice", el("voice").value);
     if (!team) return [...command, "--personas", [...included].join(",")].join(" ");
     command.push("--team", team.id);
-    const added = [...included].filter(id => team.roster || !team.personas.includes(id));
+    // Explicit selection preserves the displayed order even for edited presets.
+    const added = [...included];
     const omitted = roster(team).filter(id => !included.has(id));
     if (added.length) command.push("--include", added.join(","));
     if (omitted.length) command.push("--exclude", omitted.join(","));
@@ -348,12 +360,14 @@
   });
   el("export").addEventListener("click",() => {
     const text = JSON.stringify({team:el("preset").value || null, include:[...included], exclude:[...excluded],
+      ...(el("voice").value ? {voice:el("voice").value} : {}),
       brief:el("brief").value.trim(), packet_command:packetCommand(), prompt:reviewPrompt()},null,2) + "\n";
     const href=URL.createObjectURL(new Blob([text],{type:"application/json"}));
     const a=node("a");a.href=href;a.download="great-minds-team.json";a.click();
     setTimeout(() => URL.revokeObjectURL(href),1000);announce("Team JSON prepared for download.");
   });
   el("next").addEventListener("click",() => {suggestionIndex=(suggestionIndex+1)%suggested.length;drawSuggestion();});
+  el("voice").addEventListener("change",() => {el("manual-copy").hidden=true;});
   el("brief").addEventListener("input",() => {el("manual-copy").hidden=true;});
   el("search").addEventListener("input",() => {limit=12;renderResults();});
   document.querySelectorAll('input[name="match"]').forEach(input => input.addEventListener("change",() => {limit=12;renderResults();}));

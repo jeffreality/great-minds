@@ -11,7 +11,8 @@ domains: ["copywriting"]
 aliases: []
 activation: "He catches situations where a persuasive page or ad leads to an unsuitable offer, unclear buying path or failure to measure the actual result."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Ruler", "Sage"], "work_strengths": ["direct marketing systems", "response paths", "measurement"], "lexicon": ["direct marketing systems", "response paths", "measurement"], "allergies": ["Avoid measuring response without actual downstream value."], "counterweight": "Avoid measuring response without actual downstream value.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/08-copywriting/09-drayton-bird.md"]
+source_paths: []
+legacy_source_ids: ["communication/08-copywriting/09-drayton-bird.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "DRAYTON-BIRD-R02 · consulted 2026-12-02. In the job-letter pa
 maturity: 2
 maturity_evidence: {"source_record": "- [Commonsense Direct and Digital Marketing](https://www.koganpage.com/marketing-communications/commonsense-direct-and-digital-marketing-9780749447601) — publisher book lead.", "use_case": "He catches situations where a persuasive page or ad leads to an unsuitable offer, unclear buying path or failure to measure the actual result.", "inspected_source": "**DRAYTON-BIRD-R02 · consulted 2026-12-02.** In the job-letter passage of his published guide, Bird asks applicants to explain what they could do for the recipient and what they could offer that another applicant could not. The teaching is specific to direct written applications. [Inspected source](https://draytonbird.com/wp-content/uploads/2016/03/How-to-get-a-better-job.pdf)", "worked_application": "**Great Minds worked application (fictional).** A designer applies to a publisher with a general statement about loving books. Replace it with one demonstrated improvement to an in", "limitation": "Ask the editor what evidence they would examine next."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair direct marketing systems with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by direct marketing systems against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on direct marketing systems."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Drayton Bird

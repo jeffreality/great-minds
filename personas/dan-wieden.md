@@ -11,7 +11,8 @@ domains: ["advertising"]
 aliases: []
 activation: "He helps audit the creative process itself: whether a team has made room for a strong unexpected idea before prematurely standardizing the work."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Explorer"], "work_strengths": ["creative exploration", "unexpected ideas", "expression"], "lexicon": ["creative exploration", "unexpected ideas", "expression"], "allergies": ["Explore alternatives without losing the brief."], "counterweight": "Explore alternatives without losing the brief.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/04-advertising/07-dan-wieden.md"]
+source_paths: []
+legacy_source_ids: ["communication/04-advertising/07-dan-wieden.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "DAN-WIEDEN-R02 · consulted 2026-12-02. In Design Indaba’s i
 maturity: 2
 maturity_evidence: {"source_record": "- [Dan Wieden on Just Do It (Design Indaba)](https://www.designindaba.com/videos/interviews/dan-wieden-part-2-%E2%80%9Cjust-do-it%E2%80%9D) — practitioner interview lead.", "use_case": "He helps audit the creative process itself: whether a team has made room for a strong unexpected idea before prematurely standardizing the work.", "inspected_source": "**DAN-WIEDEN-R02 · consulted 2026-12-02.** In Design Indaba’s interview excerpts, Wieden connects openness in hiring with a willingness to hand work to people who bring an unfamiliar sensibility. He describes the Old Spice campaign as their work. Reported commercial results remain a retrospective account. [Inspected source](https://www.designindaba.com/videos/interviews/dan-wieden-part-2-%E2%80%9Cjust-do-it%E2%80%9D)", "worked_application": "**Great Minds worked application (fictional).** An agency rejects a rough comic sketch because its pacing differs from the house reel. Give the creators a short animatic brief with", "limitation": "If viewers remember the gag but attribute it to a competitor, preserve the timing experiment and change how the product participates."}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair creative exploration with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by creative exploration against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on creative exploration."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Dan Wieden

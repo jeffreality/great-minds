@@ -11,7 +11,8 @@ domains: ["community"]
 aliases: []
 activation: "He asks whether brand purpose appears in actual product design, supply, policies and decisions—including tradeoffs—rather than being a statement added to promotional copy."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Caregiver"], "work_strengths": ["values in action", "responsible decisions", "proof"], "lexicon": ["values in action", "responsible decisions", "proof"], "allergies": ["Require operational evidence, not purpose slogans."], "counterweight": "Require operational evidence, not purpose slogans.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/08-yvon-chouinard.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/08-yvon-chouinard.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "YC-R01 · consulted 2026-12-02. In Chouinard’s signed letter
 maturity: 2
 maturity_evidence: {"source_record": "- [Patagonia ownership and purpose statement](https://www.patagonia.com/ownership/) — organization statement lead.", "use_case": "He asks whether brand purpose appears in actual product design, supply, policies and decisions—including tradeoffs—rather than being a statement added to promotional copy.", "inspected_source": "**YC-R01 · consulted 2026-12-02.** In Chouinard’s signed letter explaining Patagonia’s ownership change, he compares selling the company and donating the proceeds with going public. His concern is what later owners could choose. The structure he describes gives the purpose trust voting control and directs funds remaining after reinvestment toward environmental work through the Holdfast Collective. This records the founder’s stated design and intent at announcement. [Patagonia ownership letter](https://www.patagonia.com/ownership/)", "worked_application": "**Great Minds worked application (fictional).** A community theatre promises to keep pay-what-you-can seats after a founder retires. Inspect who can change ticket policy, who alloc", "limitation": "**Counterexample and decision test.** An informal collective may prefer annual discretion to a permanent restriction. Test the actual objective by asking members to choos"}
 connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair values in action with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by values in action against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on values in action."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Yvon Chouinard

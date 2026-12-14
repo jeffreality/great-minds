@@ -216,6 +216,27 @@ Preserve IDs when wording changes; add a new ID or an explicit replacement recor
 
 For newer source-to-decision mappings, consult the original operating questions and their source crosswalks in the [Sagan](../personas/carl-sagan.md) and [Rogers](../personas/fred-rogers.md) dossiers.
 
+## Visual identity creation and critique
+
+These are Great Minds adaptations. Source IDs and evidence types are in the linked dossiers. The [calibration](../reference/evidence/VISUAL-IDENTITY-CALIBRATION.md) exercises the different decisions on original fixtures.
+
+| Perspective | Principle records | Distinct working decision |
+|---|---|---|
+| [Rand](../personas/paul-rand.md) | PR-P01–P04 | Use constraints to produce a second reading and separate play from the durable signature. |
+| [Bass](../personas/saul-bass.md) | SB-P01–P04 | Use a charged silhouette and test what it can express as a still and in time. |
+| [Glaser](../personas/milton-glaser.md) | MGV-P01–P04 | Keep an immediate human anchor and concentrate visual richness where it pays off. |
+| [Scher](../personas/paula-scher.md) | PSC-P01–P04 | Establish expressive type rules that survive a change of content and scale. |
+| [Chermayeff](../personas/ivan-chermayeff.md) | IC-P01–P04 | Compose a visible relationship before assigning a metaphor. |
+| [Geismar](../personas/tom-geismar.md) | TG-P01–P04 | Find a durable cue that can earn recognition through use. |
+| [Haviv](../personas/sagi-haviv.md) | SHV-P01–P04 | Test appropriate feeling, distinction and reproduction under comparable conditions. |
+| [Vignelli](../personas/massimo-vignelli.md) | MV-P01–P04 | Check meaning, internal coherence and practical interpretation. |
+
+## Teddy Park's production methods
+
+| [Dossier](../personas/teddy-park.md) | Principles | Decision to test |
+|---|---|---|
+| Teddy Park | TP-P01–P09 | Compare performer fit, hook progression, staging, sketch momentum, context and craft risk. Test identity across contrasting tracks, solo performance space and collaborator handoffs. |
+
 ## Jeffrey Berthiaume
 
 JBB-S01 informs JBB-Q1 through JBB-Q5 on discovery, interaction and craft. JBB-Q6 through JBB-Q10 extend those ideas into original tests of feasibility, demonstration, preservation and lasting effect.

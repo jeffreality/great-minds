@@ -11,7 +11,8 @@ domains: ["storytelling"]
 aliases: []
 activation: "A strong lens for turning development histories, user interviews and founder anecdotes into articles that move and have a point."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Everyperson"], "work_strengths": ["narrative sequencing", "reflection", "human detail"], "lexicon": ["narrative sequencing", "reflection", "human detail"], "allergies": ["Do not force reflection where a direct answer suffices."], "counterweight": "Do not force reflection where a direct answer suffices.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/01-storytelling/03-ira-glass.md"]
+source_paths: []
+legacy_source_ids: ["communication/01-storytelling/03-ira-glass.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "IG-R01 · consulted 2026-12-02. Glass’s comments on predicta
 maturity: 2
 maturity_evidence: {"source_record": "- [Ira Glass on storytelling](https://transom.org/2004/ira-glass/) — craft interview/primary instruction.", "use_case": "A strong lens for turning development histories, user interviews and founder anecdotes into articles that move and have a point.", "inspected_source": "**IG-R01 · consulted 2026-12-02.** Glass’s comments on predictable broadcast rhythm and the accompanying tape of the subway-platform setup. [Glass on making better radio](https://current.org/2016/02/tips-from-ira-glass-on-better-radio/)", "worked_application": "**Great Minds worked application (fictional).** A report about missing deliveries alternates an expert comment with each statistic. Follow one parcel through its first two handoffs", "limitation": "**Counterexample and test.** A safety announcement needs its instruction immediately. Ask listeners what question they wanted answered and whether delaying the explanatio"}
 connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair narrative sequencing with Richard Feynman’s focus on mechanisms, predictions when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by narrative sequencing against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on narrative sequencing."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Ira Glass

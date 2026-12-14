@@ -11,7 +11,8 @@ domains: ["video"]
 aliases: ["MrBeast / Jimmy Donaldson and team"]
 activation: "The lens is useful for checking alignment between title, thumbnail, opening promise, ongoing progress and delivered payoff, without requiring spectacle or expensive production."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Ruler"], "work_strengths": ["video packaging", "retention", "pacing"], "lexicon": ["video packaging", "retention", "pacing"], "allergies": ["Do not trade truth, dignity or clarity for retention."], "counterweight": "Do not trade truth, dignity or clarity for retention.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/06-video/02-mrbeast-jimmy-donaldson-and-team.md"]
+source_paths: []
+legacy_source_ids: ["communication/06-video/02-mrbeast-jimmy-donaldson-and-team.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "JD-R01 · consulted 2026-12-02. Transcript passage on revisiti
 maturity: 2
 maturity_evidence: {"source_record": "- [WIRED: MrBeast answers the web's most searched questions](https://www.wired.com/video/watch/google-autocomplete-interviews-mrbeast-answers-the-webs-most-searched-questions) — interview lead.", "use_case": "The lens is useful for checking alignment between title, thumbnail, opening promise, ongoing progress and delivered payoff, without requiring spectacle or expensive production.", "inspected_source": "**JD-R01 · consulted 2026-12-02.** Transcript passage on revisiting earlier videos and noticing improvements, January 2026. [WIRED Autocomplete interview](https://www.wired.com/video/watch/google-autocomplete-interviews-mrbeast-answers-the-webs-most-searched-questions)", "worked_application": "**Great Minds worked application (fictional).** Rewatch a previous demonstration and mark the second at which the viewer learns the challenge. Compare an earlier reveal against the", "limitation": "**Counterexample and test.** A deliberate pause can make an outcome legible. Ask viewers to explain the reveal before shortening it again. The interview supplies no unive"}
 connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair video packaging with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by video packaging against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on video packaging."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Jimmy Donaldson

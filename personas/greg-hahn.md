@@ -11,7 +11,8 @@ domains: ["creative-direction"]
 aliases: []
 activation: "Find a strategically surprising alternative to familiar category language."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Jester", "Creator"], "work_strengths": ["strategic surprise", "distinctiveness", "idea contrast"], "lexicon": ["strategic surprise", "distinctiveness", "idea contrast"], "allergies": ["A surprising idea must be strategically relevant."], "counterweight": "A surprising idea must be strategically relevant.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/GREG-HAHN.md"]
+source_paths: []
+legacy_source_ids: ["personalities/GREG-HAHN.md"]
 legacy_id: "L14"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "GREG-HAHN-R02 · consulted 2026-12-02. In the 2025 Famous Camp
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Find a strategically surprising alternative to familiar category language.", "inspected_source": "**GREG-HAHN-R02 · consulted 2026-12-02.** In the 2025 Famous Campaigns Q&A, Hahn describes HBO Voyeur as nine synchronized short stories staged for a life-size building projection. He credits Jake Scott’s film work and recalls extensive rehearsal. This is an account of making the installation. [Inspected source](https://www.famouscampaigns.com/2025/11/the-famous-qa-with-greg-hahn/)", "worked_application": "**Great Minds worked application (fictional).** A festival projects three rehearsals into adjacent windows. Stage one beat that travels visibly from one window to the next. Ask vis", "limitation": "If the intended relationship depends on watching from the start, revise the loop."}
 connections: [{"kind": "complementary", "persona": "pum-lefebure", "reason": "Pair strategic surprise with Pum Lefebure’s focus on visual identity, brand character when revising the creative brief."}, {"kind": "contrasting", "persona": "dieter-rams", "reason": "Test a choice driven by strategic surprise against Dieter Rams’s criteria of purposeful design, restraint."}, {"kind": "unexpected", "persona": "ursula-k-le-guin", "reason": "Retell the premise from the position of someone subject to its rules and inspect what changes. Apply this alongside the dossier’s focus on strategic surprise."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Greg Hahn: Strategic surprise and distinctiveness

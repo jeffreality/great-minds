@@ -11,7 +11,8 @@ domains: ["video"]
 aliases: ["Cleo Abram / Huge If True"]
 activation: "She is particularly valuable for future-facing inventions because she pairs optimism with mechanisms, evidence, visuals and explicit questions about what is possible."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Sage"], "work_strengths": ["future possibilities", "visual mechanisms", "source discipline"], "lexicon": ["future possibilities", "visual mechanisms", "source discipline"], "allergies": ["Distinguish plausible futures from demonstrated capabilities."], "counterweight": "Distinguish plausible futures from demonstrated capabilities.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/06-video/06-cleo-abram-huge-if-true.md"]
+source_paths: []
+legacy_source_ids: ["communication/06-video/06-cleo-abram-huge-if-true.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "CLEO-ABRAM-R02 · consulted 2026-12-02. In the Video Consortiu
 maturity: 2
 maturity_evidence: {"source_record": "- [Video Consortium interview with Cleo Abram](https://videoconsortium.org/mag/episode-8-cleo-abram) — practitioner interview, checked excerpt.", "use_case": "She is particularly valuable for future-facing inventions because she pairs optimism with mechanisms, evidence, visuals and explicit questions about what is possible.", "inspected_source": "**CLEO-ABRAM-R02 · consulted 2026-12-02.** In the Video Consortium interview Abram says she wanted her independent technology show to be optimistic, rigorous and contextual. She describes developing her production skills before making the series. This records her editorial intention. [Inspected source](https://videoconsortium.org/mag/episode-8-cleo-abram)", "worked_application": "**Great Minds worked application (fictional).** An explainer asks whether an electric ferry could reconnect two islands. Follow one trip and identify the condition under which it w", "limitation": "If only the uplifting ending survives, change the sequence of evidence."}
 connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair future possibilities with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by future possibilities against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on future possibilities."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Cleo Abram

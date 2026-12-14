@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: ["Ryan Reynolds / Maximum Effort collaborators"]
 activation: "He and his collaborators provide a lens for culturally responsive commercial stories whose humor and product integration make them worth watching on their own."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Jester", "Creator"], "work_strengths": ["cultural relevance", "comic framing", "brand integration"], "lexicon": ["cultural relevance", "comic framing", "brand integration"], "allergies": ["Credit collaborators and avoid forced cultural references."], "counterweight": "Credit collaborators and avoid forced cultural references.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/09-ryan-reynolds-maximum-effort-collaborators.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/09-ryan-reynolds-maximum-effort-collaborators.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "RRE-R01 · consulted 2026-12-02. Reynolds’s exchange with Jo
 maturity: 2
 maturity_evidence: {"source_record": "- [Scriptnotes episode 657 interview](https://johnaugust.com/2024/scriptnotes-episode-657-deadpool-with-ryan-reynolds-transcript) — practitioner interview lead.", "use_case": "He and his collaborators provide a lens for culturally responsive commercial stories whose humor and product integration make them worth watching on their own.", "inspected_source": "**RRE-R01 · consulted 2026-12-02.** Reynolds’s exchange with John August about writing alternate jokes for performers in Deadpool & Wolverine. [Scriptnotes episode 657](https://johnaugust.com/2024/scriptnotes-episode-657-deadpool-with-ryan-reynolds-transcript)", "worked_application": "**Great Minds worked application (fictional).** For a fictional launch film, hold the customer’s decision fixed and write three substantially different reactions for the technician", "limitation": "**Boundary and validation.** No claim of sole authorship of the film or of a causal effect on sales."}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair cultural relevance with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by cultural relevance against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on cultural relevance."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Ryan Reynolds

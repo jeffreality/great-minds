@@ -11,7 +11,8 @@ domains: ["advertising"]
 aliases: []
 activation: "He asks whether a campaign's hook emerges from something naturally interesting about the product and the people who use it."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Everyperson"], "work_strengths": ["inherent product drama", "character", "memorability"], "lexicon": ["inherent product drama", "character", "memorability"], "allergies": ["A character must strengthen product recognition."], "counterweight": "A character must strengthen product recognition.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/04-advertising/04-leo-burnett.md"]
+source_paths: []
+legacy_source_ids: ["communication/04-advertising/04-leo-burnett.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "LB-R01 · consulted 2026-12-02. Agency’s reproduction of the
 maturity: 2
 maturity_evidence: {"source_record": "- [Advertising Hall of Fame: Leo Burnett](https://advertisinghalloffame.org/inductee/leo-burnett/) — professional biography and work lead.", "use_case": "He asks whether a campaign's hook emerges from something naturally interesting about the product and the people who use it.", "inspected_source": "**LB-R01 · consulted 2026-12-02.** Agency’s reproduction of the 1967 farewell speech, passages on loose ends and the relationship of words to pictures. [When to Take My Name off the Door](https://leoburnett.az/thinking/when-to-take-my-name-off-the-door/)", "worked_application": "**Great Minds worked application (fictional).** A poster shows a spotless reusable cup beneath a claim about a take-back program. Walk to the depicted venue and check the return po", "limitation": "**Counterexample and test.** A beautifully matched image and sentence still need operational evidence. Keep the simpler factual sign if the more dramatic treatment implie"}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair inherent product drama with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by inherent product drama against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on inherent product drama."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Leo Burnett

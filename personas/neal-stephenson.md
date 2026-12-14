@@ -11,7 +11,8 @@ domains: ["spatial-computing", "innovation", "xr"]
 aliases: []
 activation: "Test plausible consequences of a future experience instead of borrowing futuristic styling."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Sage"], "work_strengths": ["systems thinking", "plausible mechanisms", "consequences"], "lexicon": ["systems thinking", "plausible mechanisms", "consequences"], "allergies": ["Do not let speculative coherence replace technical verification."], "counterweight": "Do not let speculative coherence replace technical verification.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/NEAL-STEPHENSON.md"]
+source_paths: []
+legacy_source_ids: ["personalities/NEAL-STEPHENSON.md"]
 legacy_id: "L04"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "NS-R01 · consulted 2026-12-02. 2008 exchange on inventions re
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Test plausible consequences of a future experience instead of borrowing futuristic styling.", "inspected_source": "**NS-R01 · consulted 2026-12-02.** 2008 exchange on inventions readers might implement and the consequences portrayed in The Diamond Age. [MIT News interview](https://news.mit.edu/2008/stephenson-qa-0922)", "worked_application": "**Great Minds worked application (fictional).** A city in a speculative story can instantly duplicate public records. Follow one erroneous record into three decisions. Give the wor", "limitation": "**Counterexample and test.** A missing safeguard can be a purposeful source of conflict. Ask whether the events follow from the rules established in the story before assu"}
 connections: [{"kind": "complementary", "persona": "brenda-laurel", "reason": "Pair systems thinking with Brenda Laurel’s focus on agency, enacted experience when revising the experience prototype."}, {"kind": "contrasting", "persona": "don-norman", "reason": "Test a choice driven by systems thinking against Don Norman’s criteria of perceived actions, conventions."}, {"kind": "unexpected", "persona": "es-devlin", "reason": "Stage the sequence at human scale and inspect what the audience can perceive at each transition. Apply this alongside the dossier’s focus on systems thinking."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Neal Stephenson: Systems and plausible consequences

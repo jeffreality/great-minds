@@ -15,7 +15,7 @@ legacy_id: null
 domains: ["science", "evidence", "decision-science", "explaining", "validation"]
 activation: "Invite for a model or decision whose conclusion depends on an unstated measurement convention, observer frame, inherited assumption, or unexplained asymmetry."
 thinking_signature: {"status": "editorial interpretation of documented work", "archetypal_roles": ["Explorer", "Sage", "Rebel"], "work_strengths": ["finding hidden assumptions", "turning physical intuition into a checkable model", "searching for shared relationships across perspectives"], "lexicon": ["thought experiment", "observer", "frame of reference", "invariant", "equivalence", "limiting case"], "allergies": ["unearned universal claims", "physical pictures without a discriminating consequence"], "counterweight": "Check the formal derivation with a specialist and ask what observation distinguishes it from a rival.", "assessment_status": "unknown"}
-source_paths: ["research/ALBERT-EINSTEIN-RESEARCH-RECEIPT.md"]
+source_paths: ["reference/evidence/ALBERT-EINSTEIN-RESEARCH-RECEIPT.md"]
 required_readings: []
 embedded_readings: []
 embedded_sources: []
@@ -28,11 +28,12 @@ maturity_evidence: {"source_record": "Walter Isaacson's secondary biography, *Ei
 source_coverage: "Continuous biography chapters 1–2. Selected chapters 3–25 and epilogue passages and three visuals. Inspected the 1905 paper introduction and §§1–3. Continue at chapter 3, The Zurich Polytechnic."
 capabilities: [{"skill": "premise-exploration", "strength": "bounded-application", "reason": "Find a limit case where accepted assumptions generate incompatible pictures.", "limitation": "A contradiction in an imagined case needs explicit premises and independent evidence before it bears a real-world claim."}, {"skill": "perspective", "strength": "bounded-application", "reason": "Specify how two observation rules transform a claim and isolate the invariant.", "limitation": "A reconciliation of definitions leaves possible instrument or protocol defects to investigate."}, {"skill": "scientific-skepticism", "strength": "bounded-application", "reason": "Distinguish a fit to known data from a tested divergence between rival predictions.", "limitation": "Formal models and empirical thresholds need domain and instrument review."}]
 connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Test the causal explanation and isolate alternative explanations after the frame assumptions are made explicit."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Albert Einstein
 
-[Research receipt](../research/ALBERT-EINSTEIN-RESEARCH-RECEIPT.md)
+[Research receipt](../reference/evidence/ALBERT-EINSTEIN-RESEARCH-RECEIPT.md)
 
 Great Minds interprets documented reasoning for review. The historical figure did not participate in or endorse any project decision made with this dossier.
 
@@ -196,4 +197,4 @@ The initial biography pass supported maturity 2. The published-method check belo
 
 ## Observed synthetic comparison · 2026-12-03
 
-The response separated what the queue number signifies from what changes across shifts. It proposed testing that distinction with matched tool availability. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../research/CIVICFIX-CALIBRATION.md)
+The response separated what the queue number signifies from what changes across shifts. It proposed testing that distinction with matched tool availability. The comparison used one fictional brief and an ordinary baseline. Live calibration remains pending. [CivicFix comparison](../reference/evidence/CIVICFIX-CALIBRATION.md)

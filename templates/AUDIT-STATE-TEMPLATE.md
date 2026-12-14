@@ -8,7 +8,7 @@ Use [continuity guidance](../core/AUDIT-CONTINUITY.md). Maintain one compact cur
 - Project and root: [identifier and actual location]
 - Target revision / artifact date / environment: [exact values or UNKNOWN]
 - Milestone, audience and decision to inform: [scope]
-- Active profile and selected personalities: [paths/IDs]
+- Review priorities [from the request or brief] and selected personas [IDs]
 - Current instructions and decisions to preserve: [source and D-IDs]
 - Coverage: IN PROGRESS / COMPLETE WITHIN STATED SCOPE / PARTIAL
 - Previous report and records: [paths to report, decisions, evidence]

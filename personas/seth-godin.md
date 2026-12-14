@@ -11,7 +11,8 @@ domains: ["marketing"]
 aliases: []
 activation: "He helps choose who a new product should delight first, and whether a communication respects the relationship it is trying to build."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Caregiver"], "work_strengths": ["audience focus", "meaningful promises", "permission"], "lexicon": ["audience focus", "meaningful promises", "permission"], "allergies": ["Early niche fit is not proof of broad-market demand."], "counterweight": "Early niche fit is not proof of broad-market demand.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/02-marketing/02-seth-godin.md"]
+source_paths: []
+legacy_source_ids: ["communication/02-marketing/02-seth-godin.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "SG-R01 · consulted 2026-12-02. Read Godin’s complete June 1
 maturity: 2
 maturity_evidence: {"source_record": "- [The smallest viable audience](https://seths.blog/2022/05/the-smallest-viable-audience/) — primary essay.", "use_case": "He helps choose who a new product should delight first, and whether a communication respects the relationship it is trying to build.", "inspected_source": "**SG-R01 · consulted 2026-12-02.** Read Godin’s complete June 1, 2015 essay on selling an idea inside an organization, including the passages on voluntary attention, internal retelling, risk and early adopters. He proposes listening for what colleagues say about a project when its sponsor leaves the room. He also asks whether a proposal addresses the outcome and risk that matter to those colleagues. This is practitioner teaching about internal adoption. [Marketing to the organization](https://seths.blog/2015/06/marketing-to-the-organization/)", "worked_application": "**Great Minds worked application (fictional).** A service manager likes a proposed four-week trial. Her colleagues will inherit the queue when the trial ends. Give her a short acco", "limitation": "**Counterexample.** A confidential staffing proposal may properly have a single recipient. In that case, the recipient’s private account of the decision can expose misund"}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair audience focus with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by audience focus against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on audience focus."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Seth Godin
@@ -176,4 +178,4 @@ Godin’s May 2022 and February 2024 essays treat small scope and commercial via
 
 **Research checkpoint.** Read both signed essays in full. Next trace the examples to a published service or customer record and compare with the earlier internal-adoption essay. Examine *This Is Marketing* separately for additional reasoning and exceptions.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

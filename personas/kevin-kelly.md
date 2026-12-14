@@ -11,7 +11,8 @@ domains: ["community"]
 aliases: []
 activation: "He provides a useful sustainability lens for independent creators: a smaller audience with a meaningful direct relationship may support distinctive work if the economics and continuing value are real."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Caregiver"], "work_strengths": ["direct supporters", "repeat value", "community economics"], "lexicon": ["direct supporters", "repeat value", "community economics"], "allergies": ["Fan counts are not a guarantee of sustainability."], "counterweight": "Fan counts are not a guarantee of sustainability.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/03-kevin-kelly.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/03-kevin-kelly.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "KK-R01 · consulted 2026-12-02. Kelly’s revised author-publi
 maturity: 2
 maturity_evidence: {"source_record": "- [1,000 True Fans](https://kk.org/thetechnium/1000-true-fans/) — primary essay lead.", "use_case": "He provides a useful sustainability lens for independent creators: a smaller audience with a meaningful direct relationship may support distinctive work if the economics and continuing value are real.", "inspected_source": "**KK-R01 · consulted 2026-12-02.** Kelly’s revised author-published essay, opening calculation, direct relationship and concentric circles of supporters. [1,000 True Fans](https://kk.org/thetechnium/1000-true-fans/)", "worked_application": "**Great Minds worked application (fictional).** For a two-person print studio, estimate annual production costs, returns, fulfillment and time spent servicing members. If the ficti", "limitation": "Test one edition and track contribution and repeat orders before expanding."}
 connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair direct supporters with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by direct supporters against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on direct supporters."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Kevin Kelly

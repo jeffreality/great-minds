@@ -11,7 +11,8 @@ domains: ["storytelling"]
 aliases: []
 activation: "He offers a practical way to find an engaging situation, follow believable consequences and cut explanatory language that drains momentum."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Explorer"], "work_strengths": ["premise exploration", "character choices", "consequences"], "lexicon": ["premise exploration", "character choices", "consequences"], "allergies": ["Do not let improvisation substitute for necessary structure."], "counterweight": "Do not let improvisation substitute for necessary structure.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/01-storytelling/08-stephen-king.md"]
+source_paths: []
+legacy_source_ids: ["communication/01-storytelling/08-stephen-king.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "SKI-R01 · consulted 2026-12-02. King’s published excerpt on
 maturity: 2
 maturity_evidence: {"source_record": "- [On Writing: A Memoir of the Craft](https://stephenking.com/works/nonfiction/on-writing-a-memoir-of-the-craft.html) — author book lead.", "use_case": "He offers a practical way to find an engaging situation, follow believable consequences and cut explanatory language that drains momentum.", "inspected_source": "**SKI-R01 · consulted 2026-12-02.** King’s published excerpt on developing fiction from a situation, including his recollections of Salem’s Lot and Cujo. [How to write, author excerpt](https://www.theguardian.com/books/2000/oct/01/stephenking.sciencefictionfantasyandhorror)", "worked_application": "**Great Minds worked application (fictional).** A station attendant discovers a parcel left on the last train. Give the attendant one reason to keep it and another to return it, th", "limitation": "**Boundary and validation.** A fictional exercise. In reported or historical work the available facts constrain every event."}
 connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair premise exploration with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by premise exploration against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on premise exploration."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Stephen King

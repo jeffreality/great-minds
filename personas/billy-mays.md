@@ -11,7 +11,8 @@ domains: ["pitching"]
 aliases: []
 activation: "He helps inspect whether a short advertisement carries a viewer from a recognizable problem through visible evidence to a clear buying decision."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Hero", "Magician"], "work_strengths": ["product demonstration", "benefit communication", "explicit ask"], "lexicon": ["product demonstration", "benefit communication", "explicit ask"], "allergies": ["Avoid overclaiming or high-pressure tactics."], "counterweight": "Avoid overclaiming or high-pressure tactics.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/07-pitching/06-billy-mays.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/06-billy-mays.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "BILLY-MAYS-R02 · consulted 2026-12-02. In On the Media’s tr
 maturity: 2
 maturity_evidence: {"source_record": "- [Pitch Perfect (WNYC On the Media)](https://www.wnycstudios.org/podcasts/otm/segments/132367-pitch-perfect) — interview/program lead.", "use_case": "He helps inspect whether a short advertisement carries a viewer from a recognizable problem through visible evidence to a clear buying decision.", "inspected_source": "**BILLY-MAYS-R02 · consulted 2026-12-02.** In On the Media’s transcript, Mays describes the turn in a live pitch, the moment a prepared audience is actually asked to buy. The recording also includes demonstration clips. Coverage here is the printed exchange. [Inspected source](https://www.wnycstudios.org/podcasts/otm/segments/132367-pitch-perfect)", "worked_application": "**Great Minds worked application (fictional).** Let someone watch the complete demonstration of a folding stand. Before giving the next speech, see whether they can identify the pr", "limitation": "Better timing for the ask cannot answer a missing fit question."}
 connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair product demonstration with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by product demonstration against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on product demonstration."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Billy Mays

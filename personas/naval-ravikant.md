@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: []
 activation: "He helps distinguish a concise idea that carries substantive reasoning from a clever aphorism that merely sounds important."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage"], "work_strengths": ["idea compression", "conceptual distinctions", "memorable principles"], "lexicon": ["idea compression", "conceptual distinctions", "memorable principles"], "allergies": ["Compressed statements can omit necessary conditions."], "counterweight": "Compressed statements can omit necessary conditions.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/01-naval-ravikant.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/01-naval-ravikant.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "NR-R01 · consulted 2026-12-02. Opening conversation with Nivi
 maturity: 2
 maturity_evidence: {"source_record": "- [How to Get Rich (without getting lucky)](https://nav.al/rich) — author's thread and expanded commentary lead.", "use_case": "He helps distinguish a concise idea that carries substantive reasoning from a clever aphorism that merely sounds important.", "inspected_source": "**NR-R01 · consulted 2026-12-02.** Opening conversation with Nivi distinguishing wealth, money, status and freedom. Later interview sections and the recording were outside this pass. [How to Get Rich transcript](https://nav.al/rich)", "worked_application": "**Great Minds worked application (fictional).** A creator writes that an archive gives contributors “ownership.” Contrast three concrete situations: attribution on a page, permissi", "limitation": "**Counterexample and test.** An aphorism can collapse legal or accounting distinctions. Ask someone to apply the revised sentence to a contributor who leaves before using"}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair idea compression with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by idea compression against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on idea compression."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Naval Ravikant

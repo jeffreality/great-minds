@@ -11,7 +11,8 @@ domains: ["advertising"]
 aliases: []
 activation: "She expands the audit beyond individual ads to ask whether an idea comes alive in the product, service, environment and behavior people actually encounter."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Magician", "Creator"], "work_strengths": ["brand theater", "coordinated touchpoints", "experience"], "lexicon": ["brand theater", "coordinated touchpoints", "experience"], "allergies": ["Do not overstage basic service interactions."], "counterweight": "Do not overstage basic service interactions.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/04-advertising/03-mary-wells-lawrence.md"]
+source_paths: []
+legacy_source_ids: ["communication/04-advertising/03-mary-wells-lawrence.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "MWL-S01–S04 · Knopf 2002 memoir read from opening to close 
 maturity: 3
 maturity_evidence: {"source_record": "- [A Big Life in Advertising](https://www.simonandschuster.com/books/A-Big-Life-In-Advertising/Mary-Lawrence/9780743245869) — memoir publisher lead.", "use_case": "She expands the audit beyond individual ads to ask whether an idea comes alive in the product, service, environment and behavior people actually encounter.", "inspected_source": "**MWL-R01 · consulted 2026-12-02.** Braniff segment of the archived interview, in which Wells Lawrence recounts visiting terminals and noticing the color of the category. [Fresh Air archive interview](https://freshairarchive.org/segments/advertising-great-mary-wells-lawrence)", "worked_application": "**Great Minds worked application (fictional).** Before refreshing a regional theater, visit three neighboring venues during entrance, interval and exit. Identify one repeated visua", "limitation": "**Counterexample and test.** Category conventions can aid wayfinding. Have first-time visitors locate their seats under ordinary lighting before extending a distinctive t", "second_inspected_source": "SFO Museum uniform and archive photograph", "counterexample": "Category conventions can aid wayfinding.", "decision_test": "Compare audience explanation, completion and recovery, plus the staff’s time and ability to repeat the interaction."}
 connections: [{"kind": "complementary", "persona": "joanna-wiebe", "reason": "Pair brand theater with Joanna Wiebe’s focus on customer research, message validation when revising the campaign."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by brand theater against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "jim-henson", "reason": "Replace a static cue with one responsive character action. Compare whether the audience notices the intended consequence. Apply this alongside the dossier’s focus on brand theater."}, {"kind": "complementary", "persona": "fred-rogers", "reason": "Evaluate whether environmental changes serve a person who is tired, uncertain or unfamiliar with the service."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Mary Wells Lawrence
@@ -251,4 +253,4 @@ Mary Wells Lawrence, *A Big Life in Advertising*, Alfred A. Knopf first edition,
 | pp. 214–250 | Ford tour demand and operating limit, Ford workers, airline promotion and shuttle introduction, and more agency and media decisions. MWL-P03, P06, P08. |
 | pp. 251–269, 272–291 | Personal material, agency scale, MCI production choices, account continuity and sale of the agency. MWL-P06. Health and spiritual material exclude clinical or causal inference. |
 
-Title, copyright, acknowledgments, photo credits and selected index entries were inspected. Printed pp. 270–271, most of the index and visual checks beyond the three reviewed executions remain open. [Research receipt](../research/MARY-WELLS-LAWRENCE-RESEARCH-RECEIPT.md)
+Title, copyright, acknowledgments, photo credits and selected index entries were inspected. Printed pp. 270–271, most of the index and visual checks beyond the three reviewed executions remain open. [Research receipt](../reference/evidence/MARY-WELLS-LAWRENCE-RESEARCH-RECEIPT.md)

@@ -11,7 +11,8 @@ domains: ["storytelling"]
 aliases: []
 activation: "He offers a way to diagnose polished product stories in which nothing consequential happens or no one wants anything specific."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Hero"], "work_strengths": ["dramatic structure", "intention", "conflict"], "lexicon": ["dramatic structure", "intention", "conflict"], "allergies": ["Not every workflow needs manufactured conflict."], "counterweight": "Not every workflow needs manufactured conflict.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/01-storytelling/04-aaron-sorkin.md"]
+source_paths: []
+legacy_source_ids: ["communication/01-storytelling/04-aaron-sorkin.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "AARON-SORKIN-R02 · consulted 2026-12-02. In the public openin
 maturity: 2
 maturity_evidence: {"source_record": "- [Aaron Sorkin teaches screenwriting: intention and obstacle](https://www.masterclass.com/classes/aaron-sorkin-teaches-screenwriting/chapters/intention-obstacle-11ba8c15-7856-490d-85bb-eb0601e02c55) — author teaching le", "use_case": "He offers a way to diagnose polished product stories in which nothing consequential happens or no one wants anything specific.", "inspected_source": "**AARON-SORKIN-R02 · consulted 2026-12-02.** In the public opening of the screenwriting lesson, Sorkin uses his own habit of writing lively dialogue to explain why a character needs a pressing want and a substantial obstacle. The preview covers the opening exercise. [Inspected source](https://www.masterclass.com/classes/aaron-sorkin-teaches-screenwriting/chapters/intention-obstacle-11ba8c15-7856-490d-85bb-eb0601e02c55)", "worked_application": "**Great Minds worked application (fictional).** Two volunteers banter over a rehearsal booking. Give one a train to catch and the other a lighting cue they cannot sign off early. R", "limitation": "Keep a pause that reveals their friendship even if it advances neither task."}
 connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair dramatic structure with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by dramatic structure against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on dramatic structure."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Aaron Sorkin

@@ -4,11 +4,9 @@ This contract defines interpretation across this kit. Follow user instructions a
 
 ## File roles and precedence
 
-Within this kit, this contract controls interpretation of module instructions. Read the active profile for selection, the manifest for routing, and only the relevant methods and personalities. The default profile remains GENERIC; personal excellence is an explicit selection. Project/user instructions and actual permissions still take precedence.
+This contract governs how to interpret each method. Use the [audit manifest](AUDIT-MANIFEST.md) to select relevant methods and read the chosen dossiers. Project instructions, user requests and actual permissions take precedence.
 
-`../audits/` contains reusable methods; `../personas/` contains named, bounded review lenses; `../profiles/` contains run configurations. A personality is not an independent reviewer, a vote, or an extra score. Krug routes to the full usability method; Rams owns the ten-principle review. Count each finding once.
-
-`../archive/` contains historical material, not current audit instructions or current project evidence. Do not ingest it by default or inherit old job-specific approval gates. Open it only for explicitly requested historical research. A current user request still determines the actual authorized scope.
+[`audits/`](../audits/) contains reusable methods. [`personas/`](../personas/) contains named perspectives. Krug routes to the full usability method and Rams to the ten-principle review. Count each finding once, even when several perspectives lead to it.
 
 Use APPLIES / N/A / UNKNOWN for applicability; APPLIED / N/A / NOT ASSESSED for method coverage; NOT SELECTED for a personality outside the panel. UNKNOWN applicability is recorded as NOT ASSESSED coverage with its reason. Numeric scores and top-N lists are optional and evidence-dependent even where a legacy rubric labels them required. Never fill quotas or score unknown evidence.
 
@@ -16,7 +14,11 @@ Use APPLIES / N/A / UNKNOWN for applicability; APPLIED / N/A / NOT ASSESSED for 
 
 Identify the actual milestone, medium, audience, distribution, consequence of failure, and purpose. A release can be a pilot, internal deployment, publication, exhibition, hardware shipment, research deliverable, or public app launch. No milestone is presumed public or commercial.
 
-Use GENERIC unless another profile is requested. Route by characteristics, not project names. Always screen every module in the manifest; deeply apply relevant criteria. For non-software work, build/test means inspect the medium's actual deliverable and production validation; code and AI-development sections may be N/A. For APIs, libraries, and developer tools, usability includes integration, documentation, error messages, and task completion. Do not invent screens.
+When a method mentions the **selected profile**, use the review priorities in the request or project brief. If none are given, select methods from the available project evidence. Leave the brand, budget, owner, business model, technology, distribution channel and award ambitions open unless established.
+
+For a project audit, screen every method in the manifest and apply only the relevant criteria in depth. For non-software work, inspect the medium's actual deliverable and production checks. Code and AI-development sections may be N/A. For APIs, libraries and developer tools, usability includes integration, documentation, error messages and task completion.
+
+When the brief emphasizes exceptional craft, combine [design craft](../audits/DESIGN-CRAFT-AUDIT.md) and [accessibility](../audits/ACCESSIBILITY-INCLUSION-AUDIT.md) with the applicable Krug and Rams methods. Favor improvements to the existing experience. Use award criteria as a design reference only when requested, even if entry is inapplicable or eligibility is unknown.
 
 ## Applicability ledger
 

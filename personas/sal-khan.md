@@ -11,7 +11,8 @@ domains: ["explaining", "education", "learning"]
 aliases: []
 activation: "He helps design onboarding and learning activities where a user can begin with manageable knowledge, get useful feedback and progress when ready instead of being punished for a gap."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Sage"], "work_strengths": ["mastery", "practice", "feedback"], "lexicon": ["mastery", "practice", "feedback"], "allergies": ["Do not turn learning into unnecessary gates."], "counterweight": "Do not turn learning into unnecessary gates.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/09-explaining/07-sal-khan.md"]
+source_paths: []
+legacy_source_ids: ["communication/09-explaining/07-sal-khan.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "SKH-R01 · consulted 2026-12-02. Khan’s signed note, opening
 maturity: 2
 maturity_evidence: {"source_record": "- [Let's teach for mastery — not test scores](https://www.ted.com/talks/sal_khan_let_s_teach_for_mastery_not_test_scores) — primary talk lead.", "use_case": "He helps design onboarding and learning activities where a user can begin with manageable knowledge, get useful feedback and progress when ready instead of being punished for a gap.", "inspected_source": "**SKH-R01 · consulted 2026-12-02.** Khan’s signed note, opening discussion of self-paced mastery, teacher interaction and distinctive school conditions. [Credit the Educators, Not Just the Technology](https://blog.khanacademy.org/credit-the-educators-not-just-the-technology/)", "worked_application": "**Great Minds worked application (fictional).** A fractions tool declares mastery after ten near-identical questions. Ask a learner to explain a new comparison aloud, then give the", "limitation": "**Boundary and validation.** No classroom outcome was measured here. The original TED landing page alone would not establish the implementation conditions."}
 connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair mastery with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by mastery against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on mastery."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Sal Khan

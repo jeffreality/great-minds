@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: []
 activation: "He helps turn a complex or abstract point into a recognizable human observation that readers can carry into another situation."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Everyperson"], "work_strengths": ["human observation", "memorable lessons", "context"], "lexicon": ["human observation", "memorable lessons", "context"], "allergies": ["Anecdotes illustrate rather than prove general conclusions."], "counterweight": "Anecdotes illustrate rather than prove general conclusions.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/03-morgan-housel.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/03-morgan-housel.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "MH-R01 · consulted 2026-12-02. Opening sequence on attention,
 maturity: 2
 maturity_evidence: {"source_record": "- [Writing (Collaborative Fund)](https://collabfund.com/blog/writing/) — author essay lead.", "use_case": "He helps turn a complex or abstract point into a recognizable human observation that readers can carry into another situation.", "inspected_source": "**MH-R01 · consulted 2026-12-02.** Opening sequence on attention, deletion and getting to an idea readers recognize. [A Few Thoughts On Writing](https://collabfund.com/blog/writing/)", "worked_application": "**Great Minds worked application (fictional).** A project update spends three paragraphs describing the meeting. Open a second draft with the blocked shipment and decision due Frid", "limitation": "**Counterexample and test.** A compressed opening that omits the scope of a failure can mislead. Keep the caveat in sight and ask a reader who is affected before choosing"}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair human observation with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by human observation against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on human observation."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Morgan Housel

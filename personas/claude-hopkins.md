@@ -11,7 +11,8 @@ domains: ["copywriting"]
 aliases: []
 activation: "He requires evidence that a message produces the desired behavior, and supplies a practical way to compare advertising hypotheses rather than relying on taste alone."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage"], "work_strengths": ["controlled tests", "response measurement", "hypotheses"], "lexicon": ["controlled tests", "response measurement", "hypotheses"], "allergies": ["Tests need meaningful outcomes and appropriate controls."], "counterweight": "Tests need meaningful outcomes and appropriate controls.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/08-copywriting/02-claude-hopkins.md"]
+source_paths: []
+legacy_source_ids: ["communication/08-copywriting/02-claude-hopkins.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "All 21 chapter bodies of Scientific Advertising (1923), using 
 maturity: 4
 maturity_evidence: {"source_record":"- [Scientific Advertising: Test Campaigns](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns) — historical text reproduction lead.","use_case":"He requires evidence that a message produces the desired behavior, and supplies a practical way to compare advertising hypotheses rather than relying on taste alone.","inspected_source":"**CLAUDE-HOPKINS-R02 · consulted 2026-12-02.** Hopkins’s chapter on test campaigns lists several ways a trial order can disappoint the advertiser, including acquisition cost and a lack of repeat purchases. He directs the question to actual buyers rather than colleagues’ enthusiasm. [Inspected source](https://www.holloway.com/g/scientific-advertising/sections/test-campaigns)","worked_application":"**Great Minds worked application (fictional).** A refill brand offers the first pouch at cost. Track what the offer costs to fulfill and whether households order again when the pou","limitation":"If trial orders surge but repeat contribution cannot cover the offer, revise the economics before expanding.","second_inspected_source":"The 1927 first-edition Harper volume","counterexample":"a display can divert sales to a participating dealer without raising total sales","decision_test":"Track from exposure through meaningful initial use and independent repeat use","source_crosswalk":"First-encounter decision coverage, visuals compared with another use for the same space, color exceptions, and the cost and benefit-sharing of habit change.","systematic_coverage":"This is complete chapter coverage of the 1923 title across two formats.","documented_gaps":"Original campaign ads, unreported denominators and independent sales results remain open."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair controlled tests with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by controlled tests against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on controlled tests."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Claude Hopkins

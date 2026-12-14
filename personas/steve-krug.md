@@ -11,7 +11,8 @@ domains: ["ux", "accessibility"]
 aliases: []
 activation: "Task clarity, scanning, recoverable action and observed usability."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Everyperson"], "work_strengths": ["task clarity", "navigation", "observed usability"], "lexicon": ["task clarity", "navigation", "observed usability"], "allergies": ["Do not confuse a heuristic review with observed human usability."], "counterweight": "Do not confuse a heuristic review with observed human usability.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/STEVE-KRUG.md"]
+source_paths: []
+legacy_source_ids: ["personalities/STEVE-KRUG.md"]
 legacy_id: "L20"
 required_readings: []
 embedded_readings: ["reference/USABILITY-COVERAGE.md", "reference/SOURCES.md", "audits/UX-INTUITIVENESS-AUDIT.md", "audits/HUMAN-VALIDATION-PROTOCOL.md", "templates/UX-REVIEW-WORKSHEET.md", "audits/ACCESSIBILITY-INCLUSION-AUDIT.md"]
@@ -26,6 +27,7 @@ source_coverage: "SK-R01 and SK-R02. Direct inspection of both pages of the obse
 maturity: 3
 maturity_evidence: {"source_record": "**Source scope:** The supplied kit attributes its usability method to Don’t Make Me Think, Revisited. The current upload includes the method, not the book or its earlier chapter crosswalk. This organization pass does not", "use_case": "Task clarity, scanning, recoverable action and observed usability.", "inspected_source": "**SK-R01 · consulted 2026-12-02.** Both pages of the author’s 2010 observer handout, including the participant-specific recording sheet. The earlier 13-chapter concordance has a separate provenance. [Instructions for Usability Test Observers](https://sensible.com/downloads/instructions-for-observers.pdf)", "worked_application": "**Great Minds worked application (fictional).** For a ticket exchange, two people reached checkout but missed that the original seat would be released. Preserve the rapid search an", "limitation": "**Boundary and validation.** This handout establishes observer practice. It supplies neither prevalence estimates nor a pass threshold for safety-critical tasks.", "second_inspected_source": "[Chapter 4, complete published sample](https://ptgmedia.pearsoncmg.com/images/9780321965516/samplepages/0321965515.pdf)", "counterexample": "For an ambiguous warranty, put the deciding distinction alongside the choice and keep a way back.", "decision_test": "Observe whether a first-time customer chooses confidently, obtains the correct service path and can correct a mistake."}
 connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair task clarity with Susan Kare’s focus on visual symbols, small-scale craft when revising the user journey."}, {"kind": "contrasting", "persona": "jim-henson", "reason": "Test a choice driven by task clarity against Jim Henson’s criteria of character behavior, imaginative play."}, {"kind": "unexpected", "persona": "akio-toyoda", "reason": "Observe one real handoff and identify where an error first becomes visible. Apply this alongside the dossier’s focus on task clarity."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Steve Krug: Usability without unnecessary thought
@@ -155,7 +157,7 @@ Every chapter is represented. The table maps themes to practical criteria rather
 
 ### Explicit modern adaptations
 
-The kit applies these principles to employee tools, APIs, services, authentication handoffs, no-result recovery, interrupted work, truthful saved state, approved research/data handling, and present-day access methods. These are our operational extensions of clarity, navigation, observation, and goodwill—not claims that the author supplied this exact enterprise checklist.
+The kit applies these principles to employee tools, APIs, services, authentication handoffs, no-result recovery, interrupted work, truthful saved state, approved handling of research and data, and present-day access methods. These are our operational extensions of clarity, navigation, observation, and goodwill—not claims that the author supplied this exact enterprise checklist.
 
 ---
 

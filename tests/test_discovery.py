@@ -1,15 +1,89 @@
 import copy
+import io
 import json
 from pathlib import Path
+from types import SimpleNamespace
 import sys
 import unittest
+import zipfile
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import gm
+import media_processing
+import persona_intake
 
 
 class Discovery(unittest.TestCase):
+    def test_teddy_is_discoverable_without_a_voice_reference(self):
+        teddy = gm.search('Teddy Park')[0]
+        self.assertEqual(teddy['id'], 'teddy-park')
+        self.assertNotIn('voice', teddy)
+        with self.assertRaisesRegex(ValueError, 'no public voice'):
+            gm.packet(personas='teddy-park', voice='teddy-park')
+        packet = gm.packet(personas='teddy-park')
+        self.assertNotIn('BEGIN voices/', packet)
+        self.assertNotIn('jeffrey-berthiaume.local.md', packet)
+
+    def test_direct_download_writes_to_the_private_person_queue(self):
+        book = b'%PDF-1.7\n'
+        with patch.object(persona_intake, 'build_opener') as build, \
+             patch.object(persona_intake, 'private_directory',
+                          return_value=gm.ROOT/'private/media/todo/teddy-park') as folder, \
+             patch.object(Path, 'exists', return_value=False), \
+             patch.object(Path, 'is_symlink', return_value=False), \
+             patch.object(Path, 'open') as save:
+            opener = build.return_value
+            opener.open.return_value = io.BytesIO(book)
+            destination = persona_intake.save_media(gm.ROOT, 'teddy-park', filename='Book.pdf',
+                url='https://files.example.org/book.pdf')
+            folder.assert_called_once_with(gm.ROOT, 'media', 'todo', 'teddy-park')
+            self.assertEqual(destination.relative_to(gm.ROOT).as_posix(), 'private/media/todo/teddy-park/Book.pdf')
+            self.assertEqual(opener.open.call_args.args[0].full_url, 'https://files.example.org/book.pdf')
+            save.assert_called_once_with('xb')
+            save.return_value.__enter__.return_value.write.assert_called_once_with(book)
+
+    def test_media_rejects_traversal_and_book_landing_pages(self):
+        with self.assertRaisesRegex(ValueError, 'provide a valid research source filename'):
+            persona_intake.save_media(gm.ROOT, 'teddy-park', filename='../Book.pdf',
+                                      url='https://example.org/item')
+        self.assertFalse(persona_intake.check_book(b'<html>Book page</html>', '.pdf'))
+
+    def test_processing_keeps_the_first_pass_when_a_source_is_requeued(self):
+        person, digest = 'teddy-park', 'a' * 64
+        queued = gm.ROOT / 'private/media/todo/teddy-park/Book.epub'
+        stored = gm.ROOT / 'private/media/teddy-park/Book.epub'
+        real_connect = media_processing.sqlite3.connect
+        with patch.object(media_processing, 'private_directory', return_value=gm.ROOT/'private/research'), \
+             patch.object(media_processing.sqlite3, 'connect', return_value=real_connect(':memory:')), \
+             patch.object(media_processing, 'media_destination', side_effect=[stored, queued, stored]), \
+             patch.object(Path, 'rename') as move, media_processing.ledger(gm.ROOT) as db:
+            def run(path, waiting, action, model):
+                args = SimpleNamespace(file=path, action=action, model=model, verified_model=False,
+                    coverage='Chapter one', output=[gm.ROOT/'personas/teddy-park.md'])
+                with patch.object(media_processing, 'source_key', return_value=(path, person, digest, waiting)):
+                    return media_processing.change(gm.ROOT, db, args)
+
+            run(queued, True, 'complete', media_processing.DEFAULT_MODEL)
+            run(stored, False, 'requeue', 'Astra medium')
+            with patch.object(media_processing, 'source_key', return_value=(queued, person, digest, True)):
+                row, = media_processing.status(gm.ROOT, db, model='Astra medium', file=queued)
+            self.assertEqual(row['requested_model'], 'Astra medium')
+            self.assertFalse(row['processed_with_model'])
+            run(queued, True, 'complete', 'Astra medium')
+            with patch.object(media_processing, 'source_key', return_value=(stored, person, digest, False)):
+                row, = media_processing.status(gm.ROOT, db, model='Astra medium', file=stored)
+            self.assertTrue(row['processed_with_model'])
+            self.assertEqual([entry['model'] for entry in row['runs']],
+                             [media_processing.DEFAULT_MODEL, 'Astra medium'])
+            self.assertEqual(move.call_count, 3)
+
+    def test_media_accepts_an_epub_with_a_trailing_newline_in_its_type_marker(self):
+        data = io.BytesIO()
+        with zipfile.ZipFile(data, 'w') as book:
+            book.writestr('mimetype', 'application/epub+zip\n')
+        self.assertTrue(persona_intake.check_book(data.getvalue(), '.epub'))
+
     def test_tracked_private_material_fails_release_validation(self):
         with patch.object(gm, 'tracked_local_files', return_value=['private/fixture.md']):
             self.assertIn('local-only file is tracked: private/fixture.md', gm.validate())
@@ -40,7 +114,7 @@ class Discovery(unittest.TestCase):
         packet = gm.packet(personas='L20,Jim Henson')
         self.assertIn('Panel: Steve Krug, Jim Henson', packet)
         with self.assertRaisesRegex(ValueError, 'included and excluded'):
-            gm.select(personas='steve-krug', exclude='JBB/steve-krug')
+            gm.select(personas='steve-krug', exclude=gm.legacy_namespaces()[0] + '/steve-krug')
 
     def test_route_explains_task_and_preserves_editorial_priority(self):
         ux = gm.route('onboarding permission')[0]
@@ -113,6 +187,64 @@ class Discovery(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'bad team ' + field):
                     gm.generated()
 
+    def test_visual_identity_discovery_and_full_packets(self):
+        people = {
+            'Ivan Chermayeff': 'ivan-chermayeff', 'Massimo Vignelli': 'massimo-vignelli',
+            'Milton Glaser': 'milton-glaser', 'Paul Rand': 'paul-rand', 'Paula Scher': 'paula-scher',
+            'Sagi Haviv': 'sagi-haviv', 'Saul Bass': 'saul-bass', 'Tom Geismar': 'tom-geismar',
+        }
+        team_id = 'visual-identity-masters'
+        methods = ['techniques/VISUAL-PLEASURE.md', 'workflows/VISUAL-IDENTITY-CREATION.md']
+        team, default = gm.select(team_id)
+        self.assertEqual(set(team['roster']), {*people.values(), 'susan-kare', 'pum-lefebure'})
+        self.assertEqual({row['id'] for row in default}, {'paul-rand', 'saul-bass', 'sagi-haviv'})
+        for name, pid in people.items():
+            with self.subTest(persona=name):
+                self.assertEqual(gm.search(name)[0]['id'], pid)
+                path = f'personas/{pid}.md'
+                packet = gm.packet(personas=pid)
+                self.assertIn((gm.ROOT / path).read_text(), packet)
+                for method in methods:
+                    self.assertEqual(packet.count(f'<!-- BEGIN {method} -->'), 1)
+        brief_panels = {
+            'logo creation': {'paul-rand', 'saul-bass', 'sagi-haviv'},
+            'visual beauty and humanity': {'milton-glaser', 'ivan-chermayeff', 'pum-lefebure'},
+            'small-scale symbolic design': {'susan-kare', 'saul-bass', 'sagi-haviv'},
+            'corporate identity': {'tom-geismar', 'massimo-vignelli', 'ivan-chermayeff'},
+            'brand systems': {'paula-scher', 'pum-lefebure', 'tom-geismar'},
+            'creative elevation': {'paul-rand', 'milton-glaser', 'paula-scher'},
+        }
+        for brief, expected in brief_panels.items():
+            with self.subTest(brief=brief):
+                route = gm.route(brief)[0]
+                self.assertEqual(route['team']['id'], team_id)
+                self.assertEqual({row['id'] for row in route['panel']}, expected)
+                packet = gm.packet(team_id, brief=brief)
+                self.assertEqual(packet.count('<!-- BEGIN personas/'), 3)
+                self.assertIn('BEGIN workflows/PLAYBOOKS.md#visual-identity-creation', packet)
+                self.assertIn('BEGIN reference/VISUAL-IDENTITY-GALLERY.md', packet)
+                for pid in expected:
+                    self.assertIn((gm.ROOT / f'personas/{pid}.md').read_text(), packet)
+                for method in methods:
+                    self.assertEqual(packet.count(f'<!-- BEGIN {method} -->'), 1)
+        self.assertEqual(gm.select(team_id, include='jenni-romaniuk', brief='corporate identity')[1][0]['id'],
+                         'jenni-romaniuk')
+
+    def test_specialized_creative_and_commercial_briefs_route_to_their_playbooks(self):
+        briefs = (
+            ('typography and wordmark design', 'visual-identity-masters', 'visual-identity-creation'),
+            ('allocate 100 hours across owned products and test willingness to pay',
+             'rainmakers', 'the-rainmakers'),
+        )
+        for brief, team, anchor in briefs:
+            with self.subTest(brief=brief):
+                route = gm.route(brief)[0]
+                self.assertEqual(route['team']['id'], team)
+                packet = gm.packet(team, brief=brief)
+                self.assertIn(f'<!-- BEGIN workflows/PLAYBOOKS.md#{anchor} -->', packet)
+                for row in route['panel']:
+                    self.assertIn(f'<!-- BEGIN personas/{row["id"]}.md -->', packet)
+
     def test_embedded_edits_and_canonical_shortening_detected(self):
         f = gm.ROOT/'personas/jim-henson.md'
         m, body = gm.parse_profile(f.read_text())
@@ -161,7 +293,7 @@ class Discovery(unittest.TestCase):
                      '../personas/example.local.md','file:///home/test/record', '/home/test/file']:
             with self.subTest(path=path), self.assertRaises(ValueError):
                 gm.check_link(gm.ROOT/'docs/index.html',path)
-        for path in ['../.gitignore','../LICENSE','../personas/ROSTER.md','../personas/jeffrey-berthiaume.md']:
+        for path in ['../.gitignore','../LICENSE','../personas/ROSTER.md','../personas/amy-brown.md']:
             gm.check_link(gm.ROOT/'docs/index.html',path)
 
     def test_unresolved_and_duplicate_maturity_evidence(self):

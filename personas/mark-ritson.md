@@ -11,7 +11,8 @@ domains: ["marketing"]
 aliases: []
 activation: "He prevents an audit from assuming the answer is a campaign, channel or redesign before identifying the business problem."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Ruler"], "work_strengths": ["diagnosis", "strategic choices", "measurement"], "lexicon": ["diagnosis", "strategic choices", "measurement"], "allergies": ["Do not confuse rhetorical certainty with market evidence."], "counterweight": "Do not confuse rhetorical certainty with market evidence.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/02-marketing/09-mark-ritson.md"]
+source_paths: []
+legacy_source_ids: ["communication/02-marketing/09-mark-ritson.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "MR-R01 · consulted 2026-12-02. Author’s discussion of the d
 maturity: 2
 maturity_evidence: {"source_record": "- [Three axioms of brand strategy](https://minimba.com/articles/three-axioms-brand-strategy) — training article lead.", "use_case": "He prevents an audit from assuming the answer is a campaign, channel or redesign before identifying the business problem.", "inspected_source": "**MR-R01 · consulted 2026-12-02.** Author’s discussion of the distinction between market diagnosis and choosing targets, including the discussion of mass reach. [Three axioms and three questions](https://minimba.com/articles/three-axioms-brand-strategy)", "worked_application": "**Great Minds worked application (fictional).** A small training firm finds that experienced technicians and hobbyists both view its demos. Compare the groups’ need, cost of delive", "limitation": "**Counterexample and test.** A broadly distributed offer can justify reaching both. State what capacity or cost constraint would make the proposed exclusion unnecessary."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair diagnosis with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by diagnosis against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on diagnosis."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Mark Ritson

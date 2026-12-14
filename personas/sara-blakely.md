@@ -11,7 +11,8 @@ domains: ["pitching"]
 aliases: []
 activation: "She helps communicate an invention in the buyer's real context: make a meaningful before-and-after difference visible without relying on technical explanations."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Magician"], "work_strengths": ["buyer context", "before-after demos", "resourcefulness"], "lexicon": ["buyer context", "before-after demos", "resourcefulness"], "allergies": ["One compelling demonstration is not market validation."], "counterweight": "One compelling demonstration is not market validation.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/07-pitching/05-sara-blakely.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/05-sara-blakely.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "SBL-R01 · consulted 2026-12-02. Blakely’s own answers about
 maturity: 2
 maturity_evidence: {"source_record": "- [How I Built This: Spanx with Sara Blakely (interview coverage)](https://laist.com/news/npr-news/new-npr-podcast-how-i-built-this-begins-with-spanx) — first-person interview lead.", "use_case": "She helps communicate an invention in the buyer's real context: make a meaningful before-and-after difference visible without relying on technical explanations.", "inspected_source": "**SBL-R01 · consulted 2026-12-02.** Blakely’s own answers about the buyer demonstration and asking friends to buy the product. The surrounding narration is Guy Raz and colleagues. [How I Built This, NPR interview excerpts](https://laist.com/news/npr-news/new-npr-podcast-how-i-built-this-begins-with-spanx)", "worked_application": "**Great Minds worked application (fictional).** A bag designer shows a buyer how a sample sits on the shoulder before and after loading. Use the same wearer and load, let the buyer", "limitation": "**Boundary and validation.** The retrospective can establish the reported choices. A staged demonstration and assisted purchases cannot establish repeat demand."}
 connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair buyer context with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by buyer context against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on buyer context."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Sara Blakely

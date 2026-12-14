@@ -11,7 +11,8 @@ domains: ["explaining", "leadership"]
 aliases: []
 activation: "She helps transform a large amount of technical or project evidence into a concise decision memo or presentation that answers the reader's actual question first."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Ruler"], "work_strengths": ["answer-first structure", "grouped reasoning", "decision clarity"], "lexicon": ["answer-first structure", "grouped reasoning", "decision clarity"], "allergies": ["Narrative experiences may need a different order."], "counterweight": "Narrative experiences may need a different order.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/09-explaining/05-barbara-minto.md"]
+source_paths: []
+legacy_source_ids: ["communication/09-explaining/05-barbara-minto.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "BM-R01 · consulted 2026-12-02. Minto’s direct statements in
 maturity: 2
 maturity_evidence: {"source_record": "- [Barbara Minto and The Pyramid Principle](https://www.barbaraminto.com/) — author methodology lead.", "use_case": "She helps transform a large amount of technical or project evidence into a concise decision memo or presentation that answers the reader's actual question first.", "inspected_source": "**BM-R01 · consulted 2026-12-02.** Minto’s direct statements in McKinsey’s alumni interview about the logical rules of the pyramid. [Barbara Minto on the Pyramid Principle](https://www.mckinsey.com/alumni/news-and-events/global-news/alumni-news/barbara-minto-mece-i-invented-it-so-i-get-to-say-how-to-pronounce-it)", "worked_application": "**Great Minds worked application (fictional).** A decision slide groups a doubled queue, an extra shift and low morale under “add people.” Separate observations of demand from reme", "limitation": "Testing whether a reader recalls the headline cannot repair an unsupported inference."}
 connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair answer-first structure with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by answer-first structure against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on answer-first structure."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Barbara Minto

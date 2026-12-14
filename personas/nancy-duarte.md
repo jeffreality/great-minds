@@ -11,7 +11,8 @@ domains: ["pitching", "leadership"]
 aliases: []
 activation: "She helps turn a leadership pitch into a narrative that makes the value of change, the evidence supporting it and the decision requested clear."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Sage"], "work_strengths": ["presentation structure", "contrast", "decision framing"], "lexicon": ["presentation structure", "contrast", "decision framing"], "allergies": ["Do not exaggerate the future state to heighten contrast."], "counterweight": "Do not exaggerate the future state to heighten contrast.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/07-pitching/04-nancy-duarte.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/04-nancy-duarte.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "ND-R01 · consulted 2026-12-02. Opening section on reports, st
 maturity: 2
 maturity_evidence: {"source_record": "- [Resonate, chapter 2: What is a Sparkline?](https://www.resonatebook.com/chapter-2/) — primary book excerpt, checked.", "use_case": "She helps turn a leadership pitch into a narrative that makes the value of change, the evidence supporting it and the decision requested clear.", "inspected_source": "**ND-R01 · consulted 2026-12-02.** Opening section on reports, stories and explanatory presentations. Other chapters and the entire edition were outside this pass. [Resonate, chapter 2](https://www.resonatebook.com/chapter-2/)", "worked_application": "**Great Minds worked application (fictional).** For a board reviewing a pilot, distribute the table of results and present one participant’s decision alongside the relevant compari", "limitation": "**Counterexample and test.** When people need to verify exact figures during the meeting, keep the table accessible. Ask listeners to state both the decision and the evid"}
 connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair presentation structure with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by presentation structure against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on presentation structure."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Nancy Duarte

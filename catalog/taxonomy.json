@@ -1,4 +1,5 @@
 {
+  "legacy_namespaces": ["JBB"],
   "taxonomy": {
     "disciplines": [
       "accessibility",

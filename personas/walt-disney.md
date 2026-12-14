@@ -11,7 +11,8 @@ domains: ["community", "delight", "worldbuilding", "hospitality", "whimsy"]
 aliases: []
 activation: "He helps evaluate whether an imagined world or product idea becomes a coherent experience people can actually enter, explore and return to."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Magician", "Creator"], "work_strengths": ["world-building", "embodied experience", "coherence"], "lexicon": ["world-building", "embodied experience", "coherence"], "allergies": ["Do not confuse imaginative immersion with evidence of usability."], "counterweight": "Do not confuse imaginative immersion with evidence of usability.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/02-walt-disney.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/02-walt-disney.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "WD-R01 · consulted 2026-12-02. Walt Disney Family Museum’s 
 maturity: 2
 maturity_evidence: {"source_record": "- [D23: About Walt Disney](https://d23.com/about-walt-disney/) — company historical biography lead.", "use_case": "He helps evaluate whether an imagined world or product idea becomes a coherent experience people can actually enter, explore and return to.", "inspected_source": "**WD-R01 · consulted 2026-12-02.** Walt Disney Family Museum’s collection of attributed remarks contrasting the park with a completed film. [In Walt’s Own Words: Plussing Disneyland](https://www.waltdisney.org/blog/walts-own-words-plussing-disneyland)", "worked_application": "**Great Minds worked application (fictional).** For a seasonal light walk, identify one scene whose meaning changes as leaves fill in and one transition visitors repeatedly miss. R", "limitation": "**Boundary and validation.** The museum preserves selected remarks. They do not identify who designed every attraction or establish the effectiveness of a proposed modifi"}
 connections: [{"kind": "complementary", "persona": "jono-bacon", "reason": "Pair world-building with Jono Bacon’s focus on community participation, onboarding when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by world-building against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on world-building."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Walt Disney

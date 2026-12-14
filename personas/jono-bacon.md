@@ -11,7 +11,8 @@ domains: ["community", "open-source"]
 aliases: []
 activation: "He supplies a practical method for building developer and open-source communities around clear value, an accessible first contribution and sustained productive participation."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Ruler"], "work_strengths": ["community participation", "onboarding", "recognition"], "lexicon": ["community participation", "onboarding", "recognition"], "allergies": ["Avoid compulsory or extractive contribution."], "counterweight": "Avoid compulsory or extractive contribution.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/10-community/04-jono-bacon.md"]
+source_paths: []
+legacy_source_ids: ["communication/10-community/04-jono-bacon.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: ["techniques/PROTECT-AND-EXTEND.md"]
@@ -26,6 +27,7 @@ source_coverage: "JB-R01 · consulted 2026-12-02. Author site, value proposition
 maturity: 2
 maturity_evidence: {"source_record": "- [People Powered](https://www.jonobacon.com/books/peoplepowered/) — author framework, checked excerpt.", "use_case": "He supplies a practical method for building developer and open-source communities around clear value, an accessible first contribution and sustained productive participation.", "inspected_source": "**JB-R01 · consulted 2026-12-02.** Author site, value proposition and program topics listing goals, metrics, member entry, incentives and organizational resourcing. The full book was outside this pass. [People Powered book overview](https://www.jonobacon.com/books/peoplepowered/)", "worked_application": "**Great Minds worked application (fictional).** For a library volunteer program, ask a newcomer to correct one mislabeled item. Identify who reviews it, how the newcomer learns the", "limitation": "**Counterexample and test.** A short entry task is wasteful if staff cannot act on contributions. Compare accepted corrections and time to a useful response with raw sign"}
 connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair community participation with Richard Feynman’s focus on mechanisms, predictions when revising the community program."}, {"kind": "contrasting", "persona": "patty-mccord", "reason": "Test a choice driven by community participation against Patty McCord’s criteria of candor, clear expectations."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on community participation."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Jono Bacon

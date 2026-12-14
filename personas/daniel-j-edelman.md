@@ -11,7 +11,8 @@ domains: ["public-relations"]
 aliases: []
 activation: "He demonstrates the value of making a story tangible enough for others to observe, photograph, test or report rather than relying on an announcement alone."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Explorer"], "work_strengths": ["public demonstrations", "media events", "concrete proof"], "lexicon": ["public demonstrations", "media events", "concrete proof"], "allergies": ["Avoid staged proof that conceals limitations."], "counterweight": "Avoid staged proof that conceals limitations.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/03-public-relations/05-daniel-j-edelman.md"]
+source_paths: []
+legacy_source_ids: ["communication/03-public-relations/05-daniel-j-edelman.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "Wisner’s complete accessible prose through the thirteen chap
 maturity: 4
 maturity_evidence: {"source_record": "- [Edelman at 65](https://www.edelman.com/newsroom/richard-edelmans-6am-blog/edelman-at-65) — firm historical retrospective lead.", "use_case": "He demonstrates the value of making a story tangible enough for others to observe, photograph, test or report rather than relying on an announcement alone.", "inspected_source": "**DANIEL-J-EDELMAN-R02 · consulted 2026-12-02.** The firm-hosted history Edelman and the Rise of Public Relations reports a speech to staff in which Edelman linked creative work with keeping up with events and listening. The inspected excerpt is quoted in a commissioned historical account. The original speech was unavailable for independent comparison. [Inspected source](https://www.edelman.com/sites/g/files/aatuss191/files/2025-02/Edelman-and-the-Rise-of-Public-Relations.pdf)", "worked_application": "**Great Minds worked application (fictional).** A touring exhibition offers identical local media pitches in three ports. Have someone at each port identify a current issue and a p", "limitation": "If local contacts cannot identify that connection, skip the invented local angle.", "second_inspected_source": "A contemporary trade report corroborates the arrest, the local reporting dispute and different media incentives.", "counterexample": "If the show attracts a crowd that cannot use the product, remove the spend justified by adoption until a test with actual buyers supports it.", "decision_test": "Ask whether the product or public-interest question can still be reported if the planned photograph or endorsement falls through.", "source_crosswalk": "The research receipt maps each of the thirteen chapters and the back matter to a locator, evidence class and disposition.", "systematic_coverage": "The accessible prose of every chapter, the epilogue and the publication’s back matter was read in order.", "documented_gaps": "The book’s commissioned perspective, image-only material and independent outcome measurements remain bounded."}
 connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair public demonstrations with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by public demonstrations against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on public demonstrations."}]
+processing: {"model": "Astra medium", "attribution": "assumed"}
 ---
 
 # Daniel J. Edelman
@@ -40,7 +42,7 @@ Public relations practitioner who founded Daniel J. Edelman and Associates, the 
 
 ## 2. Source record and signature work
 
-**Evidence status:** The accessible prose of every chapter, the epilogue and the publication’s back matter was read in order. The worked methods are original applications. The corporate history and selected independent records support the specific case claims below. [Research receipt](../research/DANIEL-J-EDELMAN-RESEARCH-RECEIPT.md)
+**Evidence status:** The accessible prose of every chapter, the epilogue and the publication’s back matter was read in order. The worked methods are original applications. The corporate history and selected independent records support the specific case claims below. [Research receipt](../reference/evidence/DANIEL-J-EDELMAN-RESEARCH-RECEIPT.md)
 
 - [Edelman at 65](https://www.edelman.com/newsroom/richard-edelmans-6am-blog/edelman-at-65) — firm historical retrospective lead.
 
@@ -162,7 +164,7 @@ These are original panel suggestions, not claims of actual collaboration. Re-eva
 
 ## Toni tours, research and the founding period
 
-**DE-S01 · consulted 2026-12-03.** Read the front matter, Richard Edelman’s introduction and the full text layer of Franz Wisner’s chapters 1–3. His account for the company contains selected first-person recollections alongside the historian’s conclusions. Further reading covers chapters 4–13 and the back matter, as detailed below. [Research receipt](../research/DANIEL-J-EDELMAN-RESEARCH-RECEIPT.md)
+**DE-S01 · consulted 2026-12-03.** Read the front matter, Richard Edelman’s introduction and the full text layer of Franz Wisner’s chapters 1–3. His account for the company contains selected first-person recollections alongside the historian’s conclusions. Further reading covers chapters 4–13 and the back matter, as detailed below. [Research receipt](../reference/evidence/DANIEL-J-EDELMAN-RESEARCH-RECEIPT.md)
 
 ### DE-P01 · Give each outlet something it can evaluate independently
 
@@ -212,6 +214,6 @@ The early Sara Lee case links buyer interest to the work needed to fill orders. 
 
 ## Evidence crosswalk and limits
 
-The research receipt maps each of the thirteen chapters and the back matter to a locator, evidence class and disposition. Use DE-P01–P03 for the founding period, DE-P04–P07 for reproducibility, comparison and questions, and DE-P08–P10 for the successor-era firm’s work. The later chapters credit teams and Richard Edelman. Use their cases as comparisons when applying Dan Edelman’s lens and preserve their actual attribution. [Research receipt](../research/DANIEL-J-EDELMAN-RESEARCH-RECEIPT.md)
+The research receipt maps each of the thirteen chapters and the back matter to a locator, evidence class and disposition. Use DE-P01–P03 for the founding period, DE-P04–P07 for reproducibility, comparison and questions, and DE-P08–P10 for the successor-era firm’s work. The later chapters credit teams and Richard Edelman. Use their cases as comparisons when applying Dan Edelman’s lens and preserve their actual attribution. [Research receipt](../reference/evidence/DANIEL-J-EDELMAN-RESEARCH-RECEIPT.md)
 
 The book’s commissioned perspective, image-only material and independent outcome measurements remain bounded. The source ledger records event-level campaign claims as company history where the contemporary record is missing and identifies the next verification point.

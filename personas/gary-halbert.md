@@ -11,7 +11,8 @@ domains: ["copywriting"]
 aliases: []
 activation: "He challenges a project to establish real motivated demand before optimizing copy, layout or clever persuasion."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Explorer"], "work_strengths": ["demand", "offer relevance", "audience selection"], "lexicon": ["demand", "offer relevance", "audience selection"], "allergies": ["Reject exploitative targeting or fabricated urgency."], "counterweight": "Reject exploitative targeting or fabricated urgency.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/08-copywriting/07-gary-halbert.md"]
+source_paths: []
+legacy_source_ids: ["communication/08-copywriting/07-gary-halbert.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "GARY-HALBERT-R02 · consulted 2026-12-02. Halbert’s letter d
 maturity: 2
 maturity_evidence: {"source_record": "- [Direct Marketing to a Starving Crowd](https://www.thegaryhalbertletter.com/newsletters/direct_marketing_to_a_starving_crowd.htm) — primary newsletter lead.", "use_case": "He challenges a project to establish real motivated demand before optimizing copy, layout or clever persuasion.", "inspected_source": "**GARY-HALBERT-R02 · consulted 2026-12-02.** Halbert’s letter develops its hungry-crowd example into a sampling problem. A genuinely random test drawn from recent high-value repeat buyers can still mislead when a larger mailing draws on a different population. Read the recency discussion and the continuation example. [Inspected source](https://www.thegaryhalbertletter.com/newsletters/direct_marketing_to_a_starving_crowd.htm)", "worked_application": "**Great Minds worked application (fictional).** A concert series gets strong replies from its most recent season-ticket holders. Before projecting to the whole list, compare result", "limitation": "Cost the groups separately."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair demand with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by demand against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on demand."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Gary Halbert

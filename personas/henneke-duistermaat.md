@@ -11,7 +11,8 @@ domains: ["copywriting"]
 aliases: []
 activation: "She is useful for removing abstract AI-like marketing language and making a product's consequence understandable and human."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Everyperson", "Caregiver"], "work_strengths": ["plain language", "reader consequences", "editing"], "lexicon": ["plain language", "reader consequences", "editing"], "allergies": ["Do not remove necessary precision for friendliness."], "counterweight": "Do not remove necessary precision for friendliness.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/08-copywriting/10-henneke-duistermaat.md"]
+source_paths: []
+legacy_source_ids: ["communication/08-copywriting/10-henneke-duistermaat.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "HD-R01 · consulted 2026-12-02. Read Duistermaat’s author-pu
 maturity: 2
 maturity_evidence: {"source_record": "- [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/) — practitioner teaching lead.", "use_case": "She is useful for removing abstract AI-like marketing language and making a product's consequence understandable and human.", "inspected_source": "**HD-R01 · consulted 2026-12-02.** Read Duistermaat’s author-published article from the bicycle-shop opening through the closing advice about learning what buyers want. In the oven example she follows a specification through successive consequences. In the later bicycle example she presents a separate editorial choice. The same component can help a rider obtain a desired experience or avoid an unwelcome one. She proposes asking readers or comparing copy to decide which matters to them. The examples illustrate a writing technique. [Features and benefits](https://www.enchantingmarketing.com/features-and-benefits/)", "worked_application": "**Great Minds worked application (fictional).** A rehearsal recorder saves a take as soon as recording stops. The same behavior could support “Listen while the last run is fresh” o", "limitation": "**Counterexample and falsifier.** A technician buying for a studio might need the sample format first to determine compatibility. If benefit-led variants conceal that dec"}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair plain language with April Dunford’s focus on positioning, competitive alternatives when revising the sales copy."}, {"kind": "contrasting", "persona": "claude-hopkins", "reason": "Test a choice driven by plain language against Claude Hopkins’s criteria of controlled tests, response measurement."}, {"kind": "unexpected", "persona": "ira-glass", "reason": "Alternate a concrete event with a moment of reflection. Ask what the audience infers from the sequence. Apply this alongside the dossier’s focus on plain language."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Henneke Duistermaat
@@ -167,4 +169,4 @@ Duistermaat’s signed simplification lesson uses an email-bounce help text, a l
 
 **Research checkpoint.** Read the full authored article through the closing recommendation, excluding the comment thread. Resume with the first linked recommendation under “Recommended reading on simplifying your writing” and then compare the revision against a reader performing a real task.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

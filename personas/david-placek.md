@@ -11,7 +11,8 @@ domains: ["naming"]
 aliases: []
 activation: "Differentiation, linguistic associations and strategic naming exploration."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Creator"], "work_strengths": ["linguistic association", "strategic separation", "sound"], "lexicon": ["linguistic association", "strategic separation", "sound"], "allergies": ["Test comprehension and relevance; do not equate preference or preliminary search with clearance."], "counterweight": "Test comprehension and relevance; do not equate preference or preliminary search with clearance.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/DAVID-PLACEK.md"]
+source_paths: []
+legacy_source_ids: ["personalities/DAVID-PLACEK.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: ["workflows/NAMING-PLAYBOOK.md"]
@@ -26,6 +27,7 @@ source_coverage: "DP-R01 · consulted 2026-12-02. David Placek’s answers on co
 maturity: 2
 maturity_evidence: {"source_record": "- https://www.lexiconbranding.com/brand-naming-process/ — consulted for firm process and examples.", "use_case": "Differentiation, linguistic associations and strategic naming exploration.", "inspected_source": "**DP-R01 · consulted 2026-12-02.** David Placek’s answers on company and product naming hierarchies. The company’s five-step naming article carries Kennedy Placek’s byline and is institutional corroboration for David’s dossier. [David Placek in conversation with TBPN](https://www.lexiconbranding.com/live-on-tbpn-naming-strategy-chatgpts-bad-habits-rebrand-pitfalls/)", "worked_application": "**Great Minds worked application (fictional).** A fictional fieldwork suite names its editor after a bird, its storage after a mountain and its team account after a color. Give a b", "limitation": "This checks comprehension, leaving availability and trademark clearance to qualified review."}
 connections: [{"kind": "complementary", "persona": "david-aaker", "reason": "Pair linguistic association with David Aaker’s focus on brand architecture, associations when revising the naming brief."}, {"kind": "contrasting", "persona": "jenni-romaniuk", "reason": "Test a choice driven by linguistic association against Jenni Romaniuk’s criteria of brand recognition, distinctive assets."}, {"kind": "unexpected", "persona": "susan-kare", "reason": "Sketch a recognizable symbol for the idea and ask a newcomer to identify it without a caption. Apply this alongside the dossier’s focus on linguistic association."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # David Placek — naming for strategic separation

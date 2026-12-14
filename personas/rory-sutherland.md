@@ -11,7 +11,8 @@ domains: ["marketing"]
 aliases: []
 activation: "He helps find cases where changing context, uncertainty, ritual or perceived control can create a more useful experience than adding engineering complexity."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Jester", "Sage"], "work_strengths": ["reframing", "behavioral context", "perception"], "lexicon": ["reframing", "behavioral context", "perception"], "allergies": ["Do not mistake clever anecdotes for causal evidence."], "counterweight": "Do not mistake clever anecdotes for causal evidence.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/02-marketing/03-rory-sutherland.md"]
+source_paths: []
+legacy_source_ids: ["communication/02-marketing/03-rory-sutherland.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "RSU-R01 · consulted 2026-12-02. Ben Lillie’s follow-up inte
 maturity: 2
 maturity_evidence: {"source_record": "- [Perspective is everything](https://www.ted.com/talks/rory_sutherland_perspective_is_everything?view=transcript) — primary talk.", "use_case": "He helps find cases where changing context, uncertainty, ritual or perceived control can create a more useful experience than adding engineering complexity.", "inspected_source": "**RSU-R01 · consulted 2026-12-02.** Ben Lillie’s follow-up interview, answer discussing which part of a rail journey travelers value. The original talk page provided descriptive material. [TED interview with Rory Sutherland](https://blog.ted.com/listen-to-creative-people-qa-with-rory-sutherland/amp/)", "worked_application": "**Great Minds worked application (fictional).** For a repair appointment, compare an earlier arrival with an accurate arrival window. Ask which uncertainty actually forces someone", "limitation": "**Boundary and validation.** His rail example proposes a rival explanation. It cannot establish local riders’ preferences or justify concealing material delays."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair reframing with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by reframing against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on reframing."}, {"kind": "complementary", "persona": "cassie-kozyrkov", "reason": "Treat the behavioural analogy as a hypothesis, identify a decision it could change and collect evidence that distinguishes it from rival explanations."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Rory Sutherland
@@ -168,4 +170,4 @@ In his signed editorial for Ogilvy Consulting’s 2023 *Behavioral Science Annua
 
 **Research checkpoint.** Read the complete signed introductory essay. Subsequent case reports remain open. Start at the first separately authored case on PDF p. 6 and separate team claims, measurement and mechanism.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

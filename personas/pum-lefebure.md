@@ -11,7 +11,8 @@ domains: ["design", "brand"]
 aliases: []
 activation: "Distinctive visual identity, coherent art direction and deliberate character."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Explorer"], "work_strengths": ["visual identity", "brand character", "art direction"], "lexicon": ["visual identity", "brand character", "art direction"], "allergies": ["Distinctive aesthetics must not obstruct the task."], "counterweight": "Distinctive aesthetics must not obstruct the task.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/PUM-LEFEBURE.md"]
+source_paths: []
+legacy_source_ids: ["personalities/PUM-LEFEBURE.md"]
 legacy_id: "L15"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "PL-R01 · consulted 2026-12-02. Answer on adaptation, includin
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Distinctive visual identity, coherent art direction and deliberate character.", "inspected_source": "**PL-R01 · consulted 2026-12-02.** Answer on adaptation, including the experiments that preceded the Georgetown Optician campaign. [Golden Drum interview](https://goldendrum.com/en/news/insights-with-pum-lefebure-creativity-branding-and-beyond)", "worked_application": "**Great Minds worked application (fictional).** An eyewear studio wants new campaign imagery. First make a few small lighting and composition tests with approved material. Compare", "limitation": "**Counterexample and test.** A novel treatment can obscure the product or compromise rights. A conventional photograph is stronger if prospective buyers can identify the"}
 connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair visual identity with Susan Kare’s focus on visual symbols, small-scale craft when revising the design prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by visual identity against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on visual identity."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Pum Lefebure: Visual identity with a point of view

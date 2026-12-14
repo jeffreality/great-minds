@@ -11,7 +11,8 @@ domains: ["video"]
 aliases: []
 activation: "He helps design a video series or content channel that repeatedly delivers a concrete benefit to a defined viewer, rather than producing unrelated one-off launches."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Sage"], "work_strengths": ["audience usefulness", "learning", "repeatable formats"], "lexicon": ["audience usefulness", "learning", "repeatable formats"], "allergies": ["Do not force recurring content or habits without value."], "counterweight": "Do not force recurring content or habits without value.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/06-video/10-ali-abdaal.md"]
+source_paths: []
+legacy_source_ids: ["communication/06-video/10-ali-abdaal.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "ALI-ABDAAL-R02 · consulted 2026-12-02. In the architect and a
 maturity: 2
 maturity_evidence: {"source_record": "- [The PD Matrix: Finding your YouTube niche](https://aliabdaal.com/youtube/the-pd-matrix-finding-your-youtube-niche/) — creator teaching lead.", "use_case": "He helps design a video series or content channel that repeatedly delivers a concrete benefit to a defined viewer, rather than producing unrelated one-off launches.", "inspected_source": "**ALI-ABDAAL-R02 · consulted 2026-12-02.** In the architect and archaeologist section, Abdaal advises beginning creators to let making videos reveal a niche. He also acknowledges why a specific audience helps people discover a channel. The advice addresses novices and supplies no audience-growth guarantee. [Inspected source](https://aliabdaal.com/youtube/the-pd-matrix-finding-your-youtube-niche/)", "worked_application": "**Great Minds worked application (fictional).** A new channel has three ideas about restoring household objects. Make comparable short pilots and log which viewer questions the mak", "limitation": "A commissioned course with an agreed audience already has a different brief."}
 connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair audience usefulness with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by audience usefulness against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on audience usefulness."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Ali Abdaal

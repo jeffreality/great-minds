@@ -11,7 +11,8 @@ domains: ["explaining", "interaction", "spatial-computing", "data-visualization"
 aliases: []
 activation: "He helps audit whether an explanation or demo gives the audience the ability to change assumptions and immediately see meaningful consequences, rather than accept a static assertion."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Explorer", "Creator"], "work_strengths": ["interactive explanations", "counterfactuals", "visible consequences"], "lexicon": ["interactive explanations", "counterfactuals", "visible consequences"], "allergies": ["Interactive novelty must serve a real question."], "counterweight": "Interactive novelty must serve a real question.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/09-explaining/04-bret-victor.md"]
+source_paths: []
+legacy_source_ids: ["communication/09-explaining/04-bret-victor.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "BV-R01 · consulted 2026-12-02. Victor’s essay on learning t
 maturity: 2
 maturity_evidence: {"source_record": "- [Explorable Explanations](https://worrydream.com/ExplorableExplanations/) — primary essay and examples lead.", "use_case": "He helps audit whether an explanation or demo gives the audience the ability to change assumptions and immediately see meaningful consequences, rather than accept a static assertion.", "inspected_source": "**BV-R01 · consulted 2026-12-02.** Victor’s essay on learning to program compares line-by-line inspection with a timeline showing several executions at once. In the sections on comparing values and exposing hidden state, changing the current fill color has no visible effect until a shape is drawn. Victor illustrates two remedies, passing the color directly to the drawing operation or making the current color visible. The inspected material was the essay text and figure descriptions. [Learnable Programming](https://worrydream.com/LearnableProgramming/)", "worked_application": "**Great Minds worked application (fictional).** A stop-motion editor lets a learner adjust the time between frames. Its preview plays the result, but the timing mistake is hard to", "limitation": "**Counterexample and decision test.** For a musician judging feel, playback can answer the question better than a timing strip. Keep it as the primary view if learners lo"}
 connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair interactive explanations with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by interactive explanations against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on interactive explanations."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Bret Victor

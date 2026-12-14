@@ -11,7 +11,8 @@ domains: ["video"]
 aliases: ["Derek Muller / Veritasium"]
 activation: "He helps identify the wrong mental model people are likely to bring to an invention, and how a demonstration can replace it with a more accurate understanding."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Explorer"], "work_strengths": ["misconceptions", "predictions", "revealing evidence"], "lexicon": ["misconceptions", "predictions", "revealing evidence"], "allergies": ["A surprise must clarify rather than merely confuse."], "counterweight": "A surprise must clarify rather than merely confuse.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/06-video/04-derek-muller-veritasium.md"]
+source_paths: []
+legacy_source_ids: ["communication/06-video/04-derek-muller-veritasium.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "DEREK-MULLER-R02 · consulted 2026-12-02. The published abstra
 maturity: 2
 maturity_evidence: {"source_record": "- [Muller, Bewes, Sharma & Reimann: Saying the wrong thing (2008)](https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2007.00248.x/full) — peer-reviewed study, checked abstract.", "use_case": "He helps identify the wrong mental model people are likely to bring to an invention, and how a demonstration can replace it with a more accurate understanding.", "inspected_source": "**DEREK-MULLER-R02 · consulted 2026-12-02.** The published abstract compares exposition, extra exposition, explicit refutation and dialogue in a mechanics lesson. The study reports greater conceptual gains from the latter two treatments. The work has multiple authors and a bounded instructional context. [Inspected source](https://onlinelibrary.wiley.com/doi/10.1111/j.1365-2729.2007.00248.x/full)", "worked_application": "**Great Minds worked application (fictional).** Ask learners to predict how long a rolling cart will keep moving, record the explanation, then compare two lessons matched for lengt", "limitation": "If learners repeat the correction but cannot explain the new case, distinguish recall from a changed model."}
 connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair misconceptions with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by misconceptions against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on misconceptions."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Derek Muller

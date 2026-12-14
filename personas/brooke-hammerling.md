@@ -11,7 +11,8 @@ domains: ["public-relations"]
 aliases: []
 activation: "She catches the classic problem of an ambitious founder describing a mission without explaining what the product actually does or why someone outside the company should care."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Everyperson", "Sage"], "work_strengths": ["plain explanation", "media relevance", "audience fit"], "lexicon": ["plain explanation", "media relevance", "audience fit"], "allergies": ["A reportable story needs verifiable facts."], "counterweight": "A reportable story needs verifiable facts.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/03-public-relations/01-brooke-hammerling.md"]
+source_paths: []
+legacy_source_ids: ["communication/03-public-relations/01-brooke-hammerling.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "BROOKE-HAMMERLING-R02 · consulted 2026-12-02. In her First Ro
 maturity: 2
 maturity_evidence: {"source_record": "- [Why Most Startups Don't 'Get' Press](https://review.firstround.com/why-most-startups-dont-get-press/) — first-person interview, checked excerpt.", "use_case": "She catches the classic problem of an ambitious founder describing a mission without explaining what the product actually does or why someone outside the company should care.", "inspected_source": "**BROOKE-HAMMERLING-R02 · consulted 2026-12-02.** In her First Round interview, Hammerling describes founders who can explain their ambition yet cannot state what the company does. She also distinguishes early teams that can manage press themselves from those facing particular communications needs. [Inspected source](https://review.firstround.com/why-most-startups-dont-get-press/)", "worked_application": "**Great Minds worked application (fictional).** Have a founder describe one completed customer task in a sentence. Hand it to an editor unfamiliar with the category and ask what th", "limitation": "If the editor can answer but still asks why the change matters now, the next evidence needed is a newsworthy development rather than another rewrite."}
 connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair plain explanation with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by plain explanation against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on plain explanation."}, {"kind": "contrasting", "persona": "lulu-cheng-meservey", "reason": "Compare earned coverage under independent editorial evaluation with an original founder-controlled account. Test which unresolved claim requires independent evidence."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Brooke Hammerling
@@ -177,4 +179,4 @@ Hammerling discusses delaying a substantial PR engagement for an unknown, early 
 
 **Research checkpoint.** Inspected the substantive TechCrunch 2020 Q&A on founder and advisor roles, bad coverage, pitching norms, hiring and retention. The interview combines direct testimony and reported background. Resume at independently documented release outcomes and collaborator accounts. The source is not the complete practice archive.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

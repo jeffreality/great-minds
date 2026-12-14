@@ -11,7 +11,8 @@ domains: ["pitching"]
 aliases: []
 activation: "He provides a useful constraint for investment or approval decks: choose a small set of meaningful concepts, make slides readable and leave room for discussion."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Explorer"], "work_strengths": ["presentation constraints", "decision focus", "investor clarity"], "lexicon": ["presentation constraints", "decision focus", "investor clarity"], "allergies": ["Slide count is a starting discipline, not universal law."], "counterweight": "Slide count is a starting discipline, not universal law.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/07-pitching/08-guy-kawasaki.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/08-guy-kawasaki.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "GUY-KAWASAKI-R02 · consulted 2026-12-02. Kawasaki’s venture
 maturity: 2
 maturity_evidence: {"source_record": "- [The 10/20/30 Rule of PowerPoint](https://guykawasaki.com/the_102030_rule/) — primary essay, checked excerpt.", "use_case": "He provides a useful constraint for investment or approval decks: choose a small set of meaningful concepts, make slides readable and leave room for discussion.", "inspected_source": "**GUY-KAWASAKI-R02 · consulted 2026-12-02.** Kawasaki’s venture-pitch essay pairs a short talk with larger type and a limited number of slides. The suggested twenty minutes sits inside a longer meeting, leaving room for discussion and practical delays. [Inspected source](https://guykawasaki.com/the_102030_rule/)", "worked_application": "**Great Minds worked application (fictional).** Book the final part of a forty-minute demo meeting for questions about a pilot. Rehearse with a late start. If the pilot decision va", "limitation": "A data-room review serves a different purpose and can retain detailed exhibits for study."}
 connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair presentation constraints with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by presentation constraints against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on presentation constraints."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Guy Kawasaki

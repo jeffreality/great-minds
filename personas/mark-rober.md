@@ -11,7 +11,8 @@ domains: ["video", "innovation", "demo", "delight"]
 aliases: []
 activation: "He is an excellent lens for invention demos: make the audience curious about a mechanism and let visible tests and iteration satisfy that curiosity."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Magician", "Sage"], "work_strengths": ["curiosity", "engineering demonstrations", "visual proof"], "lexicon": ["curiosity", "engineering demonstrations", "visual proof"], "allergies": ["Staged demonstrations do not establish broad reliability."], "counterweight": "Staged demonstrations do not establish broad reliability.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/06-video/01-mark-rober.md"]
+source_paths: []
+legacy_source_ids: ["communication/06-video/01-mark-rober.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "MR-R01 · consulted 2026-12-02. At 00:03:52, Rober recalls app
 maturity: 2
 maturity_evidence: {"source_record": "- [How Mark Rober hides science vegetables in viral videos (TED, 2024)](https://www.ted.com/podcasts/how-mark-rober-hides-science-vegetables-in-viral-videos-transcript) — first-person interview, checked excerpt.", "use_case": "He is an excellent lens for invention demos: make the audience curious about a mechanism and let visible tests and iteration satisfy that curiosity.", "inspected_source": "**MR-R01 · consulted 2026-12-02.** At 00:03:52, Rober recalls applying swim goggles to an onion-cutting problem as a child. [ReThinking interview transcript](https://www.ted.com/podcasts/how-mark-rober-hides-science-vegetables-in-viral-videos-transcript)", "worked_application": "**Great Minds worked application (fictional).** In a maker workshop, let learners identify an everyday nuisance and borrow an unrelated object to test a solution. Ask what changed", "limitation": "**Counterexample and test.** An entertaining disguise could receive applause without improving the task. Compare the original and modified setup under the same conditions"}
 connections: [{"kind": "complementary", "persona": "johnny-harris", "reason": "Pair curiosity with Johnny Harris’s focus on visual anchors, context when revising the video."}, {"kind": "contrasting", "persona": "richard-mayer", "reason": "Test a choice driven by curiosity against Richard Mayer’s criteria of instructional coherence, attention."}, {"kind": "unexpected", "persona": "edward-tufte", "reason": "Place comparable evidence side by side at a common scale and check whether the claim survives. Apply this alongside the dossier’s focus on curiosity."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Mark Rober

@@ -11,7 +11,8 @@ domains: ["public-relations"]
 aliases: []
 activation: "He directs attention to the underlying organizational conduct that causes a communications problem, especially when a team proposes better messaging instead of fixing a real failure."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Caregiver"], "work_strengths": ["reputation diagnosis", "behavior change", "accountability"], "lexicon": ["reputation diagnosis", "behavior change", "accountability"], "allergies": ["Communications cannot repair unchanged harmful behavior."], "counterweight": "Communications cannot repair unchanged harmful behavior.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/03-public-relations/04-harold-burson.md"]
+source_paths: []
+legacy_source_ids: ["communication/03-public-relations/04-harold-burson.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "Read the complete 2010 COMtalk essay and captioned 1:09 Museum
 maturity: 3
 maturity_evidence: {"source_record": "- [Burson: reputation and public relations heritage](https://www.bursonglobal.com/newsroom/global/burson-reinventing-the-enduring-art-and-science-of-reputation) — agency retrospective lead.", "use_case": "He directs attention to the underlying organizational conduct that causes a communications problem, especially when a team proposes better messaging instead of fixing a real failure.", "inspected_source": "**HAROLD-BURSON-R02 · consulted 2026-12-02.** Burson’s 1990 Institute for Public Relations lecture traces a progression from advising on expression to influencing what an organization decides to do. The closing section connects that responsibility to understanding its customers, products and history. This is his argument about the profession at that time. [Inspected source](https://instituteforpr.org/wp-content/uploads/Burson1990Lecture1.pdf)", "worked_application": "**Great Minds worked application (fictional).** A gallery postpones a show after selling timed tickets. Before approving its announcement, check whether visitors can actually excha", "limitation": "If it fails, return the decision to the operations owner.", "second_inspected_source": "Burson distinguishes changing an existing view, strengthening a view already held and forming a view on an issue people have yet to consider.", "counterexample": "If eligible riders already trust the service but miss the pickup confirmation, preserve the service explanation and fix delivery of the confirmation.", "decision_test": "Check whether repeat failures actually declined after the correction."}
 connections: [{"kind": "complementary", "persona": "judy-smith", "reason": "Pair reputation diagnosis with Judy Smith’s focus on crisis communication, responsibility when revising the public statement."}, {"kind": "contrasting", "persona": "arthur-w-page", "reason": "Test a choice driven by reputation diagnosis against Arthur W. Page’s criteria of trust, stakeholder listening."}, {"kind": "unexpected", "persona": "cathy-oneil", "reason": "Trace who bears the cost of an incorrect classification and how they could appeal it. Apply this alongside the dossier’s focus on reputation diagnosis."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Harold Burson

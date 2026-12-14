@@ -11,7 +11,8 @@ domains: ["design"]
 aliases: []
 activation: "Use form, typography and rhythm to express meaning without sacrificing necessary comprehension."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Explorer"], "work_strengths": ["expressive typography", "visual rhythm", "editorial craft"], "lexicon": ["expressive typography", "visual rhythm", "editorial craft"], "allergies": ["Separate intentionally expressive work from required legibility."], "counterweight": "Separate intentionally expressive work from required legibility.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["personalities/DAVID-CARSON.md"]
+source_paths: []
+legacy_source_ids: ["personalities/DAVID-CARSON.md"]
 legacy_id: "L18"
 required_readings: []
 embedded_readings: ["RUN-CREATIVE-CRITIQUE.md"]
@@ -26,6 +27,7 @@ source_coverage: "DAVID-CARSON-R02 · consulted 2026-12-02. In the accessible le
 maturity: 2
 maturity_evidence: {"source_record": "**Source scope:** Public excerpts/interviews listed below; a bounded starting lens, not a complete philosophy or an actual review by this person.", "use_case": "Use form, typography and rhythm to express meaning without sacrificing necessary comprehension.", "inspected_source": "**DAVID-CARSON-R02 · consulted 2026-12-02.** In the accessible lesson transcript Carson discusses comparing broad typographic categories and pairing an old and new face for Armani. He also considers the risk that an especially recognizable face becomes the focus. Only the public preview was inspected. [Inspected source](https://www.masterclass.com/classes/david-carson-teaches-graphic-design/chapters/send-a-message-with-typography)", "worked_application": "**Great Minds worked application (fictional).** Set a music program’s cover in two contrasting type combinations with the same photograph. Ask readers to describe the mood and find", "limitation": "Keep a clear conventional listing inside for time and venue."}
 connections: [{"kind": "complementary", "persona": "susan-kare", "reason": "Pair expressive typography with Susan Kare’s focus on visual symbols, small-scale craft when revising the design prototype."}, {"kind": "contrasting", "persona": "steve-krug", "reason": "Test a choice driven by expressive typography against Steve Krug’s criteria of task clarity, navigation."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on expressive typography."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # David Carson: Typography as expressive communication

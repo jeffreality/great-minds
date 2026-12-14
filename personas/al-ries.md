@@ -11,7 +11,8 @@ domains: ["marketing"]
 aliases: []
 activation: "He asks whether an audience can form a clear, durable mental association for an offering in a crowded landscape."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Ruler"], "work_strengths": ["category positioning", "mental associations", "focus"], "lexicon": ["category positioning", "mental associations", "focus"], "allergies": ["Test whether simplified positioning actually matches buying contexts."], "counterweight": "Test whether simplified positioning actually matches buying contexts.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/02-marketing/07-al-ries.md"]
+source_paths: []
+legacy_source_ids: ["communication/02-marketing/07-al-ries.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "Selected substantive sections of the Ries–Trout 1972 reprint
 maturity: 2
 maturity_evidence: {"source_record": "- [Positioning resources](https://www.alries.com/positioning) — strategy resource lead.", "use_case": "He asks whether an audience can form a clear, durable mental association for an offering in a crowded landscape.", "inspected_source": "**AL-RIES-R02 · consulted 2026-12-02.** The Ries site’s retrospective describes a proposed differentiating concept that prospects could readily accept, credits Jack Trout with suggesting the term position, and identifies the subsequent jointly authored series. This is an institutional history of the idea. [Inspected source](https://www.alries.com/positioning)", "worked_application": "**Great Minds worked application (fictional).** Try positioning a night bakery around its closing time. Ask a late-shift worker what business they already associate with that momen", "limitation": "If nobody needs late service, a free association alone cannot sustain the offer."}
 connections: [{"kind": "complementary", "persona": "april-dunford", "reason": "Pair category positioning with April Dunford’s focus on positioning, competitive alternatives when revising the marketing plan."}, {"kind": "contrasting", "persona": "byron-sharp", "reason": "Test a choice driven by category positioning against Byron Sharp’s criteria of market evidence, availability."}, {"kind": "unexpected", "persona": "brenda-laurel", "reason": "Act out a user decision and its consequences. Check whether the system allows the choice the story implies. Apply this alongside the dossier’s focus on category positioning."}, {"kind": "complementary", "persona": "jenni-romaniuk", "reason": "Test whether a name helps buyers retrieve the right source and occasion before assuming a line extension inherits useful mental availability."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Al Ries

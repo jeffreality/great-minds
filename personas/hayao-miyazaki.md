@@ -11,7 +11,8 @@ domains: ["storytelling", "delight", "worldbuilding", "education", "whimsy"]
 aliases: []
 activation: "He challenges the assumption that constant stimulation is necessary. Especially helpful when an invention aims to create wonder, a gentle learning experience or a believable world."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Creator", "Explorer"], "work_strengths": ["world-building", "observation", "wonder"], "lexicon": ["world-building", "observation", "wonder"], "allergies": ["Distinguish expressive pacing from task friction."], "counterweight": "Distinguish expressive pacing from task friction.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/01-storytelling/06-hayao-miyazaki.md"]
+source_paths: []
+legacy_source_ids: ["communication/01-storytelling/06-hayao-miyazaki.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "HAYAO-MIYAZAKI-R02 · consulted 2026-12-02. In the Spirited Aw
 maturity: 2
 maturity_evidence: {"source_record": "- [Roger Ebert interview with Miyazaki](https://www.rogerebert.com/interviews/hayao-miyazaki-interview) — primary interview.", "use_case": "He challenges the assumption that constant stimulation is necessary. Especially helpful when an invention aims to create wonder, a gentle learning experience or a believable world.", "inspected_source": "**HAYAO-MIYAZAKI-R02 · consulted 2026-12-02.** In the Spirited Away production notes, Miyazaki describes beginning production while story development is still underway. The notes present this as his working process. The excerpt was read in a publicly hosted copy of the production notes. [Inspected source](https://www.nausicaa.net/miyazaki/sen/ProductionNotes.pdf)", "worked_application": "**Great Minds worked application (fictional).** For a hand-drawn short, animate one unresolved character encounter roughly before fixing the ending. Use what the movement reveals t", "limitation": "Discovering the story in production has a real coordination cost."}
 connections: [{"kind": "complementary", "persona": "ira-glass", "reason": "Pair world-building with Ira Glass’s focus on narrative sequencing, reflection when revising the story."}, {"kind": "contrasting", "persona": "barbara-minto", "reason": "Test a choice driven by world-building against Barbara Minto’s criteria of answer-first structure, grouped reasoning."}, {"kind": "unexpected", "persona": "bret-victor", "reason": "Make one assumption adjustable and show its consequence immediately. Apply this alongside the dossier’s focus on world-building."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Hayao Miyazaki

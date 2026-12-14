@@ -11,7 +11,8 @@ domains: ["explaining", "education", "learning"]
 aliases: []
 activation: "She helps design tutorials where people can see the task, understand mistakes and recover confidently instead of watching a flawless sequence they cannot reproduce."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Caregiver", "Everyperson"], "work_strengths": ["demonstration", "recovery", "approachable skills"], "lexicon": ["demonstration", "recovery", "approachable skills"], "allergies": ["Do not trivialize risks or prerequisites."], "counterweight": "Do not trivialize risks or prerequisites.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/09-explaining/09-julia-child.md"]
+source_paths: []
+legacy_source_ids: ["communication/09-explaining/09-julia-child.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "JC-R01 · consulted 2026-12-02. Episode transcript, closing co
 maturity: 2
 maturity_evidence: {"source_record": "- [PBS American Masters: Julia Child](https://www.pbs.org/wnet/americanmasters/julia-child-about-julia-child/) — biographical and program context lead.", "use_case": "She helps design tutorials where people can see the task, understand mistakes and recover confidently instead of watching a flawless sequence they cannot reproduce.", "inspected_source": "**JC-R01 · consulted 2026-12-02.** Episode transcript, closing comparison of the fork technique with the shaken-pan technique. Visual timing was outside the text inspection. [The French Omelette transcript](https://pbswisconsin.org/watch/french-chef-julia-child/the-french-omlette-llslnf/)", "worked_application": "**Great Minds worked application (fictional).** A tutorial for cropping photos starts with handles, then offers a keyboard shortcut. Let a learner produce the same crop with the vi", "limitation": "**Counterexample and test.** An expert may already be fluent in the shortcut. Ask for an unaided crop, then choose which demonstration they need. Track recovery from a ba"}
 connections: [{"kind": "complementary", "persona": "richard-mayer", "reason": "Pair demonstration with Richard Mayer’s focus on instructional coherence, attention when revising the explanation."}, {"kind": "contrasting", "persona": "richard-feynman", "reason": "Test a choice driven by demonstration against Richard Feynman’s criteria of mechanisms, predictions."}, {"kind": "unexpected", "persona": "shigeru-miyamoto", "reason": "Prototype a single action whose consequence can be discovered before reading the explanation. Apply this alongside the dossier’s focus on demonstration."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Julia Child

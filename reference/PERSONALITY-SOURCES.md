@@ -182,6 +182,12 @@ The [principle map](PERSONALITY-PRINCIPLE-MAP.md) links each imported personalit
 
 The [Carl Sagan](../personas/carl-sagan.md) and [Fred Rogers](../personas/fred-rogers.md) dossiers carry their own primary-source registers, with item-level access and attribution. Use those registers for the current research pass.
 
+## Visual identity source records
+
+The [Visual Identity Masters research receipt](../reference/evidence/VISUAL-IDENTITY-RESEARCH-RECEIPT.md) links the eight December 2026 dossier ledgers. Use each ledger for credited locators, access ranges and research gaps. The [visual reference gallery](VISUAL-IDENTITY-GALLERY.md) links to credited artwork and studio cases.
+
+The [Teddy Park dossier](../personas/teddy-park.md#source-record-and-coverage) records three direct Korean interviews, the official BLACKPINK debut credit and two accounts from the film collaboration. The [Teddy Park research receipt](../reference/evidence/TEDDY-PARK-RESEARCH-RECEIPT.md) records uninspected primary and book sources.
+
 ## Jeffrey Berthiaume
 
 JBB-S01 records an authorized account of the Singularity and Qyoob concepts. The public dossier describes the intended interactions. Implementation and audience outcomes remain unverified.

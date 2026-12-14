@@ -11,7 +11,8 @@ domains: ["pitching"]
 aliases: []
 activation: "He contributes an adaptable live-pitch lens: understand what the audience needs, prepare the demonstration and respond to actual pushback without losing the core message."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Everyperson", "Hero"], "work_strengths": ["pitch practice", "listening", "response to objections"], "lexicon": ["pitch practice", "listening", "response to objections"], "allergies": ["Respect a buyer's right not to buy."], "counterweight": "Respect a buyer's right not to buy.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/07-pitching/07-anthony-sullivan.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/07-anthony-sullivan.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "ANTHONY-SULLIVAN-R02 · consulted 2026-12-02. In Fast Company�
 maturity: 2
 maturity_evidence: {"source_record": "- [You Get What You Pitch For](https://www.hachettebookgroup.com/titles/anthony-sullivan/you-get-what-you-pitch-for/9781478988663/) — author book lead.", "use_case": "He contributes an adaptable live-pitch lens: understand what the audience needs, prepare the demonstration and respond to actual pushback without losing the core message.", "inspected_source": "**ANTHONY-SULLIVAN-R02 · consulted 2026-12-02.** In Fast Company’s interview, Sullivan describes rehearsing a product demonstration until its visible change occurs within the brief time the pitch allows. The account concerns a rehearsed broadcast and supplies no independent product-performance test. [Inspected source](https://www.fastcompany.com/3002634/7-tips-selling-yourself-oxicleans-seen-tv-pitchman)", "worked_application": "**Great Minds worked application (fictional).** A seller demonstrates a portable label maker. Time a cold start as well as a prepared repeat print, and let a newcomer load the tape", "limitation": "Rehearsal can help the presenter keep to time while the claim still needs ordinary-use evidence."}
 connections: [{"kind": "complementary", "persona": "peter-cohan", "reason": "Pair pitch practice with Peter Cohan’s focus on outcome-first demos, customer context when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by pitch practice against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on pitch practice."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Anthony Sullivan

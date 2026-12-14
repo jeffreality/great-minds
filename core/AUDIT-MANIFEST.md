@@ -1,6 +1,6 @@
 # Audit manifest
 
-Read [the contract](AUDIT-CONTRACT.md), [default profile](../profiles/DEFAULT.md) and [runner](../RUN-PROJECT-AUDIT.md) first. Screen every method below. Applicability determines depth, not file count. Ratings, scores and evidence follow the contract even where a retained rubric has stricter-looking output lists.
+Read [the contract](AUDIT-CONTRACT.md) and [project audit runner](../RUN-PROJECT-AUDIT.md) first. Screen each method against the project evidence and the review priorities in the brief. Follow the contract for ratings, scores and evidence even where a method lists stricter output requirements.
 
 | Method | Purpose | When to choose it |
 |---|---|---|
@@ -19,8 +19,8 @@ Read [the contract](AUDIT-CONTRACT.md), [default profile](../profiles/DEFAULT.md
 | [CROWDFUNDING-SIMULATION-AUDIT.md](../audits/CROWDFUNDING-SIMULATION-AUDIT.md) | Campaign proposition, comparable evidence, funding scenarios and fulfillment risk. | Actual campaign or decision-relevant demand exercise; otherwise N/A. |
 | [LEGAL-IP-RISK-AUDIT.md](../audits/LEGAL-IP-RISK-AUDIT.md) | Rights, data, claims, naming and platform-policy questions requiring evidence or specialist resolution. | Screen relevant risks in all work; deepen only applicable areas. |
 | [AWARD-POSITIONING-AUDIT.md](../audits/AWARD-POSITIONING-AUDIT.md) | Recognition strategy, category fit, demonstrated craft, narrative and improvement priorities. | Award ambition; routes to Apple/Webby and conditionally other media awards. |
-| [APPLE-DESIGN-AWARD-AUDIT.md](../audits/APPLE-DESIGN-AWARD-AUDIT.md) | Apple-platform craft and award readiness, with eligibility separate from internal quality judgments. | Apple-platform projects or explicitly requested design lessons. |
-| [WEBBY-AWARD-AUDIT.md](../audits/WEBBY-AWARD-AUDIT.md) | Digital-experience craft, category-specific criteria and a credible evidence-led award case. | Suitable digital work or explicitly requested design lessons. |
+| [APPLE-DESIGN-AWARD-AUDIT.md](../audits/APPLE-DESIGN-AWARD-AUDIT.md) | Apple-platform craft and award readiness, with eligibility separate from internal quality judgments. | Apple award goals or requested design lessons. |
+| [WEBBY-AWARD-AUDIT.md](../audits/WEBBY-AWARD-AUDIT.md) | Digital-experience craft, category-specific criteria and a credible evidence-led award case. | Webby goals or requested design lessons for digital experiences. |
 | [VALIDATION-EVIDENCE-AUDIT.md](../audits/VALIDATION-EVIDENCE-AUDIT.md) | Challenge unsupported claims, distinguish evidence from inference, and identify decisive next tests. | All audits; run after substantive methods and before synthesis. |
 
 ## Named perspectives and synthesis
@@ -36,7 +36,7 @@ Read [the contract](AUDIT-CONTRACT.md), [default profile](../profiles/DEFAULT.md
 | [UX worksheet](../templates/UX-REVIEW-WORKSHEET.md) | Compact task-level usability record. |
 | [Creative report](../templates/CREATIVE-CRITIQUE-REPORT.md) | Findings, alternatives and disagreements for the selected panel. |
 
-A complete run reads all relevant methods and records coverage. A focused run must state its limits. The archive is historical and excluded from routine audit scope. Reference sources support methods, not proof about any project.
+A complete run reads all relevant methods and records coverage. A focused run must state its limits. Use the project's own evidence to support findings and the reference sources to explain the methods.
 
 ## Cross-cutting workflow
 

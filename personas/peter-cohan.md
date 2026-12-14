@@ -11,7 +11,8 @@ domains: ["pitching", "demo", "product"]
 aliases: []
 activation: "He is one of the most practical reviewers for software demos: uncover the customer's actual problem, then show the desired outcome before making them watch every setup step."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Everyperson"], "work_strengths": ["outcome-first demos", "customer context", "selective explanation"], "lexicon": ["outcome-first demos", "customer context", "selective explanation"], "allergies": ["Do not conceal prerequisites that matter to the buyer."], "counterweight": "Do not conceal prerequisites that matter to the buyer.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/07-pitching/03-peter-cohan.md"]
+source_paths: []
+legacy_source_ids: ["communication/07-pitching/03-peter-cohan.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "PC-R01 · consulted 2026-12-02. Cohan’s June 23, 2025 articl
 maturity: 2
 maturity_evidence: {"source_record": "- [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-article-doing-the-last-thing-first/) — practitioner article, checked excerpt.", "use_case": "He is one of the most practical reviewers for software demos: uncover the customer's actual problem, then show the desired outcome before making them watch every setup step.", "inspected_source": "**PC-R01 · consulted 2026-12-02.** Cohan’s June 23, 2025 article, sections defining an Illustration and the completed-invoice example. [Illustrations: Doing the Last Thing First!](https://greatdemo.com/illustrations-doing-the-last-thing-first/)", "worked_application": "**Great Minds worked application (fictional).** A demo of a captioning tool begins with a finished caption file. What the producer cares about is whether a changed timecode can be", "limitation": "Actual comparison requires the former workflow and representative files."}
 connections: [{"kind": "complementary", "persona": "richard-feynman", "reason": "Pair outcome-first demos with Richard Feynman’s focus on mechanisms, predictions when revising the pitch."}, {"kind": "contrasting", "persona": "gary-bencivenga", "reason": "Test a choice driven by outcome-first demos against Gary Bencivenga’s criteria of evidence, claim support."}, {"kind": "unexpected", "persona": "julia-child", "reason": "Demonstrate the difficult step and a recovery from a common mistake. Apply this alongside the dossier’s focus on outcome-first demos."}, {"kind": "complementary", "persona": "april-dunford", "reason": "Frame the buying situation and real alternative with Dunford, then use Cohan to choose the output that would let that buyer recognize the difference."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Peter Cohan
@@ -180,4 +182,4 @@ A feature-led demo assumes the interesting part is the product operating. Cohan�
 
 **Research checkpoint.** Read Cohan's full accessible June 2025 written article, including the invoice variants, reverse demo, Monday Morning, libraries, live/static choice and delivery sections. The examples are authored teaching cases. Next inspect *Doing Discovery* pp. 80 and 225 and a named implementation with both buyer and vendor accounts.
 
-[Communication research receipt](../research/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)
+[Communication research receipt](../reference/evidence/COMMUNICATION-PRIMARY-SOURCES-RECEIPT.md)

@@ -11,7 +11,8 @@ domains: ["social-writing"]
 aliases: []
 activation: "She helps identify what people already care about, how they describe it and what actually triggers a purchase instead of inventing a market from social trends."
 thinking_signature: {"status": "editorial-hypothesis about the lens, not an assessment of the person", "archetypal_roles": ["Sage", "Everyperson"], "work_strengths": ["customer motivation", "behavior", "relevance"], "lexicon": ["customer motivation", "behavior", "relevance"], "allergies": ["Verify buyer insights against actual customers."], "counterweight": "Verify buyer insights against actual customers.", "assessment_status": "unknown; no inferred MBTI, CliftonStrengths or Enneagram result asserted"}
-source_paths: ["communication/05-social-writing/06-katelyn-bourgoin.md"]
+source_paths: []
+legacy_source_ids: ["communication/05-social-writing/06-katelyn-bourgoin.md"]
 legacy_id: null
 required_readings: []
 embedded_readings: []
@@ -26,6 +27,7 @@ source_coverage: "KB-R01 · consulted 2026-12-02. Interview exchange about the r
 maturity: 2
 maturity_evidence: {"source_record": "- [Why We Buy](https://www.whywebuy.com/) — practitioner newsletter/corpus lead.", "use_case": "She helps identify what people already care about, how they describe it and what actually triggers a purchase instead of inventing a market from social trends.", "inspected_source": "**KB-R01 · consulted 2026-12-02.** Interview exchange about the relationship between her personal identity, Customer Camp and Why We Buy. [Buffer interview](https://buffer.com/resources/social-proof-katelyn-bourgoin/)", "worked_application": "**Great Minds worked application (fictional).** A research studio plans both a personal column and a shared toolkit. Put the writer’s name on the column and name maintainers on the", "limitation": "**Counterexample and test.** Readers may choose a specific person while institutional buyers need continuity. Check the two groups separately before transferring a founde"}
 connections: [{"kind": "complementary", "persona": "henneke-duistermaat", "reason": "Pair customer motivation with Henneke Duistermaat’s focus on plain language, reader consequences when revising the social post."}, {"kind": "contrasting", "persona": "ivy-lee", "reason": "Test a choice driven by customer motivation against Ivy Lee’s criteria of timely facts, disclosure."}, {"kind": "unexpected", "persona": "kurt-vonnegut", "reason": "Plot the audience’s change in fortune over the sequence and locate a turn the draft only implies. Apply this alongside the dossier’s focus on customer motivation."}]
+processing: {"model": "GPT-6.2-Sol medium fast", "attribution": "assumed"}
 ---
 
 # Katelyn Bourgoin

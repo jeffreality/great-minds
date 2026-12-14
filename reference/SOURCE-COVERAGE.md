@@ -47,7 +47,7 @@ Every chapter is represented. The table maps themes to practical criteria rather
 
 ### Explicit modern adaptations
 
-The kit applies these principles to employee tools, APIs, services, authentication handoffs, no-result recovery, interrupted work, truthful saved state, approved research/data handling, and present-day access methods. These are our operational extensions of clarity, navigation, observation, and goodwill—not claims that the author supplied this exact enterprise checklist.
+The kit applies these principles to employee tools, APIs, services, authentication handoffs, no-result recovery, interrupted work, truthful saved state, approved handling of research and data, and present-day access methods. These are our operational extensions of clarity, navigation, observation, and goodwill—not claims that the author supplied this exact enterprise checklist.
 
 ## Leadership and service: coverage of the supplied book
 
